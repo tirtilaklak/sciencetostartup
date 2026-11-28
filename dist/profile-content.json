@@ -4983,27 +4983,39 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-11-28",
         "rows": [
           {
             "label": "Reporting scope",
             "value": "RWS Holdings plc group · not standalone TrainAI",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-25"
           },
           {
             "label": "Expected FY2026 group revenue",
             "value": "About £700 million · unaudited expectation",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-25"
           },
           {
             "label": "Financial year ended",
             "value": "30 Sep 2026 · statement dated 27 Oct 2026",
             "source_indexes": [
               0
+            ],
+            "reviewed_on": "2026-11-25"
+          },
+          {
+            "label": "Acogroup acquisition",
+            "value": "RWS Holdings plc completed the purchase of Acogroup, Acolad’s parent · completion announced 2 Nov 2026",
+            "reviewed_on": "2026-11-28",
+            "source_indexes": [
+              1,
+              2
             ]
           }
         ],
@@ -5016,6 +5028,24 @@
             "response_sha256": "88353b249e742800d8bb32899fe792a46fa4f90f2b2398923aa2cdcbe287cd9d",
             "content_kind": "raw_http_body",
             "locator": "Issuer RNS, Year End Trading Statement and Notice of Results (27 October 2026): unaudited year ended 30 September 2026; expected c. GBP700m reported group revenue. Original announcement body, excluding the publisher's AI summary."
+          },
+          {
+            "url": "https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/completion-of-the-acquisition-of-acogroup-/9851720",
+            "title": "Completion of the acquisition of Acogroup",
+            "published_on": "2026-11-02",
+            "observed_on": "2026-11-28",
+            "response_sha256": "85f0d9166056df7b5739ef9bafb38132ec579c76640ad76185ca90677de122e9",
+            "content_kind": "raw_http_body",
+            "locator": "issuer-template-text.txt lines2–16: issuer/date, completed acquisition of Acogroup (Acolad parent), completed conditions and future integration update"
+          },
+          {
+            "url": "https://www.acolad.com/en/news/acolad-is-part-of-rws",
+            "title": "More becomes possible: Acolad is part of RWS",
+            "published_on": "2026-11-02",
+            "observed_on": "2026-11-28",
+            "response_sha256": "4134e0210776a33cbc4b783a273cbd3ba59a1bc0af74b487deb5b76629b1a591",
+            "content_kind": "raw_http_body",
+            "locator": "text.txt lines125–128: Acolad confirms completed acquisition of its parent Acogroup on 2 November 2026"
           }
         ]
       }

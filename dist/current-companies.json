@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-11-27",
+  "reviewed_on": "2026-11-28",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -1133,34 +1133,54 @@
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       },
       "current_facts": {
-        "reviewed_on": "2026-11-22",
+        "reviewed_on": "2026-11-28",
         "rows": [
           {
             "label": "Reporting period",
             "value": "Q2 FY2026–27 · 1 Jul–30 Sep 2026",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
           },
           {
             "label": "Consolidated gross revenue",
             "value": "INR 247.5 billion · +9.1% year over year",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
           },
           {
             "label": "Consolidated net income",
             "value": "INR 32.0 billion",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
           },
           {
             "label": "Evidence basis",
             "value": "Company IFRS results announcement · 15 Oct 2026",
             "source_indexes": [
               0
+            ],
+            "reviewed_on": "2026-11-22"
+          },
+          {
+            "label": "bp finance-services agreement",
+            "value": "Announced 25 Nov 2026 · expected operating start in 2027, subject to conditions",
+            "reviewed_on": "2026-11-28",
+            "source_indexes": [
+              1
+            ]
+          },
+          {
+            "label": "Planned employee transfer",
+            "value": "Around 3,000 bp finance staff · India, Hungary and Malaysia",
+            "reviewed_on": "2026-11-28",
+            "source_indexes": [
+              1
             ]
           }
         ],
@@ -1173,6 +1193,15 @@
             "response_sha256": "bc437a84883bac541233145b4718ff38dacb5c82424340e8d3fd1b7f92deeda5",
             "locator": "Financial highlights for quarter ended30Sep2026, text.txt L217–244; net income and gross revenue rounded as issuer headline values. Group INR results; distinct from IT Services segment USD revenue.",
             "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/",
+            "title": "bp signs strategic partnership with Wipro to build best-in-class finance operations",
+            "published_on": "2026-11-25",
+            "observed_on": "2026-11-28",
+            "response_sha256": "6a07681d773ce7d9fc10d2378a5edf1efd6d3bc61d2c7060ee71b8bec1b512b8",
+            "content_kind": "raw_http_body",
+            "locator": "text.txt lines217–225: announcement, planned employee transfer and conditional 2027 operating model"
           }
         ]
       }
@@ -3463,6 +3492,253 @@
         "content_kind": "mediawiki_revision_wikitext",
         "observed_on": "2026-11-27",
         "description": "In 1967, the company's name was officially changed to the contraction Fujitsū (富士通).",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.ibm",
+      "name": "IBM",
+      "group": "AI evaluation & safety",
+      "website": "https://www.ibm.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "IBM",
+        "aliases": [
+          "International Business Machines Corporation"
+        ],
+        "website": "https://www.ibm.com/",
+        "source_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "watsonx.governance model and prompt evaluation",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ibm.com/products/watsonx-governance/model-governance",
+          "title": "Model Governance - IBM watsonx.governance",
+          "published_on": "2024-04-02",
+          "observed_on": "2026-11-28",
+          "response_sha256": "0da937330a9165564a030e0d85c37d680dc1622c1e039e34f78db9c43ea63cf4",
+          "content_kind": "raw_http_body",
+          "locator": "Model evaluation and documentation, extracted text lines 37–40; third-party model support, lines 15–20; trial and purchasing links, lines 54–59. HTML publication-date metadata: 2024-04-02."
+        },
+        {
+          "url": "https://www.ibm.com/about",
+          "title": "About | IBM",
+          "published_on": "2025-01-16",
+          "observed_on": "2026-11-28",
+          "response_sha256": "755a969901b4de670fdac7559f5c9b5667072c3ba9305e2736b5abf91dd589ff",
+          "content_kind": "raw_http_body",
+          "locator": "About IBM: employees across 175+ countries, extracted text line 13; company history, line 46. HTML publication-date metadata: 2025-01-16."
+        },
+        {
+          "url": "https://www.ibm.com/support/pages/system/files/inline-files/IBM%20ISO%209001%20Certificate%20exp%2030%20May%202028.pdf",
+          "title": "IBM Corporation ISO 9001:2015 certificate (expiry 30 May 2028)",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "d16b9f45b1c5be1afc2c96499989d0d4fbf6dc4861b0e7751c324cbfc8f28ba0",
+          "content_kind": "raw_http_body",
+          "locator": "Physical page 8: IBM Corporation heading; Headquarters row, 1 North Castle Drive, Armonk, New York. Supports identity and headquarters only; no AI-model performance certification."
+        },
+        {
+          "url": "https://www.ibm.com/case-studies/ibm-supply-chain",
+          "title": "IBM Supply Chain | IBM",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "7fd23fcf1f1fecde515d72f4191b481e30c6c36d5462919b69dffb29f0874781",
+          "content_kind": "raw_http_body",
+          "locator": "About International Business Machines Corporation (IBM), extracted text lines 77–78: full company name and Armonk location. Undated case-study page; historical footer copyright 2022 is not assigned as a publication date."
+        }
+      ],
+      "wikipedia": {
+        "title": "IBM",
+        "article_url": "https://en.wikipedia.org/wiki/IBM",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=IBM&oldid=1387613568",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=IBM&action=history",
+        "page_id": 40379651,
+        "revision_id": 1387613568,
+        "revision_timestamp": "2026-11-24T20:51:54Z",
+        "response_sha256": "eed0480eb40860057a66bf270e966bb51341e519a750c25c41a90bfd4db53a09",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-28",
+        "description": "International Business Machines Corporation (IBM) is an American multinational technology company headquartered in Armonk, New York, and present in over 175 countries.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.dataiku",
+      "name": "Dataiku",
+      "group": "AI evaluation & safety",
+      "website": "https://www.dataiku.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Dataiku",
+        "aliases": [],
+        "website": "https://www.dataiku.com/",
+        "source_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Evaluate LLM and Evaluate Agent recipes (Advanced LLM Mesh add-on)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://doc.dataiku.com/dss/14/generative-ai/evaluation.html",
+          "title": "Evaluating LLMs & GenAI use cases — Dataiku DSS 14 documentation",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "94443d984b116b55504fb360f21b869e6a105ecd0bf2cf4a37f3dc2844603c81",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluating LLMs & GenAI use cases, Overview, extracted text lines 188–205; customer/add-on limitation, lines 193–195; prerequisites, lines 210–215. Version 14 documentation, undated."
+        },
+        {
+          "url": "https://www.dataiku.com/company",
+          "title": "About Dataiku | The company behind Platform for AI Success",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "81ca76eb2cdf486f112eb91712fd58796defccacb16f69cb90a78a3227f0f288",
+          "content_kind": "raw_http_body",
+          "locator": "About Dataiku: company and platform identity, extracted text lines 13–17."
+        },
+        {
+          "url": "https://www.dataiku.com/blog/the-dataiku-story",
+          "title": "The Dataiku Story | Dataiku Blog",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "e83df23033c0ab2db8861359cadadf864d1200abc0f3872234cf11081a504414",
+          "content_kind": "raw_http_body",
+          "locator": "The founders, extracted text lines 22–24; founding in 2013, lines 18–20. This page does not establish the Paris founding location."
+        },
+        {
+          "url": "https://www.dataiku.com/company/careers/engineering",
+          "title": "Engineering at Dataiku",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "91031ccdeacb63c182279b9548c6a202b987284cd922f6c4bd10975a45b19b5e",
+          "content_kind": "raw_http_body",
+          "locator": "Company engineering page, text line 14: company story began in Paris in 2013; co-founder identities. Undated current page."
+        }
+      ],
+      "wikipedia": {
+        "title": "Dataiku",
+        "article_url": "https://en.wikipedia.org/wiki/Dataiku",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Dataiku&oldid=1378870122",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Dataiku&action=history",
+        "page_id": 51112472,
+        "revision_id": 1378870122,
+        "revision_timestamp": "2026-10-06T16:53:07Z",
+        "response_sha256": "136c470c71b46be07272c5acb9f92cba7c06f4a35983cefb847259d286dcb452",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-28",
+        "description": "Dataiku was founded in Paris in 2013 by Florian Douetteau, Clément Stenac, Thomas Cabrol and Marc Batty.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.hitachi",
+      "name": "Hitachi",
+      "group": "AI evaluation & safety",
+      "website": "https://www.hitachi.com/en/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Hitachi",
+        "aliases": [
+          "Hitachi, Ltd."
+        ],
+        "website": "https://www.hitachi.com/en/",
+        "source_indexes": [
+          3,
+          4
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Specialized LLM data preparation and ongoing evaluation",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hitachi.co.jp/products/it/CloudDX/generative_ai/materials/assets/business-specific_llm_construction_operation_services.pdf",
+          "title": "業務特化型LLM構築・運用サービス",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "af71ea8ce39a6fcdf18d482714236b4e919e76a17ae2e9df2804a0256c2ecc68",
+          "content_kind": "raw_http_body",
+          "locator": "Physical page 1, サービス概要 table rows 1–3: customer knowledge-data selection and preparation, followed by ongoing LLM evaluation and improvement. Footer identifies 株式会社 日立製作所 (Hitachi, Ltd.) and issue month 2026.08. No exact publication day is asserted."
+        },
+        {
+          "url": "https://www.hitachi.co.jp/products/it/CloudDX/generative_ai/index.html",
+          "title": "業務の最前線に立つ日立のAI：クラウド&DXオファリング：日立",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "de2775c0723503976141920c5d56fcddaa506a3ffb1aebf197b36b21ad1eabeb",
+          "content_kind": "raw_http_body",
+          "locator": "日立の生成AIサービス/ソリューション, 業務特化型LLM構築・運用サービス, extracted text lines 146–149 and linked 726 KB brochure."
+        },
+        {
+          "url": "https://www.hitachi.com/ja-jp/press/articles/2024/07/0722/",
+          "title": "「生成AI活用プロフェッショナルサービス powered by Lumada」を提供開始：日立",
+          "published_on": "2024-07-22",
+          "observed_on": "2026-11-28",
+          "response_sha256": "86753e45d3346e817de09495afc2ebf3daa823a9282981cb0906fc69876e1c63",
+          "content_kind": "raw_http_body",
+          "locator": "Announcement dated 22 July 2024; opening paragraph identifies Hitachi, Ltd., extracted text line 482. RAG assessment section, lines 504–506; services table, lines 535–540: model comparison and human-assisted data text conversion. Historical launch evidence."
+        },
+        {
+          "url": "https://www.hitachi.com/en/about/hitachi/",
+          "title": "Corporate Profile : Hitachi Global",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "bf150b2a373fe003ef510f78a88c72b3b32e747e3fe6e13ddb1c4ee073a5ff3f",
+          "content_kind": "raw_http_body",
+          "locator": "Corporate Profile: Corporate Name, Established and Headquarters fields identify Hitachi, Ltd.; established 1 February 1920, founded in 1910; Chiyoda-ku, Tokyo."
+        },
+        {
+          "url": "https://www.hitachi.com/en/about/identity/mission/",
+          "title": "Mission: Hitachi Group Identity",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "8fc9847a4c054d921a822aacc9619ca80d811491d4f0963324e42007bc01a913",
+          "content_kind": "raw_http_body",
+          "locator": "Mission, extracted text line 350: in 1920, the business became an independent organization, Hitachi, Ltd. Historical identity evidence."
+        }
+      ],
+      "wikipedia": {
+        "title": "Hitachi",
+        "article_url": "https://en.wikipedia.org/wiki/Hitachi",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Hitachi&oldid=1388498190",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Hitachi&action=history",
+        "page_id": 188676,
+        "revision_id": 1388498190,
+        "revision_timestamp": "2026-11-28T12:36:45Z",
+        "response_sha256": "99121b41711c18dcc4eb2d7bb568edd97f054baea361072c24538e7968b637c7",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-28",
+        "description": "It began operating as an independent company under its current name in 1920.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }
