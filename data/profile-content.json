@@ -588,28 +588,39 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-11-29",
         "rows": [
           {
             "label": "Funding announced",
             "value": "10 Nov 2026 · Series D",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-18"
           },
           {
             "label": "Announced round",
             "value": "$750 million · includes an employee tender",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-18"
           },
           {
             "label": "Announced valuation",
             "value": "$20 billion · company-reported",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-18"
+          },
+          {
+            "label": "Deeptune acquisition",
+            "value": "Reported acquired in Mercor’s 10 Nov 2026 statement · exact closing date undisclosed",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-29"
           }
         ],
         "sources": [

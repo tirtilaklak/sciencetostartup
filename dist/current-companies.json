@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-11-28",
+  "reviewed_on": "2026-11-29",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -3739,6 +3739,451 @@
         "content_kind": "mediawiki_revision_wikitext",
         "observed_on": "2026-11-28",
         "description": "It began operating as an independent company under its current name in 1920.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.databricks",
+      "name": "Databricks",
+      "group": "AI evaluation & safety",
+      "website": "https://www.databricks.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Databricks",
+        "aliases": [
+          "Databricks Inc."
+        ],
+        "website": "https://www.databricks.com/",
+        "source_indexes": [
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "MLflow Review App for expert feedback and evaluation datasets",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.databricks.com/aws/en/mlflow3/genai/human-feedback/expert-feedback/label-existing-traces",
+          "title": "Enable experts and collaborators to label traces | Databricks on AWS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "3177696c98e2c905a4307c5add26f463fad3d6b10ec0b198c1e82149a038dd28",
+          "content_kind": "raw_http_body",
+          "locator": "Enable experts and collaborators to label traces, text 29-43: last updated 15 September 2026; expert feedback and evaluation datasets. Prerequisites text 55-107 require MLflow 3.14+, a SQL warehouse, account/workspace/SQL access and experiment CAN_EDIT permission. Customer-operated software; no staffed expert service."
+        },
+        {
+          "url": "https://www.databricks.com/company/about-us",
+          "title": "About Databricks: The data and AI company | Databricks",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "6cf9e112ae9d4ebf78822771a75004d87bf8e61ac425984fcdca7711a08b1433",
+          "content_kind": "raw_http_body",
+          "locator": "About Databricks, text 139-145: platform identity; founded 2013; headquarters San Francisco. Footer text 333 identifies Databricks Inc. Undated current company page."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/0001587468-26-000002-index-headers.html",
+          "title": "Databricks, Inc. SEC EDGAR filing header",
+          "published_on": "2026-08-27",
+          "observed_on": "2026-11-29",
+          "response_sha256": "b3ac6ce8624fd1f58fb89bbe56ed32c510641bf1d6535e6a53202e9a7a0860de",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved SEC EDGAR header excerpt: Databricks, Inc.; Delaware incorporation; San Francisco, California business address. Original web lines 14–18 and 27–32. Hash identifies the selected transcription, not HTTP response bytes."
+        }
+      ],
+      "wikipedia": {
+        "title": "Databricks",
+        "article_url": "https://en.wikipedia.org/wiki/Databricks",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Databricks&oldid=1387992672",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Databricks&action=history",
+        "page_id": 43973782,
+        "revision_id": 1387992672,
+        "revision_timestamp": "2026-11-26T07:25:32Z",
+        "response_sha256": "abaff038016eda86ce34ef456e92d59fffebddb76b80fe9d5e42256d45ac1364",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "Databricks, Inc. is an American data software and artificial intelligence company headquartered in San Francisco, California.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.snowflake",
+      "name": "Snowflake",
+      "group": "AI evaluation & safety",
+      "website": "https://www.snowflake.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Snowflake",
+        "aliases": [
+          "Snowflake Inc."
+        ],
+        "website": "https://www.snowflake.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Cortex Agent evaluations (software; some metrics in Public Preview)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-evaluations",
+          "title": "Cortex Agent evaluations | Snowflake Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "d08d698a8a3ce792e8e3bcf1bbb7a0e4b250ffba54fa8dc88ea5bc9394deafc9",
+          "content_kind": "raw_http_body",
+          "locator": "Cortex Agent evaluations, text 108-153: native-agent batch evaluation, ground-truth and reference-free metrics. Tool-selection/execution metrics are Public Preview. Access requirements text 158-169; customer usage charges text 2365-2375. Undated current docs."
+        },
+        {
+          "url": "https://www.snowflake.com/en/legal/",
+          "title": "Customer Legal Resources at Snowflake",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "d838950de63fcf90e88e2713a9f6a168039c21c453d146d6b945fbddfbd16851",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official legal-page web excerpt L 16-19 identifies Snowflake customer services; footer L 256 identifies Snowflake Inc. Raw requests received 403, retained separately; this SHA identifies the saved excerpt."
+        },
+        {
+          "url": "https://www.snowflake.com/en/company/overview/about-snowflake/",
+          "title": "About Snowflake",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "ab507c130de0a370ca9b1a3c2196d4b7ba5ea5acaa3c187606a6e31e6957a34e",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official About Snowflake web excerpt L 6-16: company data-platform identity. Raw request received 403; this SHA identifies the saved excerpt."
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/intro-cloud-platforms",
+          "title": "Supported cloud platforms | Snowflake Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "3abb6c516869be7946fe2f93b191b9e810baab1b9cb4ce35ac01409a0872774c",
+          "content_kind": "raw_http_body",
+          "locator": "Supported cloud platforms, text 41–48: Snowflake accounts may be hosted on Amazon Web Services, Google Cloud or Microsoft Azure. This supports only the selected Wikipedia platform sentence. Undated current docs."
+        }
+      ],
+      "wikipedia": {
+        "title": "Snowflake Inc.",
+        "article_url": "https://en.wikipedia.org/wiki/Snowflake_Inc.",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Snowflake_Inc.&oldid=1388670609",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Snowflake_Inc.&action=history",
+        "page_id": 47443042,
+        "revision_id": 1388670609,
+        "revision_timestamp": "2026-11-29T09:38:40Z",
+        "response_sha256": "e0bf5e113480ac5f7c08c54c68d69dbe5c0f9eaaab2b5f5265837a88f4895332",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "It operates on Amazon Web Services, Microsoft Azure, and Google Cloud Platform.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.sap",
+      "name": "SAP",
+      "group": "AI evaluation & safety",
+      "website": "https://www.sap.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "SAP",
+        "aliases": [
+          "SAP SE"
+        ],
+        "website": "https://www.sap.com/",
+        "source_indexes": [
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "SAP AI Core Custom Evaluation (Extended service plan)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://developers.sap.com/tutorials/ai-core-genaihub-evaluation-comprehensive/",
+          "title": "Custom Evaluation for Generative AI – Comprehensive Guide | SAP Developer Center",
+          "published_on": "2026-04-01",
+          "observed_on": "2026-11-29",
+          "response_sha256": "b92b717e16e2cd79dc89a143ae7c55de79cf78544beb714b4a10f6adf63cc970",
+          "content_kind": "raw_http_body",
+          "locator": "Custom Evaluation for Generative AI, text 54-86: tutorial dated 1 April 2026; LLM/orchestration/prompt benchmarking. Prerequisites text 120-132 explicitly support external developers/customers/partners and require Extended plan. System/custom metrics text 1647-1811; regional judge-model limitation retained."
+        },
+        {
+          "url": "https://www.sap.com/about/company.html",
+          "title": "Company Information | About SAP SE",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "51ee14a05ce900fdb381be38903081d3a542326337dd1b6208534f0baa350128",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official Global Company Information web excerpt L 14-16 identifies SAP enterprise-application/business-AI provider. L 86-94 identifies SAP SE and founding 1972; footer L 226 SAP SE. Raw request 403 retained separately; excerpt hash."
+        },
+        {
+          "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/",
+          "title": "Hasso Plattner Steps Down From SAP Supervisory Board | SAP News Center",
+          "published_on": "2024-05-13",
+          "observed_on": "2026-11-29",
+          "response_sha256": "15a5a65e153a30c76165fca3bb7b4758fffcf501d1140e4b2cf2c7be7b05cdcb",
+          "content_kind": "raw_http_body",
+          "locator": "Article date, text 8: 13 May 2024. History, text 25–33: R/3 presentation in 1991 followed by shipping a year and a half later; September/October 1992 delivery and first US customer. Historical corroboration only."
+        }
+      ],
+      "wikipedia": {
+        "title": "SAP",
+        "article_url": "https://en.wikipedia.org/wiki/SAP",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=SAP&oldid=1386417972",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=SAP&action=history",
+        "page_id": 276773,
+        "revision_id": 1386417972,
+        "revision_timestamp": "2026-11-18T12:07:29Z",
+        "response_sha256": "07d1411d03b3dc39a61a2e2822a616a97e3a221d560385a52ac0877855e6dddd",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "In 1992, SAP released SAP R/3.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.baidu",
+      "name": "Baidu",
+      "group": "AI evaluation & safety",
+      "website": "https://www.baidu.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Baidu",
+        "aliases": [
+          "Baidu, Inc."
+        ],
+        "website": "https://www.baidu.com/",
+        "source_indexes": [
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Qianfan model evaluation (usage-billed software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cloud.baidu.com/product/qianfan.html",
+          "title": "百度千帆-百度智能云",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "64959c6fa89cc6c1cb0bc3083d87d26f2dfbf49e5a7caa268354b3c5220422c8",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved Chinese official Qianfan product-page excerpt L 14-18 identifies Baidu Qianfan and console access. L 263-305 describes usage billing and model-evaluation access; L 301-305 states judge inference and inference-dataset billing. English label translates the named software feature. Raw request timed out; excerpt hash."
+        },
+        {
+          "url": "https://ir.baidu.com/index.php/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+          "title": "Baidu Announces Third Quarter 2026 Results",
+          "published_on": "2026-11-16",
+          "observed_on": "2026-11-29",
+          "response_sha256": "f2b1be6e94bd76a92adfbdb1e6cf3ec7b5d605e14f0b9355bfb12178ae88b484",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Official IR release dated 16 November 2026: saved web excerpt L 5-11 identifies Baidu, Inc. L 29 ties Qianfan MaaS to Baidu external customers; L 187-188 states founding 2000. Raw request 403 retained separately; excerpt hash."
+        },
+        {
+          "url": "https://cloud.baidu.com/doc/qianfan-api/s/zmwbqm11g",
+          "title": "查看模型评估任务报告 - 千帆AI应用开发者中心-API参考qianfan-api | 百度智能云文档",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "ac60bee5ce56e70b2030479e70d90c966994cd54fca54ea798e88d60345c9069",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official Chinese API search excerpt: updated 11 November 2026; DescribeEvalTaskReport retrieves a report by evaluation-task ID. Console path and IAM requirements are stated. Raw request timed out; search-excerpt hash, not HTTP bytes."
+        },
+        {
+          "url": "https://ir.baidu.com/shareholder-services/investor-faqs/",
+          "title": "Baidu investor FAQs",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "d81faaf0b0f49a61e0613433438362fd8c470fea8ddf7e98adca1d324ad5521d",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved current official FAQ excerpt: Beijing headquarters and Baidu Campus, No. 10 Shangdi 10th Street, Haidian District, Beijing. Original web lines 8–10 and 31–37. Direct raw HTTP 403 retained separately; excerpt hash."
+        }
+      ],
+      "wikipedia": {
+        "title": "Baidu",
+        "article_url": "https://en.wikipedia.org/wiki/Baidu",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Baidu&oldid=1388582992",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Baidu&action=history",
+        "page_id": 1676048,
+        "revision_id": 1388582992,
+        "revision_timestamp": "2026-11-28T22:31:00Z",
+        "response_sha256": "8c579d49068e88f30b203897a9c3142895580dd2395108f76ae54cb6b89315b5",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "The company is headquartered in Beijing's Haidian District.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.sas_institute",
+      "name": "SAS Institute",
+      "group": "AI evaluation & safety",
+      "website": "https://www.sas.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "SAS Institute",
+        "aliases": [
+          "SAS",
+          "SAS Institute Inc."
+        ],
+        "website": "https://www.sas.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "SAS Model Manager validation and model cards (software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sas.com/en_us/software/model-manager.html",
+          "title": "SAS Model Manager | SAS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "fd783386dc8bf195a10dbf68db2ad50873084c2476aa7f52a8efda68b34cdd78",
+          "content_kind": "raw_http_body",
+          "locator": "SAS Model Manager, text 405-429: external model-management software supporting SAS/Python/R; validate scoring logic and assess accuracy/fairness with model cards. Demo at 407; trial 465-467 and pricing 469-474. Conventional analytical-model software, not a staffed evaluation service. Undated current product page."
+        },
+        {
+          "url": "https://www.sas.com/en_us/company-information.html",
+          "title": "About SAS | SAS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "493a03146d64bc89ecc560948001bf6fd0a6cee0fb7ee0fd5e5c3993f264ad3d",
+          "content_kind": "raw_http_body",
+          "locator": "About SAS, text 524: headquartered in Cary, North Carolina. Footer text 583 identifies SAS Institute Inc. Undated current company page."
+        },
+        {
+          "url": "https://www.sas.com/en_us/company-information/history.html",
+          "title": "SAS History | SAS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "a47790b07037e6be0c49da5060bdedba01352ca0d934c50a4fde1c8d5452efa2",
+          "content_kind": "raw_http_body",
+          "locator": "SAS History, text 425-427: late 1960 s university collaboration and statistical-software project housed at NC State. Text 438-445: incorporation in 1976; text 541 July 1976. Undated current history page."
+        }
+      ],
+      "wikipedia": {
+        "title": "SAS Institute",
+        "article_url": "https://en.wikipedia.org/wiki/SAS_Institute",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=SAS_Institute&oldid=1383320409",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=SAS_Institute&action=history",
+        "page_id": 194872,
+        "revision_id": 1383320409,
+        "revision_timestamp": "2026-11-02T02:36:10Z",
+        "response_sha256": "ef0f90003e12c78f7702ec1f499a6c670aff136fae403efb0cee6601341fe47d",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "SAS Institute started as a project at North Carolina State University to create a statistical analysis system.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.elastic",
+      "name": "Elastic",
+      "group": "AI evaluation & safety",
+      "website": "https://www.elastic.co/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Elastic",
+        "aliases": [
+          "Elastic N.V."
+        ],
+        "website": "https://www.elastic.co/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Elasticsearch data frame analytics evaluation API (ML software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-evaluate-data-frame",
+          "title": "Evaluate data frame analytics | Elasticsearch API docs (v9)",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "e8cece85fe3b4579e2ea008357c82ce796aa0299940f65ebaa3891288ca3c10a",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluate data frame analytics, Elasticsearch API v 9, text 24-39: customer-facing POST /_ml/data_frame/_evaluate; ML metrics require ground-truth and analytics-result fields, with monitor_ml privilege. Classification/regression/outlier evaluation examples. Conventional ML software; no LLM or staffed-expert claim. Undated current API docs."
+        },
+        {
+          "url": "https://www.elastic.co/docs/explore-analyze/machine-learning/data-frame-analytics/ml-dfa-overview",
+          "title": "Overview of data frame analytics with Elastic machine learning | Elastic Docs",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "7753aaf089b57967efa0c22865cb20c6fa7cbd05341426da672059f4819939bf",
+          "content_kind": "raw_http_body",
+          "locator": "Overview of data frame analytics with Elastic machine learning: analyses and model inference; use evaluate API against a marked-up dataset. Current v 9.0+ docs and Get started free trial link."
+        },
+        {
+          "url": "https://www.elastic.co/about",
+          "title": "Hi, we're Elastic | Elastic",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "32ad60246e7d9730b7d0bdfad1e5d874a045996a72a4b3cef6cdad7c3ea4ebd2",
+          "content_kind": "raw_http_body",
+          "locator": "Hi, we are Elastic, text 158-161: company and platform identity. Footer 291 identifies elasticsearch B.V. as trademark owner; it is not used as an alias for the legal parent."
+        },
+        {
+          "url": "https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Reports-Second-Quarter-Fiscal-2027-Financial-Results/default.aspx",
+          "title": "Elastic Reports Second Quarter Fiscal 2027 Financial Results",
+          "published_on": "2026-11-19",
+          "observed_on": "2026-11-29",
+          "response_sha256": "332060c2e5ea299b401845119a9713f4a6f7c157b7cfb950a89fe44ae2567d44",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved opened official release: web L7 gives 19 November 2026; L15 identifies Elastic (NYSE: ESTC); L84 and L127 identify Elastic N.V. Direct raw request received HTTP 403 and is retained separately. Hash identifies rendered excerpt bytes."
+        }
+      ],
+      "wikipedia": {
+        "title": "Elastic (company)",
+        "article_url": "https://en.wikipedia.org/wiki/Elastic_%28company%29",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Elastic_%28company%29&oldid=1380595165",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Elastic_%28company%29&action=history",
+        "page_id": 58863453,
+        "revision_id": 1380595165,
+        "revision_timestamp": "2026-10-16T18:27:44Z",
+        "response_sha256": "e39a65cf7dd87f9c87aba9481e737bbc0eff006bf9caa5fc57395219e018aaf0",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "Elastic is publicly traded on the New York Stock Exchange under the symbol ESTC.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }
