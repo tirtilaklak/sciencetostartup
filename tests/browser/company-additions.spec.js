@@ -91,10 +91,10 @@ for (const entry of registry.entries) {
   });
 }
 
-test('current additions and their sources remain available without JavaScript', async ({ browser, baseURL }) => {
-  const context = await browser.newContext({ javaScriptEnabled: false, baseURL });
-  try {
-    const page = await context.newPage();
+test.describe('without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('current additions and their sources remain available without JavaScript', async ({ page }) => {
     await page.goto('/companies/');
     await expect(page.locator('.directory-company')).toHaveCount(canonical.companies.length + registry.entries.length);
     await expect(page.locator('#company-filters')).not.toBeVisible();
@@ -113,7 +113,5 @@ test('current additions and their sources remain available without JavaScript', 
     const response = await page.request.get('/current-companies.json');
     expect(response.ok()).toBeTruthy();
     expect(await response.json()).toEqual(registry);
-  } finally {
-    await context.close();
-  }
+  });
 });
