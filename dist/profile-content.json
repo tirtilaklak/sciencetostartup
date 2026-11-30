@@ -2043,28 +2043,63 @@
       "historical_notes": [],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-16",
+        "reviewed_on": "2026-11-30",
         "rows": [
           {
             "label": "Legal closing",
             "value": "31 Jul 2026",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-16"
           },
           {
             "label": "Completion announced",
             "value": "3 Aug 2026",
             "source_indexes": [
               1
-            ]
+            ],
+            "reviewed_on": "2026-11-16"
           },
           {
             "label": "Acquirer",
             "value": "EXL / Clairvoyant AI, Inc.",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-16"
+          },
+          {
+            "label": "Base closing consideration",
+            "value": "US$170 million · before acquired cash, debt and estimated post-closing adjustments",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Preliminary purchase consideration",
+            "value": "US$229.879 million · includes deferred and fair-valued contingent consideration",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Contingent consideration ceiling",
+            "value": "Up to US$125 million · performance goals in the two years ending 30 Jun 2028",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Deferred consideration",
+            "value": "US$15 million · payable six months after closing",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-11-30"
           }
         ],
         "sources": [
@@ -2084,6 +2119,15 @@
             "observed_on": "2026-11-16",
             "response_sha256": "e580eadd8cae0e1163dea88bb0a30aa6f5754c10e0dce9742d82e0103f5b030b",
             "locator": "Release dateline and opening announcement",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798926000031/exls-20260930.htm",
+            "title": "EXL Form 10-Q, quarter ended 30 September 2026",
+            "published_on": "2026-10-27",
+            "observed_on": "2026-11-30",
+            "response_sha256": "36521a2122a9e50f1c7dc05d6b5798be6ec8feeb396de46fbaf465ca1e53c188",
+            "locator": "Note 10: Business Combinations, I Merit Inc.; financial notes are in US$ thousands. Retained text.txt lines 3800–3834 and signature date at 7255. Preliminary valuation and purchase-consideration adjustments remain open.",
             "content_kind": "raw_http_body"
           }
         ]

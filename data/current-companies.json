@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-11-29",
+  "reviewed_on": "2026-11-30",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -1024,35 +1024,71 @@
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       },
       "current_facts": {
-        "reviewed_on": "2026-11-19",
+        "reviewed_on": "2026-11-30",
         "rows": [
           {
             "label": "Acquired company",
             "value": "Wizeline",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-19"
           },
           {
             "label": "Completion reported",
             "value": "6 Nov 2026",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-19"
           },
           {
             "label": "Legal closing date",
             "value": "Not separately disclosed in the announcement",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-19"
           },
           {
             "label": "Transaction terms",
             "value": "Financial terms undisclosed",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-19"
+          },
+          {
+            "label": "Reporting period",
+            "value": "Q3 2026 · 1 Jul–30 Sep",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$5.664 billion · +4.6% year over year",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Consolidated GAAP net income",
+            "value": "US$627 million",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Financial evidence basis",
+            "value": "Company earnings release · unaudited · whole company",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
           }
         ],
         "sources": [
@@ -1063,6 +1099,15 @@
             "observed_on": "2026-11-19",
             "response_sha256": "59a32d87f8249221b8c97d1d39af03cfcd5983de20fbc9275653c480492cd2e0",
             "locator": "Article title; 6 Nov dateline; has acquired sentence; financial terms undisclosed. Retained text.txt lines 97–108.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000039/exhibit9919302026.htm",
+            "title": "Cognizant Reports Third Quarter 2026 Results",
+            "published_on": "2026-10-29",
+            "observed_on": "2026-11-30",
+            "response_sha256": "ba4e1d62e97bf6bd7686220aa9d6a93fc72b7dab76210486ecd545360d80f615",
+            "locator": "Release dateline and Q3 results; unaudited consolidated statements of operations. Retained text.txt lines 7–51, 358–379 and 451–459; Q3 columns selected, not nine-month columns.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -4184,6 +4229,242 @@
         "content_kind": "mediawiki_revision_wikitext",
         "observed_on": "2026-11-29",
         "description": "Elastic is publicly traded on the New York Stock Exchange under the symbol ESTC.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.google",
+      "name": "Google",
+      "group": "AI evaluation & safety",
+      "website": "https://about.google/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Google",
+        "aliases": [
+          "Google LLC"
+        ],
+        "website": "https://about.google/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Gen AI evaluation service (customer-operated; Cloud billing required)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-overview?hl=en",
+          "title": "Gen AI evaluation service overview  |  Gemini Enterprise Agent Platform  |  Google Cloud Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "d97f451dddd36af045aa969ba6c68c3bf6db26ddf462fc6ef86f57f8df059d97",
+          "content_kind": "raw_http_body",
+          "locator": "Gen AI evaluation service overview, text 1082-1155: generative-model assessment; adaptive/static rubrics, deterministic metrics and custom functions; console and SDK interfaces. Current Gemini Enterprise Agent Platform docs, last updated 20 November 2026. Customer-operated software; no staffed evaluation service is claimed."
+        },
+        {
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-genai-sdk",
+          "title": "Tutorial: Perform evaluation using the GenAI Client in Agent Platform SDK  |  Gemini Enterprise Agent Platform  |  Google Cloud Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "c0c20b38bc7f6e841bb672f44f3dc4d01b56901d07adba6bf73f8b5b836d3d6c",
+          "content_kind": "raw_http_body",
+          "locator": "Tutorial, text 1096-1155: evaluate generative models and applications using the Agent Platform SDK. Before you begin requires a Google Cloud account, a selected/created project and enabled billing. Last updated 20 November 2026. Billing enablement does not establish a fixed price."
+        },
+        {
+          "url": "https://policies.google.com/terms?hl=en",
+          "title": "Google Terms of Service – Privacy & Terms – Google",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "2aee5580d86f5cbe9e304bed1648cb9ac4deb1e80ea9fec43360b1246e877565",
+          "content_kind": "raw_http_body",
+          "locator": "Google Terms of Service, US version, text 45-82 and 103-104: effective 30 July 2026; services provided by Google LLC, organized in Delaware, USA, with Mountain View address. This is an effective date, not a claimed publication date."
+        },
+        {
+          "url": "https://about.google/company-info/our-story/",
+          "title": "How we started and where we are today - Google - About Google",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "493b35155423c12958cee94b7a6af277a49eaea9fff513bd4a2571b4df04ff56",
+          "content_kind": "raw_http_body",
+          "locator": "Our story, text 9-20: Google company history; Larry Page and Sergey Brin; 1998 incorporation. Official company site establishes Google identity and links Google Cloud at text 42. Undated current page."
+        },
+        {
+          "url": "https://blog.google/company-news/inside-google/company-announcements/twenty-years-building-everyone/",
+          "title": "Twenty years of building for everyone",
+          "published_on": "2018-09-27",
+          "observed_on": "2026-11-30",
+          "response_sha256": "d9fc26eb5e2dd533b54c8336699941fdfb8cd58c33c79090ae77ec9683a2e594",
+          "content_kind": "raw_http_body",
+          "locator": "Twenty years of building for everyone, text 107: Google states it went public in 2004. Historical first-party retrospective, published 27 September 2018; freshly retrieved today. Supports the selected Wikipedia IPO sentence only."
+        }
+      ],
+      "wikipedia": {
+        "title": "Google",
+        "article_url": "https://en.wikipedia.org/wiki/Google",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Google&oldid=1388718854",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Google&action=history",
+        "page_id": 1092923,
+        "revision_id": 1388718854,
+        "revision_timestamp": "2026-11-29T18:36:58Z",
+        "response_sha256": "deb0fde77fd0e28b07a13eda0ff2e12cea12ad9bb901f443e7a5cf081d1aac19",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-30",
+        "description": "The company went public via an initial public offering (IPO) in 2004.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.oracle",
+      "name": "Oracle",
+      "group": "AI evaluation & safety",
+      "website": "https://www.oracle.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Oracle",
+        "aliases": [
+          "Oracle Corporation"
+        ],
+        "website": "https://www.oracle.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "OCI Data Science AI Quick Actions model evaluation (customer-operated software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/data-science/using/ai-quick-actions-evaluations.htm",
+          "title": "Evaluations",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "e55f252e07b16a38a5df49e73caa25b7d8b3c5b8c090b21084d75440cbe5acc3",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluations, text 6-35 and 125-134: evaluate deployed models using customer datasets; notebook uploads require Object Storage policies. Metrics include BERTScore, BLEU, perplexity and ROUGE; reports are downloadable. ARM shapes are unsupported; console/CLI are documented, and the task cannot use the API. Raw page metadata last modified 30 April 2025; observed current today."
+        },
+        {
+          "url": "https://www.oracle.com/a/ocom/docs/corporate/citizenship/oracle-environmental-policy.pdf",
+          "title": "Oracle Environmental Policy",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "26d4a381925d1ab86353184b49fd02af5dc4cdb51a6242e58cb37901df097bcd",
+          "content_kind": "raw_http_body",
+          "locator": "Oracle Environmental Policy, December 2025, version 1.0, PDF page 2 opening paragraph: Oracle Corporation is a global enterprise IT products/services company with worldwide cloud, on-premises and hybrid offerings. The raw response is a PDF despite its local response.html filename; text extracted using pdftotext -layout. No exact publication day stated."
+        },
+        {
+          "url": "https://www.oracle.com/corporate/contact/field-offices/",
+          "title": "United States Field Offices",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "75992af5e9e9ce31ba44e48244ea5b147f7e77cf6c9f7ea97564a68151721c6c",
+          "content_kind": "raw_http_body",
+          "locator": "United States Field Offices, text 188-191 and 216-220: World Headquarters at 2300 Oracle Way, Austin, TX 78741; identifies Oracle Corporation. Undated current directory (raw page metadata updated 7 July 2023). Supports the selected headquarters sentence; no completed Nashville move is claimed."
+        }
+      ],
+      "wikipedia": {
+        "title": "Oracle Corporation",
+        "article_url": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Oracle_Corporation&oldid=1388498207",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Oracle_Corporation&action=history",
+        "page_id": 22591,
+        "revision_id": 1388498207,
+        "revision_timestamp": "2026-11-28T12:36:59Z",
+        "response_sha256": "5b73f17d772f72086b90e054c022223d8aada4d4b078fe378690343da5b45d70",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-30",
+        "description": "Oracle Corporation's world headquarters are located in Austin, Texas.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.alibaba_cloud",
+      "name": "Alibaba Cloud",
+      "group": "AI evaluation & safety",
+      "website": "https://www.alibabacloud.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Alibaba Cloud",
+        "aliases": [],
+        "website": "https://www.alibabacloud.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Model Studio model evaluation (console; account verification and usage fees)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/model-evaluation-intl",
+          "title": "Model Evaluation - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "4246e2dcdd3bf286838af2f68f5e31af3b4b1f5ddc2fd997aec6ccff82a004bf",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official Model Evaluation web excerpt, L14-60, L63-73 and L302-321: last updated 3 November 2026; LLM/manual scoring; registered, real-name-verified account, Model Studio activation and RAM permissions. Console only; no API/SDK; Qwen3 Thinking Mode unsupported. Billing covers model inference and judge-model scoring; manual costs are separate. Original overview redirects to this international route. Raw requests returned 504; hash identifies unchanged saved web text."
+        },
+        {
+          "url": "https://www.alibabacloud.com/en/notice/notice_regarding_updates_to_the_terms_of_use_the_membership_agreement_and_the_privacy_policy_855?_p_lc=1",
+          "title": "Notice regarding updates to the Terms of Use, the Membership Agreement and the Privacy Policy",
+          "published_on": "2026-08-27",
+          "observed_on": "2026-11-30",
+          "response_sha256": "7bee2b0dc473c517c578f7ff23cfe4cff560561358a2d3f7e62063f7e378f4fc",
+          "content_kind": "raw_http_body",
+          "locator": "Official notice, text 46-70: dated 27 August 2026; Alibaba Cloud international website/platform provided by Alibaba Cloud (Singapore) Private Limited. Service contracting entity varies by billing address. Terms take effect 11 September 2026. These local entities are not treated as interchangeable aliases of the Alibaba Cloud business."
+        },
+        {
+          "url": "https://www.alibabacloud.com/en/about?_p_lc=1",
+          "title": "Alibaba Cloud: Global Leader in AI & Cloud Solutions",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "87aa861c5982e0dfb78d965027657418ac361e2cd05200b3155f5903422a19c8",
+          "content_kind": "raw_http_body",
+          "locator": "Current official About Alibaba Cloud, text 2-13 and 44-57: Alibaba Cloud AI/cloud provider identity; Model Studio; cloud products used by global customers and Alibaba Group businesses in retail, logistics and finance. Undated current page."
+        },
+        {
+          "url": "https://www.alibabacloud.com/en/partner/news?_p_lc=1",
+          "title": "Alibaba Cloud - Partner News Center",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "3fa4a6de8392344131260f4ce0f819d3da8352ae9f8c685a04fafc05d7a3fe70",
+          "content_kind": "raw_http_body",
+          "locator": "Partner News Center, historical 20 April 2016 SAP partnership item, text 253-262: About Alibaba Cloud paragraph says its cloud services support Alibaba Group online/mobile commerce participants and third-party businesses. Historical item on a current index; current About page separately corroborates service context. No fresh 2016 announcement is implied."
+        }
+      ],
+      "wikipedia": {
+        "title": "Alibaba Cloud",
+        "article_url": "https://en.wikipedia.org/wiki/Alibaba_Cloud",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Alibaba_Cloud&oldid=1388514718",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Alibaba_Cloud&action=history",
+        "page_id": 51100188,
+        "revision_id": 1388514718,
+        "revision_timestamp": "2026-11-28T14:54:44Z",
+        "response_sha256": "27d9d38ce0166ed09f2698d5929bcce083b17eca5cf5d22f47ab5a4c427b8b76",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-30",
+        "description": "Alibaba Cloud provides cloud computing services to online businesses and Alibaba's own e-commerce ecosystem.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }

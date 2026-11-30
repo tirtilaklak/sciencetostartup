@@ -94,24 +94,28 @@ for (const entry of registry.entries) {
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('current additions and their sources remain available without JavaScript', async ({ page }) => {
-    await page.goto('/companies/');
-    await expect(page.locator('.directory-company')).toHaveCount(canonical.companies.length + registry.entries.length);
-    await expect(page.locator('#company-filters')).not.toBeVisible();
-    for (const entry of registry.entries) {
-      const card = page.locator('.directory-company[data-company="' + entry.entity_id + '"]');
-      await expect(card).toBeVisible();
-      await expect(card).toContainText(entry.wikipedia.description);
-      await card.locator('.company-current-context > summary').click();
-      const details = card.locator('details.company-current-source-receipts');
-      await details.locator('summary').click();
-      for (const source of entry.sources) {
-        await expect(details.locator('a[href="' + source.url + '"]')).toBeVisible();
+  const noJsBatchSize = 10;
+  for (let start = 0; start < registry.entries.length; start += noJsBatchSize) {
+    const batch = registry.entries.slice(start, start + noJsBatchSize);
+    test(`current additions and their sources remain available without JavaScript: entries ${start + 1}-${start + batch.length}`, async ({ page }) => {
+      await page.goto('/companies/');
+      await expect(page.locator('.directory-company')).toHaveCount(canonical.companies.length + registry.entries.length);
+      await expect(page.locator('#company-filters')).not.toBeVisible();
+      for (const entry of batch) {
+        const card = page.locator('.directory-company[data-company="' + entry.entity_id + '"]');
+        await expect(card).toBeVisible();
+        await expect(card).toContainText(entry.wikipedia.description);
+        await card.locator('.company-current-context > summary').click();
+        const details = card.locator('details.company-current-source-receipts');
+        await details.locator('summary').click();
+        for (const source of entry.sources) {
+          await expect(details.locator('a[href="' + source.url + '"]')).toBeVisible();
+        }
+        await checkCurrentFacts(card, entry);
       }
-      await checkCurrentFacts(card, entry);
-    }
-    const response = await page.request.get('/current-companies.json');
-    expect(response.ok()).toBeTruthy();
-    expect(await response.json()).toEqual(registry);
-  });
+      const response = await page.request.get('/current-companies.json');
+      expect(response.ok()).toBeTruthy();
+      expect(await response.json()).toEqual(registry);
+    });
+  }
 });
