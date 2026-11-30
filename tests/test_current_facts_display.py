@@ -186,16 +186,33 @@ class CurrentFactsDisplayTests(unittest.TestCase):
         profiles = json.loads((ROOT / "data/profile-content.json").read_text())["entries"]
         by_id = {entry["company_id"]: entry for entry in profiles}
         expected = {
-            "imerit": {"Legal closing": "31 Jul 2026", "Completion announced": "3 Aug 2026", "Acquirer": "EXL / Clairvoyant AI, Inc."},
+            "imerit": {
+                "Legal closing": "31 Jul 2026",
+                "Completion announced": "3 Aug 2026",
+                "Acquirer": "EXL / Clairvoyant AI, Inc.",
+                "Base closing consideration": "US$170 million · before acquired cash, debt and estimated post-closing adjustments",
+                "Preliminary purchase consideration": "US$229.879 million · includes deferred and fair-valued contingent consideration",
+                "Contingent consideration ceiling": "Up to US$125 million · performance goals in the two years ending 30 Jun 2028",
+                "Deferred consideration": "US$15 million · payable six months after closing",
+            },
             "prime_intellect": {"Acquired business": "Moondream", "Acquisition announced": "13 Oct 2026", "Continuing brand": "Moondream"},
         }
         javascript = dict(zip(expected, render_javascript(profiles, list(expected))))
         for cid, rows in expected.items():
             profile = by_id[cid]
             self.assertEqual({row["label"]: row["value"] for row in profile["current_facts"]["rows"]}, rows)
+            if cid == "imerit":
+                self.assertEqual(profile["current_facts"]["reviewed_on"], "2026-11-30")
+                self.assertEqual(
+                    {row["label"]: row.get("reviewed_on", profile["current_facts"]["reviewed_on"]) for row in profile["current_facts"]["rows"]},
+                    {label: "2026-11-16" if label in {"Legal closing", "Completion announced", "Acquirer"} else "2026-11-30" for label in rows},
+                )
             for markup in (static_pages.current_facts_html(profile), javascript[cid]):
                 page = Fragment(markup)
-                self.assertEqual(page.summary, "Updates checked 16 Nov 2026")
+                self.assertEqual(page.summary, "Updates checked 30 Nov 2026" if cid == "imerit" else "Updates checked 16 Nov 2026")
+                if cid == "imerit":
+                    self.assertEqual(markup.count('class="current-fact-review"'), 3)
+                    self.assertEqual(markup.count('<time datetime="2026-11-16">16 Nov 2026</time>'), 3)
                 for label, value in rows.items():
                     self.assertIn(label + value, page.text)
                 self.assertTrue(page.links)
