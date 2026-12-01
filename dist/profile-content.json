@@ -173,28 +173,55 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-01",
         "rows": [
           {
             "label": "CDAO agreement (company announcement)",
             "value": "$100 million to $500 million potential ceiling · announced 6 May 2026",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
           },
           {
             "label": "Financial scope",
             "value": "Ceiling; guaranteed purchases, obligated spending and recognized revenue unverified",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
           },
           {
             "label": "Currency",
             "value": "Source uses $ without an explicit currency code",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
+          },
+          {
+            "label": "Acquisition announced",
+            "value": "ICG Solutions · Scale announcement dated 20 Apr 2026",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Initial operation (announcement)",
+            "value": "ICG to operate initially as a wholly owned Scale subsidiary",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Transaction disclosure scope",
+            "value": "Price and exact legal closing date not separately stated in the announcement",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
           }
         ],
         "sources": [
@@ -206,6 +233,15 @@
             "response_sha256": "58dce9de241621c57fefe612c6a894fe72f341c597b3f679705c3fd237151b65",
             "content_kind": "raw_http_body",
             "locator": "Opening announcement and following ceiling qualification; visible publication date: 6 May 2026."
+          },
+          {
+            "url": "https://scale.com/blog/scale-acquires-icg-solutions",
+            "title": "Scale AI Acquires ICG Solutions to Accelerate National Security AI",
+            "published_on": "2026-04-20",
+            "observed_on": "2026-12-01",
+            "response_sha256": "c281b2adb103b91ed460fac10275e3c24005eec9fb1bae51a35612cbddd10987",
+            "content_kind": "raw_http_body",
+            "locator": "Visible 20 April 2026 date; opening acquisition announcement and final body paragraph stating initial wholly owned subsidiary operation. Retained text.txt lines 10–25."
           }
         ]
       }
@@ -1405,28 +1441,55 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-01",
         "rows": [
           {
             "label": "Profitability (company statement)",
             "value": "Reached profitability in 2026; measure, amount and exact accounting period undisclosed",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-26"
           },
           {
             "label": "Expert network (company count)",
             "value": "More than 4 million people; company-defined network, measurement date undisclosed",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-26"
           },
           {
             "label": "Network scope",
             "value": "Activity, paid status, vetting and available capacity unverified; separate from historical Alignerr counts",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-26"
+          },
+          {
+            "label": "Partnership announced",
+            "value": "Wipro Limited · Labelbox announcement dated 10 Nov 2026",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Investment participation",
+            "value": "Wipro Ventures named as a Series E participant; investment amount undisclosed",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Commercial scope",
+            "value": "Announced collaboration; customer revenue and contract value not disclosed in the release",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
           }
         ],
         "sources": [
@@ -1438,6 +1501,15 @@
             "response_sha256": "9e04e3a6cc590a2170762ef187da2a2521de08664b6fafc24177439e9be3cbe9",
             "content_kind": "raw_http_body",
             "locator": "Publication date: 14 October 2026. What comes next, first paragraph: profitability this year. Innovating across layers, first paragraph: expert network. Content observed 26 November; network measurement date not supplied."
+          },
+          {
+            "url": "https://www.prnewswire.com/news-releases/labelbox-partners-with-wipro-to-scale-adoption-of-ai-agents-that-learn-from-enterprise-experience-302934232.html",
+            "title": "Labelbox partners with Wipro to scale adoption of AI agents that learn from enterprise experience",
+            "published_on": "2026-11-10",
+            "observed_on": "2026-12-01",
+            "response_sha256": "c449a41108234ba1c8e5e2bfaf6a3f6796c0d653a77de035f2e548ef3afc2f5b",
+            "content_kind": "raw_http_body",
+            "locator": "Issuer-provided PR Newswire release; visible News provided by Labelbox and 10 November 2026 dateline; opening partnership and Wipro Ventures participation paragraphs; proposed collaboration scope. Retained text.txt lines 425–446."
           }
         ]
       }
@@ -1730,21 +1802,55 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-01",
         "rows": [
           {
             "label": "Cash and cash equivalents",
             "value": "USD 42,638,000 · 30 Sep 2026 · consolidated group · unaudited",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
           },
           {
             "label": "Source units",
             "value": "USD thousands (42,638); point-in-time cash balance",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
+          },
+          {
+            "label": "Q3 2026 underlying EBITDA before FX",
+            "value": "USD 10.3 million · 1 Jul–30 Sep 2026",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "9M 2026 underlying EBITDA before FX",
+            "value": "USD 15.7 million · 1 Jan–30 Sep 2026",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Measure scope",
+            "value": "Company-defined underlying EBITDA before FX; excludes restructure and transaction costs",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Financial evidence basis",
+            "value": "Unaudited group management accounts; figures rounded to USD 0.1 million",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-01"
           }
         ],
         "sources": [
@@ -1756,6 +1862,15 @@
             "response_sha256": "ac47f92bf13f8af173707ad64593090050d5ce2ae3db5ac4f8ac3735094b402b",
             "content_kind": "raw_http_body",
             "locator": "Appendix 4C, PDF page 11: items 4.6 and 5.5, current-quarter USD-thousands column. PDF page 1: 29 October 2026 dateline and unaudited qualification."
+          },
+          {
+            "url": "https://yourir.info/resources/396cdf0a32f7cb50/announcements/apx.asx/2A1706837/APX_Q3_FY26_Quarterly_Activity_Report_and_Appendix_4C.pdf#page=2",
+            "title": "Appen Q3 FY2026 quarterly activity report and Appendix 4C",
+            "published_on": "2026-10-29",
+            "observed_on": "2026-12-01",
+            "response_sha256": "ac47f92bf13f8af173707ad64593090050d5ce2ae3db5ac4f8ac3735094b402b",
+            "content_kind": "raw_http_body",
+            "locator": "PDF pages 1–2: 29 October 2026 dateline, USD and unaudited-management-account qualification; page 1 footnote 1 defines exclusions; page 2 Summary table, underlying EBITDA before FX row, Q3 FY26 and YTD FY26 columns. The #page=2 fragment navigates within the same captured PDF; it is not a separate HTTP response."
           }
         ]
       }
@@ -5395,21 +5510,23 @@
         "toloka.metric.oct14-0-expert-and-annotator-pool"
       ],
       "current_facts": {
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-01",
         "rows": [
           {
             "label": "Fireworks ecosystem participation",
             "value": "Issuer-announced participant in the Fireworks Frontier Ecosystem; announced 3 Nov 2026",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-26"
           },
           {
             "label": "Counterparty benchmark listing",
             "value": "Enterprise Tool Use by Toloka; listed in the Fireworks Specialized Intelligence Index",
             "source_indexes": [
               1
-            ]
+            ],
+            "reviewed_on": "2026-11-26"
           },
           {
             "label": "Commercial scope",
@@ -5417,7 +5534,33 @@
             "source_indexes": [
               0,
               1
-            ]
+            ],
+            "reviewed_on": "2026-11-26"
+          },
+          {
+            "label": "Q3 2026 revenue growth (investor statement)",
+            "value": "Doubled quarter over quarter, according to Nebius",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Revenue disclosure scope",
+            "value": "Toloka business; amount, currency and gross/net basis unstated in the cited passage",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Financial evidence basis",
+            "value": "Nebius shareholder letter; Toloka is an equity-method investment excluded from Nebius consolidated results",
+            "source_indexes": [
+              2,
+              3
+            ],
+            "reviewed_on": "2026-12-01"
           }
         ],
         "sources": [
@@ -5438,6 +5581,24 @@
             "response_sha256": "8286363643e3a0882e143f9a25b6ecee231d0c5f42ce4aa65fca0ab156e7a17c",
             "content_kind": "raw_http_body",
             "locator": "Enterprise Tool Use by Toloka benchmark entry. Visible index update: 26 November 2026; observation date, not an independently established partnership date."
+          },
+          {
+            "url": "https://assets.nebius.com/assets/24c6bfb3-c90e-4076-9fe9-c2ab736b51ec/Nebius-SHL-2026-Q3.pdf?cache-buster=2026-11-12T21%3A41%3A39.221Z",
+            "title": "Nebius Group letter to shareholders, Q3 2026",
+            "published_on": "2026-11-12",
+            "observed_on": "2026-12-01",
+            "response_sha256": "550d67a691bbbfc9c4fc8690a02256e6d2dd20b83a9ecdf9537a2df8d6ecba5b",
+            "content_kind": "raw_http_body",
+            "locator": "PDF page 19, Other businesses / Equity stakes, Toloka first bullet: revenue doubled quarter over quarter in Q3. Whole relevant page rendered and visually reviewed; retained text.txt lines 1285–1310. Publication date established by linked issuer newsroom announcement."
+          },
+          {
+            "url": "https://assets.nebius.com/assets/508584f1-b73d-484f-b64f-f96a5bc3b515/Nebius%20Q3%202026%20Financial%20Results%20Press%20Release.pdf",
+            "title": "Nebius reports third quarter 2026 financial results",
+            "published_on": "2026-11-12",
+            "observed_on": "2026-12-01",
+            "response_sha256": "b046024af42ebc2877fc34c044b938ac2beea256268236670d29726209d4d408",
+            "content_kind": "raw_http_body",
+            "locator": "PDF page 1, 12 November 2026 dateline and footnote 2: loss of majority voting power in Q2 2025, Toloka deconsolidation and equity-method treatment. Retained text.txt lines 1–4 and 50–53. Nebius consolidated figures are not Toloka revenue."
           }
         ]
       }

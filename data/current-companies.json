@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-11-30",
+  "reviewed_on": "2026-12-01",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -4465,6 +4465,382 @@
         "content_kind": "mediawiki_revision_wikitext",
         "observed_on": "2026-11-30",
         "description": "Alibaba Cloud provides cloud computing services to online businesses and Alibaba's own e-commerce ecosystem.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.tencent",
+      "name": "Tencent",
+      "group": "AI evaluation & safety",
+      "website": "https://www.tencent.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Tencent",
+        "aliases": [],
+        "website": "https://www.tencent.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "TI-ONE model evaluation (customer-operated; compute and software fees)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.tencentcloud.com/document/product/1141/76811",
+          "title": "Introduction to Model Evaluation",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "6a775af3acf500a75dc3f5cf2428e8a3428198a54b4c9becfa7fe7c7e099c566",
+          "content_kind": "raw_http_body",
+          "locator": "Introduction to Model Evaluation, text 69-87: TI-ONE provides manual scoring and automated LLM evaluation using built-in or uploaded datasets and custom metrics. Manual scoring is a user interface, not a staffed annotation service. The English page is labelled AI-Translated; last updated 23 January 2026."
+        },
+        {
+          "url": "https://www.tencentcloud.com/document/product/1141/69725",
+          "title": "Product Pricing",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "7374941ac82684bfe1bbd8f55ad30be5b017196c3668b6b1a1f06f3c517f3a43",
+          "content_kind": "raw_http_body",
+          "locator": "Product Pricing, text 71-88: last updated 12 March 2026. Buying TI-ONE resources incurs compute and software subscription fees; importing purchased CVM resources retains the CVM compute cost and TI-ONE software fees. Pay-as-you-go and subscription availability depend on the purchase route. No fixed per-evaluation price is stated."
+        },
+        {
+          "url": "https://www.tencent.com/who-we-are/",
+          "title": "Who we are - Tencent",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "04de93b0ebd8627652a167f719166ae5ca60bdcee4d2494b125a443d803f9d3c",
+          "content_kind": "raw_http_body",
+          "locator": "Who we are, text 132-135: Tencent identifies itself as an internet and technology company founded in 1998 with headquarters in Shenzhen, China. Text 163-166 describes its cloud and industry internet business. The old /en-us/about.html route redirects to /who-we-are/. Undated current page."
+        },
+        {
+          "url": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf",
+          "title": "Tencent 2026 Interim Report",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "4170f80ec8548ea2fb92ec04691a4b252a52de20941e48fb516baf3f98082639",
+          "content_kind": "raw_http_body",
+          "locator": "Tencent 2026 Interim Report, General information note, text 1644-1651: Tencent Holdings Limited is incorporated in the Cayman Islands; the company is an investment holding company and its group provides value-added, marketing and fintech/business services. Read with current About page for the Tencent group and Shenzhen identity. Raw response is a PDF; extracted with pdftotext -layout."
+        }
+      ],
+      "wikipedia": {
+        "title": "Tencent",
+        "article_url": "https://en.wikipedia.org/wiki/Tencent",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Tencent&oldid=1389039905",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Tencent&action=history",
+        "page_id": 16709162,
+        "revision_id": 1389039905,
+        "revision_timestamp": "2026-12-01T12:51:52Z",
+        "response_sha256": "95c44b2f0513ed2ff9705948f22e907a3a9cf158041ae134bf31cc64fd8bcca6",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Tencent (Chinese: 腾讯; pinyin: Téngxùn) is a Chinese multinational technology conglomerate and holding company headquartered in Shenzhen.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.servicenow",
+      "name": "ServiceNow",
+      "group": "AI evaluation & safety",
+      "website": "https://www.servicenow.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "ServiceNow",
+        "aliases": [
+          "ServiceNow, Inc."
+        ],
+        "website": "https://www.servicenow.com/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Agentic Evaluations (customer-operated; admin role and execution logs required)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.servicenow.com/docs/r/intelligent-experiences/execute-aia-eval.html",
+          "title": "Execute an agentic evaluation run",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "4c92534d32f64aae154aee908a3a8897f714083102ef6974c168558a66265ca1",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Execute an agentic evaluation run, saved web lines 31-47 and 63-83: current Brazil release, updated 10 September 2026. Evaluates agentic AI assets against datasets; execution logs and sn_aia.admin role required. User must pass asset/component ACLs when generating logs. Customer-operated tool. Direct raw request returned a JavaScript shell; hash identifies the separately readable saved web text."
+        },
+        {
+          "url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/01/29/1373715/000137371526000007/document/now-20251231.htm",
+          "title": "ServiceNow 2025 Annual Report (Form 10-K)",
+          "published_on": "2026-01-29",
+          "observed_on": "2026-12-01",
+          "response_sha256": "9bb399d4bc6ab5cac70c9bada0f8d750429ff4a32113c840668bd1c5979aa6e1",
+          "content_kind": "raw_http_body",
+          "locator": "FY2025 Form 10-K, cover text 1210-1231 and Business text 1369-1374: ServiceNow, Inc. is organized in Delaware with principal executive offices in Santa Clara, California; its cloud platform and applications automate enterprise workflows. Company IR-hosted filing dated 29 January 2026; direct SEC response was 403 and is retained separately."
+        }
+      ],
+      "wikipedia": {
+        "title": "ServiceNow",
+        "article_url": "https://en.wikipedia.org/wiki/ServiceNow",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=ServiceNow&oldid=1388834987",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=ServiceNow&action=history",
+        "page_id": 31830044,
+        "revision_id": 1388834987,
+        "revision_timestamp": "2026-11-30T10:11:29Z",
+        "response_sha256": "f8126f624230b89240da276819d327d3c2b31c916b4791676402681c52bb6eb3",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "ServiceNow, Inc. is an American software company that supplies cloud computing platforms for the creation and management of automated business workflows.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.salesforce",
+      "name": "Salesforce",
+      "group": "AI evaluation & safety",
+      "website": "https://www.salesforce.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Salesforce",
+        "aliases": [],
+        "website": "https://www.salesforce.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Agentforce Testing API (customer-operated; sandbox only; Data 360 usage may be billed)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-get-started.html",
+          "title": "Get Started with Testing Agents",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "04fcad7db08c1271be4e1b5af049acb8fd71b4cc79ae3f9981444ba18776ec8e",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Get Started with Testing Agents, saved web lines 1-14: current Testing API uses AiTestingDefinition and /einstein/ai-testing; older AiEvaluationDefinition methods are legacy. Requires Agentforce with an active agent. Testing is sandbox-only; tests do not consume Einstein Requests or Flex Credits, but Data 360 queries consume credits and tests may modify data. Raw HTTP returned 403; hash identifies saved readable web text."
+        },
+        {
+          "url": "https://www.salesforce.com/company/our-story/?bc=OTH",
+          "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "8521a61091d948b5724fdc724e5225191efeb7e62dfe5e293ba06fdfc84759bf",
+          "content_kind": "raw_http_body",
+          "locator": "Our story, text 8 and 18-20, 128 and 140-143: Salesforce describes its CRM software and SaaS business, opened in 1999. Undated current official page. No current independent-company or acquisition-status assertion is made."
+        },
+        {
+          "url": "https://www.salesforce.com/company/locations/?bc=OTH",
+          "title": "Global Offices | Salesforce",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "9557b5a16850825f53cf4ecd175e515c28ee0297b7500cd865a36d49ff5bef96",
+          "content_kind": "raw_http_body",
+          "locator": "Global Offices, text 9-13: Worldwide Corporate Headquarters at Salesforce Tower, 415 Mission Street, San Francisco, CA 94105. Supports the exact selected Wikipedia headquarters sentence. Undated current official office directory."
+        }
+      ],
+      "wikipedia": {
+        "title": "Salesforce",
+        "article_url": "https://en.wikipedia.org/wiki/Salesforce",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Salesforce&oldid=1387389057",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Salesforce&action=history",
+        "page_id": 2420207,
+        "revision_id": 1387389057,
+        "revision_timestamp": "2026-11-23T19:16:49Z",
+        "response_sha256": "5d5a105a8ba27366fd6ebbd57ccd42cb6a6efd1a3eee2af5187e08f3692b5ef2",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Salesforce is headquartered in San Francisco in the Salesforce Tower.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.palantir",
+      "name": "Palantir",
+      "group": "AI evaluation & safety",
+      "website": "https://www.palantir.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Palantir",
+        "aliases": [
+          "Palantir Technologies Inc."
+        ],
+        "website": "https://www.palantir.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "AIP Evals (customer-operated; AIP access and usage permissions required)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.palantir.com/docs/foundry/aip-evals/overview",
+          "title": "AIP Evals • Overview • Palantir",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "0a06713f6be06c4fb703383d717cf57b9083261b03c27de6ce3199b9faabd40d",
+          "content_kind": "raw_http_body",
+          "locator": "AIP Evals, text 180-215: testing environment for AIP Logic, AIP Chatbot and code-authored functions. Users create test cases and evaluation functions, then compare function versions. Current official software documentation; no staffed testing service is claimed."
+        },
+        {
+          "url": "https://www.palantir.com/docs/foundry/aip/enable-aip-features",
+          "title": "Administration • Enable AIP features • Palantir",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "d730c7bee0b30352806dd066de9c7520e37e2da55280958d6d15af3961de1e53",
+          "content_kind": "raw_http_body",
+          "locator": "Enable AIP features, text 174-192 and 200-259: administrators enable AIP and grant custom-workflow permissions; access can be restricted by user group or organization. LLM usage may incur additional compute usage. This does not establish a fixed price or universal availability."
+        },
+        {
+          "url": "https://www.palantir.com/assets/xrfr7uokpv1b/5hYHC1S8HI1JOMn6QhPkPv/9474352f5da333310d924d355fd17ad8/Palantir-s_Privacy_Statement.pdf",
+          "title": "Palantir's Privacy Statement",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "6f8a94a94270df4081b8824119d2a067ad7c604afbd9f5afbb0d41bbae42eb04",
+          "content_kind": "raw_http_body",
+          "locator": "Privacy Statement, PDF page 1, text 3-14: last updated July 2025. Identifies a technology company founded in the United States in 2003, providing software platforms and data analysis; names Palantir Technologies Inc. and affiliates. This source does not establish a current headquarters."
+        },
+        {
+          "url": "https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf",
+          "title": "Palantir 2025 Form 10-K",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "97e863f9f458d205195f18d2b2fd8f67c37b1c90b13f6b0d821be064e36fbebe",
+          "content_kind": "raw_http_body",
+          "locator": "FY2025 Form 10-K, PDF cover text 16-33 and Business text 221-232: Palantir Technologies Inc., Delaware; Class A shares PLTR listed on Nasdaq. Describes software integrating data and operations, with analytics/workflow development. Supports the selected Wikipedia American/publicly traded/data integration/analytics sentence. No headquarters claim is selected."
+        }
+      ],
+      "wikipedia": {
+        "title": "Palantir",
+        "article_url": "https://en.wikipedia.org/wiki/Palantir",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Palantir&oldid=1389012772",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Palantir&action=history",
+        "page_id": 27197818,
+        "revision_id": 1389012772,
+        "revision_timestamp": "2026-12-01T09:01:40Z",
+        "response_sha256": "785670b2113cb14a79cd035d0905d16d5678f61e8292764f94b03fa6bc9a7dde",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Palantir Technologies Inc. (/ˈpælənˌtɪər/ PAL-ən-TEER) is an American publicly traded company that develops data integration and analytics software.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.hugging_face",
+      "name": "Hugging Face",
+      "group": "AI evaluation & safety",
+      "website": "https://huggingface.co/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Hugging Face",
+        "aliases": [
+          "Hugging Face Inc."
+        ],
+        "website": "https://huggingface.co/",
+        "source_indexes": [
+          1,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Lighteval LLM evaluation toolkit (open-source; customer-operated)",
+          "source_indexes": [
+            0,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/docs/lighteval/en/index",
+          "title": "Lighteval · Hugging Face",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "652516fdd97c79a36849221fca822148b12f204333c1b4b8e83d6cb0d88ccd95",
+          "content_kind": "raw_http_body",
+          "locator": "Lighteval overview, text 127-193: named toolkit for evaluating LLMs with local, custom and API backends. Users can define tasks/metrics and retain sample-level results locally, on S3 or the Hub. This is customer-operated evaluation software. External inference services may carry their own terms and charges."
+        },
+        {
+          "url": "https://huggingface.co/terms-of-service",
+          "title": "Terms of Service – Hugging Face",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "02cd7a778a4e93f4944357b2cec9c53d3906cb80e6b112cf66bd48f32086c950",
+          "content_kind": "raw_http_body",
+          "locator": "Terms of Service, text 105-108 and 145-154: Hugging Face Inc.; Hubs let users share models and datasets. Open-source libraries include Transformers, Datasets and Tokenizers. Supports both selected Wikipedia sentences. Terms distinguish open-source licensing from paid services. Effective date is 15 September 2022; retrieved 1 December 2026. No publication date is inferred from the effective date."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/huggingface/lighteval/main/LICENSE",
+          "title": "Lighteval MIT License",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "b4f939c0e5ce513b22a42b233294b56c226a27936e7708f51ed137c602e8eb0f",
+          "content_kind": "raw_http_body",
+          "locator": "Lighteval official GitHub repository LICENSE, complete text 1-21: MIT License, copyright 2024 Hugging Face Grants use/modification/distribution subject to retaining notice and warranty disclaimer. Applies to the toolkit, not an entitlement to paid inference, hardware or third-party datasets."
+        },
+        {
+          "url": "https://huggingface.co/docs/transformers/en/index",
+          "title": "Transformers · Hugging Face",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "00f3101aac45ac5310c16ea2875c7240df67050e5b70adbb669c80efd19651bb",
+          "content_kind": "raw_http_body",
+          "locator": "Transformers documentation, text 217-230: model-definition framework for machine-learning inference and training. Official library documentation independently corroborates the named Transformers library in the selected Wikipedia sentence."
+        },
+        {
+          "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+          "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+          "published_on": "2026-09-03",
+          "observed_on": "2026-12-01",
+          "response_sha256": "16c6f71847be0d926a05219eef2b72c33d86b845c3b7ef1b088a9dd9e2d658e3",
+          "content_kind": "raw_http_body",
+          "locator": "NVIDIA to Acquire Hugging Face, text 3-20: dated 3 September 2026. NVIDIA states it agreed to acquire Hugging Face; the announcement describes future platform support. It is an agreement announcement and does not establish completed ownership. No independence or completed-acquisition claim is proposed."
+        }
+      ],
+      "wikipedia": {
+        "title": "Hugging Face",
+        "article_url": "https://en.wikipedia.org/wiki/Hugging_Face",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Hugging_Face&oldid=1387278671",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Hugging_Face&action=history",
+        "page_id": 71431971,
+        "revision_id": 1387278671,
+        "revision_timestamp": "2026-11-23T07:24:57Z",
+        "response_sha256": "68ea2734481f7a0a2288cf4803bec588ecdf71a5c181926c25f035c98ea992e0",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Its online platform allows users to share datasets and machine learning models. It also develops open-source machine learning libraries, notably the Transformers library.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }
