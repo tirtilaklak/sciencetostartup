@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -66,35 +66,63 @@
         }
       ],
       "current_facts": {
-        "reviewed_on": "2026-11-21",
+        "reviewed_on": "2026-12-02",
         "rows": [
           {
             "label": "Reporting period",
             "value": "Q3 2026 · 1 Jul–30 Sep",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-21"
           },
           {
             "label": "Consolidated revenue",
             "value": "US$95.6 million · +53% year over year",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-21"
           },
           {
             "label": "Consolidated net income",
             "value": "US$10.3 million",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-21"
           },
           {
             "label": "Evidence basis",
             "value": "Company earnings release · unaudited",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-21"
+          },
+          {
+            "label": "Cash and cash equivalents",
+            "value": "US$164.0 million · 30 Sep 2026 · includes customer prepayments for pass-through costs",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "Cash excluding specified prepayments",
+            "value": "Approx. US$153.7 million · 30 Sep 2026 · issuer presentation",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "Cash evidence basis",
+            "value": "Consolidated company release · rounded amounts · unaudited interim reporting",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-02"
           }
         ],
         "sources": [
@@ -105,6 +133,15 @@
             "observed_on": "2026-11-21",
             "response_sha256": "3a6282f5975d1fd0382fadab6ea86e8975beade1d1346a551d0abf90820e0940",
             "locator": "Opening results and unaudited condensed consolidated statements, text.txt L17–34 and L193–213; rounded headline values selected.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm",
+            "title": "Innodata Reports Record Third Quarter 2026 Results",
+            "published_on": "2026-11-05",
+            "observed_on": "2026-12-02",
+            "response_sha256": "3d85137edb155497376d35219e6d7635beb62f93c7b898842af211d4a9f45e59",
+            "locator": "Exhibit99.1 text17-19: 5 Nov dateline and period; text36-39: September30 cash and customer pass-through-prepayment qualification;69-70 rounding;193-196 unaudited statement basis.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -1024,7 +1061,7 @@
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       },
       "current_facts": {
-        "reviewed_on": "2026-11-30",
+        "reviewed_on": "2026-12-02",
         "rows": [
           {
             "label": "Acquired company",
@@ -1089,6 +1126,38 @@
               1
             ],
             "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Acquired company (2 Dec disclosure)",
+            "value": "illumifin",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "illumifin completion announced",
+            "value": "2 Dec 2026 · acquisition completed, according to Cognizant",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "illumifin legal closing date",
+            "value": "Not separately disclosed in the announcement",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "illumifin transaction terms",
+            "value": "Financial terms undisclosed",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
           }
         ],
         "sources": [
@@ -1108,6 +1177,15 @@
             "observed_on": "2026-11-30",
             "response_sha256": "ba4e1d62e97bf6bd7686220aa9d6a93fc72b7dab76210486ecd545360d80f615",
             "locator": "Release dateline and Q3 results; unaudited consolidated statements of operations. Retained text.txt lines 7–51, 358–379 and 451–459; Q3 columns selected, not nine-month columns.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration",
+            "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
+            "published_on": "2026-12-02",
+            "observed_on": "2026-12-02",
+            "response_sha256": "bd7f0c8d9a096235905fa7ea5e5c715efc2dcb3d40b9a98c23d05d07fb26bf97",
+            "locator": "Release body text97-131: 2 Dec 2026 dateline and completed-acquisition statement at102-107; undisclosed financial terms115. No separate legal closing date is stated in the body.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -4841,6 +4919,126 @@
         "content_kind": "mediawiki_revision_wikitext",
         "observed_on": "2026-12-01",
         "description": "Its online platform allows users to share datasets and machine learning models. It also develops open-source machine learning libraries, notably the Transformers library.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.cloudera",
+      "name": "Cloudera",
+      "group": "AI evaluation & safety",
+      "website": "https://www.cloudera.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Cloudera",
+        "aliases": [
+          "Cloudera, Inc."
+        ],
+        "website": "https://www.cloudera.com/",
+        "source_indexes": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Synthetic Data Studio (customer-operated generation and LLM evaluation; platform access required)",
+          "source_indexes": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-synthetic-data-studio-key-features.html",
+          "title": "Key Features of Synthetic Data Studio",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "9cac8a5eeaa1ff1929c0adcbb05d1435035cf418fa481eba61b9cbf8178a7435",
+          "content_kind": "raw_http_body",
+          "locator": "Key Features, text 7-29: Synthetic Data Studio generates supervised fine-tuning prompt/completion pairs from documents and supports LLM-as-a-judge evaluation with per-pair scores, justifications and custom criteria. This is a customer-operated software workflow; page quality guarantees are not adopted as measured outcomes."
+        },
+        {
+          "url": "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-synthetic-data-studio-evaluate-generated-data.html",
+          "title": "Evaluating generated datasets for fine-tuning LLMs",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "57225733746e71187d5899288f208be4c36bff75c2d90cf736b40082406ed7cf",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluating generated datasets, text 5-6 and 35-75: uses an LLM evaluator. The user selects AWS Bedrock or Cloudera AI Inference, configures a model and prompt, can edit example scores/justifications, and runs or re-runs evaluation. No staffed expert-review service or independently validated quality result is established."
+        },
+        {
+          "url": "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-synthetic-data-studio-launch.html",
+          "title": "Launching Synthetic Data Studio within a project",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "9ecc2a2dcc3e7f95a862fc8bb5675f177f69cc2aa5054e6f5173742b0e416ebe",
+          "content_kind": "raw_http_body",
+          "locator": "Launching Synthetic Data Studio, text 5-18 and 47-106: requires a configured Cloudera AI workbench/project and launched studio. Inference uses Cloudera AI Inference Service or AWS Bedrock; Bedrock does not work air-gapped. Provider-specific environment variables are described, with same-cluster CAII use not requiring them. No account was created or credentials used."
+        },
+        {
+          "url": "https://www.cloudera.com/products/pricing.html",
+          "title": "Cloudera Platform Pricing | Cloudera",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "fb752417947717400eb8174232bc617ecd8febb4f32886776720907a515ef556",
+          "content_kind": "raw_http_body",
+          "locator": "Platform pricing, text 218-243 and 357-374: cloud consumption and on-premises subscriptions; cloud service estimates exclude infrastructure/networking costs. AI Workbench on premises says contact sales. These are platform terms, not a fixed Synthetic Data Studio or per-evaluation quote; availability and total charges depend on the selected deployment/provider."
+        },
+        {
+          "url": "https://www.cloudera.com/legal/commercial-terms-and-conditions/cloudera-enterprise-subscription-master-terms.html",
+          "title": "Cloudera, Inc. Enterprise Subscription Master Terms",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "66d9378b31a1b4e9a2123b128806b0b3de57d6e563cbee176800185fe7bc2663",
+          "content_kind": "raw_http_body",
+          "locator": "Enterprise Subscription Master Terms, text 216-220: Cloudera, Inc. provides software and related services; customers deploy on premises or use hosted cloud services. On-premises use is typically subscription-based; hosted services may be usage-based. Text 246 and 266 bind purchased products/services to an order form or authorized reseller. Terms state last updated 11 February 2025; update date is not inferred to be a publication date."
+        },
+        {
+          "url": "https://www.cloudera.com/content/dam/www/marketing/resources/about-cloudera/cloudera-corporate-onepager.pdf?daqp=true",
+          "title": "Welcome to Today’s Cloudera",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "b4abda11083633b4ffee13240e8c340e8a652a9fc8e871823b7d50f0d5811287",
+          "content_kind": "raw_http_body",
+          "locator": "Corporate profile, PDF text 43-57: open data lakehouse supports data management/analytics with AI/ML workloads. Text 88 names Cloudera, Inc. at 6220 America Center Dr, San Jose, CA, USA. PDF footer says 29 October 2025; retrieved 2 December 2026. Supports the limited company identity, without a fresh headquarters or ownership assertion."
+        },
+        {
+          "url": "https://www.cloudera.com/content/dam/www/legal/cloudera-group-uk-tax-strategy.pdf",
+          "title": "Cloudera UK Tax Strategy",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "a087d575570a2e27cbe5954b4307e88d866f8ec96106daf117cc84d132204fc7",
+          "content_kind": "raw_http_body",
+          "locator": "UK Tax Strategy, PDF text 3-16: covers accounting periods ending January 2024 and January 2025. Names the US-headquartered enterprise-data-software provider and US parent Cloudera, Inc. Historical-period identity corroboration alongside current legal/company sources; not a new 2026 tax, headquarters or incorporation fact."
+        },
+        {
+          "url": "https://www.cloudera.com/legal/policies.html",
+          "title": "Cloudera’s Privacy Statement, Data Policy, and AI Policy",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "91d48b106219e7c7518dc55b1f9d94566e17cb2727e0b5baa4c1690ded7fb799",
+          "content_kind": "raw_http_body",
+          "locator": "Privacy Statement, text 227 and 241: last updated 28 September 2026 and identifies Cloudera, Inc. Text 518-525 supplies its San Jose, CA, USA postal address. Read with current software terms and company profile for the broad American company identity; the postal address is not independently labelled headquarters."
+        }
+      ],
+      "wikipedia": {
+        "title": "Cloudera",
+        "article_url": "https://en.wikipedia.org/wiki/Cloudera",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Cloudera&oldid=1389030021",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Cloudera&action=history",
+        "page_id": 27059655,
+        "revision_id": 1389030021,
+        "revision_timestamp": "2026-12-01T11:28:36Z",
+        "response_sha256": "a984f056d838a817a92f26cfadfb0b37ee30eaadafc33d755ec7d47c410b5ae1",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-02",
+        "description": "Cloudera, Inc. is an American data lake software company.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }

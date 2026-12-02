@@ -2057,7 +2057,55 @@
             "taskus.claim.ownership"
           ]
         }
-      ]
+      ],
+      "current_facts": {
+        "reviewed_on": "2026-12-02",
+        "rows": [
+          {
+            "label": "Q3 2026 consolidated net income",
+            "value": "US$26.215 million · 1 Jul–30 Sep 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "9M 2026 consolidated net income",
+            "value": "US$72.516 million · 1 Jan–30 Sep 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "Cash and cash equivalents",
+            "value": "US$189.690 million · 30 Sep 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "Financial evidence basis",
+            "value": "Unaudited consolidated statements · whole company · source tables in USD thousands",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-02"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.taskus.com/press-release/taskus-announces-fiscal-third-quarter-2026-results/",
+            "title": "TaskUs Announces Fiscal Third Quarter 2026 Results",
+            "published_on": "2026-11-04",
+            "observed_on": "2026-12-02",
+            "response_sha256": "20514d2fc7bdcb82a5f294bfb324a6a13f02447830f1f85e84d05b955c39f49a",
+            "locator": "4 Nov release date at119-122; unaudited income table319-401: 2026 Q3 and nine-month net income columns; unaudited balance sheet432-445: USD-thousands September30 cash column.",
+            "content_kind": "raw_http_body"
+          }
+        ]
+      }
     },
     {
       "company_id": "imerit",
