@@ -130,7 +130,8 @@ class PublicEntrypointTests(unittest.TestCase):
         locs = [node.text for node in root.iter(namespace + "loc")]
         companies = json.loads((ROOT / "data/canonical.json").read_text())["companies"]
         self.assertEqual(locs[0], ORIGIN + "/", "The app document stays first")
-        for page in ("/companies/", "/work/", "/method/"): self.assertIn(ORIGIN + page, locs)
+        guide_pages = {ORIGIN + path for path in ("/", "/companies/", "/work/", "/method/", "/contact/", "/privacy/")}
+        self.assertTrue(guide_pages.issubset(locs))
         self.assertEqual(len(locs), len(set(locs)), "Every canonical URL appears once")
         research_locs = [loc for loc in locs if "/research/" in loc or loc.endswith("/review/")]
         self.assertGreaterEqual(len(research_locs), 4, "Research hub, report framework, data and review routes are discoverable")
@@ -143,7 +144,7 @@ class PublicEntrypointTests(unittest.TestCase):
         for loc in daily_locs:
             page = self.dist / loc.removeprefix(ORIGIN).lstrip("/") / "index.html"
             self.assertEqual(HeadLinks(page.read_text()).canonicals, [loc])
-        self.assertEqual(len(locs), 4 + len(company_locs) + len(research_locs) + len(daily_locs), "Company, research and dated daily routes have distinct canonical URLs")
+        self.assertEqual(set(locs), guide_pages | set(company_locs) | set(research_locs) | set(daily_locs))
         for company in companies:
             self.assertIn(ORIGIN + "/company/" + company["id"] + "/", locs)
             self.assertTrue((self.dist / "company" / company["id"] / "index.html").is_file(), company["id"])

@@ -205,7 +205,8 @@ class StaticPageTests(unittest.TestCase):
         additive = {_path_token(e['id']) for e in context['graph']['entities'] if _new_company(context, e)}
         current = {entry["entity_id"] for entry in self.current_companies["entries"]}
         expected = set(self.companies) | additive | current
-        self.assertEqual({p.name for p in (self.dist / "company").iterdir()}, expected)
+        self.assertEqual({p.name for p in (self.dist / "company").iterdir() if p.is_dir()}, expected)
+        self.assertEqual({p.stem for p in (self.dist / "company").glob("*.md")}, expected)
         for cid in expected: self.assertTrue((self.dist / "company" / cid / "index.html").is_file(), cid)
 
     def test_pages_declare_canonical_url_title_and_heading(self):
@@ -609,13 +610,19 @@ class StaticPageTests(unittest.TestCase):
     def test_markdown_guide_and_recovery_resources_resolve_in_the_artifact(self):
         for name in ('index.md', '404.md'):
             content = (self.dist / name).read_text(encoding='utf-8')
-            self.assertEqual(content, (ROOT / 'web/discovery' / name).read_text(encoding='utf-8'))
+            if name == '404.md':
+                self.assertEqual(content, (ROOT / 'web/discovery' / name).read_text(encoding='utf-8'))
+            else:
+                self.assertIn('# The business of AI training data', content)
             links = re.findall(r'\[[^\]]+\]\(([^)]+)\)', content)
             self.assertTrue(links, name)
             for href in links:
                 with self.subTest(resource=name, href=href):
-                    self.assertTrue(href.startswith(ORIGIN + '/'))
                     url = urlsplit(href)
+                    if not href.startswith(ORIGIN + '/'):
+                        self.assertEqual(url.scheme, 'https')
+                        self.assertIn(href, (self.dist / 'index.html').read_text())
+                        continue
                     target = self.dist / url.path.lstrip('/')
                     if target.is_dir():
                         target /= 'index.html'

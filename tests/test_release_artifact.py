@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -13,6 +14,9 @@ from release_artifact import prepare, secret_file, upload
 
 
 class ReleaseArtifactTests(unittest.TestCase):
+    def test_http_representation_runtime(self):
+        subprocess.run(['node', '--test', str(ROOT / 'tests/worker-representations.test.mjs')], check=True)
+
     def test_asset_limit_accepts_boundary_and_rejects_oversize_before_preparation(self):
         for size in (1024, 1025):
             with self.subTest(size=size), tempfile.TemporaryDirectory() as temporary:
@@ -53,6 +57,10 @@ class ReleaseArtifactTests(unittest.TestCase):
             self.assertEqual(set(assets), {'/index.html', '/manifest.json'})
             routing = json.loads((ROOT / 'deployment.json').read_text())['assets']
             self.assertEqual(metadata['assets']['config'], {**routing, '_headers': (artifact / '_headers').read_text()})
+            module = ROOT / receipt['worker_module']['path']
+            self.assertEqual(metadata['main_module'], module.name)
+            self.assertEqual(metadata['bindings'], [{'name': 'ASSETS', 'type': 'assets'}])
+            self.assertEqual(receipt['worker_module']['sha256'], hashlib.sha256(module.read_bytes()).hexdigest())
             self.assertTrue(receipt['preserved_non_versioned_settings']['observability']['logs']['enabled'])
             self.assertFalse(receipt['preserved_non_versioned_settings']['observability']['traces']['enabled'])
             self.assertEqual(receipt['source_commit'], 'a' * 40)

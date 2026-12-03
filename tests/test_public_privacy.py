@@ -256,7 +256,9 @@ class PublicPrivacyTests(unittest.TestCase):
         self.assertIn("company/afterquery/work-sources/index.html", source_indexes)
         for index in source_indexes:
             self.assertTrue(self.places.get(index, "").strip(), index)
-        self.assertEqual({p for p in self.places if p.startswith("company/")}, profiles | source_indexes)
+        pages = profiles | source_indexes
+        twins = {name.removesuffix("/index.html") + ".md" for name in pages}
+        self.assertEqual({p for p in self.places if p.startswith("company/")}, pages | twins)
 
     def test_only_allowlisted_email_addresses_ship(self):
         found = {(address.lower(), place) for place, text in self.places.items() for address in EMAIL.findall(text)}

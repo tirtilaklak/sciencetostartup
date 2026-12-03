@@ -1,16 +1,51 @@
-# ScienceToStartup
+---
+title: "The business of AI training data"
+description: "Explore 95 AI data companies and paid AI training work with published pay and requirements. Read research and check the original sources."
+canonical: "https://sciencetostartup.com/"
+url: "https://sciencetostartup.com/"
+last-updated: "2026-12-02"
+---
 
-ScienceToStartup is a field guide to the business of AI training data. Use it to see what suppliers sell or check the pay and terms for training work.
+# The business of AI training data
 
-## Browse the guide
+See what suppliers sell. Check the pay and terms for training work.
 
-- [Companies](https://sciencetostartup.com/companies/). Each profile links figures to their sources. The [Snorkel AI profile](https://sciencetostartup.com/company/snorkel_ai/) includes the company's disclosure and reporting date for its annualized revenue run rate.
-- [Paid work](https://sciencetostartup.com/work/). Read the recorded terms and check current availability with the provider.
-- [Daily scan](https://sciencetostartup.com/daily/). Browse dated editions and follow links to the original announcements.
-- [State of AI Data Labs and Human Feedback](https://sciencetostartup.com/research/state-of-ai-data-labs/). Read the report or browse its [research library](https://sciencetostartup.com/research/).
+[Companies**95** profiles](https://sciencetostartup.com/companies/) [Paid work**73** listings and programs](https://sciencetostartup.com/work/) [ResearchPapers and data](https://sciencetostartup.com/research/)
 
-## Sources and downloads
+[Research report 12 Nov 2026 snapshot ## State of AI Data Labs and Human Feedback Prolific, for example, sells participant access and managed collection. Read the report](https://sciencetostartup.com/research/state-of-ai-data-labs/)
 
-The [research data page](https://sciencetostartup.com/research/data/#downloads) offers JSON, CSV and SQLite downloads. Each research record retains its review status. Use the [citation for the published edition](https://sciencetostartup.com/research/data/#citation) when citing the report.
+## Selected company and work records
 
-The [historical company dataset](https://sciencetostartup.com/method/#downloads) is a separate release. See the [methods](https://sciencetostartup.com/method/#method-notes) for how the guide checks figures.
+Company disclosure
+
+### Snorkel AI
+
+More than $375M annualized revenue run rate
+
+Company-reported · 22 Sep 2026
+
+Builds specialist training data and tools to test AI. It also creates practice tasks for AI systems.
+
+[Read profile](https://sciencetostartup.com/company/snorkel_ai/)[Original disclosure](https://snorkel.ai/blog/data-2-0-and-the-research-era-of-ai-data/)
+
+Recorded expert network
+
+### Meridial expert network
+
+Pay agreed before project
+
+Remote · Page reviewed 28 Oct 2026
+
+Check current project availability.
+
+[Read recorded terms](https://sciencetostartup.com/company/invisible/#invisible.work.meridial-network)[Official program page](https://www.meridial.ai/)
+
+## Sources and methods
+
+Figures come with a source and a reporting date.
+
+ [Methods](https://sciencetostartup.com/method/#method-notes) [Research data](https://sciencetostartup.com/research/data/)
+
+## ScienceToStartup elsewhere
+
+[Gust](https://gust.com/companies/sciencetostartup) [Product Hunt](https://www.producthunt.com/products/sciencetostartup) [Crunchbase](https://www.crunchbase.com/organization/sciencetostartup) [Wefunder Warmup](https://wefunder.com/sciencetostartup) [Solana Devnet address](https://explorer.solana.com/address/Fggm6yrtYp914N28F4DCkcJzLMHwukCT2QeTs5jt7HPe?cluster=devnet)

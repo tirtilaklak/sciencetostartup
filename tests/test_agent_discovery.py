@@ -9,6 +9,7 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
 
 from test_internal_links import Document, served_asset
 
@@ -47,6 +48,9 @@ class AgentDiscoveryTests(unittest.TestCase):
         for name in DISCOVERY_FILES:
             with self.subTest(name=name):
                 self.assertIn(name, self.assets)
+                if name == "index.md":
+                    self.assertIn("# The business of AI training data", (self.dist / name).read_text())
+                    continue
                 self.assertEqual(
                     (self.dist / name).read_bytes(),
                     (ROOT / "web/discovery" / name).read_bytes(),
@@ -58,6 +62,8 @@ class AgentDiscoveryTests(unittest.TestCase):
             with self.subTest(section=section):
                 page = HeadLinks((self.dist / section / "index.html").read_text(encoding="utf-8"))
                 guide = "/research/llms.txt" if section.startswith("research/") else "/llms.txt"
+                if section == "companies/":
+                    guide = "/companies/llms.txt"
                 for rel, href, mime in (("ard", "/.well-known/ard.json", "application/ard+json"),
                                         ("describedby", guide, "text/plain")):
                     matches = [link for link in page.links if link.get("rel") == rel]
@@ -69,7 +75,7 @@ class AgentDiscoveryTests(unittest.TestCase):
         page = HeadLinks((self.dist / REPORT_PAGE).read_text(encoding="utf-8"))
         markdown = [link.get("href") for link in page.links
                     if link.get("rel") == "alternate" and link.get("type") == "text/markdown"]
-        self.assertEqual(markdown, ["/publication/report.md"])
+        self.assertCountEqual(markdown, ["/publication/report.md", "/research/state-of-ai-data-labs.md"])
         self.assertIn("publication/report.md", self.assets)
 
     def test_missing_pages_and_other_edition_markdown_are_not_advertised_in_html(self):
@@ -96,7 +102,7 @@ class AgentDiscoveryTests(unittest.TestCase):
             output = Path(directory)
             (output / "_headers").write_text("/*\n  X-Frame-Options: DENY\n", encoding="utf-8")
             write_discovery_files(ROOT, output)
-            for name in ("index.md", "404.md", "llms.txt", "agents.md"):
+            for name in ("index.md", "404.md", "llms.txt", "agents.md", "auth.md"):
                 guide = (output / name).read_text(encoding="utf-8")
                 self.assertNotIn("/daily/", guide, name)
                 self.assertNotIn("## Find a dated update", guide, name)
@@ -107,14 +113,66 @@ class AgentDiscoveryTests(unittest.TestCase):
             self.assertIn("https://sciencetostartup.com/work-routes.json", urls)
 
     def test_reader_indexes_and_instructions_link_to_real_destinations(self):
-        for name in ("llms.txt", "research/llms.txt", "agents.md"):
+        for name in ("llms.txt", "research/llms.txt", "companies/llms.txt", "agents.md", "auth.md"):
             guide = (self.dist / name).read_text(encoding="utf-8")
-            self.assertTrue(guide.startswith("# "), name)
+            self.assertTrue(guide.startswith("---\n" if name.endswith(".md") else "# "), name)
             links = re.findall(r"\[[^\]\n]+\]\(([^)\n]+)\)", guide)
             self.assertTrue(links, name)
             for url in links:
                 with self.subTest(name=name, url=url):
-                    self.check_destination(url)
+                    if url == "https://github.com/tirtilaklak/sciencetostartup":
+                        self.assertTrue((ROOT / "AGENTS.md").is_file())
+                    else:
+                        self.check_destination(url)
+
+    def test_canonical_pages_have_faithful_markdown_and_archives_keep_their_payloads(self):
+        for node in ET.parse(self.dist / "sitemap.xml").getroot():
+            canonical = node.findtext("{*}loc")
+            path = urlsplit(canonical).path
+            twin = path.rstrip("/") + ".md" if path != "/" else "/index.md"
+            archive = path.startswith("/research/editions/")
+            filename = ("/markdown" + twin if archive else twin).lstrip("/")
+            with self.subTest(path=path):
+                self.assertIn(filename, self.assets)
+                doc = (self.dist / filename).read_text()
+                meta, body = doc.removeprefix("---\n").split("\n---\n", 1)
+                self.assertIn("canonical: " + json.dumps(canonical), meta)
+                self.assertTrue(body.strip().startswith("# "))
+                head = HeadLinks((self.dist / path.lstrip("/") / "index.html").read_text())
+                alternates = [x.get("href") for x in head.links if x.get("type") == "text/markdown"]
+                if archive:
+                    self.assertNotIn(twin, alternates)
+                    self.assertNotIn(twin.lstrip("/"), self.assets)
+                else:
+                    self.assertIn(twin, alternates)
+        directory = (self.dist / "companies.md").read_text()
+        directory_html = (self.dist / "companies/index.html").read_text()
+        self.assertLess(len(directory), 100_000)
+        for company in re.findall(r'<li class="directory-company" data-company="([^"]+)"', directory_html):
+            self.assertIn("/company/" + company + "/", directory)
+        paper = (self.dist / "research/papers/paper.arxiv.2212.10560.md").read_text()
+        self.assertIn("SELF-INSTRUCT", paper)
+        self.assertIn("https://arxiv.org/", paper)
+        self.assertIn("Approved findings", paper)
+        flan = (self.dist / "research/datasets/dataset.flan-collection.md").read_text()
+        self.assertIn("100   200   400   800 1600", flan)
+        self.assertNotIn("mailto:", (self.dist / "method.md").read_text())
+
+    def test_contact_and_privacy_pages_and_data_catalog(self):
+        for slug in ("contact", "privacy"):
+            doc = (self.dist / (slug + ".md")).read_text()
+            self.assertGreater(len(doc.split("---\n")[-1]), 500)
+            self.assertIn("https://sciencetostartup.com/method/#corrections", doc)
+        catalog = json.loads((self.dist / ".well-known/api-catalog").read_bytes())["linkset"]
+        self.assertTrue(catalog)
+        for item in catalog:
+            self.check_destination(item["anchor"])
+            self.check_destination(item["service-doc"][0]["href"])
+        ard = json.loads((self.dist / ".well-known/ard.json").read_bytes())["entries"]
+        ai = json.loads((self.dist / ".well-known/ai-catalog.json").read_bytes())
+        self.assertEqual(ai["specVersion"], "1.0")
+        self.assertEqual([r["url"] for r in ard], [r["url"] for r in ai["entries"]])
+        self.assertTrue(all(r["trustManifest"]["identity"] == "https://sciencetostartup.com/#publisher" for r in ard))
 
     def test_catalog_entries_describe_reachable_resources(self):
         # ARD v0.91 section 4. This catalog describes resources by URL.

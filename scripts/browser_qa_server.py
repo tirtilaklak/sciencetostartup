@@ -18,6 +18,8 @@ class BrowserQAServer(http.server.ThreadingHTTPServer):
 
 
 class ArtifactHandler(http.server.SimpleHTTPRequestHandler):
+    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, '.md': 'text/markdown; charset=utf-8'}
+
     def handle(self):
         try:
             super().handle()

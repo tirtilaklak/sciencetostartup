@@ -67,7 +67,7 @@ class Handler(BaseHTTPRequestHandler):
             return
         data = path.read_bytes()
         headers = self.exact_headers.get(url.path, {}) if status == 200 else {}
-        media = mimetypes.guess_type(str(path))[0] or 'application/octet-stream'
+        media = 'text/markdown' if path.suffix == '.md' else mimetypes.guess_type(str(path))[0] or 'application/octet-stream'
         content_type = headers.get('Content-Type', media + ('; charset=utf-8' if media.startswith('text/') else ''))
         compress = 'gzip' in self.headers.get('Accept-Encoding', '') and (content_type.startswith('text/') or path.suffix in ('.js', '.json', '.svg', '.xml'))
         if compress:

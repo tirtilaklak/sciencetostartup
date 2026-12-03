@@ -1,10 +1,26 @@
+---
+title: "Reading ScienceToStartup"
+description: "How to find supplier evidence, check published pay and cite a research edition."
+canonical: "https://sciencetostartup.com/agents.md"
+---
+
 # Reading ScienceToStartup
+
+## When to use this
 
 Use this guide to compare AI data suppliers, check the terms of paid training work or trace a research finding to its source. The pages and downloads below are public. You can read them with an ordinary HTTPS GET.
 
+For a paper, dataset or company page, remove the final slash from the page URL and append `.md`. For example, [the Scale AI profile in Markdown](https://sciencetostartup.com/company/scale_ai.md) carries the same dated source links as its HTML page. To read the homepage, request [index.md](https://sciencetostartup.com/index.md).
+
 ## Search the guide
 
-On the [homepage](https://sciencetostartup.com/), browsers that support WebMCP offer the read-only `search_guide` tool. Pass a company name or research topic, for example `{"query":"Snorkel AI"}`. It returns up to seven matches with links. If the browser doesn't offer the tool, use Browse on the homepage or follow the [public reading index](https://sciencetostartup.com/llms.txt).
+On the [homepage](https://sciencetostartup.com/), browsers that support WebMCP offer three read-only tools.
+
+- Use `search_guide` with `{"query":"Snorkel AI"}` to find up to seven matching pages.
+- Use `browse_guide` with `{"url":"/research/","offset":0}` to list a section’s published pages.
+- Use `read_guide_page` with `{"url":"/research/papers/paper.arxiv.2212.10560/","offset":0}` to read the paper record and its sources. A URL with a fragment reads the containing page.
+
+For another batch of children or the next part of a long document, pass the returned `nextOffset` as `offset` with the same URL. Stop when `nextOffset` is null. If the browser doesn’t offer these tools, use Browse on the homepage or follow the [public reading index](https://sciencetostartup.com/llms.txt).
 
 ## Check a company claim
 

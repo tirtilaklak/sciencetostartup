@@ -192,6 +192,14 @@ def derive_plan(directory, source_commit, expected_manifest_sha256=None):
                'manifest_sha256': digest(manifest_bytes), 'publication_as_of': release['publication_as_of'],
                'artifact_directory': str(directory), 'assets': len(assets), 'cloudflare_worker': config['worker'],
                'deployment_config_sha256': digest(config_bytes), 'preserved_non_versioned_settings': config['non_versioned_settings']}
+    module = config.get('worker_module')
+    if module is not None:
+        module_name = safe_name(module)
+        if not re.fullmatch(r'worker/[A-Za-z0-9_-]+\.mjs', module_name):
+            raise ValueError('Invalid Worker module path')
+        metadata['main_module'] = Path(module_name).name
+        metadata['bindings'] = [{'name': 'ASSETS', 'type': 'assets'}]
+        receipt['worker_module'] = {'path': module_name, 'sha256': digest(regular_bytes(ROOT / module_name))}
     documents = {'assets-manifest.json': {'manifest': assets}, 'asset-lookup.json': lookup, 'version-metadata.json': metadata}
     # Local paths are recorded in the receipt, but are not portable release semantics.
     identity = {k: v for k, v in receipt.items() if k != 'artifact_directory'}

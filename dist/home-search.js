@@ -212,6 +212,115 @@
       })
     };
   };
+  const publicOrigin = 'https://sciencetostartup.com';
+  let navigationPromise, lastRead;
+
+  function pagePath(value) {
+    if (typeof value !== 'string' || !value || value.length > 2048
+        || !(value.startsWith('/') || /^https?:\/\//i.test(value))) {
+      throw new TypeError('Use a published guide URL or a root-relative path.');
+    }
+    const url = new URL(value, location.origin);
+    if (![location.origin, publicOrigin].includes(url.origin) || url.username || url.password || url.search) {
+      throw new TypeError('Use a guide page on this site without a query string.');
+    }
+    return url.pathname;
+  }
+  function validOffset(offset) {
+    if (!Number.isSafeInteger(offset) || offset < 0) throw new RangeError('Use a nonnegative integer offset.');
+  }
+  async function fetchGuideText(path, accept) {
+    const response = await fetch(path, {
+      headers: { Accept: accept }, credentials: 'omit', mode: 'same-origin', redirect: 'error',
+      signal: AbortSignal.timeout(15_000)
+    });
+    const type = response.headers.get('content-type')?.split(';')[0].trim().toLowerCase();
+    if (!response.ok || !accept.split(', ').includes(type)) throw new Error('The requested guide document is unavailable.');
+    return response.text();
+  }
+  function navigation() {
+    if (navigationPromise) return navigationPromise;
+    navigationPromise = fetchGuideText('/sitemap.xml', 'application/xml, text/xml').then(xml => {
+      const namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
+      const doc = new DOMParser().parseFromString(xml, 'application/xml');
+      if (doc.documentElement.localName !== 'urlset' || doc.documentElement.namespaceURI !== namespace) {
+        throw new Error('The guide sitemap is unavailable.');
+      }
+      const pages = new Map();
+      for (const node of doc.getElementsByTagNameNS(namespace, 'loc')) {
+        const url = new URL(node.textContent.trim());
+        if (url.origin === publicOrigin && !url.search && !url.hash && /^(?:\/[A-Za-z0-9_-][A-Za-z0-9_.-]*)*\/$/.test(url.pathname)) {
+          pages.set(url.pathname, { parent: null, children: [] });
+        }
+      }
+      if (!pages.has('/')) throw new Error('The guide sitemap is incomplete.');
+      // Explore has a public Markdown overview. Its interactive HTML is deliberately noindex.
+      pages.set('/explore/', { parent: null, children: [] });
+      for (const [path, page] of pages) {
+        if (path === '/') continue;
+        let parent = path;
+        do {
+          parent = parent.slice(0, parent.lastIndexOf('/', parent.length - 2) + 1);
+          if (parent === '/company/') parent = '/companies/';
+        } while (!pages.has(parent));
+        page.parent = parent;
+        pages.get(parent).children.push(path);
+      }
+      return pages;
+    }).catch(error => { navigationPromise = null; throw error; });
+    return navigationPromise;
+  }
+  function publishedPage(pages, path) {
+    const page = pages.get(path);
+    if (!page) throw new RangeError('This URL is outside the published guide. Use browse_guide to find a page.');
+    return page;
+  }
+  window.browseGuide = async (value, offset) => {
+    validOffset(offset);
+    const path = pagePath(value);
+    const pages = await navigation(), page = publishedPage(pages, path);
+    await load();
+    const titles = new Map(entries.map(({ row }) => [row.href, row.name]));
+    titles.set('/explore/', 'Market explorer');
+    titles.set('/method/', 'Methods');
+    function link(path) {
+      const slug = path.split('/').filter(Boolean).pop();
+      const fallback = path === '/' ? 'ScienceToStartup'
+        : /^\d{4}-\d{2}-\d{2}$/.test(slug) ? slug : slug.replace(/[-_]/g, ' ');
+      return { title: titles.get(path) || fallback, url: new URL(path, location.origin).href,
+        hasChildren: Boolean(pages.get(path).children.length) };
+    }
+    if (offset > page.children.length) throw new RangeError('Offset exceeds the number of child pages.');
+    const children = page.children.slice(offset, offset + 12).map(link);
+    return { page: link(path), parent: page.parent && link(page.parent), total: page.children.length, children,
+      nextOffset: offset + children.length < page.children.length ? offset + children.length : null };
+  };
+  window.readGuidePage = async (value, offset) => {
+    validOffset(offset);
+    const path = pagePath(value);
+    publishedPage(await navigation(), path);
+    let markdownPath = path === '/' ? '/index.md' : path.slice(0, -1) + '.md';
+    if (path.startsWith('/research/editions/')) markdownPath = '/markdown' + markdownPath;
+    if (!lastRead || lastRead.path !== path) {
+      const pending = fetchGuideText(markdownPath, 'text/markdown').then(text => {
+        const headerEnd = text.indexOf('\n---\n', 4);
+        const expected = 'canonical: ' + JSON.stringify(publicOrigin + path);
+        if (!text.startsWith('---\n') || headerEnd < 0 || !text.slice(0, headerEnd).split('\n').includes(expected)) {
+          throw new Error('The Markdown document does not match the requested guide page.');
+        }
+        return text;
+      });
+      lastRead = { path, pending };
+      pending.catch(() => { if (lastRead?.pending === pending) lastRead = null; });
+    }
+    const text = await lastRead.pending;
+    if (offset > text.length) throw new RangeError('Offset exceeds the length of this page.');
+    let end = Math.min(offset + 8000, text.length);
+    // Keep a Unicode surrogate pair together when dividing a long page.
+    if (end < text.length && /[\uD800-\uDBFF]/.test(text[end - 1])) end--;
+    return { url: new URL(path, location.origin).href, markdownUrl: new URL(markdownPath, location.origin).href,
+      markdown: text.slice(offset, end), offset, nextOffset: end < text.length ? end : null };
+  };
   function option({ name, summary, href, type }, index) {
     return `<a id="home-result-${index}" class="site-search-option" role="option" aria-selected="false" tabindex="-1" data-result-type="${escape(type)}" href="${escape(href)}"><strong>${escape(name)}</strong><span>${escape(type + ' · ' + summary)}</span></a>`;
   }

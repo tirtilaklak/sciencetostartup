@@ -72,38 +72,74 @@
   const modelContext = document.modelContext || window.navigator?.modelContext;
   if (typeof modelContext?.registerTool === 'function') {
     let componentRetries = 0;
-    async function registerGuideSearch() {
-      await modelContext.registerTool({
-        name: 'search_guide',
-        title: 'Search ScienceToStartup',
-        description: 'Find public ScienceToStartup guide records by name, topic, or paper identifier. Returns up to seven matching pages with summaries and links.',
-        annotations: { readOnlyHint: true },
-        inputSchema: {
-          type: 'object',
-          properties: { query: { type: 'string', minLength: 1, maxLength: 256 } },
-          required: ['query'],
-          additionalProperties: false
-        },
-        async execute({ query } = {}) {
-          if (typeof query !== 'string' || !query.trim() || query.length > 256) {
-            throw new TypeError('Enter a search query of 1 to 256 characters.');
+    async function loadGuideTool(name) {
+      if (typeof window[name] === 'function') return window[name];
+      const path = componentRetries ? '/home-search.js?retry=' + componentRetries : '/home-search.js';
+      try {
+        await import(path);
+        if (typeof window[name] !== 'function') throw new Error('Guide tool unavailable.');
+        return window[name];
+      } catch (error) {
+        componentRetries++;
+        throw error;
+      }
+    }
+    async function registerGuideTools() {
+      await Promise.allSettled([
+        modelContext.registerTool({
+          name: 'search_guide',
+          title: 'Search ScienceToStartup',
+          description: 'Find guide records by name, topic, or paper identifier. Returns up to seven matching pages with summaries and links.',
+          annotations: { readOnlyHint: true, untrustedContentHint: true },
+          inputSchema: {
+            type: 'object',
+            properties: { query: { type: 'string', minLength: 1, maxLength: 256, description: 'Company name, research topic, DOI, or arXiv identifier to find.' } },
+            required: ['query'], additionalProperties: false
+          },
+          async execute({ query } = {}) {
+            if (typeof query !== 'string' || !query.trim() || query.length > 256) throw new TypeError('Enter a search query of 1 to 256 characters.');
+            const run = await loadGuideTool('searchGuideRecords');
+            return run(query);
           }
-          if (!window.searchGuideRecords) {
-            const path = componentRetries ? '/home-search.js?retry=' + componentRetries : '/home-search.js';
-            try {
-              await import(path);
-              if (!window.searchGuideRecords) throw new Error('Search component unavailable.');
-            } catch (error) {
-              componentRetries++;
-              throw error;
-            }
+        }),
+        modelContext.registerTool({
+          name: 'browse_guide',
+          title: 'Browse the guide',
+          description: 'Navigate the guide hierarchy. Lists a section’s parent and up to 12 child pages with links. Omit the URL to start at the homepage.',
+          annotations: { readOnlyHint: true, untrustedContentHint: true },
+          inputSchema: {
+            type: 'object',
+            properties: {
+              url: { type: 'string', minLength: 1, maxLength: 2048, description: 'Guide page URL or root-relative path, such as /research/.' },
+              offset: { type: 'integer', minimum: 0, description: 'First child to return, starting at zero. Use nextOffset for subsequent pages.' }
+            }, additionalProperties: false
+          },
+          async execute({ url = '/', offset = 0 } = {}) {
+            const run = await loadGuideTool('browseGuide');
+            return run(url, offset);
           }
-          return window.searchGuideRecords(query);
-        }
-      });
+        }),
+        modelContext.registerTool({
+          name: 'read_guide_page',
+          title: 'Read a guide page',
+          description: 'Read a published guide page as Markdown, including its links to sources. A fragment reads the containing page. Use nextOffset to continue a long page.',
+          annotations: { readOnlyHint: true, untrustedContentHint: true },
+          inputSchema: {
+            type: 'object',
+            properties: {
+              url: { type: 'string', minLength: 1, maxLength: 2048, description: 'Guide page URL or root-relative path returned by browse_guide or search_guide.' },
+              offset: { type: 'integer', minimum: 0, description: 'Text position returned as nextOffset by an earlier read. Omit to start at the beginning.' }
+            }, required: ['url'], additionalProperties: false
+          },
+          async execute({ url, offset = 0 } = {}) {
+            const run = await loadGuideTool('readGuidePage');
+            return run(url, offset);
+          }
+        })
+      ]);
     }
     // A denied registration leaves the native search available.
-    registerGuideSearch().catch(() => {});
+    registerGuideTools().catch(() => {});
   }
   opener.id = 'home-search-open';
   const historyField = 's2sHomeSearchReturn';

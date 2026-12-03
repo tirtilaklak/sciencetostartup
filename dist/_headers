@@ -44,6 +44,14 @@
   Link: </index.md>; rel="alternate"; type="text/markdown", </.well-known/ard.json>; rel="ard"; type="application/ard+json", </llms.txt>; rel="describedby"; type="text/plain"
 /.well-known/ard.json
   Content-Type: application/ard+json
+/.well-known/ai-catalog.json
+  Content-Type: application/ai-catalog+json
+/.well-known/api-catalog
+  Content-Type: application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+/companies/llms.txt
+  Content-Type: text/plain; charset=utf-8
 /llms.txt
   Content-Type: text/plain; charset=utf-8
 /research/llms.txt
