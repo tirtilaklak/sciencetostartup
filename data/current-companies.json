@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-11-18",
+  "reviewed_on": "2026-12-02",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -64,7 +64,88 @@
           "locator": "Generative AI services: Data Annotation, Model Safety/Evaluation and AI Benchmarks.",
           "content_kind": "raw_http_body"
         }
-      ]
+      ],
+      "current_facts": {
+        "reviewed_on": "2026-12-02",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q3 2026 · 1 Jul–30 Sep",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-21"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$95.6 million · +53% year over year",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-21"
+          },
+          {
+            "label": "Consolidated net income",
+            "value": "US$10.3 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-21"
+          },
+          {
+            "label": "Evidence basis",
+            "value": "Company earnings release · unaudited",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-21"
+          },
+          {
+            "label": "Cash and cash equivalents",
+            "value": "US$164.0 million · 30 Sep 2026 · includes customer prepayments for pass-through costs",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "Cash excluding specified prepayments",
+            "value": "Approx. US$153.7 million · 30 Sep 2026 · issuer presentation",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "Cash evidence basis",
+            "value": "Consolidated company release · rounded amounts · unaudited interim reporting",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-02"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm",
+            "title": "Innodata Reports Record Third Quarter 2026 Results",
+            "published_on": "2026-11-05",
+            "observed_on": "2026-11-21",
+            "response_sha256": "3a6282f5975d1fd0382fadab6ea86e8975beade1d1346a551d0abf90820e0940",
+            "locator": "Opening results and unaudited condensed consolidated statements, text.txt L17–34 and L193–213; rounded headline values selected.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm",
+            "title": "Innodata Reports Record Third Quarter 2026 Results",
+            "published_on": "2026-11-05",
+            "observed_on": "2026-12-02",
+            "response_sha256": "3d85137edb155497376d35219e6d7635beb62f93c7b898842af211d4a9f45e59",
+            "locator": "Exhibit99.1 text17-19: 5 Nov dateline and period; text36-39: September30 cash and customer pass-through-prepayment qualification;69-70 rounding;193-196 unaudited statement basis.",
+            "content_kind": "raw_http_body"
+          }
+        ]
+      }
     },
     {
       "entity_id": "org.dataforce",
@@ -595,7 +676,51 @@
           "locator": "Heading A new standard for contingent workforce solutions; paragraph begins Lifted is a new, wholly owned Upwork Inc. subsidiary.",
           "content_kind": "web_tool_text_excerpt"
         }
-      ]
+      ],
+      "current_facts": {
+        "reviewed_on": "2026-11-21",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q3 2026 · 1 Jul–30 Sep",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$185.6 million",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "GAAP net income",
+            "value": "US$31.8 million",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Evidence basis",
+            "value": "Company earnings release · unaudited",
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1627475/000162747526000053/upwork3q26-pressrelease_3q.htm",
+            "title": "Document",
+            "published_on": "2026-11-02",
+            "observed_on": "2026-11-21",
+            "response_sha256": "6672e8e7c6ffceac43611641c13751fb16b3316d7ca4a207960844ee2e7dbd57",
+            "locator": "Headline and financial highlights text.txt L7–43; condensed consolidated statements marked unaudited L342–374.",
+            "content_kind": "raw_http_body"
+          }
+        ]
+      }
     },
     {
       "entity_id": "org.concentrix",
@@ -678,6 +803,57 @@
         "website": "https://www.concentrix.com/",
         "source_indexes": [
           1
+        ]
+      },
+      "current_facts": {
+        "reviewed_on": "2026-11-22",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Fiscal Q3 2026 · 1 Jun–31 Aug",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$2,453.7 million · −1.2% year over year",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "GAAP net loss",
+            "value": "US$988.1 million",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Non-cash goodwill impairment",
+            "value": "US$1,050.0 million · included in GAAP loss",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Evidence basis",
+            "value": "Company earnings release · unaudited",
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm",
+            "title": "Concentrix Reports Third Quarter 2026 Results",
+            "published_on": "2026-09-29",
+            "observed_on": "2026-11-22",
+            "response_sha256": "ee83ee5f27997a99bd51ad32fd3bc0f75ebdd4e1fb8fd35323b8c8d82e611916",
+            "locator": "Opening quarter results table, text.txt L13–107; fiscal-quarter highlights L111–127; unaudited consolidated statements L309–478. Headline quarter values rounded as issuer reports; goodwill charge is non-cash.",
+            "content_kind": "raw_http_body"
+          }
         ]
       }
     },
@@ -775,6 +951,50 @@
           1,
           2
         ]
+      },
+      "current_facts": {
+        "reviewed_on": "2026-11-21",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q3 2026 · 1 Jul–30 Sep",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "€2,532 million",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Revenue growth",
+            "value": "+1.0% reported · −1.2% like for like, year over year",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Evidence basis",
+            "value": "Company revenue release · 5 Nov 2026",
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.tp.com/media/kcdch3fb/tp-press-release-q3-2026-revenue-eng.pdf",
+            "title": "TP Q3 2026 revenue",
+            "published_on": "2026-11-05",
+            "observed_on": "2026-11-21",
+            "response_sha256": "ee6cff6f559aabc4a588bca77ce6ba14828682e59260e06320a25e5e0464874b",
+            "locator": "PDF p1 consolidated revenue total Q3-26/Q3-25 and growth columns; text.txt L8–30 and L42–47. Complete relevant page rendered and visually inspected as sources/tp-q3/page-1.png.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -839,6 +1059,136 @@
         "description": "Cognizant Technology Solutions Corporation is an American multinational information technology consulting and outsourcing company, headquartered in Teaneck, New Jersey.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-02",
+        "rows": [
+          {
+            "label": "Acquired company",
+            "value": "Wizeline",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-19"
+          },
+          {
+            "label": "Completion reported",
+            "value": "6 Nov 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-19"
+          },
+          {
+            "label": "Legal closing date",
+            "value": "Not separately disclosed in the announcement",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-19"
+          },
+          {
+            "label": "Transaction terms",
+            "value": "Financial terms undisclosed",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-19"
+          },
+          {
+            "label": "Reporting period",
+            "value": "Q3 2026 · 1 Jul–30 Sep",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$5.664 billion · +4.6% year over year",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Consolidated GAAP net income",
+            "value": "US$627 million",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Financial evidence basis",
+            "value": "Company earnings release · unaudited · whole company",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-11-30"
+          },
+          {
+            "label": "Acquired company (2 Dec disclosure)",
+            "value": "illumifin",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "illumifin completion announced",
+            "value": "2 Dec 2026 · acquisition completed, according to Cognizant",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "illumifin legal closing date",
+            "value": "Not separately disclosed in the announcement",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "illumifin transaction terms",
+            "value": "Financial terms undisclosed",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-02"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://news.cognizant.com/2026-11-06-Cognizant-Completes-Acquisition-of-Wizeline",
+            "title": "Cognizant Completes Acquisition of Wizeline - Nov 6, 2026",
+            "published_on": "2026-11-06",
+            "observed_on": "2026-11-19",
+            "response_sha256": "59a32d87f8249221b8c97d1d39af03cfcd5983de20fbc9275653c480492cd2e0",
+            "locator": "Article title; 6 Nov dateline; has acquired sentence; financial terms undisclosed. Retained text.txt lines 97–108.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000039/exhibit9919302026.htm",
+            "title": "Cognizant Reports Third Quarter 2026 Results",
+            "published_on": "2026-10-29",
+            "observed_on": "2026-11-30",
+            "response_sha256": "ba4e1d62e97bf6bd7686220aa9d6a93fc72b7dab76210486ecd545360d80f615",
+            "locator": "Release dateline and Q3 results; unaudited consolidated statements of operations. Retained text.txt lines 7–51, 358–379 and 451–459; Q3 columns selected, not nine-month columns.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration",
+            "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
+            "published_on": "2026-12-02",
+            "observed_on": "2026-12-02",
+            "response_sha256": "bd7f0c8d9a096235905fa7ea5e5c715efc2dcb3d40b9a98c23d05d07fb26bf97",
+            "locator": "Release body text97-131: 2 Dec 2026 dateline and completed-acquisition statement at102-107; undisclosed financial terms115. No separate legal closing date is stated in the body.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -904,6 +1254,79 @@
         "description": "Wipro Limited is an Indian multinational corporation that provides information technology, consulting and business process services.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-11-28",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q2 FY2026–27 · 1 Jul–30 Sep 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-22"
+          },
+          {
+            "label": "Consolidated gross revenue",
+            "value": "INR 247.5 billion · +9.1% year over year",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-22"
+          },
+          {
+            "label": "Consolidated net income",
+            "value": "INR 32.0 billion",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-22"
+          },
+          {
+            "label": "Evidence basis",
+            "value": "Company IFRS results announcement · 15 Oct 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-11-22"
+          },
+          {
+            "label": "bp finance-services agreement",
+            "value": "Announced 25 Nov 2026 · expected operating start in 2027, subject to conditions",
+            "reviewed_on": "2026-11-28",
+            "source_indexes": [
+              1
+            ]
+          },
+          {
+            "label": "Planned employee transfer",
+            "value": "Around 3,000 bp finance staff · India, Hungary and Malaysia",
+            "reviewed_on": "2026-11-28",
+            "source_indexes": [
+              1
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-announces-results-for-the-quarter-ended-september-30-2026/",
+            "title": "Wipro announces results for the Quarter ended September 30, 2026",
+            "published_on": "2026-10-15",
+            "observed_on": "2026-11-22",
+            "response_sha256": "bc437a84883bac541233145b4718ff38dacb5c82424340e8d3fd1b7f92deeda5",
+            "locator": "Financial highlights for quarter ended30Sep2026, text.txt L217–244; net income and gross revenue rounded as issuer headline values. Group INR results; distinct from IT Services segment USD revenue.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/",
+            "title": "bp signs strategic partnership with Wipro to build best-in-class finance operations",
+            "published_on": "2026-11-25",
+            "observed_on": "2026-11-28",
+            "response_sha256": "6a07681d773ce7d9fc10d2378a5edf1efd6d3bc61d2c7060ee71b8bec1b512b8",
+            "content_kind": "raw_http_body",
+            "locator": "text.txt lines217–225: announcement, planned employee transfer and conditional 2027 operating model"
+          }
+        ]
       }
     },
     {
@@ -1160,6 +1583,50 @@
         "description": "Tech Mahindra is an Indian multinational information technology services and consulting company.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-11-21",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q2 FY2026–27 · 1 Jul–30 Sep 2026",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$1,693 million",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Revenue growth",
+            "value": "+6.8% year over year · reported US dollars",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Evidence basis",
+            "value": "Company consolidated results announcement",
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.techmahindra.com/insights/press-releases/techmahindra-q2-fy27-results/",
+            "title": "Tech Mahindra Q2 FY27 Results: EBIT Up 40.5% YoY",
+            "published_on": "2026-10-15",
+            "observed_on": "2026-11-21",
+            "response_sha256": "f49ad61fc40baccca4254547c68ab4e563aff30e1e96f166a81c33289ef7b4aa",
+            "locator": "Financial highlights for the quarter (USD), text.txt L217–225. Source calls results audited and consolidated.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -1265,6 +1732,3313 @@
         "response_sha256": "d665a9734b4cf391db77291d71cbf044649469edf5822f5f98db1d34622e8760",
         "content_kind": "mediawiki_revision_wikitext",
         "description": "HCL Technologies Limited (HCLTech) is an Indian multinational technology company headquartered in Noida, Uttar Pradesh.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.capgemini",
+      "name": "Capgemini",
+      "group": "Managed AI & data services",
+      "website": "https://www.capgemini.com/",
+      "offerings": [
+        {
+          "label": "Data Labeling Services: managed data annotation",
+          "source_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Manual and ML-assisted labeling; synthetic data generation",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.capgemini.com/solutions/data-labeling-services/",
+          "title": "Data labeling services - Capgemini",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "e36613813e8957eea4e6f947848661d40fa3ecb5200b1652377f6f76ac3dbd1f",
+          "locator": "capgemini-labeling/text.txt:L337-L353: current Data Labeling Services landing and linked brochure; L359-L360: labeling/annotation/validation director role.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.capgemini.com/wp-content/uploads/2022/07/Data-Labeling-Services-factsheet.pdf",
+          "title": "Data Labeling Services factsheet | Capgemini",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "a4b22467dc1192f40425978e173ff78bba7177916f83cb6622a29a75565675fc",
+          "locator": "Linked 2022 Data Labeling Services factsheet, PDF page 3: manual labeling, ML-assisted labeling and synthetic data generation; page 2: managed labeling/annotating operations. Copyright 2022 retained; current landing still links this brochure.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.capgemini.com/terms-of-use/",
+          "title": "Terms Of Use | Capgemini",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "b667f8eacf0c8b9d5642b3fcce7b45a846860482e81b0f84da40d378aa4a1562",
+          "locator": "capgemini-terms/text.txt:L345: www.capgemini.com sites operated by subsidiaries of Capgemini SE; L398-L400: coordinating Capgemini Service SAS identity/address.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://investors.capgemini.com/file/12740?download=1",
+          "title": "Publication of the 2025 Universal Registration Document | Capgemini SE",
+          "published_on": "2026-03-23",
+          "observed_on": "2026-11-19",
+          "response_sha256": "bdc6de2e9b4a11d994b62749d3b621ad3e5542a1351210e99c7792cfedf26148",
+          "locator": "PDF page 1, issuer legal header: Capgemini, European Company, Paris France registered office, 330703844 RCS Paris; body identifies Capgemini SE filing. No financial figure selected.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.capgemini.com/news/press-releases/capgemini-upgrades-its-2026-outlook/",
+          "title": "Capgemini upgrades its 2026 outlook - Capgemini",
+          "published_on": "2026-07-30",
+          "observed_on": "2026-11-19",
+          "response_sha256": "ebe3a39d4602d3a896d8398e0356c79830788781e96c53db1fdbe8e293784daa",
+          "locator": "capgemini-current-business/text.txt:L574-L575: global technology/engineering organization; L581-L584: consulting and application services. Scope is company identity and service type; no financial or staffing quantity selected.",
+          "content_kind": "raw_http_body"
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Capgemini",
+        "aliases": [
+          "Capgemini SE"
+        ],
+        "website": "https://www.capgemini.com/",
+        "source_indexes": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      "wikipedia": {
+        "title": "Capgemini",
+        "article_url": "https://en.wikipedia.org/wiki/Capgemini",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Capgemini&oldid=1384063475",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Capgemini&action=history",
+        "page_id": 972237,
+        "revision_id": 1384063475,
+        "revision_timestamp": "2026-11-06T10:22:13Z",
+        "response_sha256": "73183d65a9537b765343ff4a551d57ca9bcab427fb76e3bee20d020a77504a75",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-19",
+        "description": "Capgemini SE is a French multinational information technology (IT) services and consulting company.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.ntt_data",
+      "name": "NTT DATA",
+      "group": "Managed AI & data services",
+      "website": "https://www.nttdata.com/",
+      "offerings": [
+        {
+          "label": "AI support services: data annotation for AI and machine learning",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nttdata.com/global/en/services/business-process-services/business-support-processes",
+          "title": "Business Support Processes | NTT DATA Group",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "40048df6d764867a550462cd92631576d89722c2c6350e02a1f2d4aa1ae03294",
+          "locator": "nttdata-annotation/text.txt:L167-L168: AI support services explicitly offers high-quality data annotation for AI applications and machine-learning models; official NTT DATA Group site.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.nttdata.com/global/en/about-us/profile",
+          "title": "NTT DATA Group Corporate Profile | NTT DATA Group",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "e0abe6d5a466526148c2e9a7ebfd50228242ebd8bf2b8d2e5bc5ae53e9aecb5b",
+          "locator": "nttdata-profile/text.txt:L86: global IT/business services, consulting and Tokyo headquarters; L88-L92: NTT DATA Group Corporation and Japan headquarters. No financial or headcount quantity selected.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.nttdata.com/global/ja/about-us/profile",
+          "title": "プロフィール | NTTデータグループ - NTT DATA GROUP",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "9c4b6175a9064713a1f8c1653cea5a62f6c8bfc13554f5768536c9d664d7be3a",
+          "locator": "nttdata-profile-japanese/text.txt:L38-L45: global IT services/consulting, Japanese legal name 株式会社NTTデータグループ, English legal name and Tokyo headquarters.",
+          "content_kind": "raw_http_body"
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "NTT DATA",
+        "aliases": [
+          "NTT DATA Group Corporation",
+          "株式会社NTTデータグループ"
+        ],
+        "website": "https://www.nttdata.com/",
+        "source_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      "wikipedia": {
+        "title": "NTT Data",
+        "article_url": "https://en.wikipedia.org/wiki/NTT_Data",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=NTT_Data&oldid=1374345605",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=NTT_Data&action=history",
+        "page_id": 21800331,
+        "revision_id": 1374345605,
+        "revision_timestamp": "2026-09-11T12:48:48Z",
+        "response_sha256": "1b586b542590f7588529393f54772452e7f0c3132b185a23f5c82a4dc630aced",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-19",
+        "description": "NTT DATA Group Corporation (株式会社NTTデータグループ, Kabushiki-kaisha NTT Dēta Gurūpu) is a Japanese multinational information technology (IT) service and consulting company headquartered in Tokyo, Japan.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.tata_consultancy_services",
+      "name": "Tata Consultancy Services",
+      "group": "Managed AI & data services",
+      "website": "https://www.tcs.com/",
+      "offerings": [
+        {
+          "label": "Data Annotation Studio: autonomous vehicle training-data curation",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "Smart validation: simulation-led AV scenario and test-case generation",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.tcs.com/what-we-do/industries/manufacturing/solution/mobility-suite-autonomous-vehicles-future",
+          "title": "TCS Mobility Suite: Easing the Development of Autonomous Vehicles",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "32b71e2be14aa1eae8edd88064489ed9ee3d10046ec8d4869237daad3bc1ab96",
+          "locator": "Official web-tool text L813-L874; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.",
+          "content_kind": "web_tool_text_excerpt"
+        },
+        {
+          "url": "https://www.tcs.com/who-we-are",
+          "title": "Who We Are | Tata Consultancy Services",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "11bb0711e619a690dfcf6e86eba35b0557f19cf2e8c7f86cc21b8a6c00507435",
+          "locator": "Official web-tool text L767-L775; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.",
+          "content_kind": "web_tool_text_excerpt"
+        },
+        {
+          "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/IND%20AS/Consolidated%20and%20Standalone.pdf",
+          "title": "Tata Consultancy Services Limited FY2026 audited consolidated results: identity header",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "5a6deb034d962c29026d5717176e6b1b4909da67179b119143ba11648e8463e7",
+          "locator": "Official web-tool text L64-L67; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.",
+          "content_kind": "web_tool_text_excerpt"
+        },
+        {
+          "url": "https://www.tcs.com/what-we-do/services/consulting",
+          "title": "TCS Consulting Services to Achieve Success in the Digital Era",
+          "published_on": null,
+          "observed_on": "2026-11-19",
+          "response_sha256": "c07f796440805de3d61419a50d72c8ab3519a43be0620388d45bed29e3eb37ec",
+          "locator": "Official web-tool text L773-L828; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.",
+          "content_kind": "web_tool_text_excerpt"
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Tata Consultancy Services",
+        "aliases": [
+          "Tata Consultancy Services Limited",
+          "TCS"
+        ],
+        "website": "https://www.tcs.com/",
+        "source_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "wikipedia": {
+        "title": "Tata Consultancy Services",
+        "article_url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Tata_Consultancy_Services&oldid=1382675801",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Tata_Consultancy_Services&action=history",
+        "page_id": 284006,
+        "revision_id": 1382675801,
+        "revision_timestamp": "2026-10-29T19:13:33Z",
+        "response_sha256": "e6ba4d407ed6ed52213931055910aa95b59796886feb27f6ab954ac15ee54f3f",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-19",
+        "description": "Tata Consultancy Services Limited (TCS) is an Indian multinational technology company specialising in information technology services and consulting.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.wns",
+      "name": "WNS",
+      "group": "Managed AI & data services",
+      "website": "https://www.wns.com/",
+      "offerings": [
+        {
+          "label": "Text, audio, image and video data annotation",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "LiDAR and geospatial data annotation",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wns.com/industries/hi-tech-and-professional-services/product-data-operations",
+          "title": "Product Data Operations for Digital Commerce",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "209ed049f7461c37156e114355b7486ca9020ba4bfab478df9011069a723e911",
+          "locator": "wns-product-data-operations/text.txt:L304-L309: AI/ML training-data annotation service; L373-L389: text, audio, image, video, LiDAR and geospatial annotation.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.wns.com/terms-of-use",
+          "title": "WNS Terms of Use",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "57d6d80d339b7f62e7f978b8e0eef0e2c841943947c1daa2a6af39f62f1baa3f",
+          "locator": "wns-terms/text.txt:L303-L308: WNS Global Services website/service identity; L464: WNS (Holdings) Ltd. copyright identity.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.wns.com/about-us",
+          "title": "About Our Company | WNS",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "d2b233e2dd9fb3720b62cf41a1caf25e9af77aa12a056906e5894a53d850d6e2",
+          "locator": "wns-about/text.txt:L302-L306: WNS, part of Capgemini, operations/transformation business; active WNS official site.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.capgemini.com/news/press-releases/capgemini-completes-the-acquisition-of-wns-and-creates-a-global-leader-in-agentic-ai-powered-intelligent-operations/",
+          "title": "Capgemini completes the acquisition of WNS and creates a global leader in Agentic AI-powered Intelligent Operations - Capgemini",
+          "published_on": "2025-10-17",
+          "observed_on": "2026-11-21",
+          "response_sha256": "be35ebde4ed0bbcc8bfbaf5fb9bc7d7996705a46394520b885c4edaa3a2dc5be",
+          "locator": "wns-acquisition-completed/text.txt:L344-L354: completed acquisition of WNS; Oct17 2025 source date retained. Current WNS site separately confirms part of Capgemini.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.gov.je/gazette/pages/wns%28holdings%29limited.aspx",
+          "title": "WNS (Holdings) Limited notice to creditors of an application for continuance overseas",
+          "published_on": "2026-08-03",
+          "observed_on": "2026-11-21",
+          "response_sha256": "096a435642688aac62c260b5eb45ab31514a28330fdc4a5200750ed6112534f5",
+          "locator": "wns-continuance-notice/text.txt:L20-L35: issuer WNS (Holdings) Limited; published Aug3 2026; intended application for continuation in France, not proof of completed jurisdiction change.",
+          "content_kind": "raw_http_body"
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "WNS",
+        "aliases": [
+          "WNS Global Services",
+          "WNS (Holdings) Limited"
+        ],
+        "website": "https://www.wns.com/",
+        "source_indexes": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      "wikipedia": {
+        "title": "WNS Global Services",
+        "article_url": "https://en.wikipedia.org/wiki/WNS_Global_Services",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=WNS_Global_Services&oldid=1386405745",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=WNS_Global_Services&action=history",
+        "page_id": 15621301,
+        "revision_id": 1386405745,
+        "revision_timestamp": "2026-11-18T10:05:27Z",
+        "response_sha256": "508db05ae4be5109185de5bed63d46798c2e014ced8f78b649421f17296a97c8",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-21",
+        "description": "WNS (Holdings) Limited is a global business process management (BPM) company and a subsidiary of Capgemini.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.iqvia",
+      "name": "IQVIA",
+      "group": "AI software & analytics",
+      "website": "https://www.iqvia.com/",
+      "offerings": [
+        {
+          "label": "HART: clinical text annotation and gold-standard training data",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "HART: train/test exports for model evaluation",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.iqvia.com/solutions/real-world-evidence/iqvia-nlp-platform/iqvia-human-assisted-review-tool",
+          "title": "IQVIA Human Assisted Review Tool (HART)​ | IQVIA",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "e57c9493762dba221f38bb56294d0088ba23f1f242e8e23bade33efc79eabbe3",
+          "locator": "iqvia-hart/text.txt:L733-L736: web-based HART gold-standard/training-data tool; L755-L772: pre-annotation, review, dynamic annotation and train/test split; L783-L786: model training/evaluation.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.iqvia.com/newsroom/2026/09/iqvia-to-announce-third-quarter-2026-results-on-october-27-2026",
+          "title": "IQVIA to Announce Third-Quarter 2026 Results on October 27, 2026 | IQVIA",
+          "published_on": "2026-09-29",
+          "observed_on": "2026-11-21",
+          "response_sha256": "9c14ac15f2c1505691ee28869fa9dcc582147d3b8556add488b1b42e784db5b1",
+          "locator": "iqvia-official-identity/text.txt:L733-L741: Sep29 2026 release identifies IQVIA Holdings Inc. as IQVIA; L752-L759 clinical-research/healthcare-intelligence business and iqvia.com. No staff or financial quantity selected.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.iqvia.com/about-us/privacy/online-privacy-policy",
+          "title": "Online Privacy Policy | IQVIA",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "b461a2451e7379cd7fb347e399f59830f1263146a8299d72c37cfb9e4c6b24b5",
+          "locator": "iqvia-privacy/text.txt:L782: effective Jan23 2026 (not asserted publication date); L945: IQVIA Inc. maintains website. IQVIA Inc. is not treated as an alias of the holding company.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://s201.q4cdn.com/580005511/files/content_files/IQV-2026-09-30-10Q-Filed-with-Exhibits.pdf",
+          "title": "IQVIA Holdings Inc. Q3 2026 Form 10-Q: company identity and principal executive office",
+          "published_on": "2026-10-27",
+          "observed_on": "2026-11-21",
+          "response_sha256": "c6baa5c3ca4566a91342d227081abddf66bd707d62cc8c2f56f4ef1f126954e1",
+          "locator": "Official issuer-hosted Q3 2026 Form10-Q PDF p1, text.txt:L20-L31: IQVIA Holdings Inc.; Delaware incorporation; principal executive office at 2400 Ellis Rd., Durham, North Carolina. Scope excludes financial results.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "title": "IQVIA Holdings Inc. - Resources - Investor FAQs",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "3f564ca454407a1687fa6ad56b1f04681e93478f202e205dfb7710aaa8d9fda5",
+          "content_kind": "web_tool_text_excerpt",
+          "url": "https://ir.iqvia.com/resources/investor-faqs/default.aspx",
+          "locator": "Saved official web-tool excerpt, web open turn220view0 L55-L61: explicit headquarters at 2400 Ellis Road, Durham, North Carolina, USA. SHA identifies the saved text excerpt only."
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "IQVIA",
+        "aliases": [
+          "IQVIA Holdings Inc."
+        ],
+        "website": "https://www.iqvia.com/",
+        "source_indexes": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "wikipedia": {
+        "title": "IQVIA",
+        "article_url": "https://en.wikipedia.org/wiki/IQVIA",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=IQVIA&oldid=1385554782",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=IQVIA&action=history",
+        "page_id": 6324689,
+        "revision_id": 1385554782,
+        "revision_timestamp": "2026-11-13T22:45:17Z",
+        "response_sha256": "5fe14d34cb01e41b1e991324d6a48fef0e2a181ed12b96be43fd36b33ca40206",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-21",
+        "description": "IQVIA Holdings, Inc. is an American health information technology and clinical research company headquartered in Durham, North Carolina.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.sopra_steria",
+      "name": "Sopra Steria",
+      "group": "Managed AI & data services",
+      "website": "https://www.soprasteria.com/",
+      "offerings": [
+        {
+          "label": "Synthetic image generation for computer-vision training",
+          "source_indexes": [
+            0,
+            2
+          ]
+        },
+        {
+          "label": "Training-data quality measurement and domain adaptation",
+          "source_indexes": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.soprasteria.com/about-us/strategic-alliances/about-usstrategic-alliancessopra-steria-transformation-services-for-aws",
+          "title": "Sopra Steria Transformation Services for AWS - Sopra Steria",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "61569b21f46768835b6c7ac04da7790f04845f70d25a542fa1650b3e83f07ff4",
+          "locator": "soprasteria-aws/text.txt:L151-L156: current Model Training Augmented Generation solution; synthetic images for CV edge cases. Raw HTML directly links prodview-yiydhzoethq6k; 2024 award and unrelated Apr19 2023 news card do not date this current page.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "title": "AWS Marketplace: Sopra Steria Model Training Augmented Generation",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "977111f11098ab3f62761b9218c8c86106911fc3e7de961464610c1d28a1e2df",
+          "content_kind": "web_tool_text_excerpt",
+          "url": "https://aws.amazon.com/marketplace/pp/prodview-yiydhzoethq6k",
+          "locator": "Current official landing-linked AWS listing; retained web-tool title/seller/delivery-method excerpt. Raw HTTP 200 was JavaScript-only; excerpt hash is not raw body hash."
+        },
+        {
+          "url": "https://aws.amazon.com/marketplace/pp/prodview-qfia5nzstw2bc",
+          "title": "Sopra Steria Model Training Augmented Generation | AWS Marketplace",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "6940d79b88e3b030fbd2ad0fe5df9aa29932ef1e33c44853c3a5172648cda8d2",
+          "locator": "soprasteria-model-training/text.txt:L25-L57: separately discovered, directly readable seller-authored listing for same named professional service; synthetic train images, reference-quality measurement and domain adaptation. This is not the exact linked listing ID.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.soprasteria.com/footer/terms-of-use",
+          "title": "Terms of use - Sopra Steria",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "3842ee0353b242812ba9f2713f242174e216f1092e0ec42288440b3b983e4751",
+          "locator": "soprasteria-terms/text.txt:L106-L115: Sopra Steria Group site publisher, Annecy registration326820065 and explicit Paris headquarters; L132-L139 group companies remain independent legal entities.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.soprasteria.com/docs/librariesprovider2/sopra-steria-corporate/finance/cp-fi/26022026_sop_fy2025_fr.pdf",
+          "title": "Sopra Steria FY2025 results: legal identity header, 26 February 2026",
+          "published_on": "2026-02-26",
+          "observed_on": "2026-11-21",
+          "response_sha256": "e5a49eb67b8d60d577f28accf64923e292736163e30e55c54e637ee1e6dad03a",
+          "locator": "Official French FY2025-results PDF p1, text.txt:L23-L25: Sopra Steria Group SA legal name. Published Feb26 2026; no financial value selected.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.soprasteria.com/about-us/our-offices",
+          "title": "Our offices and locations - Sopra Steria",
+          "published_on": null,
+          "observed_on": "2026-11-21",
+          "response_sha256": "5422a6f8283c94d331172e0b144878b1b241b25bb7c10f6e2af4bfefd7fd3807",
+          "locator": "soprasteria-offices/text.txt:L412-L415 Berlin, L591-L594 Brussels and L1390-L1401 Luxembourg offices; current official footprint supports several Western European countries. No office or employee totals selected.",
+          "content_kind": "raw_http_body"
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Sopra Steria",
+        "aliases": [
+          "Sopra Steria Group SA",
+          "Sopra Steria Group"
+        ],
+        "website": "https://www.soprasteria.com/",
+        "source_indexes": [
+          0,
+          3,
+          4,
+          5
+        ]
+      },
+      "wikipedia": {
+        "title": "Sopra Steria",
+        "article_url": "https://en.wikipedia.org/wiki/Sopra_Steria",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Sopra_Steria&oldid=1386183947",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Sopra_Steria&action=history",
+        "page_id": 4649465,
+        "revision_id": 1386183947,
+        "revision_timestamp": "2026-11-17T04:17:49Z",
+        "response_sha256": "c2866d70f54d2f749a1e54b3f773d26cc8c24e8088756dd4feda7359c191284d",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-21",
+        "description": "The company is headquartered in Paris and has operations in several countries in Western Europe.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.lilt",
+      "name": "LILT",
+      "group": "Managed AI & data services",
+      "website": "https://lilt.com/",
+      "offerings": [
+        {
+          "label": "Multilingual supervised fine-tuning data",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "Preference ranking and model evaluation data",
+          "source_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://lilt.com/products/train",
+          "published_on": null,
+          "response_sha256": "593bc6457ee73cd764cf1e7b83d347a94174decca731d623578a6458e2d8ba6e",
+          "title": "High‑Quality Training Data for AI | LILT",
+          "locator": "sources/lilt-train/text.txt:L97-L133: current Train offering; SFT programs, expert-authored/reviewed data, structured preference ranking and text/audio/multimodal datasets. No quality, compliance or outcome claim selected."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://lilt.com/products/rlhf",
+          "published_on": null,
+          "response_sha256": "f81c8b7c6ddcc9ec3dd2ff7aa5c614953e95435ae7a30cbe8bd38b023a2e9a5f",
+          "title": "RLHF Across Languages & Cultures | LILT",
+          "locator": "sources/lilt-rlhf/text.txt:L100-L119: current preference ranking/pairwise comparisons and rubric-driven evaluation offering. No measurable reliability or calibration outcome asserted."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://lilt.com/contact/ai-data-services",
+          "published_on": null,
+          "response_sha256": "6133ecc5e8358266753bf0393565da531c74d85222ba9a906e1577170969252c",
+          "title": "Book Demo | LILT | AI Data Services",
+          "locator": "sources/lilt-evaluation-datasets/text.txt:L97-L103: current training/evaluation dataset service contact page. No language count, contamination-free assertion or performance recovery selected."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://lilt.com/legal/privacy",
+          "published_on": null,
+          "response_sha256": "46f227aa6ba37192c0a86d8b1f1337de8388498410e6b1a1bdee66cc7f7d6e6f",
+          "title": "Privacy Policy & Data Protection | LILT",
+          "locator": "sources/lilt-privacy/text.txt:L99-L118: policy last-updated July15,2025; LILT, Inc. website and services identity. Current site is evidence of self-identification, not a privacy audit."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://lilt.com/lilt-platform-terms-and-conditions",
+          "published_on": null,
+          "response_sha256": "d95e0f98db790812c5d61351f63427117c8e8c7c8624dba74c55a05410d3ad0c",
+          "title": "Platform Terms and Conditions | LILT",
+          "locator": "sources/lilt-platform-terms/text.txt:L97-L104: LILT, Inc. platform and related-services identity. These terms describe translation platform, not proof of worker contracts or dataset rights."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://lilt.com/company",
+          "published_on": null,
+          "response_sha256": "1f0edb6534be0956c2246f25df354af6c1f6a64fecb782846485b1213bdc68c0",
+          "title": "About LILT & Agentic AI Translation | LILT",
+          "locator": "Company page: Spence Green and John DeNero co-founder blocks; incorporation in March 2015. SHA-256 covers the captured Brotli-encoded response. Verified decoded HTML SHA-256 7d08033ba81551456f828eeb0d02235f12a146c532ef8a284542332d7c8c9b31; decoded-text.txt lines 101–109."
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "LILT",
+        "aliases": [
+          "LILT, Inc."
+        ],
+        "website": "https://lilt.com/",
+        "source_indexes": [
+          3,
+          4,
+          5
+        ]
+      },
+      "wikipedia": {
+        "title": "Lilt (company)",
+        "article_url": "https://en.wikipedia.org/wiki/Lilt_%28company%29",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Lilt_%28company%29&oldid=1385566753",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Lilt_%28company%29&action=history",
+        "page_id": 73189509,
+        "revision_id": 1385566753,
+        "revision_timestamp": "2026-11-13T23:57:25Z",
+        "response_sha256": "3919882a859a68ff5508c7041e03f1cd2da1cfe255049af74a3bedf75975a13c",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-22",
+        "description": "LILT was founded in 2015 by Spence Green and John DeNero.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.l_and_t_technology_services",
+      "name": "L&T Technology Services",
+      "group": "AI software & analytics",
+      "website": "https://www.ltts.com/",
+      "offerings": [
+        {
+          "label": "AnnotAI: multi-sensor data annotation software",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://www.ltts.com/solutions/AnnotAi",
+          "published_on": null,
+          "response_sha256": "3a2440251d14f2e5176a0ec9a8f3c481c703ea159b9c455f189371569b18f817",
+          "title": "AnnotAI | L&T Technology Services",
+          "locator": "sources/ltts-annotai/text.txt:L185-L214: AnnotAI automatic annotation tool; multi-sensor data labeling and computer-vision training for autonomous vehicles/robotics. No 95% accuracy, compliance certification or safety guarantee selected."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://www.ltts.com/solutions",
+          "published_on": null,
+          "response_sha256": "9e882e464f5106293ba64fd377fb4eb8ac79ff1a16dcaab9980b0b7e7ff8952b",
+          "title": "Solutions | L&T Technology Services",
+          "locator": "sources/ltts-solutions/text.txt: current named AnnotAI entry linked from official solutions catalogue; training-oriented multi-sensor annotation tool. No generic unrelated solutions attributed as training data."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://www.ltts.com/privacy-policy",
+          "published_on": null,
+          "response_sha256": "554602d1bd2252c6c69719b63c0b31c76c94e2126ed1ebf2c9a141312713087e",
+          "title": "Website Privacy Policy | L&T Technology Services",
+          "locator": "sources/ltts-privacy/text.txt:L185-L188: L&T Technology Services Limited website/operator identity and ltts.com domain. July1,2024 policy update is not treated as current publication date."
+        },
+        {
+          "content_kind": "raw_http_body",
+          "observed_on": "2026-11-22",
+          "url": "https://www.ltts.com/press-release/Q2FY27-results",
+          "published_on": "2026-10-19",
+          "response_sha256": "a18bf195075f8b0a7314e01782793f30229dbfb0400408479ed1555b524a21f1",
+          "title": "L&T Technology Services Reports 12.1% YoY Revenue Growth and 66.8% Net Profit Growth in Q2FY27 - Press Release",
+          "locator": "sources/ltts-q2fy27-identity/text.txt:L185-L186: October19,2026 issuer name and BSE/NSE tickers; L223: listed subsidiary of Larsen & Toubro. Scope excludes all financial/headcount/customer quantities."
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "L&T Technology Services",
+        "aliases": [
+          "LTTS",
+          "L&T Technology Services Limited"
+        ],
+        "website": "https://www.ltts.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "wikipedia": {
+        "title": "L&T Technology Services",
+        "article_url": "https://en.wikipedia.org/wiki/L%26T_Technology_Services",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=L%26T_Technology_Services&oldid=1370363947",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=L%26T_Technology_Services&action=history",
+        "page_id": 55354182,
+        "revision_id": 1370363947,
+        "revision_timestamp": "2026-08-20T18:19:03Z",
+        "response_sha256": "dd8fcab6d982fc901223870ca5ed3c19c729a588668ccc06a8609ab1eaecade2",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-22",
+        "description": "LTTS is a subsidiary of the conglomerate Larsen & Toubro (L&T), and listed on both NSE and BSE.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.genpact",
+      "name": "Genpact",
+      "group": "Managed AI & data services",
+      "website": "https://www.genpact.com/",
+      "wikipedia": {
+        "title": "Genpact",
+        "article_url": "https://en.wikipedia.org/wiki/Genpact",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Genpact&oldid=1371968355",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Genpact&action=history",
+        "page_id": 4311837,
+        "revision_id": 1371968355,
+        "revision_timestamp": "2026-08-29T16:52:36Z",
+        "response_sha256": "7bbc371e35e0138cb892e808a3393836f7e7afc5cd83876e96cbcb42f9ac1624",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-23",
+        "description": "Genpact was founded in 1997 as a unit of General Electric.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "offerings": [
+        {
+          "label": "AI safety data annotation and labeling",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.genpact.com/insight/everest-group-names-genpact-a-leader-in-trust-and-safety",
+          "title": "Genpact | Trust and Safety Leader | Everest Group | Genpact",
+          "published_on": "2025-08-20",
+          "observed_on": "2026-11-23",
+          "response_sha256": "9797327aa98a0346997d864c85789b6eb6b3f4c729084ab88a41c4db245f09bf",
+          "locator": "20 August 2025 provider description: data annotation and labelling for AI safety. Red teaming is attributed to partners.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.genpact.com/services/trust-and-safety",
+          "title": "Trust and Safety Services | Genpact",
+          "published_on": null,
+          "observed_on": "2026-11-23",
+          "response_sha256": "1cae42bd98d481a10daa6f9fffa06654242818e37b37d4d35aa9c44e27983a83",
+          "locator": "Trust and Safety services; current link to the 20 August 2025 provider description.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.genpact.com/about-us",
+          "title": "About Us | Genpact",
+          "published_on": null,
+          "observed_on": "2026-11-23",
+          "response_sha256": "9e42e3fd6b290b81430685dc4615a9103f731cb636674870afce76855686a311",
+          "locator": "Our history: 1997-2005, beginning within General Electric.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.genpact.com/about-us/facts-and-stats",
+          "title": "Facts and Stats | About Us | Genpact",
+          "published_on": null,
+          "observed_on": "2026-11-23",
+          "response_sha256": "56822d46ffae53b5421f0fd83da8411e44be07d763f1dbc95405bd8d6f2c13bf",
+          "locator": "Milestones: 1997, began as part of GE.",
+          "content_kind": "raw_http_body"
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Genpact",
+        "aliases": [],
+        "website": "https://www.genpact.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "entity_id": "org.dataart",
+      "name": "DataArt",
+      "group": "Expert data & evaluation",
+      "website": "https://www.dataart.com/",
+      "wikipedia": {
+        "title": "DataArt",
+        "article_url": "https://en.wikipedia.org/wiki/DataArt",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=DataArt&oldid=1385546793",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=DataArt&action=history",
+        "page_id": 10051916,
+        "revision_id": 1385546793,
+        "revision_timestamp": "2026-11-13T21:46:50Z",
+        "response_sha256": "9459ead88c345694aed84d7e6825a99ffac7fa3d4692b448a2f9d9c4a4fe993f",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-23",
+        "description": "DataArt is a New York City-based IT consultancy company.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "offerings": [
+        {
+          "label": "LLM safety testing with adversarial prompts",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dataart.com/services/security/llm-penetration-testing-services",
+          "title": "DataArt AI Security | Expert LLM Penetration Testing Services",
+          "published_on": null,
+          "observed_on": "2026-11-23",
+          "response_sha256": "ecc29384a9d7c8c280334c067f15011efd7132cfb057bc6e28618ff9fecdb469",
+          "locator": "LLM Penetration Testing; in-house experts assess model responses to crafted prompts, including harmful or unintended outputs. Conventional application testing is separate.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.dataart.com/company/about-us",
+          "title": "About DataArt | Data and AI Transformation Partner",
+          "published_on": null,
+          "observed_on": "2026-11-23",
+          "response_sha256": "59b09154b9310b61623c9cf40cdf2a787ee45ede011aac6897c9f35850b353bb",
+          "locator": "About DataArt; software engineering, data and AI services.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.dataart.com/legal-information",
+          "title": "Legal Information | DataArt Companies",
+          "published_on": null,
+          "observed_on": "2026-11-23",
+          "response_sha256": "ed67737711191ea47b19fb7b485468acc699bb59c5018031e034643357042ad5",
+          "locator": "United States legal entities and New York City office address.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.dataart.com/dataart-privacy-policy",
+          "title": "DataArt Privacy and Cookie Policy",
+          "published_on": null,
+          "observed_on": "2026-11-23",
+          "response_sha256": "c9883be1263d83d8d454965ab2881f3da9919e98bcddba2ff80eebf041eb07df",
+          "locator": "Privacy Policy, 11 June 2026: DataArt headquarters in New York; worldwide operations.",
+          "content_kind": "raw_http_body"
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "DataArt",
+        "aliases": [],
+        "website": "https://www.dataart.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "entity_id": "org.softserve",
+      "name": "SoftServe",
+      "website": "https://www.softserveinc.com/",
+      "group": "Frontier data & RL environments",
+      "wikipedia": {
+        "title": "SoftServe",
+        "article_url": "https://en.wikipedia.org/wiki/SoftServe",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=SoftServe&oldid=1380575423",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=SoftServe&action=history",
+        "page_id": 13810684,
+        "revision_id": 1380575423,
+        "revision_timestamp": "2026-10-16T16:02:38Z",
+        "response_sha256": "b281aa19d426c26c75e259ca0745377a41a78edbaf610ac71f328022febb352d",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-24",
+        "description": "SoftServe was founded in 1993 in Lviv, Ukraine.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "offerings": [
+        {
+          "label": "Synthetic data for model training and testing",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.softserveinc.com/en-us/industries/manufacturing",
+          "title": "Manufacturing Software Solutions | SoftServe",
+          "observed_on": "2026-11-24",
+          "published_on": null,
+          "response_sha256": "a4ad2713a1db29172696ec49d052d02cfdfbb3188b0358d98f312ee70f7dd46c",
+          "content_kind": "raw_http_body",
+          "locator": "Manufacturing solutions, Synthetic Data Generation Platform; model-training/testing data and official platform-demo link."
+        },
+        {
+          "url": "https://www.softserveinc.com/en-us/generative-ai",
+          "title": "Generative AI Solutions for Business | SoftServe",
+          "observed_on": "2026-11-24",
+          "published_on": null,
+          "response_sha256": "bebc46161736d6aefe228dfd6cf070a8938a3fa6dc7f518649860e43d2264f99",
+          "content_kind": "raw_http_body",
+          "locator": "Generative AI services; synthetic-data and robotics resources."
+        },
+        {
+          "url": "https://www.softserveinc.com/en-us/news/softserve-pledges-1-2m-toward-ambulance-ukraine",
+          "title": "SoftServe pledges $1.2M for Ukraine during 30th anniversary",
+          "observed_on": "2026-11-24",
+          "published_on": "2023-08-30",
+          "response_sha256": "d9212d06efad00b574cf20cd6ce0e3e6d5e4c9570fdfbb7f6a8c026fadacdf0d",
+          "content_kind": "raw_http_body",
+          "locator": "30th-anniversary announcement, founding history: 1993; Lviv, Ukraine."
+        },
+        {
+          "url": "https://www.softserveinc.com/en-us/about-us",
+          "title": "About SoftServe",
+          "observed_on": "2026-11-24",
+          "published_on": null,
+          "response_sha256": "0e06e67b2ba82f9d397b1830fea64f298cc602ec700dfdcdc0b51de9c9d15871",
+          "content_kind": "raw_http_body",
+          "locator": "About SoftServe: company and official-domain identity; SoftServe Inc."
+        }
+      ],
+      "current_identity": {
+        "scope": "current_only",
+        "name": "SoftServe",
+        "aliases": [],
+        "website": "https://www.softserveinc.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "entity_id": "org.accenture",
+      "name": "Accenture",
+      "group": "Expert data & evaluation",
+      "website": "https://www.accenture.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Accenture",
+        "aliases": [
+          "Accenture plc"
+        ],
+        "website": "https://www.accenture.com/",
+        "source_indexes": [
+          0,
+          2
+        ]
+      },
+      "wikipedia": {
+        "title": "Accenture",
+        "article_url": "https://en.wikipedia.org/wiki/Accenture",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Accenture&oldid=1385582829",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Accenture&action=history",
+        "page_id": 299134,
+        "revision_id": 1385582829,
+        "revision_timestamp": "2026-11-14T01:38:30Z",
+        "response_sha256": "ad12bdfe66e6d0718943712728b7734446d5704cca68abd13200bb6f4a2d193d",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-25",
+        "description": "Accenture plc is a technology consulting company headquartered in Dublin, Ireland.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "offerings": [
+        {
+          "label": "Expert-created AI training data and model evaluation",
+          "source_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Reinforcement learning environments",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.accenture.com/en/services/software-platforms/hyperscale-platforms/data-as-a-service",
+          "title": "Enterprise AI Data Services and Model Evaluation | Accenture",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "82a7b354f2884d2c3a645aabb44025ef16299ee27874faf960026bda69b5d99a",
+          "content_kind": "raw_http_body",
+          "locator": "How we help: Deep domain expertise, Curated datasets and Reinforcement learning infrastructure."
+        },
+        {
+          "url": "https://newsroom.accenture.com/blogs/2026/accenture-launches-data-as-a-service-designed-to-help-organizations-build-enterprise-ready-ai",
+          "title": "Accenture Launches Data-as-a-Service, Designed to Help Organizations Build Enterprise-Ready AI",
+          "published_on": "2026-11-09",
+          "observed_on": "2026-11-25",
+          "response_sha256": "580e9f0bb328b5267878bf8935b9f63f3412b3d1fb547c32b166085236132fae",
+          "content_kind": "raw_http_body",
+          "locator": "November 9, 2026; What's New? and Why Now?; paragraph listing three core Data-as-a-Service capabilities."
+        },
+        {
+          "url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/acn-5-31-2026-10-q.pdf",
+          "title": "Accenture plc Form 10-Q for the quarterly period ended May 31, 2026",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "4e58a454ee83456715dc18ec63f07dec7ad19eb49670068ed2b90831b6ed6a9a",
+          "content_kind": "raw_http_body",
+          "locator": "Form 10-Q cover: registrant and principal executive offices; Note 12, Segment Reporting; Item 2, Overview."
+        }
+      ]
+    },
+    {
+      "entity_id": "org.luxoft",
+      "name": "Luxoft",
+      "group": "Frontier data & RL environments",
+      "website": "https://www.luxoft.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Luxoft",
+        "aliases": [
+          "Luxoft Holding, Inc.",
+          "DXC Luxoft"
+        ],
+        "website": "https://www.luxoft.com/",
+        "source_indexes": [
+          1,
+          3
+        ]
+      },
+      "wikipedia": {
+        "title": "Luxoft",
+        "article_url": "https://en.wikipedia.org/wiki/Luxoft",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Luxoft&oldid=1378262221",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Luxoft&action=history",
+        "page_id": 35850812,
+        "revision_id": 1378262221,
+        "revision_timestamp": "2026-10-03T18:48:53Z",
+        "response_sha256": "72424b43cef77a894a69e9c4ff698b7a353766630a2b094e5c376ff29accf340",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-25",
+        "description": "In June 2019, DXC Technology completed the 100% acquisition of Luxoft.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "offerings": [
+        {
+          "label": "Visual dataset creation and synthetic data injection",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ml.luxoft.com/tech-domains/genai",
+          "title": "Generative AI | Technical Domains | Luxoft AI/ML",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "9319e962fdad9a09658e58e5fa6e576990dd4444e45845de0e180235d951f766",
+          "content_kind": "raw_http_body",
+          "locator": "Generative AI: opening paragraph describing visual datasets, quality assurance and synthetic data injections."
+        },
+        {
+          "url": "https://www.luxoft.com/about-us",
+          "title": "About Luxoft, a DXC Technology Company | Software Development & Digital Transformation",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "69030ce5202da91cc3b475e3369ec744a0efaa4777f76a8554b16f7192dda9cc",
+          "content_kind": "raw_http_body",
+          "locator": "About Luxoft; Luxoft for a software-defined world; page title identifies a DXC Technology company."
+        },
+        {
+          "url": "https://dxc.com/newsroom/06142019",
+          "title": "DXC Technology Completes Acquisition of Leading Digital Innovator Luxoft",
+          "published_on": "2019-06-14",
+          "observed_on": "2026-11-25",
+          "response_sha256": "9cdbcd962335ad18ca6cc7213824c68f418b8263bbaf6397a937edc30c972e6a",
+          "content_kind": "raw_http_body",
+          "locator": "June 14, 2019 opening acquisition announcement; About the Transaction paragraph states Luxoft is wholly owned by DXC Technology."
+        },
+        {
+          "url": "https://www.luxoft.com/online-privacy-policy-2022",
+          "title": "Privacy Notice and Declaration of Consent | Luxoft",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "4025d72d508d8495b654c3a67cb6f3c609997e26b800b2c52e71f1fedd2d8fb9",
+          "content_kind": "raw_http_body",
+          "locator": "Introduction: Luxoft Holding, Inc and Luxoft Group; Data Protection Officer: group headquarters."
+        }
+      ]
+    },
+    {
+      "entity_id": "org.persistent_systems",
+      "name": "Persistent Systems",
+      "group": "AI evaluation & safety",
+      "website": "https://www.persistent.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Persistent Systems",
+        "aliases": [
+          "Persistent Systems Limited",
+          "Persistent Systems Ltd"
+        ],
+        "website": "https://www.persistent.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "wikipedia": {
+        "title": "Persistent Systems",
+        "article_url": "https://en.wikipedia.org/wiki/Persistent_Systems",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Persistent_Systems&oldid=1383053360",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Persistent_Systems&action=history",
+        "page_id": 6673150,
+        "revision_id": 1383053360,
+        "revision_timestamp": "2026-10-31T19:06:26Z",
+        "response_sha256": "cae262b1cc70d416d8fc3e5db73911d1ab6e3190172140312160cd80813ed1a7",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-25",
+        "description": "Persistent Systems Ltd is an Indian multinational technology company based in Pune.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "offerings": [
+        {
+          "label": "GenAI Hub evaluation tools",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.persistent.com/ai/persistent-genai-hub/",
+          "title": "GenAI Hub | Generative AI-Powered Enterprise Solutions | Persistent.AI",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "11906e84d8620227d424b92900ad3a7c39807e512ffe1cee9e5f7181c509929d",
+          "content_kind": "raw_http_body",
+          "locator": "Benefits of Persistent GenAI Hub: evaluation framework for RAG Applications and Agents, and application performance measurement."
+        },
+        {
+          "url": "https://www.persistent.com/company-overview/",
+          "title": "About Persistent Systems | Digital Engineering & Enterprise AI Leader",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "7b50c99b0ad203395eed60f65c0b600ea4578b0ae5c40b8e8570857e1b18b175",
+          "content_kind": "raw_http_body",
+          "locator": "Page title and legal company name; Our Origins; Worldwide Locations, Asia and Australia, Pune."
+        },
+        {
+          "url": "https://www.persistent.com/wp-content/uploads/2026/01/consolidated-financial-statements-q3fy26.pdf",
+          "title": "Persistent Systems Limited condensed interim consolidated financial statements, December 31, 2025",
+          "published_on": null,
+          "observed_on": "2026-11-25",
+          "response_sha256": "a47713aa9ce6f8caab0b348e4a099a22d5efaacb58a0c128f96769beee2de3e1",
+          "content_kind": "raw_http_body",
+          "locator": "Note 1, Nature of operations, physical PDF page 12: India domicile, Pune registered office, global technology identity and international subsidiaries."
+        }
+      ]
+    },
+    {
+      "entity_id": "org.nvidia",
+      "name": "NVIDIA",
+      "group": "Frontier data & RL environments",
+      "website": "https://www.nvidia.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "NVIDIA",
+        "aliases": [
+          "NVIDIA Corporation"
+        ],
+        "website": "https://www.nvidia.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Isaac Sim and Replicator software for synthetic training data",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://developer.nvidia.com/isaac/sim",
+          "title": "Isaac Sim - Robotics Simulation and Synthetic Data Generation | NVIDIA Developer",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "9723bdc198a001743f7ad72dc19edb8060559717fbc75cd88c70f0685ad5a6e8",
+          "content_kind": "raw_http_body",
+          "locator": "Isaac Sim introduction; Scalable Synthetic Data Generation; FAQ on free use and software distribution."
+        },
+        {
+          "url": "https://docs.omniverse.nvidia.com/extensions/latest/ext_replicator.html",
+          "title": "Replicator — Omniverse Extensions",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "3bf252545862791b2329c3ff09626ab602d83a8b62103df2d5bc9af08c05e540",
+          "content_kind": "raw_http_body",
+          "locator": "Replicator introduction; Core Components, Annotators and Writers; API documentation and tutorials."
+        },
+        {
+          "url": "https://www.nvidia.com/en-eu/about-nvidia/terms-of-service/",
+          "title": "Legal Notices Trademarks, Licenses, and More | NVIDIA",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "c2558e9f6e7184ad59ddf7a248349af0eee43f0b9fbe6cc69c6504d42d88fb59",
+          "content_kind": "raw_http_body",
+          "locator": "NVIDIA Website Terms of Use introduction; section 14.1, legal-notice address; section 15, United States offices."
+        },
+        {
+          "url": "https://www.nvidia.com/en-us/contact/",
+          "title": "Contact Us: Americas Locations & Regional Offices | NVIDIA",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "3c90ba67628fd24dfaffc1e8e4cbcda7454cca0b47bd70be506db10c644e96ed",
+          "content_kind": "raw_http_body",
+          "locator": "Our Locations, more than 50 offices worldwide; NVIDIA Corporate, Santa Clara, California."
+        }
+      ],
+      "wikipedia": {
+        "title": "Nvidia",
+        "article_url": "https://en.wikipedia.org/wiki/Nvidia",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Nvidia&oldid=1388103094",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Nvidia&action=history",
+        "page_id": 39120,
+        "revision_id": 1388103094,
+        "revision_timestamp": "2026-11-26T16:30:59Z",
+        "response_sha256": "79a7f86b76459fb9d03507b999fa000314a822084e686b84fd6135e29ad2b536",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-26",
+        "description": "Nvidia Corporation (/ɛnˈvɪdiə/ en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.microsoft",
+      "name": "Microsoft",
+      "group": "AI evaluation & safety",
+      "website": "https://www.microsoft.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Microsoft",
+        "aliases": [
+          "Microsoft Corporation"
+        ],
+        "website": "https://www.microsoft.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Microsoft Foundry software for model and agent evaluation",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-overview",
+          "title": "Evaluation in Microsoft Foundry - Microsoft Foundry | Microsoft Learn",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "eb8dfe00287e6ecb43ef5a63ec1f7c83212ac044cc70695bb1fdc8741a8bf084",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluation in Microsoft Foundry introduction; Build an evaluation workflow; Choose an evaluation approach and how to run evaluations."
+        },
+        {
+          "url": "https://news.microsoft.com/facts-about-microsoft/",
+          "title": "Facts About Microsoft - Stories",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "81aeabb05e84a8ee693267d945b1175733d45154fd879e96806375c4d86551dc",
+          "content_kind": "raw_http_body",
+          "locator": "Facts About Microsoft introduction; Corporate Address identifies Microsoft Corporation in Redmond, Washington, USA."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/about/office-locations",
+          "title": "Microsoft Office Locations | About Microsoft",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "a3ea30f650078087069250d3fc68bcdcdfd0a55b4a90314d60b0c079c51faeeb",
+          "content_kind": "raw_http_body",
+          "locator": "Microsoft in the United States; Our headquarters, Redmond, Washington."
+        }
+      ],
+      "wikipedia": {
+        "title": "Microsoft",
+        "article_url": "https://en.wikipedia.org/wiki/Microsoft",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Microsoft&oldid=1388014570",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Microsoft&action=history",
+        "page_id": 19001,
+        "revision_id": 1388014570,
+        "revision_timestamp": "2026-11-26T09:21:01Z",
+        "response_sha256": "3a46740a4c7d291a603977f7e3d05cc994a4d6edf7fe0ae69a5dada55335b79f",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-26",
+        "description": "Microsoft Corporation is an American multinational technology conglomerate headquartered in Redmond, Washington.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.amazon",
+      "name": "Amazon",
+      "group": "AI evaluation & safety",
+      "website": "https://www.aboutamazon.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Amazon",
+        "aliases": [
+          "Amazon.com, Inc."
+        ],
+        "website": "https://www.aboutamazon.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Amazon Bedrock tools for automated model evaluation",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "Amazon Bedrock human evaluation workflows",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/bedrock/evaluations/",
+          "title": "Evaluate Foundation Models - Amazon Bedrock Evaluations - AWS",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "1259d8c75b8c0ccc4d2224992a3eca403030dd3729ae7b2697fb8491ff1b006a",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluation types, Models: LLM-as-a-Judge, Programmatic and Human-based; Evaluate FMs to select the best one for your use case."
+        },
+        {
+          "url": "https://www.aboutamazon.com/what-we-do",
+          "title": "What Amazon does: Shopping, AWS, AI, devices, and more",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "7932adb82b01b11c53037fad20aad905c55fe367dfa4cbde760a5f3cf55bab93",
+          "content_kind": "raw_http_body",
+          "locator": "What We Do, introduction and Amazon Web Services business; footer identifies Amazon.com, Inc. or its affiliates."
+        },
+        {
+          "url": "https://aws.amazon.com/about-aws/",
+          "title": "About AWS",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "b9d1ed04fced060d279103c6609a54fd5541c0d57c9ce31294a46746264e20ea",
+          "content_kind": "raw_http_body",
+          "locator": "About AWS, Overview: AWS describes itself as part of Amazon and offers cloud and AI capabilities to customers."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000005/amzn-20171231x10k.htm",
+          "title": "Amazon.com, Inc. 2017 Form 10-K",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "e36da3bf656bd251792a359810d6aadf55fe4f0f0573a5e7349c48c6c9f1ed6e",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Part I, Item 1, Business, printed page 3: completed the initial public offering in May 1997. Historical IPO fact only."
+        },
+        {
+          "url": "https://press.aboutamazon.com/1997/5/amazon-com-inc-announces-initial-public-offering-of-3-000-000-shares-of-common-stock",
+          "title": "Amazon.com, Inc. Announces Initial Public Offering of 3,000,000 Shares of Common Stock",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "a83a477e7f4d8d977ccd1ab6efd582e29fc6ef31fff8d777898e9decb740ad62",
+          "content_kind": "raw_http_body",
+          "locator": "Historical IPO announcement title and dateline. Page date 13 May 1997 and body dateline 14 May 1997 both support the month; no day is asserted."
+        }
+      ],
+      "wikipedia": {
+        "title": "Amazon (company)",
+        "article_url": "https://en.wikipedia.org/wiki/Amazon_%28company%29",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Amazon_%28company%29&oldid=1388111682",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Amazon_%28company%29&action=history",
+        "page_id": 90451,
+        "revision_id": 1388111682,
+        "revision_timestamp": "2026-11-26T17:21:45Z",
+        "response_sha256": "59feb9df87d1beb884b55d1f24ed097bb828ec7a0b2f24acc59b3f316c1b10df",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-26",
+        "description": "In May 1997, Amazon went public.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.mphasis",
+      "name": "Mphasis",
+      "group": "AI evaluation & safety",
+      "website": "https://www.mphasis.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Mphasis",
+        "aliases": [
+          "Mphasis Limited"
+        ],
+        "website": "https://www.mphasis.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "LLM evaluation services",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "Synth Studio software for AI model validation",
+          "source_indexes": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/marketplace/pp/prodview-h45vgiiejk2xg",
+          "title": "Generative AI Consulting & Assessment | AWS Marketplace",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "689f60dabdb4a1a3f565b4681b80785eff43572acecdb082e42f539a528ba0db",
+          "content_kind": "raw_http_body",
+          "locator": "Sold by Mphasis; Overview, LLM Evaluation as-a-Service; vendor resources and Why Mphasis link Mphasis AI, Synth Studio and official vendor support."
+        },
+        {
+          "url": "https://www.mphasis.com/home/innovation/nextlabs/synth-studio.html",
+          "title": "Synthetic Data Solutions for AI and Machine Learning | Mphasis Synth Studio",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "04aeaa51aeb9fe2ca570fee2b91e84f7b2b5079f4401acaae16dfb6fa6084121",
+          "content_kind": "raw_http_body",
+          "locator": "Synthetic Data for AI and Synthetic Data in Machine Learning FAQs: Synth Studio datasets for AI model validation and model development."
+        },
+        {
+          "url": "https://www.mphasis.com/home/corporate/about-mphasis.html",
+          "title": "Mphasis | About Us",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "69402ba13f2fc55e1c422f06e77a1013d13eb01cb49d3f7c17f76ffde8a6c1c6",
+          "content_kind": "raw_http_body",
+          "locator": "Who We Are; current company overview, industry domains and service offerings; transformation journey."
+        },
+        {
+          "url": "https://www.mphasis.com/home/corporate/mphasis-contact-us.html",
+          "title": "Mphasis | Thanks Contact Us",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "808803dbdfbd2f070cf6b87d5ed00d1f9f3999af0f1004a6ef75c26fc13ede71",
+          "content_kind": "raw_http_body",
+          "locator": "Bangalore-Corporate Office and Bangalore-Registered Office identify Mphasis Limited; worldwide office listings."
+        }
+      ],
+      "wikipedia": {
+        "title": "Mphasis",
+        "article_url": "https://en.wikipedia.org/wiki/Mphasis",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Mphasis&oldid=1387928392",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Mphasis&action=history",
+        "page_id": 11645478,
+        "revision_id": 1387928392,
+        "revision_timestamp": "2026-11-26T01:45:31Z",
+        "response_sha256": "138a358960e3472e623df32fe81540cccd8fc88894f39d19b437738f26718103",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-26",
+        "description": "Mphasis Limited is an Indian multinational information technology service and consulting company based in Bengaluru.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.coforge",
+      "name": "Coforge",
+      "group": "AI evaluation & safety",
+      "website": "https://www.coforge.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Coforge",
+        "aliases": [
+          "Coforge Limited",
+          "NIIT Technologies",
+          "NIIT Technologies Limited"
+        ],
+        "website": "https://www.coforge.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "AI model and agent validation services",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.coforge.com/capabilities/quality-engineering",
+          "title": "AI‑led Quality Engineering and Testing Services | Coforge",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "b3302d9534747322fcbe4bc528c2f40f152e0dcf19fb80e1ca14dd4b28a63cc2",
+          "content_kind": "raw_http_body",
+          "locator": "Greater autonomy requires stronger assurance; Quality Engineering Services; AI-enabled quality, Trusted outcomes."
+        },
+        {
+          "url": "https://www.coforge.com/capabilities/quality-engineering/quality-engineering-services",
+          "title": "Quality Engineering Services with AI‑Led Automation | Coforge",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "6ee8c8e1de58382c46a32057815e32e509d4e7228f7ad35541f37912828cdd0e",
+          "content_kind": "raw_http_body",
+          "locator": "Quality Engineering Services, Services list includes AI Model Validation; client engagement invitation."
+        },
+        {
+          "url": "https://www.coforge.com/who-we-are",
+          "title": "Global AI Engineering Company with Industry Expertise | Coforge",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "9ad996b57c7db5ae4ec3c91b950e83d4ce26d4d0393759f8a022b4b7628bfdae",
+          "content_kind": "raw_http_body",
+          "locator": "Who We Are, global company overview and AI engineering services for clients; footer legal company name."
+        },
+        {
+          "url": "https://investors.coforge.com/hubfs/Press-Release-Intimation-01May-26.pdf",
+          "title": "Coforge Limited stock-exchange intimation with scheme-of-amalgamation court order",
+          "published_on": null,
+          "observed_on": "2026-11-26",
+          "response_sha256": "3e69ee4e1dd31bb532fb8541e2dab984c62db5019463d6d9768af3789c60b2a9",
+          "content_kind": "raw_http_body",
+          "locator": "Scheme-of-amalgamation court order, numbered paragraph 6, printed page 4 of 24 (physical PDF page 7): NIIT Technologies Limited renamed Coforge Limited on 3 August 2020."
+        }
+      ],
+      "wikipedia": {
+        "title": "Coforge",
+        "article_url": "https://en.wikipedia.org/wiki/Coforge",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Coforge&oldid=1387990232",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Coforge&action=history",
+        "page_id": 65603792,
+        "revision_id": 1387990232,
+        "revision_timestamp": "2026-11-26T07:13:13Z",
+        "response_sha256": "41102186d481d93208e7e58c562fc932c6af890561cfd1c2c91dde81be8f780a",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-26",
+        "description": "In 2020, NIIT Technologies was re-branded as Coforge.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.infosys",
+      "name": "Infosys",
+      "group": "AI evaluation & safety",
+      "website": "https://www.infosys.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Infosys",
+        "aliases": [
+          "Infosys Limited",
+          "Infosys Technologies Limited",
+          "Infosys Consultants Private Limited"
+        ],
+        "website": "https://www.infosys.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Model evaluation tools within Infosys AI-first Testing",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "Evaluation frameworks within Infosys Agentic Foundry",
+          "source_indexes": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.infosys.com/services/quality-engineering/service-offerings/machine-learning-qa.html",
+          "title": "AI in Testing - Offerings | Infosys",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "88c1bebf081b06182974d1c02cc73c222a3ff4dba206242dda0b9e61726efee0",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Accelerating Quality Engineering with Infosys AI-first Testing Solutions; How Infosys AI-first Testing helps enterprises: model evaluation tool; Challenges & Solutions, Predict the accuracy of models for better decision-making. Official web-tool text retained; raw HTTP returned 403."
+        },
+        {
+          "url": "https://www.infosys.com/services/data-ai-topaz/offerings/agentic-foundry.html",
+          "title": "Agentic AI Solutions for Enterprise Transformation | Infosys",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "1c9d81a934ccb399c54b75b4befde548f60f75ae59b3cdf757d4d0184d73d0b0",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Scalable Agentic AI Solutions for Enterprise Innovation; Horizontal Agents; What differentiates us? Robust and responsible evaluation frameworks. Official web-tool text retained; raw HTTP returned 403."
+        },
+        {
+          "url": "https://www.infosys.com/investors/shareholder-services/faqs.html",
+          "title": "Investor Frequently Asked Questions (FAQs) | Infosys",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "9e11ded677eb85ae33eb3e238f0f0ec237a7cbb448ee9d08398f0a6fdab46263",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Investor FAQs, About the company Q1/Q2: Infosys Limited and historical names; Q8/Q9/Q10: international operations, registered office in Bengaluru, official website and CIN. Official web-tool text retained; raw HTTP returned 403."
+        },
+        {
+          "url": "https://www.infosys.com/terms-of-use/",
+          "title": "Terms of Use for a Product, Service or Feature on Websites | Infosys",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "1fb59d5b88ad02b2b183d034d8dc12606a92a2634f0225dd0ebd08aad7898f1b",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Terms of Use, introductory bullets: website provided by Infosys Limited, incorporated under the Companies Act of India, with registered office in Bangalore. Official web-tool text retained; raw HTTP returned 403."
+        }
+      ],
+      "wikipedia": {
+        "title": "Infosys",
+        "article_url": "https://en.wikipedia.org/wiki/Infosys",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Infosys&oldid=1388011444",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Infosys&action=history",
+        "page_id": 243401,
+        "revision_id": 1388011444,
+        "revision_timestamp": "2026-11-26T08:57:56Z",
+        "response_sha256": "2a2fb1fc8e5b70082f18461ad9743e5e19ec773ccaa5cd23e4f746c5af62ab9b",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-27",
+        "description": "Infosys Limited is an Indian multinational technology company that offers information technology, business consulting, and outsourcing services.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.reply",
+      "name": "Reply",
+      "group": "AI evaluation & safety",
+      "website": "https://www.reply.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Reply",
+        "aliases": [
+          "Reply S.p.A."
+        ],
+        "website": "https://www.reply.com/",
+        "source_indexes": [
+          2,
+          3,
+          4
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Reply Model Factory for AI model training and evaluation",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.reply.com/en/newsroom/news/reply-launches-model-factory-the-production-line-for-creating-industrial-grade-generative-ai-models",
+          "title": "Reply launches Model Factory, the production line for creating industrial-grade generative AI models | Reply",
+          "published_on": "2026-05-14",
+          "observed_on": "2026-11-27",
+          "response_sha256": "42d2eab5fb027e6037aa337461d9cf3129cdafd6ec6a642bb5a5049b7d6b1982",
+          "content_kind": "raw_http_body",
+          "locator": "Reply launches Model Factory, the production line for creating industrial-grade generative AI models, 14 May 2026; enterprise knowledge preparation and controlled training/evaluation lifecycle."
+        },
+        {
+          "url": "https://www.reply.com/en/newsroom/events/arbiter-referee-for-AI-agents",
+          "title": "Open Arena + ARBITER: Choose It, Then Judge It | Reply",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "24408a20611b88cceb392f61c23fa2ec57f34fc5588b9200eb3f687dc9b733ee",
+          "content_kind": "raw_http_body",
+          "locator": "Open Arena + ARBITER: Choose It, Then Judge It; webinar scheduled 19 November 2026. Raw introduction says ahead of public preview; Atena Reply is identified as a Reply Group company. This does not establish general availability of Open Arena or Arbiter."
+        },
+        {
+          "url": "https://www.reply.com/en/company-profile",
+          "title": "Company Profile | Reply",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "a3d5f0238393da00239b00c58f209c788b800a2b9680f02b9fcfb3476e77338d",
+          "content_kind": "raw_http_body",
+          "locator": "We Reply; We are a decentralized network of specialised companies; current Reply group profile and service areas."
+        },
+        {
+          "url": "https://www.reply.com/contents/Reply_Company_Information_en.pdf",
+          "title": "Company Information",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "74b9ef3414426281e3c47aa3427c39e4939c0506c965f09d12e44277351c8cd0",
+          "content_kind": "raw_http_body",
+          "locator": "Company Information, one-page document linked by the current official website: Reply S.p.A.; Corso Francia, 110, Turin, Italy; company register and VAT number. No publication date asserted."
+        },
+        {
+          "url": "https://www.reply.com/it/newsroom/news/reply-inaugura-reply-house-nel-cuore-di-torino-nasce-un-campus-aperto-alla-ricerca-e-all-innovazione",
+          "title": "Reply inaugura Reply House: nel cuore di Torino nasce un campus aperto alla ricerca e all’innovazione | Reply",
+          "published_on": "2026-07-09",
+          "observed_on": "2026-11-27",
+          "response_sha256": "01978f6bc57538180937cbb4094f0c462f32d3555f0030f537f9942ac5f5e325",
+          "content_kind": "raw_http_body",
+          "locator": "Reply inaugura Reply House, 9 July 2026; opening dateline and announcement identify the new group headquarters in Turin. Historical headquarters announcement, independently corroborating the selected company identity."
+        }
+      ],
+      "wikipedia": {
+        "title": "Reply (company)",
+        "article_url": "https://en.wikipedia.org/wiki/Reply_%28company%29",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Reply_%28company%29&oldid=1385227785",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Reply_%28company%29&action=history",
+        "page_id": 52305608,
+        "revision_id": 1385227785,
+        "revision_timestamp": "2026-11-12T11:54:18Z",
+        "response_sha256": "b94dcb33c6c8c93816d62d831b9d35439b1d626fb2c004184ac6989348737f2d",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-27",
+        "description": "Reply S.p.A. is an Italian information technology consulting, system integration and digital services company headquartered in Turin.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.fujitsu",
+      "name": "Fujitsu",
+      "group": "AI evaluation & safety",
+      "website": "https://global.fujitsu/en-global/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Fujitsu",
+        "aliases": [
+          "Fujitsu Limited"
+        ],
+        "website": "https://global.fujitsu/en-global/",
+        "source_indexes": [
+          2,
+          3,
+          4
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Kozuchi LLM Vulnerability Scanner and Guardrails software",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en-documents.research.global.fujitsu.com/llm-vulnerability-scanner-and-guardrails/",
+          "title": "LLM Vulnerability Scanner and Guardrails",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "e885f6555af678792206a1e69fe39737df54ae4e85a3d65518b2eb4db22f1855",
+          "content_kind": "raw_http_body",
+          "locator": "LLM Vulnerability Scanner and Guardrails; Comprehensive investigation of LLM vulnerabilities; Features of the technology; Contact Us, demonstration or test invitation."
+        },
+        {
+          "url": "https://global.fujitsu/en-global/offering/kozuchi-enterprise-ai-factory",
+          "title": "Fujitsu Kozuchi Enterprise AI Factory | Fujitsu Global",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "eac55615869eb10a05a3f0ceef0aaa923b0ca38302b11b566dfd83b85dd24fd9",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Fujitsu Kozuchi Enterprise AI Factory; feature table, Generative AI trust technologies; Recommended information, LLM Vulnerability Scanner & Guardrails; contact form. Official web-tool text retained; raw HTTP returned 429."
+        },
+        {
+          "url": "https://global.fujitsu/en-global/about/corporate/facts",
+          "title": "Fujitsu Facts | Fujitsu Global",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "eae81595d726a5be8ef2a81b69783d39288eff6748d7a5a29abcae86113d3121",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Fujitsu Facts; Corporate Headquarters and Overview identify Fujitsu Limited in Kawasaki, Kanagawa, Japan. Official web-tool text retained; raw HTTP returned 429."
+        },
+        {
+          "url": "https://global.fujitsu/en-global/ir/faq",
+          "title": "Frequently Asked Questions | Fujitsu Global",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "003834e25130c4cbf7fde71aac87b9e8906597aa5716c991559fe7d3fd575067",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Frequently Asked Questions, Corporate Information: Fujitsu Limited name change in 1967; stock listing and Kanagawa headquarters; Fujitsu Group includes subsidiaries and affiliates. Official web-tool text retained; raw HTTP returned 429."
+        },
+        {
+          "url": "https://global.fujitsu/en-global/about/corporate/history2",
+          "title": "Fujitsu's History (Chronology) (1961 - 1970) | Fujitsu Global",
+          "published_on": null,
+          "observed_on": "2026-11-27",
+          "response_sha256": "f4d243065e7af304ad13fd72eae8d340ae3ed003c6c88d9e255d266a421c32ba",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Fujitsu History (1961–1970), November 1962 and June 1967 entries: English name adopted in 1962; Japanese name changed in 1967. This distinction limits the selected Wikipedia historical sentence. Official web-tool text retained."
+        }
+      ],
+      "wikipedia": {
+        "title": "Fujitsu",
+        "article_url": "https://en.wikipedia.org/wiki/Fujitsu",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Fujitsu&oldid=1387895709",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Fujitsu&action=history",
+        "page_id": 58222,
+        "revision_id": 1387895709,
+        "revision_timestamp": "2026-11-25T22:32:10Z",
+        "response_sha256": "ebe0a290f495b45ddae01731c7ca2f5ebd8fd9d8e933e6bb4d7b8bb5f2807bcf",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-27",
+        "description": "In 1967, the company's name was officially changed to the contraction Fujitsū (富士通).",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.ibm",
+      "name": "IBM",
+      "group": "AI evaluation & safety",
+      "website": "https://www.ibm.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "IBM",
+        "aliases": [
+          "International Business Machines Corporation"
+        ],
+        "website": "https://www.ibm.com/",
+        "source_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "watsonx.governance model and prompt evaluation",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ibm.com/products/watsonx-governance/model-governance",
+          "title": "Model Governance - IBM watsonx.governance",
+          "published_on": "2024-04-02",
+          "observed_on": "2026-11-28",
+          "response_sha256": "0da937330a9165564a030e0d85c37d680dc1622c1e039e34f78db9c43ea63cf4",
+          "content_kind": "raw_http_body",
+          "locator": "Model evaluation and documentation, extracted text lines 37–40; third-party model support, lines 15–20; trial and purchasing links, lines 54–59. HTML publication-date metadata: 2024-04-02."
+        },
+        {
+          "url": "https://www.ibm.com/about",
+          "title": "About | IBM",
+          "published_on": "2025-01-16",
+          "observed_on": "2026-11-28",
+          "response_sha256": "755a969901b4de670fdac7559f5c9b5667072c3ba9305e2736b5abf91dd589ff",
+          "content_kind": "raw_http_body",
+          "locator": "About IBM: employees across 175+ countries, extracted text line 13; company history, line 46. HTML publication-date metadata: 2025-01-16."
+        },
+        {
+          "url": "https://www.ibm.com/support/pages/system/files/inline-files/IBM%20ISO%209001%20Certificate%20exp%2030%20May%202028.pdf",
+          "title": "IBM Corporation ISO 9001:2015 certificate (expiry 30 May 2028)",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "d16b9f45b1c5be1afc2c96499989d0d4fbf6dc4861b0e7751c324cbfc8f28ba0",
+          "content_kind": "raw_http_body",
+          "locator": "Physical page 8: IBM Corporation heading; Headquarters row, 1 North Castle Drive, Armonk, New York. Supports identity and headquarters only; no AI-model performance certification."
+        },
+        {
+          "url": "https://www.ibm.com/case-studies/ibm-supply-chain",
+          "title": "IBM Supply Chain | IBM",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "7fd23fcf1f1fecde515d72f4191b481e30c6c36d5462919b69dffb29f0874781",
+          "content_kind": "raw_http_body",
+          "locator": "About International Business Machines Corporation (IBM), extracted text lines 77–78: full company name and Armonk location. Undated case-study page; historical footer copyright 2022 is not assigned as a publication date."
+        }
+      ],
+      "wikipedia": {
+        "title": "IBM",
+        "article_url": "https://en.wikipedia.org/wiki/IBM",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=IBM&oldid=1387613568",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=IBM&action=history",
+        "page_id": 40379651,
+        "revision_id": 1387613568,
+        "revision_timestamp": "2026-11-24T20:51:54Z",
+        "response_sha256": "eed0480eb40860057a66bf270e966bb51341e519a750c25c41a90bfd4db53a09",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-28",
+        "description": "International Business Machines Corporation (IBM) is an American multinational technology company headquartered in Armonk, New York, and present in over 175 countries.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.dataiku",
+      "name": "Dataiku",
+      "group": "AI evaluation & safety",
+      "website": "https://www.dataiku.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Dataiku",
+        "aliases": [],
+        "website": "https://www.dataiku.com/",
+        "source_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Evaluate LLM and Evaluate Agent recipes (Advanced LLM Mesh add-on)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://doc.dataiku.com/dss/14/generative-ai/evaluation.html",
+          "title": "Evaluating LLMs & GenAI use cases — Dataiku DSS 14 documentation",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "94443d984b116b55504fb360f21b869e6a105ecd0bf2cf4a37f3dc2844603c81",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluating LLMs & GenAI use cases, Overview, extracted text lines 188–205; customer/add-on limitation, lines 193–195; prerequisites, lines 210–215. Version 14 documentation, undated."
+        },
+        {
+          "url": "https://www.dataiku.com/company",
+          "title": "About Dataiku | The company behind Platform for AI Success",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "81ca76eb2cdf486f112eb91712fd58796defccacb16f69cb90a78a3227f0f288",
+          "content_kind": "raw_http_body",
+          "locator": "About Dataiku: company and platform identity, extracted text lines 13–17."
+        },
+        {
+          "url": "https://www.dataiku.com/blog/the-dataiku-story",
+          "title": "The Dataiku Story | Dataiku Blog",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "e83df23033c0ab2db8861359cadadf864d1200abc0f3872234cf11081a504414",
+          "content_kind": "raw_http_body",
+          "locator": "The founders, extracted text lines 22–24; founding in 2013, lines 18–20. This page does not establish the Paris founding location."
+        },
+        {
+          "url": "https://www.dataiku.com/company/careers/engineering",
+          "title": "Engineering at Dataiku",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "91031ccdeacb63c182279b9548c6a202b987284cd922f6c4bd10975a45b19b5e",
+          "content_kind": "raw_http_body",
+          "locator": "Company engineering page, text line 14: company story began in Paris in 2013; co-founder identities. Undated current page."
+        }
+      ],
+      "wikipedia": {
+        "title": "Dataiku",
+        "article_url": "https://en.wikipedia.org/wiki/Dataiku",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Dataiku&oldid=1378870122",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Dataiku&action=history",
+        "page_id": 51112472,
+        "revision_id": 1378870122,
+        "revision_timestamp": "2026-10-06T16:53:07Z",
+        "response_sha256": "136c470c71b46be07272c5acb9f92cba7c06f4a35983cefb847259d286dcb452",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-28",
+        "description": "Dataiku was founded in Paris in 2013 by Florian Douetteau, Clément Stenac, Thomas Cabrol and Marc Batty.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.hitachi",
+      "name": "Hitachi",
+      "group": "AI evaluation & safety",
+      "website": "https://www.hitachi.com/en/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Hitachi",
+        "aliases": [
+          "Hitachi, Ltd."
+        ],
+        "website": "https://www.hitachi.com/en/",
+        "source_indexes": [
+          3,
+          4
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Specialized LLM data preparation and ongoing evaluation",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hitachi.co.jp/products/it/CloudDX/generative_ai/materials/assets/business-specific_llm_construction_operation_services.pdf",
+          "title": "業務特化型LLM構築・運用サービス",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "af71ea8ce39a6fcdf18d482714236b4e919e76a17ae2e9df2804a0256c2ecc68",
+          "content_kind": "raw_http_body",
+          "locator": "Physical page 1, サービス概要 table rows 1–3: customer knowledge-data selection and preparation, followed by ongoing LLM evaluation and improvement. Footer identifies 株式会社 日立製作所 (Hitachi, Ltd.) and issue month 2026.08. No exact publication day is asserted."
+        },
+        {
+          "url": "https://www.hitachi.co.jp/products/it/CloudDX/generative_ai/index.html",
+          "title": "業務の最前線に立つ日立のAI：クラウド&DXオファリング：日立",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "de2775c0723503976141920c5d56fcddaa506a3ffb1aebf197b36b21ad1eabeb",
+          "content_kind": "raw_http_body",
+          "locator": "日立の生成AIサービス/ソリューション, 業務特化型LLM構築・運用サービス, extracted text lines 146–149 and linked 726 KB brochure."
+        },
+        {
+          "url": "https://www.hitachi.com/ja-jp/press/articles/2024/07/0722/",
+          "title": "「生成AI活用プロフェッショナルサービス powered by Lumada」を提供開始：日立",
+          "published_on": "2024-07-22",
+          "observed_on": "2026-11-28",
+          "response_sha256": "86753e45d3346e817de09495afc2ebf3daa823a9282981cb0906fc69876e1c63",
+          "content_kind": "raw_http_body",
+          "locator": "Announcement dated 22 July 2024; opening paragraph identifies Hitachi, Ltd., extracted text line 482. RAG assessment section, lines 504–506; services table, lines 535–540: model comparison and human-assisted data text conversion. Historical launch evidence."
+        },
+        {
+          "url": "https://www.hitachi.com/en/about/hitachi/",
+          "title": "Corporate Profile : Hitachi Global",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "bf150b2a373fe003ef510f78a88c72b3b32e747e3fe6e13ddb1c4ee073a5ff3f",
+          "content_kind": "raw_http_body",
+          "locator": "Corporate Profile: Corporate Name, Established and Headquarters fields identify Hitachi, Ltd.; established 1 February 1920, founded in 1910; Chiyoda-ku, Tokyo."
+        },
+        {
+          "url": "https://www.hitachi.com/en/about/identity/mission/",
+          "title": "Mission: Hitachi Group Identity",
+          "published_on": null,
+          "observed_on": "2026-11-28",
+          "response_sha256": "8fc9847a4c054d921a822aacc9619ca80d811491d4f0963324e42007bc01a913",
+          "content_kind": "raw_http_body",
+          "locator": "Mission, extracted text line 350: in 1920, the business became an independent organization, Hitachi, Ltd. Historical identity evidence."
+        }
+      ],
+      "wikipedia": {
+        "title": "Hitachi",
+        "article_url": "https://en.wikipedia.org/wiki/Hitachi",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Hitachi&oldid=1388498190",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Hitachi&action=history",
+        "page_id": 188676,
+        "revision_id": 1388498190,
+        "revision_timestamp": "2026-11-28T12:36:45Z",
+        "response_sha256": "99121b41711c18dcc4eb2d7bb568edd97f054baea361072c24538e7968b637c7",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-28",
+        "description": "It began operating as an independent company under its current name in 1920.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.databricks",
+      "name": "Databricks",
+      "group": "AI evaluation & safety",
+      "website": "https://www.databricks.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Databricks",
+        "aliases": [
+          "Databricks Inc."
+        ],
+        "website": "https://www.databricks.com/",
+        "source_indexes": [
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "MLflow Review App for expert feedback and evaluation datasets",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.databricks.com/aws/en/mlflow3/genai/human-feedback/expert-feedback/label-existing-traces",
+          "title": "Enable experts and collaborators to label traces | Databricks on AWS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "3177696c98e2c905a4307c5add26f463fad3d6b10ec0b198c1e82149a038dd28",
+          "content_kind": "raw_http_body",
+          "locator": "Enable experts and collaborators to label traces, text 29-43: last updated 15 September 2026; expert feedback and evaluation datasets. Prerequisites text 55-107 require MLflow 3.14+, a SQL warehouse, account/workspace/SQL access and experiment CAN_EDIT permission. Customer-operated software; no staffed expert service."
+        },
+        {
+          "url": "https://www.databricks.com/company/about-us",
+          "title": "About Databricks: The data and AI company | Databricks",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "6cf9e112ae9d4ebf78822771a75004d87bf8e61ac425984fcdca7711a08b1433",
+          "content_kind": "raw_http_body",
+          "locator": "About Databricks, text 139-145: platform identity; founded 2013; headquarters San Francisco. Footer text 333 identifies Databricks Inc. Undated current company page."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/0001587468-26-000002-index-headers.html",
+          "title": "Databricks, Inc. SEC EDGAR filing header",
+          "published_on": "2026-08-27",
+          "observed_on": "2026-11-29",
+          "response_sha256": "b3ac6ce8624fd1f58fb89bbe56ed32c510641bf1d6535e6a53202e9a7a0860de",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved SEC EDGAR header excerpt: Databricks, Inc.; Delaware incorporation; San Francisco, California business address. Original web lines 14–18 and 27–32. Hash identifies the selected transcription, not HTTP response bytes."
+        }
+      ],
+      "wikipedia": {
+        "title": "Databricks",
+        "article_url": "https://en.wikipedia.org/wiki/Databricks",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Databricks&oldid=1387992672",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Databricks&action=history",
+        "page_id": 43973782,
+        "revision_id": 1387992672,
+        "revision_timestamp": "2026-11-26T07:25:32Z",
+        "response_sha256": "abaff038016eda86ce34ef456e92d59fffebddb76b80fe9d5e42256d45ac1364",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "Databricks, Inc. is an American data software and artificial intelligence company headquartered in San Francisco, California.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.snowflake",
+      "name": "Snowflake",
+      "group": "AI evaluation & safety",
+      "website": "https://www.snowflake.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Snowflake",
+        "aliases": [
+          "Snowflake Inc."
+        ],
+        "website": "https://www.snowflake.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Cortex Agent evaluations (software; some metrics in Public Preview)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-evaluations",
+          "title": "Cortex Agent evaluations | Snowflake Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "d08d698a8a3ce792e8e3bcf1bbb7a0e4b250ffba54fa8dc88ea5bc9394deafc9",
+          "content_kind": "raw_http_body",
+          "locator": "Cortex Agent evaluations, text 108-153: native-agent batch evaluation, ground-truth and reference-free metrics. Tool-selection/execution metrics are Public Preview. Access requirements text 158-169; customer usage charges text 2365-2375. Undated current docs."
+        },
+        {
+          "url": "https://www.snowflake.com/en/legal/",
+          "title": "Customer Legal Resources at Snowflake",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "d838950de63fcf90e88e2713a9f6a168039c21c453d146d6b945fbddfbd16851",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official legal-page web excerpt L 16-19 identifies Snowflake customer services; footer L 256 identifies Snowflake Inc. Raw requests received 403, retained separately; this SHA identifies the saved excerpt."
+        },
+        {
+          "url": "https://www.snowflake.com/en/company/overview/about-snowflake/",
+          "title": "About Snowflake",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "ab507c130de0a370ca9b1a3c2196d4b7ba5ea5acaa3c187606a6e31e6957a34e",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official About Snowflake web excerpt L 6-16: company data-platform identity. Raw request received 403; this SHA identifies the saved excerpt."
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/intro-cloud-platforms",
+          "title": "Supported cloud platforms | Snowflake Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "3abb6c516869be7946fe2f93b191b9e810baab1b9cb4ce35ac01409a0872774c",
+          "content_kind": "raw_http_body",
+          "locator": "Supported cloud platforms, text 41–48: Snowflake accounts may be hosted on Amazon Web Services, Google Cloud or Microsoft Azure. This supports only the selected Wikipedia platform sentence. Undated current docs."
+        }
+      ],
+      "wikipedia": {
+        "title": "Snowflake Inc.",
+        "article_url": "https://en.wikipedia.org/wiki/Snowflake_Inc.",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Snowflake_Inc.&oldid=1388670609",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Snowflake_Inc.&action=history",
+        "page_id": 47443042,
+        "revision_id": 1388670609,
+        "revision_timestamp": "2026-11-29T09:38:40Z",
+        "response_sha256": "e0bf5e113480ac5f7c08c54c68d69dbe5c0f9eaaab2b5f5265837a88f4895332",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "It operates on Amazon Web Services, Microsoft Azure, and Google Cloud Platform.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.sap",
+      "name": "SAP",
+      "group": "AI evaluation & safety",
+      "website": "https://www.sap.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "SAP",
+        "aliases": [
+          "SAP SE"
+        ],
+        "website": "https://www.sap.com/",
+        "source_indexes": [
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "SAP AI Core Custom Evaluation (Extended service plan)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://developers.sap.com/tutorials/ai-core-genaihub-evaluation-comprehensive/",
+          "title": "Custom Evaluation for Generative AI – Comprehensive Guide | SAP Developer Center",
+          "published_on": "2026-04-01",
+          "observed_on": "2026-11-29",
+          "response_sha256": "b92b717e16e2cd79dc89a143ae7c55de79cf78544beb714b4a10f6adf63cc970",
+          "content_kind": "raw_http_body",
+          "locator": "Custom Evaluation for Generative AI, text 54-86: tutorial dated 1 April 2026; LLM/orchestration/prompt benchmarking. Prerequisites text 120-132 explicitly support external developers/customers/partners and require Extended plan. System/custom metrics text 1647-1811; regional judge-model limitation retained."
+        },
+        {
+          "url": "https://www.sap.com/about/company.html",
+          "title": "Company Information | About SAP SE",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "51ee14a05ce900fdb381be38903081d3a542326337dd1b6208534f0baa350128",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official Global Company Information web excerpt L 14-16 identifies SAP enterprise-application/business-AI provider. L 86-94 identifies SAP SE and founding 1972; footer L 226 SAP SE. Raw request 403 retained separately; excerpt hash."
+        },
+        {
+          "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/",
+          "title": "Hasso Plattner Steps Down From SAP Supervisory Board | SAP News Center",
+          "published_on": "2024-05-13",
+          "observed_on": "2026-11-29",
+          "response_sha256": "15a5a65e153a30c76165fca3bb7b4758fffcf501d1140e4b2cf2c7be7b05cdcb",
+          "content_kind": "raw_http_body",
+          "locator": "Article date, text 8: 13 May 2024. History, text 25–33: R/3 presentation in 1991 followed by shipping a year and a half later; September/October 1992 delivery and first US customer. Historical corroboration only."
+        }
+      ],
+      "wikipedia": {
+        "title": "SAP",
+        "article_url": "https://en.wikipedia.org/wiki/SAP",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=SAP&oldid=1386417972",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=SAP&action=history",
+        "page_id": 276773,
+        "revision_id": 1386417972,
+        "revision_timestamp": "2026-11-18T12:07:29Z",
+        "response_sha256": "07d1411d03b3dc39a61a2e2822a616a97e3a221d560385a52ac0877855e6dddd",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "In 1992, SAP released SAP R/3.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.baidu",
+      "name": "Baidu",
+      "group": "AI evaluation & safety",
+      "website": "https://www.baidu.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Baidu",
+        "aliases": [
+          "Baidu, Inc."
+        ],
+        "website": "https://www.baidu.com/",
+        "source_indexes": [
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Qianfan model evaluation (usage-billed software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cloud.baidu.com/product/qianfan.html",
+          "title": "百度千帆-百度智能云",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "64959c6fa89cc6c1cb0bc3083d87d26f2dfbf49e5a7caa268354b3c5220422c8",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved Chinese official Qianfan product-page excerpt L 14-18 identifies Baidu Qianfan and console access. L 263-305 describes usage billing and model-evaluation access; L 301-305 states judge inference and inference-dataset billing. English label translates the named software feature. Raw request timed out; excerpt hash."
+        },
+        {
+          "url": "https://ir.baidu.com/index.php/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+          "title": "Baidu Announces Third Quarter 2026 Results",
+          "published_on": "2026-11-16",
+          "observed_on": "2026-11-29",
+          "response_sha256": "f2b1be6e94bd76a92adfbdb1e6cf3ec7b5d605e14f0b9355bfb12178ae88b484",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Official IR release dated 16 November 2026: saved web excerpt L 5-11 identifies Baidu, Inc. L 29 ties Qianfan MaaS to Baidu external customers; L 187-188 states founding 2000. Raw request 403 retained separately; excerpt hash."
+        },
+        {
+          "url": "https://cloud.baidu.com/doc/qianfan-api/s/zmwbqm11g",
+          "title": "查看模型评估任务报告 - 千帆AI应用开发者中心-API参考qianfan-api | 百度智能云文档",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "ac60bee5ce56e70b2030479e70d90c966994cd54fca54ea798e88d60345c9069",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official Chinese API search excerpt: updated 11 November 2026; DescribeEvalTaskReport retrieves a report by evaluation-task ID. Console path and IAM requirements are stated. Raw request timed out; search-excerpt hash, not HTTP bytes."
+        },
+        {
+          "url": "https://ir.baidu.com/shareholder-services/investor-faqs/",
+          "title": "Baidu investor FAQs",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "d81faaf0b0f49a61e0613433438362fd8c470fea8ddf7e98adca1d324ad5521d",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved current official FAQ excerpt: Beijing headquarters and Baidu Campus, No. 10 Shangdi 10th Street, Haidian District, Beijing. Original web lines 8–10 and 31–37. Direct raw HTTP 403 retained separately; excerpt hash."
+        }
+      ],
+      "wikipedia": {
+        "title": "Baidu",
+        "article_url": "https://en.wikipedia.org/wiki/Baidu",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Baidu&oldid=1388582992",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Baidu&action=history",
+        "page_id": 1676048,
+        "revision_id": 1388582992,
+        "revision_timestamp": "2026-11-28T22:31:00Z",
+        "response_sha256": "8c579d49068e88f30b203897a9c3142895580dd2395108f76ae54cb6b89315b5",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "The company is headquartered in Beijing's Haidian District.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.sas_institute",
+      "name": "SAS Institute",
+      "group": "AI evaluation & safety",
+      "website": "https://www.sas.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "SAS Institute",
+        "aliases": [
+          "SAS",
+          "SAS Institute Inc."
+        ],
+        "website": "https://www.sas.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "SAS Model Manager validation and model cards (software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sas.com/en_us/software/model-manager.html",
+          "title": "SAS Model Manager | SAS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "fd783386dc8bf195a10dbf68db2ad50873084c2476aa7f52a8efda68b34cdd78",
+          "content_kind": "raw_http_body",
+          "locator": "SAS Model Manager, text 405-429: external model-management software supporting SAS/Python/R; validate scoring logic and assess accuracy/fairness with model cards. Demo at 407; trial 465-467 and pricing 469-474. Conventional analytical-model software, not a staffed evaluation service. Undated current product page."
+        },
+        {
+          "url": "https://www.sas.com/en_us/company-information.html",
+          "title": "About SAS | SAS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "493a03146d64bc89ecc560948001bf6fd0a6cee0fb7ee0fd5e5c3993f264ad3d",
+          "content_kind": "raw_http_body",
+          "locator": "About SAS, text 524: headquartered in Cary, North Carolina. Footer text 583 identifies SAS Institute Inc. Undated current company page."
+        },
+        {
+          "url": "https://www.sas.com/en_us/company-information/history.html",
+          "title": "SAS History | SAS",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "a47790b07037e6be0c49da5060bdedba01352ca0d934c50a4fde1c8d5452efa2",
+          "content_kind": "raw_http_body",
+          "locator": "SAS History, text 425-427: late 1960 s university collaboration and statistical-software project housed at NC State. Text 438-445: incorporation in 1976; text 541 July 1976. Undated current history page."
+        }
+      ],
+      "wikipedia": {
+        "title": "SAS Institute",
+        "article_url": "https://en.wikipedia.org/wiki/SAS_Institute",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=SAS_Institute&oldid=1383320409",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=SAS_Institute&action=history",
+        "page_id": 194872,
+        "revision_id": 1383320409,
+        "revision_timestamp": "2026-11-02T02:36:10Z",
+        "response_sha256": "ef0f90003e12c78f7702ec1f499a6c670aff136fae403efb0cee6601341fe47d",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "SAS Institute started as a project at North Carolina State University to create a statistical analysis system.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.elastic",
+      "name": "Elastic",
+      "group": "AI evaluation & safety",
+      "website": "https://www.elastic.co/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Elastic",
+        "aliases": [
+          "Elastic N.V."
+        ],
+        "website": "https://www.elastic.co/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Elasticsearch data frame analytics evaluation API (ML software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-evaluate-data-frame",
+          "title": "Evaluate data frame analytics | Elasticsearch API docs (v9)",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "e8cece85fe3b4579e2ea008357c82ce796aa0299940f65ebaa3891288ca3c10a",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluate data frame analytics, Elasticsearch API v 9, text 24-39: customer-facing POST /_ml/data_frame/_evaluate; ML metrics require ground-truth and analytics-result fields, with monitor_ml privilege. Classification/regression/outlier evaluation examples. Conventional ML software; no LLM or staffed-expert claim. Undated current API docs."
+        },
+        {
+          "url": "https://www.elastic.co/docs/explore-analyze/machine-learning/data-frame-analytics/ml-dfa-overview",
+          "title": "Overview of data frame analytics with Elastic machine learning | Elastic Docs",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "7753aaf089b57967efa0c22865cb20c6fa7cbd05341426da672059f4819939bf",
+          "content_kind": "raw_http_body",
+          "locator": "Overview of data frame analytics with Elastic machine learning: analyses and model inference; use evaluate API against a marked-up dataset. Current v 9.0+ docs and Get started free trial link."
+        },
+        {
+          "url": "https://www.elastic.co/about",
+          "title": "Hi, we're Elastic | Elastic",
+          "published_on": null,
+          "observed_on": "2026-11-29",
+          "response_sha256": "32ad60246e7d9730b7d0bdfad1e5d874a045996a72a4b3cef6cdad7c3ea4ebd2",
+          "content_kind": "raw_http_body",
+          "locator": "Hi, we are Elastic, text 158-161: company and platform identity. Footer 291 identifies elasticsearch B.V. as trademark owner; it is not used as an alias for the legal parent."
+        },
+        {
+          "url": "https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Reports-Second-Quarter-Fiscal-2027-Financial-Results/default.aspx",
+          "title": "Elastic Reports Second Quarter Fiscal 2027 Financial Results",
+          "published_on": "2026-11-19",
+          "observed_on": "2026-11-29",
+          "response_sha256": "332060c2e5ea299b401845119a9713f4a6f7c157b7cfb950a89fe44ae2567d44",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved opened official release: web L7 gives 19 November 2026; L15 identifies Elastic (NYSE: ESTC); L84 and L127 identify Elastic N.V. Direct raw request received HTTP 403 and is retained separately. Hash identifies rendered excerpt bytes."
+        }
+      ],
+      "wikipedia": {
+        "title": "Elastic (company)",
+        "article_url": "https://en.wikipedia.org/wiki/Elastic_%28company%29",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Elastic_%28company%29&oldid=1380595165",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Elastic_%28company%29&action=history",
+        "page_id": 58863453,
+        "revision_id": 1380595165,
+        "revision_timestamp": "2026-10-16T18:27:44Z",
+        "response_sha256": "e39a65cf7dd87f9c87aba9481e737bbc0eff006bf9caa5fc57395219e018aaf0",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-29",
+        "description": "Elastic is publicly traded on the New York Stock Exchange under the symbol ESTC.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.google",
+      "name": "Google",
+      "group": "AI evaluation & safety",
+      "website": "https://about.google/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Google",
+        "aliases": [
+          "Google LLC"
+        ],
+        "website": "https://about.google/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Gen AI evaluation service (customer-operated; Cloud billing required)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-overview?hl=en",
+          "title": "Gen AI evaluation service overview  |  Gemini Enterprise Agent Platform  |  Google Cloud Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "d97f451dddd36af045aa969ba6c68c3bf6db26ddf462fc6ef86f57f8df059d97",
+          "content_kind": "raw_http_body",
+          "locator": "Gen AI evaluation service overview, text 1082-1155: generative-model assessment; adaptive/static rubrics, deterministic metrics and custom functions; console and SDK interfaces. Current Gemini Enterprise Agent Platform docs, last updated 20 November 2026. Customer-operated software; no staffed evaluation service is claimed."
+        },
+        {
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-genai-sdk",
+          "title": "Tutorial: Perform evaluation using the GenAI Client in Agent Platform SDK  |  Gemini Enterprise Agent Platform  |  Google Cloud Documentation",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "c0c20b38bc7f6e841bb672f44f3dc4d01b56901d07adba6bf73f8b5b836d3d6c",
+          "content_kind": "raw_http_body",
+          "locator": "Tutorial, text 1096-1155: evaluate generative models and applications using the Agent Platform SDK. Before you begin requires a Google Cloud account, a selected/created project and enabled billing. Last updated 20 November 2026. Billing enablement does not establish a fixed price."
+        },
+        {
+          "url": "https://policies.google.com/terms?hl=en",
+          "title": "Google Terms of Service – Privacy & Terms – Google",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "2aee5580d86f5cbe9e304bed1648cb9ac4deb1e80ea9fec43360b1246e877565",
+          "content_kind": "raw_http_body",
+          "locator": "Google Terms of Service, US version, text 45-82 and 103-104: effective 30 July 2026; services provided by Google LLC, organized in Delaware, USA, with Mountain View address. This is an effective date, not a claimed publication date."
+        },
+        {
+          "url": "https://about.google/company-info/our-story/",
+          "title": "How we started and where we are today - Google - About Google",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "493b35155423c12958cee94b7a6af277a49eaea9fff513bd4a2571b4df04ff56",
+          "content_kind": "raw_http_body",
+          "locator": "Our story, text 9-20: Google company history; Larry Page and Sergey Brin; 1998 incorporation. Official company site establishes Google identity and links Google Cloud at text 42. Undated current page."
+        },
+        {
+          "url": "https://blog.google/company-news/inside-google/company-announcements/twenty-years-building-everyone/",
+          "title": "Twenty years of building for everyone",
+          "published_on": "2018-09-27",
+          "observed_on": "2026-11-30",
+          "response_sha256": "d9fc26eb5e2dd533b54c8336699941fdfb8cd58c33c79090ae77ec9683a2e594",
+          "content_kind": "raw_http_body",
+          "locator": "Twenty years of building for everyone, text 107: Google states it went public in 2004. Historical first-party retrospective, published 27 September 2018; freshly retrieved today. Supports the selected Wikipedia IPO sentence only."
+        }
+      ],
+      "wikipedia": {
+        "title": "Google",
+        "article_url": "https://en.wikipedia.org/wiki/Google",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Google&oldid=1388718854",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Google&action=history",
+        "page_id": 1092923,
+        "revision_id": 1388718854,
+        "revision_timestamp": "2026-11-29T18:36:58Z",
+        "response_sha256": "deb0fde77fd0e28b07a13eda0ff2e12cea12ad9bb901f443e7a5cf081d1aac19",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-30",
+        "description": "The company went public via an initial public offering (IPO) in 2004.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.oracle",
+      "name": "Oracle",
+      "group": "AI evaluation & safety",
+      "website": "https://www.oracle.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Oracle",
+        "aliases": [
+          "Oracle Corporation"
+        ],
+        "website": "https://www.oracle.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "OCI Data Science AI Quick Actions model evaluation (customer-operated software)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/data-science/using/ai-quick-actions-evaluations.htm",
+          "title": "Evaluations",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "e55f252e07b16a38a5df49e73caa25b7d8b3c5b8c090b21084d75440cbe5acc3",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluations, text 6-35 and 125-134: evaluate deployed models using customer datasets; notebook uploads require Object Storage policies. Metrics include BERTScore, BLEU, perplexity and ROUGE; reports are downloadable. ARM shapes are unsupported; console/CLI are documented, and the task cannot use the API. Raw page metadata last modified 30 April 2025; observed current today."
+        },
+        {
+          "url": "https://www.oracle.com/a/ocom/docs/corporate/citizenship/oracle-environmental-policy.pdf",
+          "title": "Oracle Environmental Policy",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "26d4a381925d1ab86353184b49fd02af5dc4cdb51a6242e58cb37901df097bcd",
+          "content_kind": "raw_http_body",
+          "locator": "Oracle Environmental Policy, December 2025, version 1.0, PDF page 2 opening paragraph: Oracle Corporation is a global enterprise IT products/services company with worldwide cloud, on-premises and hybrid offerings. The raw response is a PDF despite its local response.html filename; text extracted using pdftotext -layout. No exact publication day stated."
+        },
+        {
+          "url": "https://www.oracle.com/corporate/contact/field-offices/",
+          "title": "United States Field Offices",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "75992af5e9e9ce31ba44e48244ea5b147f7e77cf6c9f7ea97564a68151721c6c",
+          "content_kind": "raw_http_body",
+          "locator": "United States Field Offices, text 188-191 and 216-220: World Headquarters at 2300 Oracle Way, Austin, TX 78741; identifies Oracle Corporation. Undated current directory (raw page metadata updated 7 July 2023). Supports the selected headquarters sentence; no completed Nashville move is claimed."
+        }
+      ],
+      "wikipedia": {
+        "title": "Oracle Corporation",
+        "article_url": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Oracle_Corporation&oldid=1388498207",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Oracle_Corporation&action=history",
+        "page_id": 22591,
+        "revision_id": 1388498207,
+        "revision_timestamp": "2026-11-28T12:36:59Z",
+        "response_sha256": "5b73f17d772f72086b90e054c022223d8aada4d4b078fe378690343da5b45d70",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-30",
+        "description": "Oracle Corporation's world headquarters are located in Austin, Texas.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.alibaba_cloud",
+      "name": "Alibaba Cloud",
+      "group": "AI evaluation & safety",
+      "website": "https://www.alibabacloud.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Alibaba Cloud",
+        "aliases": [],
+        "website": "https://www.alibabacloud.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Model Studio model evaluation (console; account verification and usage fees)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/model-evaluation-intl",
+          "title": "Model Evaluation - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "4246e2dcdd3bf286838af2f68f5e31af3b4b1f5ddc2fd997aec6ccff82a004bf",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official Model Evaluation web excerpt, L14-60, L63-73 and L302-321: last updated 3 November 2026; LLM/manual scoring; registered, real-name-verified account, Model Studio activation and RAM permissions. Console only; no API/SDK; Qwen3 Thinking Mode unsupported. Billing covers model inference and judge-model scoring; manual costs are separate. Original overview redirects to this international route. Raw requests returned 504; hash identifies unchanged saved web text."
+        },
+        {
+          "url": "https://www.alibabacloud.com/en/notice/notice_regarding_updates_to_the_terms_of_use_the_membership_agreement_and_the_privacy_policy_855?_p_lc=1",
+          "title": "Notice regarding updates to the Terms of Use, the Membership Agreement and the Privacy Policy",
+          "published_on": "2026-08-27",
+          "observed_on": "2026-11-30",
+          "response_sha256": "7bee2b0dc473c517c578f7ff23cfe4cff560561358a2d3f7e62063f7e378f4fc",
+          "content_kind": "raw_http_body",
+          "locator": "Official notice, text 46-70: dated 27 August 2026; Alibaba Cloud international website/platform provided by Alibaba Cloud (Singapore) Private Limited. Service contracting entity varies by billing address. Terms take effect 11 September 2026. These local entities are not treated as interchangeable aliases of the Alibaba Cloud business."
+        },
+        {
+          "url": "https://www.alibabacloud.com/en/about?_p_lc=1",
+          "title": "Alibaba Cloud: Global Leader in AI & Cloud Solutions",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "87aa861c5982e0dfb78d965027657418ac361e2cd05200b3155f5903422a19c8",
+          "content_kind": "raw_http_body",
+          "locator": "Current official About Alibaba Cloud, text 2-13 and 44-57: Alibaba Cloud AI/cloud provider identity; Model Studio; cloud products used by global customers and Alibaba Group businesses in retail, logistics and finance. Undated current page."
+        },
+        {
+          "url": "https://www.alibabacloud.com/en/partner/news?_p_lc=1",
+          "title": "Alibaba Cloud - Partner News Center",
+          "published_on": null,
+          "observed_on": "2026-11-30",
+          "response_sha256": "3fa4a6de8392344131260f4ce0f819d3da8352ae9f8c685a04fafc05d7a3fe70",
+          "content_kind": "raw_http_body",
+          "locator": "Partner News Center, historical 20 April 2016 SAP partnership item, text 253-262: About Alibaba Cloud paragraph says its cloud services support Alibaba Group online/mobile commerce participants and third-party businesses. Historical item on a current index; current About page separately corroborates service context. No fresh 2016 announcement is implied."
+        }
+      ],
+      "wikipedia": {
+        "title": "Alibaba Cloud",
+        "article_url": "https://en.wikipedia.org/wiki/Alibaba_Cloud",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Alibaba_Cloud&oldid=1388514718",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Alibaba_Cloud&action=history",
+        "page_id": 51100188,
+        "revision_id": 1388514718,
+        "revision_timestamp": "2026-11-28T14:54:44Z",
+        "response_sha256": "27d9d38ce0166ed09f2698d5929bcce083b17eca5cf5d22f47ab5a4c427b8b76",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-11-30",
+        "description": "Alibaba Cloud provides cloud computing services to online businesses and Alibaba's own e-commerce ecosystem.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.tencent",
+      "name": "Tencent",
+      "group": "AI evaluation & safety",
+      "website": "https://www.tencent.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Tencent",
+        "aliases": [],
+        "website": "https://www.tencent.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "TI-ONE model evaluation (customer-operated; compute and software fees)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.tencentcloud.com/document/product/1141/76811",
+          "title": "Introduction to Model Evaluation",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "6a775af3acf500a75dc3f5cf2428e8a3428198a54b4c9becfa7fe7c7e099c566",
+          "content_kind": "raw_http_body",
+          "locator": "Introduction to Model Evaluation, text 69-87: TI-ONE provides manual scoring and automated LLM evaluation using built-in or uploaded datasets and custom metrics. Manual scoring is a user interface, not a staffed annotation service. The English page is labelled AI-Translated; last updated 23 January 2026."
+        },
+        {
+          "url": "https://www.tencentcloud.com/document/product/1141/69725",
+          "title": "Product Pricing",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "7374941ac82684bfe1bbd8f55ad30be5b017196c3668b6b1a1f06f3c517f3a43",
+          "content_kind": "raw_http_body",
+          "locator": "Product Pricing, text 71-88: last updated 12 March 2026. Buying TI-ONE resources incurs compute and software subscription fees; importing purchased CVM resources retains the CVM compute cost and TI-ONE software fees. Pay-as-you-go and subscription availability depend on the purchase route. No fixed per-evaluation price is stated."
+        },
+        {
+          "url": "https://www.tencent.com/who-we-are/",
+          "title": "Who we are - Tencent",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "04de93b0ebd8627652a167f719166ae5ca60bdcee4d2494b125a443d803f9d3c",
+          "content_kind": "raw_http_body",
+          "locator": "Who we are, text 132-135: Tencent identifies itself as an internet and technology company founded in 1998 with headquarters in Shenzhen, China. Text 163-166 describes its cloud and industry internet business. The old /en-us/about.html route redirects to /who-we-are/. Undated current page."
+        },
+        {
+          "url": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf",
+          "title": "Tencent 2026 Interim Report",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "4170f80ec8548ea2fb92ec04691a4b252a52de20941e48fb516baf3f98082639",
+          "content_kind": "raw_http_body",
+          "locator": "Tencent 2026 Interim Report, General information note, text 1644-1651: Tencent Holdings Limited is incorporated in the Cayman Islands; the company is an investment holding company and its group provides value-added, marketing and fintech/business services. Read with current About page for the Tencent group and Shenzhen identity. Raw response is a PDF; extracted with pdftotext -layout."
+        }
+      ],
+      "wikipedia": {
+        "title": "Tencent",
+        "article_url": "https://en.wikipedia.org/wiki/Tencent",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Tencent&oldid=1389039905",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Tencent&action=history",
+        "page_id": 16709162,
+        "revision_id": 1389039905,
+        "revision_timestamp": "2026-12-01T12:51:52Z",
+        "response_sha256": "95c44b2f0513ed2ff9705948f22e907a3a9cf158041ae134bf31cc64fd8bcca6",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Tencent (Chinese: 腾讯; pinyin: Téngxùn) is a Chinese multinational technology conglomerate and holding company headquartered in Shenzhen.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.servicenow",
+      "name": "ServiceNow",
+      "group": "AI evaluation & safety",
+      "website": "https://www.servicenow.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "ServiceNow",
+        "aliases": [
+          "ServiceNow, Inc."
+        ],
+        "website": "https://www.servicenow.com/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Agentic Evaluations (customer-operated; admin role and execution logs required)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.servicenow.com/docs/r/intelligent-experiences/execute-aia-eval.html",
+          "title": "Execute an agentic evaluation run",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "4c92534d32f64aae154aee908a3a8897f714083102ef6974c168558a66265ca1",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Execute an agentic evaluation run, saved web lines 31-47 and 63-83: current Brazil release, updated 10 September 2026. Evaluates agentic AI assets against datasets; execution logs and sn_aia.admin role required. User must pass asset/component ACLs when generating logs. Customer-operated tool. Direct raw request returned a JavaScript shell; hash identifies the separately readable saved web text."
+        },
+        {
+          "url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/01/29/1373715/000137371526000007/document/now-20251231.htm",
+          "title": "ServiceNow 2025 Annual Report (Form 10-K)",
+          "published_on": "2026-01-29",
+          "observed_on": "2026-12-01",
+          "response_sha256": "9bb399d4bc6ab5cac70c9bada0f8d750429ff4a32113c840668bd1c5979aa6e1",
+          "content_kind": "raw_http_body",
+          "locator": "FY2025 Form 10-K, cover text 1210-1231 and Business text 1369-1374: ServiceNow, Inc. is organized in Delaware with principal executive offices in Santa Clara, California; its cloud platform and applications automate enterprise workflows. Company IR-hosted filing dated 29 January 2026; direct SEC response was 403 and is retained separately."
+        }
+      ],
+      "wikipedia": {
+        "title": "ServiceNow",
+        "article_url": "https://en.wikipedia.org/wiki/ServiceNow",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=ServiceNow&oldid=1388834987",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=ServiceNow&action=history",
+        "page_id": 31830044,
+        "revision_id": 1388834987,
+        "revision_timestamp": "2026-11-30T10:11:29Z",
+        "response_sha256": "f8126f624230b89240da276819d327d3c2b31c916b4791676402681c52bb6eb3",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "ServiceNow, Inc. is an American software company that supplies cloud computing platforms for the creation and management of automated business workflows.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.salesforce",
+      "name": "Salesforce",
+      "group": "AI evaluation & safety",
+      "website": "https://www.salesforce.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Salesforce",
+        "aliases": [],
+        "website": "https://www.salesforce.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Agentforce Testing API (customer-operated; sandbox only; Data 360 usage may be billed)",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-get-started.html",
+          "title": "Get Started with Testing Agents",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "04fcad7db08c1271be4e1b5af049acb8fd71b4cc79ae3f9981444ba18776ec8e",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Get Started with Testing Agents, saved web lines 1-14: current Testing API uses AiTestingDefinition and /einstein/ai-testing; older AiEvaluationDefinition methods are legacy. Requires Agentforce with an active agent. Testing is sandbox-only; tests do not consume Einstein Requests or Flex Credits, but Data 360 queries consume credits and tests may modify data. Raw HTTP returned 403; hash identifies saved readable web text."
+        },
+        {
+          "url": "https://www.salesforce.com/company/our-story/?bc=OTH",
+          "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "8521a61091d948b5724fdc724e5225191efeb7e62dfe5e293ba06fdfc84759bf",
+          "content_kind": "raw_http_body",
+          "locator": "Our story, text 8 and 18-20, 128 and 140-143: Salesforce describes its CRM software and SaaS business, opened in 1999. Undated current official page. No current independent-company or acquisition-status assertion is made."
+        },
+        {
+          "url": "https://www.salesforce.com/company/locations/?bc=OTH",
+          "title": "Global Offices | Salesforce",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "9557b5a16850825f53cf4ecd175e515c28ee0297b7500cd865a36d49ff5bef96",
+          "content_kind": "raw_http_body",
+          "locator": "Global Offices, text 9-13: Worldwide Corporate Headquarters at Salesforce Tower, 415 Mission Street, San Francisco, CA 94105. Supports the exact selected Wikipedia headquarters sentence. Undated current official office directory."
+        }
+      ],
+      "wikipedia": {
+        "title": "Salesforce",
+        "article_url": "https://en.wikipedia.org/wiki/Salesforce",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Salesforce&oldid=1387389057",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Salesforce&action=history",
+        "page_id": 2420207,
+        "revision_id": 1387389057,
+        "revision_timestamp": "2026-11-23T19:16:49Z",
+        "response_sha256": "5d5a105a8ba27366fd6ebbd57ccd42cb6a6efd1a3eee2af5187e08f3692b5ef2",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Salesforce is headquartered in San Francisco in the Salesforce Tower.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.palantir",
+      "name": "Palantir",
+      "group": "AI evaluation & safety",
+      "website": "https://www.palantir.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Palantir",
+        "aliases": [
+          "Palantir Technologies Inc."
+        ],
+        "website": "https://www.palantir.com/",
+        "source_indexes": [
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "AIP Evals (customer-operated; AIP access and usage permissions required)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.palantir.com/docs/foundry/aip-evals/overview",
+          "title": "AIP Evals • Overview • Palantir",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "0a06713f6be06c4fb703383d717cf57b9083261b03c27de6ce3199b9faabd40d",
+          "content_kind": "raw_http_body",
+          "locator": "AIP Evals, text 180-215: testing environment for AIP Logic, AIP Chatbot and code-authored functions. Users create test cases and evaluation functions, then compare function versions. Current official software documentation; no staffed testing service is claimed."
+        },
+        {
+          "url": "https://www.palantir.com/docs/foundry/aip/enable-aip-features",
+          "title": "Administration • Enable AIP features • Palantir",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "d730c7bee0b30352806dd066de9c7520e37e2da55280958d6d15af3961de1e53",
+          "content_kind": "raw_http_body",
+          "locator": "Enable AIP features, text 174-192 and 200-259: administrators enable AIP and grant custom-workflow permissions; access can be restricted by user group or organization. LLM usage may incur additional compute usage. This does not establish a fixed price or universal availability."
+        },
+        {
+          "url": "https://www.palantir.com/assets/xrfr7uokpv1b/5hYHC1S8HI1JOMn6QhPkPv/9474352f5da333310d924d355fd17ad8/Palantir-s_Privacy_Statement.pdf",
+          "title": "Palantir's Privacy Statement",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "6f8a94a94270df4081b8824119d2a067ad7c604afbd9f5afbb0d41bbae42eb04",
+          "content_kind": "raw_http_body",
+          "locator": "Privacy Statement, PDF page 1, text 3-14: last updated July 2025. Identifies a technology company founded in the United States in 2003, providing software platforms and data analysis; names Palantir Technologies Inc. and affiliates. This source does not establish a current headquarters."
+        },
+        {
+          "url": "https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf",
+          "title": "Palantir 2025 Form 10-K",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "97e863f9f458d205195f18d2b2fd8f67c37b1c90b13f6b0d821be064e36fbebe",
+          "content_kind": "raw_http_body",
+          "locator": "FY2025 Form 10-K, PDF cover text 16-33 and Business text 221-232: Palantir Technologies Inc., Delaware; Class A shares PLTR listed on Nasdaq. Describes software integrating data and operations, with analytics/workflow development. Supports the selected Wikipedia American/publicly traded/data integration/analytics sentence. No headquarters claim is selected."
+        }
+      ],
+      "wikipedia": {
+        "title": "Palantir",
+        "article_url": "https://en.wikipedia.org/wiki/Palantir",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Palantir&oldid=1389012772",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Palantir&action=history",
+        "page_id": 27197818,
+        "revision_id": 1389012772,
+        "revision_timestamp": "2026-12-01T09:01:40Z",
+        "response_sha256": "785670b2113cb14a79cd035d0905d16d5678f61e8292764f94b03fa6bc9a7dde",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Palantir Technologies Inc. (/ˈpælənˌtɪər/ PAL-ən-TEER) is an American publicly traded company that develops data integration and analytics software.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.hugging_face",
+      "name": "Hugging Face",
+      "group": "AI evaluation & safety",
+      "website": "https://huggingface.co/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Hugging Face",
+        "aliases": [
+          "Hugging Face Inc."
+        ],
+        "website": "https://huggingface.co/",
+        "source_indexes": [
+          1,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Lighteval LLM evaluation toolkit (open-source; customer-operated)",
+          "source_indexes": [
+            0,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/docs/lighteval/en/index",
+          "title": "Lighteval · Hugging Face",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "652516fdd97c79a36849221fca822148b12f204333c1b4b8e83d6cb0d88ccd95",
+          "content_kind": "raw_http_body",
+          "locator": "Lighteval overview, text 127-193: named toolkit for evaluating LLMs with local, custom and API backends. Users can define tasks/metrics and retain sample-level results locally, on S3 or the Hub. This is customer-operated evaluation software. External inference services may carry their own terms and charges."
+        },
+        {
+          "url": "https://huggingface.co/terms-of-service",
+          "title": "Terms of Service – Hugging Face",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "02cd7a778a4e93f4944357b2cec9c53d3906cb80e6b112cf66bd48f32086c950",
+          "content_kind": "raw_http_body",
+          "locator": "Terms of Service, text 105-108 and 145-154: Hugging Face Inc.; Hubs let users share models and datasets. Open-source libraries include Transformers, Datasets and Tokenizers. Supports both selected Wikipedia sentences. Terms distinguish open-source licensing from paid services. Effective date is 15 September 2022; retrieved 1 December 2026. No publication date is inferred from the effective date."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/huggingface/lighteval/main/LICENSE",
+          "title": "Lighteval MIT License",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "b4f939c0e5ce513b22a42b233294b56c226a27936e7708f51ed137c602e8eb0f",
+          "content_kind": "raw_http_body",
+          "locator": "Lighteval official GitHub repository LICENSE, complete text 1-21: MIT License, copyright 2024 Hugging Face Grants use/modification/distribution subject to retaining notice and warranty disclaimer. Applies to the toolkit, not an entitlement to paid inference, hardware or third-party datasets."
+        },
+        {
+          "url": "https://huggingface.co/docs/transformers/en/index",
+          "title": "Transformers · Hugging Face",
+          "published_on": null,
+          "observed_on": "2026-12-01",
+          "response_sha256": "00f3101aac45ac5310c16ea2875c7240df67050e5b70adbb669c80efd19651bb",
+          "content_kind": "raw_http_body",
+          "locator": "Transformers documentation, text 217-230: model-definition framework for machine-learning inference and training. Official library documentation independently corroborates the named Transformers library in the selected Wikipedia sentence."
+        },
+        {
+          "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+          "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+          "published_on": "2026-09-03",
+          "observed_on": "2026-12-01",
+          "response_sha256": "16c6f71847be0d926a05219eef2b72c33d86b845c3b7ef1b088a9dd9e2d658e3",
+          "content_kind": "raw_http_body",
+          "locator": "NVIDIA to Acquire Hugging Face, text 3-20: dated 3 September 2026. NVIDIA states it agreed to acquire Hugging Face; the announcement describes future platform support. It is an agreement announcement and does not establish completed ownership. No independence or completed-acquisition claim is proposed."
+        }
+      ],
+      "wikipedia": {
+        "title": "Hugging Face",
+        "article_url": "https://en.wikipedia.org/wiki/Hugging_Face",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Hugging_Face&oldid=1387278671",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Hugging_Face&action=history",
+        "page_id": 71431971,
+        "revision_id": 1387278671,
+        "revision_timestamp": "2026-11-23T07:24:57Z",
+        "response_sha256": "68ea2734481f7a0a2288cf4803bec588ecdf71a5c181926c25f035c98ea992e0",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-01",
+        "description": "Its online platform allows users to share datasets and machine learning models. It also develops open-source machine learning libraries, notably the Transformers library.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.cloudera",
+      "name": "Cloudera",
+      "group": "AI evaluation & safety",
+      "website": "https://www.cloudera.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Cloudera",
+        "aliases": [
+          "Cloudera, Inc."
+        ],
+        "website": "https://www.cloudera.com/",
+        "source_indexes": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Synthetic Data Studio (customer-operated generation and LLM evaluation; platform access required)",
+          "source_indexes": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-synthetic-data-studio-key-features.html",
+          "title": "Key Features of Synthetic Data Studio",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "9cac8a5eeaa1ff1929c0adcbb05d1435035cf418fa481eba61b9cbf8178a7435",
+          "content_kind": "raw_http_body",
+          "locator": "Key Features, text 7-29: Synthetic Data Studio generates supervised fine-tuning prompt/completion pairs from documents and supports LLM-as-a-judge evaluation with per-pair scores, justifications and custom criteria. This is a customer-operated software workflow; page quality guarantees are not adopted as measured outcomes."
+        },
+        {
+          "url": "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-synthetic-data-studio-evaluate-generated-data.html",
+          "title": "Evaluating generated datasets for fine-tuning LLMs",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "57225733746e71187d5899288f208be4c36bff75c2d90cf736b40082406ed7cf",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluating generated datasets, text 5-6 and 35-75: uses an LLM evaluator. The user selects AWS Bedrock or Cloudera AI Inference, configures a model and prompt, can edit example scores/justifications, and runs or re-runs evaluation. No staffed expert-review service or independently validated quality result is established."
+        },
+        {
+          "url": "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-synthetic-data-studio-launch.html",
+          "title": "Launching Synthetic Data Studio within a project",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "9ecc2a2dcc3e7f95a862fc8bb5675f177f69cc2aa5054e6f5173742b0e416ebe",
+          "content_kind": "raw_http_body",
+          "locator": "Launching Synthetic Data Studio, text 5-18 and 47-106: requires a configured Cloudera AI workbench/project and launched studio. Inference uses Cloudera AI Inference Service or AWS Bedrock; Bedrock does not work air-gapped. Provider-specific environment variables are described, with same-cluster CAII use not requiring them. No account was created or credentials used."
+        },
+        {
+          "url": "https://www.cloudera.com/products/pricing.html",
+          "title": "Cloudera Platform Pricing | Cloudera",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "fb752417947717400eb8174232bc617ecd8febb4f32886776720907a515ef556",
+          "content_kind": "raw_http_body",
+          "locator": "Platform pricing, text 218-243 and 357-374: cloud consumption and on-premises subscriptions; cloud service estimates exclude infrastructure/networking costs. AI Workbench on premises says contact sales. These are platform terms, not a fixed Synthetic Data Studio or per-evaluation quote; availability and total charges depend on the selected deployment/provider."
+        },
+        {
+          "url": "https://www.cloudera.com/legal/commercial-terms-and-conditions/cloudera-enterprise-subscription-master-terms.html",
+          "title": "Cloudera, Inc. Enterprise Subscription Master Terms",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "66d9378b31a1b4e9a2123b128806b0b3de57d6e563cbee176800185fe7bc2663",
+          "content_kind": "raw_http_body",
+          "locator": "Enterprise Subscription Master Terms, text 216-220: Cloudera, Inc. provides software and related services; customers deploy on premises or use hosted cloud services. On-premises use is typically subscription-based; hosted services may be usage-based. Text 246 and 266 bind purchased products/services to an order form or authorized reseller. Terms state last updated 11 February 2025; update date is not inferred to be a publication date."
+        },
+        {
+          "url": "https://www.cloudera.com/content/dam/www/marketing/resources/about-cloudera/cloudera-corporate-onepager.pdf?daqp=true",
+          "title": "Welcome to Today’s Cloudera",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "b4abda11083633b4ffee13240e8c340e8a652a9fc8e871823b7d50f0d5811287",
+          "content_kind": "raw_http_body",
+          "locator": "Corporate profile, PDF text 43-57: open data lakehouse supports data management/analytics with AI/ML workloads. Text 88 names Cloudera, Inc. at 6220 America Center Dr, San Jose, CA, USA. PDF footer says 29 October 2025; retrieved 2 December 2026. Supports the limited company identity, without a fresh headquarters or ownership assertion."
+        },
+        {
+          "url": "https://www.cloudera.com/content/dam/www/legal/cloudera-group-uk-tax-strategy.pdf",
+          "title": "Cloudera UK Tax Strategy",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "a087d575570a2e27cbe5954b4307e88d866f8ec96106daf117cc84d132204fc7",
+          "content_kind": "raw_http_body",
+          "locator": "UK Tax Strategy, PDF text 3-16: covers accounting periods ending January 2024 and January 2025. Names the US-headquartered enterprise-data-software provider and US parent Cloudera, Inc. Historical-period identity corroboration alongside current legal/company sources; not a new 2026 tax, headquarters or incorporation fact."
+        },
+        {
+          "url": "https://www.cloudera.com/legal/policies.html",
+          "title": "Cloudera’s Privacy Statement, Data Policy, and AI Policy",
+          "published_on": null,
+          "observed_on": "2026-12-02",
+          "response_sha256": "91d48b106219e7c7518dc55b1f9d94566e17cb2727e0b5baa4c1690ded7fb799",
+          "content_kind": "raw_http_body",
+          "locator": "Privacy Statement, text 227 and 241: last updated 28 September 2026 and identifies Cloudera, Inc. Text 518-525 supplies its San Jose, CA, USA postal address. Read with current software terms and company profile for the broad American company identity; the postal address is not independently labelled headquarters."
+        }
+      ],
+      "wikipedia": {
+        "title": "Cloudera",
+        "article_url": "https://en.wikipedia.org/wiki/Cloudera",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Cloudera&oldid=1389030021",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Cloudera&action=history",
+        "page_id": 27059655,
+        "revision_id": 1389030021,
+        "revision_timestamp": "2026-12-01T11:28:36Z",
+        "response_sha256": "a984f056d838a817a92f26cfadfb0b37ee30eaadafc33d755ec7d47c410b5ae1",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-02",
+        "description": "Cloudera, Inc. is an American data lake software company.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }
