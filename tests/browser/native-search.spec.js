@@ -282,7 +282,12 @@ test('a failed Search component preserves the work shortcuts and can retry', asy
     await page.unroute(component);
     await retry.click();
     await expect(input).toHaveValue('Sage');
-    await expect(dialog.getByRole('option').first()).toHaveAttribute('href', '/work/?q=Sage');
+    const workShortcut = dialog.getByRole('option', { name: /Find paid work matching “Sage”/ });
+    await expect(workShortcut).toHaveCount(1);
+    await expect(workShortcut).toBeVisible();
+    await expect(workShortcut).toHaveAttribute('href', '/work/?q=Sage');
+    await workShortcut.click();
+    await expect(page).toHaveURL(/\/work\/\?q=Sage$/);
   }
 });
 
