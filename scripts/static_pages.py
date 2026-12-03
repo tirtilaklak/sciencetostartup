@@ -44,7 +44,7 @@ TITLE_LIMIT = 59
 METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
-SITE_REVISED = "2026-11-23"
+SITE_REVISED = "2026-12-02"
 COMPANY_ID = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 ISO_DAY = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\b")
 ISO_MONTH = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])\b")
@@ -1087,12 +1087,14 @@ def page_node(page_type, title, description, canonical, modified, crumbs, **extr
     return node
 
 
-def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None):
+def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None):
     """One static page: its head tags, the site header, the body and the footer."""
     head = ['<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="color-scheme" content="light">\n',
             f"<title>{escape(title)}</title>\n<meta name=\"description\" content=\"{escape(description)}\">\n"]
     if robots: head.append(f'<meta name="robots" content="{escape(robots)}">\n')
     if canonical: head.append(f'<link rel="canonical" href="{escape(canonical)}">\n')
+    if markdown_url:
+        head.append(f'<link rel="alternate" type="text/markdown" href="{escape(markdown_url)}">\n')
     if canonical == ORIGIN + '/companies/':
         head.append('<script>document.documentElement.setAttribute("data-page-enhancement","pending");addEventListener("error",function(event){if(event.error||event.target.hasAttribute&&event.target.hasAttribute("data-page-enhancement-script"))document.documentElement.removeAttribute("data-page-enhancement")},true)</script>\n')
     if work_script is not None:
@@ -2082,6 +2084,7 @@ def work_table(research, rows, names, key, *, include_kind=True, ordered_ids=Non
         rid = escape(r["id"])
         tag = f'<span class="work-status">{escape(status)}</span>' if status else ""
         arrangements = " ".join(r.get("arrangements") or [])
+        arrangement_attr = f' data-arrangements="{escape(arrangements)}"' if arrangements else ""
         pay = work_pay(r)
         show_pay = key != "boards" and (key != "closed" or pay != "Pay not listed")
         archived = '<span class="sub">Historical advertised pay · </span>' if key == "closed" else ""
@@ -2089,14 +2092,15 @@ def work_table(research, rows, names, key, *, include_kind=True, ordered_ids=Non
         offer = f'<p class="{pay_class}">{archived}<strong>{escape(pay)}</strong>{work_pay_notes(r)}' if show_pay else ""
         place = f'<p class="work-place">{escape(work_location(r))}' if key != "boards" else ""
         offer_html = f'<div class="work-offer">{offer}{place}</div>' if offer or place else ""
-        action_html = f'<p class="work-listing-action">{external_link(destination, action, work_action_name(action, r, company))}{availability(destination, research.health)}</p>' if destination else ""
+        # The immediately following terms disclosure closes this paragraph.
+        action_html = f'<p class="work-listing-action">{external_link(destination, action, work_action_name(action, r, company))}{availability(destination, research.health)}' if destination else ""
         full_review = work_review_label(research, r)
         brief_review = work_review_label(research, r, compact=True)
         # Compare reads the full review line. The card only needs a shared date once.
         review_html = escape(brief_review)
         if brief_review != full_review:
             review_html += f'<span hidden>{escape(full_review.removeprefix(brief_review))}</span>'
-        out[r["id"]] = (f'<li class="work-listing" id="{rid}" tabindex="-1" data-work-route="{rid}" data-arrangements="{escape(arrangements)}">'
+        out[r["id"]] = (f'<li class="work-listing" id="{rid}" tabindex="-1" data-work-route="{rid}"{arrangement_attr}>'
                         f'<div class="work-heading"><span class="work-company" id="{company_label}">{escape(company)}</span>{tag}'
                         f'<h3><a href="/company/{escape(cid)}/#{rid}" aria-describedby="{company_label}">{escape(role)}</a></h3></div>{offer_html}'
                         f'<p class="work-reviewed">{review_html}<div class="work-listing-conditions">{work_conditions(r, include_kind=include_kind)}</div>'
@@ -2289,19 +2293,21 @@ def render_method(research, sizes, modified):
     return document(research, title, description, canonical, "".join(body), structured, current="about")
 
 
-def render_not_found(research, directory_count=None):
+def render_not_found(research, directory_count=None, markdown_url=None):
     count = len(research.companies) if directory_count is None else directory_count
     pages = (("Daily scan and archive", "/daily/", "browse the published editions by date"), ("Research", "/research/", "the current report, evidence and open data"), ("Papers", "/research/papers/", "current paper records and their source versions"), ("Companies", "/companies/", f"profiles of all {plural(count, 'company', 'companies')}" if count else "company profiles"), ("Paid work", "/work/", "public listings with pay and location"), ("Search", "/?search=#browse-guide", "search the current guide"), ("Method", "/method/", "how we check figures and how to request a correction"), ("About the publisher", "/method/#about", "who publishes the guide and how to get in touch"), ("Overview", "/", "what the guide covers"))
     items = "".join(f'<li><a href="{path if path.startswith("/?search=") else ORIGIN + path}">{label}</a> · {text}</li>' for label, path, text in pages)
+    markdown_link = f' · <a type="text/markdown" href="{escape(markdown_url)}">Page recovery links in Markdown</a>' if markdown_url else ''
     body = (f'<p class="eyebrow">Page not found</p>\n<h1>We could not find that page.</h1>\n'
             '<p class="lede">The link may be old or mistyped. Choose a current section or search the guide:</p>\n'
             f'<ul>{items}</ul>\n'
+            f'<p><a type="application/xml" href="/sitemap.xml">Sitemap</a>{markdown_link}</p>\n'
             '<details class="not-found-retirement"><summary>Looking for the former platform?</summary>'
             '<p>The earlier paper-commercialization platform and its tools are retired. Its API and MCP endpoint are unavailable.</p>'
             '<p>ScienceToStartup now publishes research on AI data companies and paid AI training work. '
             'Current paper records show evidence and review status; they do not restore the former platform’s scores or reports.</p>'
             '</details>\n')
-    return document(research, f"Page not found{SUFFIX}", "The page you asked for does not exist on ScienceToStartup.", "", body, robots="noindex")
+    return document(research, f"Page not found{SUFFIX}", "The page you asked for does not exist on ScienceToStartup.", "", body, robots="noindex", markdown_url=markdown_url)
 
 # ---------------------------------------------------------------------------
 # Sitemap and the build entry point
@@ -2325,7 +2331,7 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8")) if Path(path).is_file() else None
 
 
-def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None):
+def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None, not_found_markdown=None):
     """Write /company/<id>/, /companies/, /work/, /method/, 404.html and sitemap.xml.
     `events` is the company events sidecar and `link_health` the link checks, both as the build validated them."""
     destination, root = Path(destination), Path(root)
@@ -2383,7 +2389,8 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
         (destination / name).mkdir(parents=True, exist_ok=True)
         (destination / name / "index.html").write_text(page, encoding="utf-8")
         written.append(destination / name / "index.html")
-    (destination / "404.html").write_text(render_not_found(research, len(companies) + len((current_companies or {}).get("entries", []))), encoding="utf-8")
+    not_found = render_not_found(research, len(companies) + len((current_companies or {}).get("entries", [])), not_found_markdown)
+    (destination / "404.html").write_text(not_found, encoding="utf-8")
     written.append(destination / "404.html")
     entries += [(f"{ORIGIN}/companies/", index_modified)] + company_entries + [(f"{ORIGIN}/work/", work_modified), (f"{ORIGIN}/method/", method_modified)]
     (destination / "sitemap.xml").write_text(render_sitemap(entries), encoding="utf-8")

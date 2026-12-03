@@ -116,6 +116,14 @@ class PipelineTests(unittest.TestCase):
             build(self.data,Path(tmp))
             html=(Path(tmp)/'index.html').read_text()
             self.assertNotIn('</script><script>window.PWNED',html)
+    def test_fixture_omits_canonical_guides_and_their_discovery_links(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            destination = Path(tmp)
+            build(self.data, destination)
+            for guide in ('index.md', '404.md', 'llms.txt', '.well-known/ard.json'):
+                self.assertFalse((destination / guide).exists(), guide)
+                for name in ('index.html', '404.html', '_headers'):
+                    self.assertNotIn('/' + guide, (destination / name).read_text(), name)
     def test_database_relations_round_sums_and_round_trip(self):
         with tempfile.TemporaryDirectory() as tmp:
             build(self.data,Path(tmp))

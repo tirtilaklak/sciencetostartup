@@ -146,7 +146,6 @@
   async function load() {
     if (entries) return entries;
     if (pending) return pending;
-    say('Loading the search index…'); clearResults();
     const controller = new AbortController(), deadline = setTimeout(() => controller.abort(), 15000);
     pending = fetch(config.search.href, { signal: controller.signal, cache: 'no-cache' }).then(async response => {
       if (!response.ok) throw new Error('Search unavailable');
@@ -192,6 +191,27 @@
       directory: 'Company directory', compare: 'Comparison', work: 'Work directory',
     }[row.group] || 'Research';
   }
+  function matchingEntries(raw, exact) {
+    if (exact) return entries.filter(entry => entry.identifiers.includes(exact));
+    return entries.map(entry => ({ ...entry, rank: search.rank(entry, raw) }))
+      .filter(entry => entry.rank >= 0)
+      .sort((a, b) => a.rank - b.rank || search.compare(a.row, b.row));
+  }
+  function recordResult(entry, raw) {
+    const { row } = entry, alias = row.href.startsWith('/company/') ? search.matchedAlias(entry, raw) : '';
+    return { ...row, type: resultType(row), summary: alias ? 'Recorded alias: ' + alias + '. ' + row.summary : row.summary };
+  }
+  window.searchGuideRecords = async raw => {
+    await load();
+    const matches = search.normalize(raw) ? matchingEntries(raw, exactIdentifiers ? search.identifier(raw) : '') : [];
+    return {
+      total: matches.length,
+      results: matches.slice(0, pageSize).map(entry => {
+        const { name, type, summary, href } = recordResult(entry, raw);
+        return { title: name, type, summary, url: new URL(href, location.origin).href };
+      })
+    };
+  };
   function option({ name, summary, href, type }, index) {
     return `<a id="home-result-${index}" class="site-search-option" role="option" aria-selected="false" tabindex="-1" data-result-type="${escape(type)}" href="${escape(href)}"><strong>${escape(name)}</strong><span>${escape(type + ' · ' + summary)}</span></a>`;
   }
@@ -199,8 +219,7 @@
     const raw = input.value, key = search.normalize(raw), hourly = search.hourlyWorkShortcut(raw);
     const exact = exactIdentifiers ? search.identifier(raw) : '';
     const selected = paging ? results.querySelector('[aria-selected=true]')?.getAttribute('href') : null;
-    const matches = exact ? entries.filter(entry => entry.identifiers.includes(exact))
-      : key ? entries.map(entry => ({ ...entry, rank: search.rank(entry, raw) })).filter(entry => entry.rank >= 0).sort((a, b) => a.rank - b.rank || search.compare(a.row, b.row)) : entries.slice(0, pageSize);
+    const matches = exact || key ? matchingEntries(raw, exact) : entries.slice(0, pageSize);
     const focused = document.activeElement;
     const focusedFallback = fallback?.contains(focused);
     const savedFallback = returnState?.focus === 'fallback' && canRestoreFocus()
@@ -211,10 +230,7 @@
       clearResults(); say('No matching research record for this identifier.'); return;
     }
     const visible = matches.slice(0, shown);
-    const rendered = visible.map(entry => {
-      const { row } = entry, alias = row.href.startsWith('/company/') ? search.matchedAlias(entry, raw) : '';
-      return { ...row, type: resultType(row), summary: alias ? 'Recorded alias: ' + alias + '. ' + row.summary : row.summary };
-    });
+    const rendered = visible.map(entry => recordResult(entry, raw));
     const browseWork = key === 'paid work';
     if (!exact && !(browseWork && rendered.some(result => result.href === '/work/'))) {
       const browse = !key || browseWork;
@@ -262,6 +278,10 @@
     }
     updateFallback();
     try {
+      if (!entries) {
+        say('Loading the search index…');
+        clearResults();
+      }
       await load();
       if (request !== generation || !dialog.open) return;
       render();

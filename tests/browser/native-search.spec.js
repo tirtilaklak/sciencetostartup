@@ -26,6 +26,17 @@ test.describe('without JavaScript', () => {
   }
 });
 
+test('the reader can search without WebMCP', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(document, 'modelContext', { value: undefined });
+    Object.defineProperty(navigator, 'modelContext', { value: undefined });
+  });
+  await page.goto('/research/');
+  await page.getByRole('link', { name: 'Search the guide' }).click();
+  await page.getByRole('combobox').fill('Nexdata');
+  await expect(page.getByRole('option').first()).toHaveAttribute('href', '/company/org.nexdata/');
+});
+
 test('global search keeps the native reader page, filters and opener when dismissed', async ({ page }) => {
   const requests = [];
   page.on('request', request => requests.push(request.url()));

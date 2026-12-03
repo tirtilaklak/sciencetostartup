@@ -1046,7 +1046,8 @@ def build(data, destination):
     from static_pages import write_static_pages
     write_static_pages(data, destination, work_data, profile_content, editorial, events=company_events,
                        link_health=link_health, business_health=health, current_companies=current_companies,
-                       work_results=summary["workResults"], work_script=summary["modules"]["nativeWork"])
+                       work_results=summary["workResults"], work_script=summary["modules"]["nativeWork"],
+                       not_found_markdown="/404.md" if research_context is not None else None)
     if research_context is not None:
         from research_graph import write_exports
         from research_citations import write_publication_assets, publication_asset_inventory
@@ -1078,10 +1079,14 @@ def build(data, destination):
         if len({entry[0] for entry in entries}) != len(entries):
             raise ValueError("Duplicate canonical URL in research sitemap")
         (destination / "sitemap.xml").write_text(render_sitemap(entries), encoding="utf-8")
-        (destination / "public-identity.json").write_text(json.dumps(research_context["identity"], indent=2, ensure_ascii=False) + "\n")
+        (destination / "public-identity.json").write_text(json.dumps(identity, indent=2, ensure_ascii=False) + "\n")
         (destination / "CITATION.cff").write_bytes((destination / "publication/current-CITATION.cff").read_bytes())
     from daily_scan import write_daily_scan
     write_daily_scan(destination, context=daily_context)
+    if research_context is not None:
+        from agent_discovery import write_discovery_files, write_feed_map
+        write_discovery_files(ROOT, destination)
+        write_feed_map(destination, identity["origin"])
     add_native_handoff_to_site_pages(destination)
     from presentation import retain_runtime_generations
     retain_runtime_generations(ROOT, destination)

@@ -10,13 +10,16 @@ import sys
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from http.client import HTTPConnection
 from html.parser import HTMLParser
 from pathlib import Path
+from threading import Thread
 from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from observatory import PRESENTATION_JS, build
+from preview_server import Server, preview_handler
 import static_pages as sp
 
 ORIGIN = "https://sciencetostartup.com"
@@ -496,6 +499,9 @@ class StaticPageTests(unittest.TestCase):
         # One publisher, the Person, defined once on the page; every other node names it by @id.
         people = [node for node in nodes if node.get("@type") == "Person"] + [value for node in nodes for value in node.values() if isinstance(value, dict) and value.get("@type") == "Person"]
         self.assertEqual([(p["@id"], p["name"]) for p in people], [(sp.PUBLISHER["@id"], sp.PUBLISHER_NAME)])
+        self.assertEqual(people[0], sp.PUBLISHER)
+        published_identity = json.loads((self.dist / "public-identity.json").read_bytes())
+        self.assertEqual(sp.publisher_node(published_identity), people[0])
         # One dataset identity (APPLY-BRIEF): the home page's Dataset node, which /method/ describes under the same @id and name.
         datasets = [node for node in nodes if node.get("@type") == "Dataset"]
         self.assertEqual([d["@id"] for d in datasets], [sp.DATASET_ID])
@@ -579,7 +585,8 @@ class StaticPageTests(unittest.TestCase):
 
     def test_both_hosts_send_the_same_headers(self):
         """web/_headers (Cloudflare) and vercel.json carry one policy: Cloudflare Web Analytics allowed, hashed scripts cached for a year, SQLite typed."""
-        lines = (ROOT / "web/_headers").read_text().splitlines()
+        expected = (ROOT / "web/_headers").read_bytes() + (ROOT / "web/discovery/headers").read_bytes()
+        lines = expected.decode().splitlines()
         rules, path = {}, None
         for line in lines:
             if line and not line.startswith(" "): path = line.strip(); rules[path] = {}
@@ -595,7 +602,67 @@ class StaticPageTests(unittest.TestCase):
         self.assertEqual(vercel["/js/(.*)"]["Cache-Control"], "public, max-age=31536000, immutable")
         self.assertEqual(rules["/*.sqlite"]["Content-Type"], "application/vnd.sqlite3")
         self.assertEqual(vercel["/(.*)\\.sqlite"]["Content-Type"], "application/vnd.sqlite3")
-        self.assertEqual((self.dist / "_headers").read_bytes(), (ROOT / "web/_headers").read_bytes())
+        for path in ("/", "/index.md", "/404.md", "/agents.md", "/llms.txt", "/research/llms.txt", "/publication/report.md", "/.well-known/ard.json"):
+            self.assertEqual(vercel[path], rules[path], path)
+        self.assertEqual((self.dist / "_headers").read_bytes(), expected)
+
+    def test_markdown_guide_and_recovery_resources_resolve_in_the_artifact(self):
+        for name in ('index.md', '404.md'):
+            content = (self.dist / name).read_text(encoding='utf-8')
+            self.assertEqual(content, (ROOT / 'web/discovery' / name).read_text(encoding='utf-8'))
+            links = re.findall(r'\[[^\]]+\]\(([^)]+)\)', content)
+            self.assertTrue(links, name)
+            for href in links:
+                with self.subTest(resource=name, href=href):
+                    self.assertTrue(href.startswith(ORIGIN + '/'))
+                    url = urlsplit(href)
+                    target = self.dist / url.path.lstrip('/')
+                    if target.is_dir():
+                        target /= 'index.html'
+                    self.assertTrue(target.is_file())
+                    if url.fragment:
+                        self.assertIn(f'id="{url.fragment}"', target.read_text(encoding='utf-8'))
+
+    def test_static_http_markdown_discovery_and_missing_page_status(self):
+        with Server(('127.0.0.1', 0), preview_handler(self.dist)) as server:
+            thread = Thread(target=server.serve_forever, daemon=True)
+            thread.start()
+            self.addCleanup(thread.join)
+            try:
+                for path, status, media, file in (
+                    ('/', 200, 'text/html', 'index.html'),
+                    ('/index.md', 200, 'text/markdown', 'index.md'),
+                    ('/deep/missing.md', 404, 'text/html', '404.html'),
+                    ('/404.md', 200, 'text/markdown', '404.md'),
+                    ('/publication/report.md', 200, 'text/markdown', 'publication/report.md'),
+                ):
+                    for method in ('GET', 'HEAD'):
+                        with self.subTest(path=path, method=method):
+                            conn = HTTPConnection(*server.server_address, timeout=3)
+                            try:
+                                conn.request(method, path, headers={'Accept': 'text/markdown', 'Accept-Encoding': 'gzip'})
+                                response = conn.getresponse()
+                                content = response.read()
+                                self.assertEqual(response.status, status)
+                                self.assertEqual(response.headers.get_content_type(), media)
+                                self.assertEqual(response.headers['Content-Encoding'], 'gzip')
+                                self.assertEqual(response.headers['Vary'], 'Accept-Encoding')
+                                if method == 'HEAD':
+                                    self.assertEqual(content, b'')
+                                else:
+                                    self.assertEqual(gzip.decompress(content), (self.dist / file).read_bytes())
+                                if path == '/':
+                                    self.assertIn('</index.md>; rel="alternate"; type="text/markdown"', response.headers['Link'])
+                                if path == '/404.md':
+                                    self.assertEqual(response.headers['X-Robots-Tag'], 'noindex')
+                            finally:
+                                conn.close()
+            finally:
+                server.shutdown()
+        for name, target in (('index.html', '/index.md'), ('404.html', '/404.md')):
+            facts = PageFacts((self.dist / name).read_text())
+            self.assertTrue(any(link.get('rel') == 'alternate' and link.get('href') == target
+                                and link.get('type') == 'text/markdown' for link in facts.links), name)
 
     # Figures follow the app's rules (red-team RED-1, RED-2, RED-3, RED-10, RED-11, RED-13 and IA-11)
 
