@@ -25,6 +25,7 @@ const ASSETS = {
     const [type, body] = files.get(path) || ['text/html', 'HTML error'];
     const status = files.has(path) ? 200 : 404;
     const headers = { 'Content-Type': type, 'Vary': 'Accept-Encoding', 'ETag': '"'+path+'"', 'X-Content-Type-Options': 'nosniff' };
+    if (status === 404 && path.endsWith('.md')) headers['Content-Type'] = 'text/markdown; charset=utf-8';
     if (path === '/publication/report') {
       headers['X-Robots-Tag'] = 'noindex';
       headers.Link = '</research/>; rel="related"';
@@ -94,6 +95,8 @@ test('conditional downloads and missing direct links keep the cache policy of th
   for (const accept of ['text/html', 'text/markdown']) {
     const missing = await get('/missing.md', accept);
     assert.equal(missing.status, 404);
+    assert.equal(missing.headers.get('Content-Type').split(';')[0], accept);
+    assert.equal(await missing.text(), accept === 'text/html' ? 'HTML error' : '# Page not found');
     assert.equal(missing.headers.get('Cache-Control'), 'private, no-cache');
     assert.match(missing.headers.get('Vary'), /accept, user-agent/);
   }

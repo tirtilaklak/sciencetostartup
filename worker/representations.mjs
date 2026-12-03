@@ -1,5 +1,6 @@
 // Serve document representations from the same immutable Workers asset collection.
 const markdownReaders = /\b(?:Claude-User|Perplexity-User|ChatGPT-User)\b/i;
+const htmlType = 'text/html; charset=utf-8';
 const markdownType = 'text/markdown; charset=utf-8';
 
 function acceptRanges(header) {
@@ -51,9 +52,9 @@ function immutableAssetRequest(request, pathname, { inspect = false, uncondition
   return new Request(url, { method: inspect ? 'HEAD' : request.method, headers, redirect: 'manual' });
 }
 
-function asDocument(response, { markdown = false, status = response.status, head = false, negotiated = true, documentHeaders } = {}) {
+function asDocument(response, { contentType, status = response.status, head = false, negotiated = true, documentHeaders } = {}) {
   const headers = new Headers(response.headers);
-  if (markdown) headers.set('Content-Type', markdownType);
+  if (contentType) headers.set('Content-Type', contentType);
   // Policies and discovery links attached to the document URL apply to its
   // representations. Length, type and validators belong to the selected asset.
   for (const name of ['Link', 'X-Robots-Tag']) {
@@ -85,11 +86,12 @@ export default {
       if (raw.status === 404 && path.startsWith('/research/editions/')) {
         raw = await env.ASSETS.fetch(immutableAssetRequest(request, '/markdown' + path));
       }
-      if (raw.ok || raw.status === 304) return asDocument(raw, { markdown: true, negotiated: false, head: request.method === 'HEAD' });
+      if (raw.ok || raw.status === 304) return asDocument(raw, { contentType: markdownType, negotiated: false, head: request.method === 'HEAD' });
       if (raw.status !== 404) return raw;
-      if (!prefersMarkdown(request)) return asDocument(raw, { head: request.method === 'HEAD' });
+      // Static asset header globs also match a missing .md path. Its fallback body is HTML.
+      if (!prefersMarkdown(request)) return asDocument(raw, { contentType: htmlType, head: request.method === 'HEAD' });
       const error = await env.ASSETS.fetch(immutableAssetRequest(request, '/404.md', { unconditional: true }));
-      return error.ok ? asDocument(error, { markdown: true, status: 404, head: request.method === 'HEAD' }) : asDocument(raw);
+      return error.ok ? asDocument(error, { contentType: markdownType, status: 404, head: request.method === 'HEAD' }) : asDocument(raw, { contentType: htmlType, head: request.method === 'HEAD' });
     }
     const markdown = prefersMarkdown(request);
     const base = await env.ASSETS.fetch(markdown ? immutableAssetRequest(request, path, { inspect: true }) : request);
@@ -107,7 +109,7 @@ export default {
       const missing = base.status === 404;
       const sibling = await env.ASSETS.fetch(immutableAssetRequest(request, missing ? '/404.md' : markdownPath(path), { unconditional: missing }));
       if (sibling.ok || (!missing && sibling.status === 304)) {
-        return asDocument(sibling, { markdown: true, status: missing ? 404 : sibling.status, head: request.method === 'HEAD', documentHeaders: base.headers });
+        return asDocument(sibling, { contentType: markdownType, status: missing ? 404 : sibling.status, head: request.method === 'HEAD', documentHeaders: base.headers });
       }
       return asDocument(await env.ASSETS.fetch(request), { head: request.method === 'HEAD' });
     }
