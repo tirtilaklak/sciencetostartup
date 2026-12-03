@@ -2082,6 +2082,7 @@ def work_table(research, rows, names, key, *, include_kind=True, ordered_ids=Non
         rid = escape(r["id"])
         tag = f'<span class="work-status">{escape(status)}</span>' if status else ""
         arrangements = " ".join(r.get("arrangements") or [])
+        arrangement_attr = f' data-arrangements="{escape(arrangements)}"' if arrangements else ""
         pay = work_pay(r)
         show_pay = key != "boards" and (key != "closed" or pay != "Pay not listed")
         archived = '<span class="sub">Historical advertised pay · </span>' if key == "closed" else ""
@@ -2089,14 +2090,15 @@ def work_table(research, rows, names, key, *, include_kind=True, ordered_ids=Non
         offer = f'<p class="{pay_class}">{archived}<strong>{escape(pay)}</strong>{work_pay_notes(r)}' if show_pay else ""
         place = f'<p class="work-place">{escape(work_location(r))}' if key != "boards" else ""
         offer_html = f'<div class="work-offer">{offer}{place}</div>' if offer or place else ""
-        action_html = f'<p class="work-listing-action">{external_link(destination, action, work_action_name(action, r, company))}{availability(destination, research.health)}</p>' if destination else ""
+        # The immediately following terms disclosure closes this paragraph.
+        action_html = f'<p class="work-listing-action">{external_link(destination, action, work_action_name(action, r, company))}{availability(destination, research.health)}' if destination else ""
         full_review = work_review_label(research, r)
         brief_review = work_review_label(research, r, compact=True)
         # Compare reads the full review line. The card only needs a shared date once.
         review_html = escape(brief_review)
         if brief_review != full_review:
             review_html += f'<span hidden>{escape(full_review.removeprefix(brief_review))}</span>'
-        out[r["id"]] = (f'<li class="work-listing" id="{rid}" tabindex="-1" data-work-route="{rid}" data-arrangements="{escape(arrangements)}">'
+        out[r["id"]] = (f'<li class="work-listing" id="{rid}" tabindex="-1" data-work-route="{rid}"{arrangement_attr}>'
                         f'<div class="work-heading"><span class="work-company" id="{company_label}">{escape(company)}</span>{tag}'
                         f'<h3><a href="/company/{escape(cid)}/#{rid}" aria-describedby="{company_label}">{escape(role)}</a></h3></div>{offer_html}'
                         f'<p class="work-reviewed">{review_html}<div class="work-listing-conditions">{work_conditions(r, include_kind=include_kind)}</div>'
