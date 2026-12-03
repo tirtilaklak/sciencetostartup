@@ -2289,21 +2289,21 @@ def render_method(research, sizes, modified):
     return document(research, title, description, canonical, "".join(body), structured, current="about")
 
 
-def render_not_found(research, directory_count=None):
+def render_not_found(research, directory_count=None, markdown_url=None):
     count = len(research.companies) if directory_count is None else directory_count
     pages = (("Daily scan and archive", "/daily/", "browse the published editions by date"), ("Research", "/research/", "the current report, evidence and open data"), ("Papers", "/research/papers/", "current paper records and their source versions"), ("Companies", "/companies/", f"profiles of all {plural(count, 'company', 'companies')}" if count else "company profiles"), ("Paid work", "/work/", "public listings with pay and location"), ("Search", "/?search=#browse-guide", "search the current guide"), ("Method", "/method/", "how we check figures and how to request a correction"), ("About the publisher", "/method/#about", "who publishes the guide and how to get in touch"), ("Overview", "/", "what the guide covers"))
     items = "".join(f'<li><a href="{path if path.startswith("/?search=") else ORIGIN + path}">{label}</a> · {text}</li>' for label, path, text in pages)
+    markdown_link = f' · <a type="text/markdown" href="{escape(markdown_url)}">Page recovery links in Markdown</a>' if markdown_url else ''
     body = (f'<p class="eyebrow">Page not found</p>\n<h1>We could not find that page.</h1>\n'
             '<p class="lede">The link may be old or mistyped. Choose a current section or search the guide:</p>\n'
             f'<ul>{items}</ul>\n'
-            '<p><a type="application/xml" href="/sitemap.xml">Sitemap</a> · '
-            '<a type="text/markdown" href="/404.md">Page recovery links in Markdown</a></p>\n'
+            f'<p><a type="application/xml" href="/sitemap.xml">Sitemap</a>{markdown_link}</p>\n'
             '<details class="not-found-retirement"><summary>Looking for the former platform?</summary>'
             '<p>The earlier paper-commercialization platform and its tools are retired. Its API and MCP endpoint are unavailable.</p>'
             '<p>ScienceToStartup now publishes research on AI data companies and paid AI training work. '
             'Current paper records show evidence and review status; they do not restore the former platform’s scores or reports.</p>'
             '</details>\n')
-    return document(research, f"Page not found{SUFFIX}", "The page you asked for does not exist on ScienceToStartup.", "", body, robots="noindex", markdown_url="/404.md")
+    return document(research, f"Page not found{SUFFIX}", "The page you asked for does not exist on ScienceToStartup.", "", body, robots="noindex", markdown_url=markdown_url)
 
 # ---------------------------------------------------------------------------
 # Sitemap and the build entry point
@@ -2327,7 +2327,7 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8")) if Path(path).is_file() else None
 
 
-def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None):
+def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None, not_found_markdown=None):
     """Write /company/<id>/, /companies/, /work/, /method/, 404.html and sitemap.xml.
     `events` is the company events sidecar and `link_health` the link checks, both as the build validated them."""
     destination, root = Path(destination), Path(root)
@@ -2385,7 +2385,8 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
         (destination / name).mkdir(parents=True, exist_ok=True)
         (destination / name / "index.html").write_text(page, encoding="utf-8")
         written.append(destination / name / "index.html")
-    (destination / "404.html").write_text(render_not_found(research, len(companies) + len((current_companies or {}).get("entries", []))), encoding="utf-8")
+    not_found = render_not_found(research, len(companies) + len((current_companies or {}).get("entries", [])), not_found_markdown)
+    (destination / "404.html").write_text(not_found, encoding="utf-8")
     written.append(destination / "404.html")
     entries += [(f"{ORIGIN}/companies/", index_modified)] + company_entries + [(f"{ORIGIN}/work/", work_modified), (f"{ORIGIN}/method/", method_modified)]
     (destination / "sitemap.xml").write_text(render_sitemap(entries), encoding="utf-8")

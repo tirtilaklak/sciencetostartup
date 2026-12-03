@@ -8,3 +8,11 @@
   Content-Type: text/plain; charset=utf-8
 /agents.md
   Content-Type: text/markdown; charset=utf-8
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: </>; rel="canonical"
+/404.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+/publication/report.md
+  Content-Type: text/markdown; charset=utf-8

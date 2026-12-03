@@ -9,6 +9,8 @@ from xml.etree import ElementTree as ET
 
 
 DISCOVERY_FILES = (
+    "index.md",
+    "404.md",
     "llms.txt",
     "agents.md",
     "research/llms.txt",
@@ -46,12 +48,31 @@ def matching_report(html: str, markdown_path: Path) -> bool:
     return False
 
 
+def omit_unpublished_daily(destination: Path) -> None:
+    daily_url = "https://sciencetostartup.com/daily/"
+    for name in ("llms.txt", "index.md", "404.md", "agents.md"):
+        target = destination / name
+        guide = target.read_text(encoding="utf-8")
+        # The instructions have a whole Daily task. The other indexes have one link per line.
+        separator = "\n## " if name == "agents.md" else "\n"
+        keep = [part for part in guide.split(separator) if daily_url not in part]
+        target.write_text(separator.join(keep).rstrip() + "\n", encoding="utf-8")
+
+    path = destination / ".well-known/ard.json"
+    catalog = json.loads(path.read_bytes())
+    catalog["entries"] = [entry for entry in catalog["entries"] if not entry["url"].startswith(daily_url)]
+    path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def write_discovery_files(root: Path, destination: Path) -> None:
     source = root / "web/discovery"
     for name in DISCOVERY_FILES:
         target = destination / name
         target.parent.mkdir(parents=True, exist_ok=True)
         copyfile(source / name, target)
+    # write_daily_scan emits its index only when the build contains published snapshots.
+    if not (destination / "daily/index.json").is_file():
+        omit_unpublished_daily(destination)
 
     header_file = destination / "_headers"
     headers = header_file.read_bytes()
@@ -69,6 +90,8 @@ def write_discovery_files(root: Path, destination: Path) -> None:
             '<link rel="ard" href="/.well-known/ard.json" type="application/ard+json">\n'
             f'<link rel="describedby" href="{guide}" type="text/plain">\n'
         )
+        if name == "index.html":
+            links += '<link rel="alternate" type="text/markdown" href="/index.md">\n'
         head, closing_tag, body = html.partition("</head>")
         if not closing_tag:
             raise ValueError(f"Missing HTML head on discovery page {name}")

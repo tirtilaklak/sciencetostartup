@@ -91,6 +91,21 @@ class AgentDiscoveryTests(unittest.TestCase):
         fragment = (ROOT / "web/discovery/headers").read_bytes()
         self.assertEqual((self.dist / "_headers").read_bytes().count(fragment), 1)
 
+    def test_empty_daily_build_omits_links_and_keeps_other_resources(self):
+        with TemporaryDirectory() as directory:
+            output = Path(directory)
+            (output / "_headers").write_text("/*\n  X-Frame-Options: DENY\n", encoding="utf-8")
+            write_discovery_files(ROOT, output)
+            for name in ("index.md", "404.md", "llms.txt", "agents.md"):
+                guide = (output / name).read_text(encoding="utf-8")
+                self.assertNotIn("/daily/", guide, name)
+                self.assertNotIn("## Find a dated update", guide, name)
+                self.assertIn("https://sciencetostartup.com/", guide, name)
+            entries = json.loads((output / ".well-known/ard.json").read_bytes())["entries"]
+            urls = {entry["url"] for entry in entries}
+            self.assertNotIn("https://sciencetostartup.com/daily/index.json", urls)
+            self.assertIn("https://sciencetostartup.com/work-routes.json", urls)
+
     def test_reader_indexes_and_instructions_link_to_real_destinations(self):
         for name in ("llms.txt", "research/llms.txt", "agents.md"):
             guide = (self.dist / name).read_text(encoding="utf-8")

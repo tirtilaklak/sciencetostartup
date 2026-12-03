@@ -602,14 +602,14 @@ class StaticPageTests(unittest.TestCase):
         self.assertEqual(vercel["/js/(.*)"]["Cache-Control"], "public, max-age=31536000, immutable")
         self.assertEqual(rules["/*.sqlite"]["Content-Type"], "application/vnd.sqlite3")
         self.assertEqual(vercel["/(.*)\\.sqlite"]["Content-Type"], "application/vnd.sqlite3")
-        for path in ("/", "/index.md", "/404.md", "/agents.md", "/llms.txt", "/research/llms.txt", "/.well-known/ard.json"):
+        for path in ("/", "/index.md", "/404.md", "/agents.md", "/llms.txt", "/research/llms.txt", "/publication/report.md", "/.well-known/ard.json"):
             self.assertEqual(vercel[path], rules[path], path)
         self.assertEqual((self.dist / "_headers").read_bytes(), expected)
 
     def test_markdown_guide_and_recovery_resources_resolve_in_the_artifact(self):
         for name in ('index.md', '404.md'):
             content = (self.dist / name).read_text(encoding='utf-8')
-            self.assertEqual(content, (ROOT / 'web' / name).read_text(encoding='utf-8'))
+            self.assertEqual(content, (ROOT / 'web/discovery' / name).read_text(encoding='utf-8'))
             links = re.findall(r'\[[^\]]+\]\(([^)]+)\)', content)
             self.assertTrue(links, name)
             for href in links:
@@ -634,6 +634,7 @@ class StaticPageTests(unittest.TestCase):
                     ('/index.md', 200, 'text/markdown', 'index.md'),
                     ('/deep/missing.md', 404, 'text/html', '404.html'),
                     ('/404.md', 200, 'text/markdown', '404.md'),
+                    ('/publication/report.md', 200, 'text/markdown', 'publication/report.md'),
                 ):
                     for method in ('GET', 'HEAD'):
                         with self.subTest(path=path, method=method):
