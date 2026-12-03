@@ -13,6 +13,8 @@ const files = new Map([
   ['/markdown/research/editions/2026.md', ['text/plain', '# Archived edition']],
   ['/research/editions/2026/report.md', ['text/markdown', '# Original deposit']],
   ['/404.md', ['text/markdown', '# Page not found']],
+  ['/publication/report', ['text/html', '<h1>Export</h1>']],
+  ['/publication/report.md', ['text/markdown', '# Export']],
   ['/records.csv', ['text/csv', 'name\nCompany']],
 ]);
 const ASSETS = {
@@ -23,7 +25,14 @@ const ASSETS = {
     const [type, body] = files.get(path) || ['text/html', 'HTML error'];
     const status = files.has(path) ? 200 : 404;
     const headers = { 'Content-Type': type, 'Vary': 'Accept-Encoding', 'ETag': '"'+path+'"', 'X-Content-Type-Options': 'nosniff' };
-    if (status === 200 && request.headers.get('If-None-Match') === headers.ETag) return new Response(null, { status: 304, headers });
+    if (path === '/publication/report') {
+      headers['X-Robots-Tag'] = 'noindex';
+      headers.Link = '</research/>; rel="related"';
+    }
+    if (status === 200 && request.headers.get('If-None-Match') === headers.ETag) {
+      delete headers['Content-Type'];
+      return new Response(null, { status: 304, headers });
+    }
     return new Response(request.method === 'HEAD' ? null : body, { status, headers });
   },
 };
@@ -72,4 +81,28 @@ test('missing pages retain 404, and other assets, methods and canonical redirect
   const csv = await get('/records.csv', 'text/markdown', { 'If-None-Match': '"/records.csv"' }, 'HEAD');
   assert.equal(csv.status, 304);
   assert.equal((await get('/','text/markdown',{},'POST')).status,405);
+});
+
+test('conditional downloads and missing direct links keep the cache policy of their representation', async () => {
+  const raw = await get('/records.csv', 'text/html', { 'If-None-Match': '"/records.csv"' });
+  assert.equal(raw.status, 304);
+  assert.equal(raw.headers.get('Vary'), 'Accept-Encoding');
+  assert.equal(raw.headers.get('Cache-Control'), null);
+  const conditionalPage = await get('/', 'text/html', { 'If-None-Match': '"/"' });
+  assert.equal(conditionalPage.status, 304);
+  assert.match(conditionalPage.headers.get('Vary'), /accept, user-agent/);
+  for (const accept of ['text/html', 'text/markdown']) {
+    const missing = await get('/missing.md', accept);
+    assert.equal(missing.status, 404);
+    assert.equal(missing.headers.get('Cache-Control'), 'private, no-cache');
+    assert.match(missing.headers.get('Vary'), /accept, user-agent/);
+  }
+});
+
+test('negotiated exports preserve document policies and use the Markdown validator', async () => {
+  const response = await get('/publication/report', 'text/markdown');
+  assert.equal(await response.text(), '# Export');
+  assert.equal(response.headers.get('X-Robots-Tag'), 'noindex');
+  assert.equal(response.headers.get('Link'), '</research/>; rel="related"');
+  assert.equal(response.headers.get('ETag'), '"/publication/report.md"');
 });
