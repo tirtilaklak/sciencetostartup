@@ -1,0 +1,58 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://sciencetostartup.com/current-companies.json",
+      "service-doc": [
+        {
+          "href": "https://sciencetostartup.com/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://sciencetostartup.com/work-routes.json",
+      "service-doc": [
+        {
+          "href": "https://sciencetostartup.com/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://sciencetostartup.com/daily/index.json",
+      "service-doc": [
+        {
+          "href": "https://sciencetostartup.com/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://sciencetostartup.com/daily/feed.xml",
+      "service-doc": [
+        {
+          "href": "https://sciencetostartup.com/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://sciencetostartup.com/research/atom.xml",
+      "service-doc": [
+        {
+          "href": "https://sciencetostartup.com/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://sciencetostartup.com/research/corrections/feed.xml",
+      "service-doc": [
+        {
+          "href": "https://sciencetostartup.com/auth.md",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  const shell = {"config":{"schemaVersion":"1.0.0","buildId":"c943418c496a6aa6c66a","editorialReleaseId":"2026-11-22.10","datasetVersion":"2.5.0","search":{"href":"/presentation/search.78386cf02f44ada5.json","sha256":"78386cf02f44ada52dd77287c046a353a38388b68187469f7454922d238d20a8","bytes":405387}},"dialog":"<dialog id=\"home-search\" class=\"site-search\" aria-labelledby=\"home-search-title\">\n<div class=\"site-search-panel\"><div class=\"site-search-bar\">\n<label id=\"home-search-title\" class=\"sr-only\" for=\"home-search-input\">Search the guide</label>\n<svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg>\n<input id=\"home-search-input\" class=\"site-search-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"home-search-results\" aria-describedby=\"home-search-message\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" enterkeyhint=\"go\" placeholder=\"Search\">\n<button type=\"button\" id=\"home-search-close\" class=\"site-search-close\" aria-label=\"Close search\"><svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\n</div><div class=\"site-search-content\" tabindex=\"-1\">\n<p id=\"home-search-message\" class=\"site-search-message\">Search research or companies and their products. Try a role or skill for paid work.</p>\n<div id=\"home-search-results\" class=\"site-search-results\" role=\"listbox\" aria-label=\"Search results\" tabindex=\"-1\" hidden></div>\n<p class=\"site-search-fallback\"><a href=\"/companies/\">Browse companies</a><a id=\"home-search-work-recovery\" href=\"/work/\">Browse paid work</a></p>\n<button id=\"home-search-more\" class=\"site-search-more\" type=\"button\" hidden>Show more</button>\n</div><p id=\"home-search-status\" class=\"sr-only\" role=\"status\"></p></div>\n</dialog>\n"};
+  const shell = {"config":{"schemaVersion":"1.0.0","buildId":"c8771c3ddfdf2c336ac1","editorialReleaseId":"2026-11-22.10","datasetVersion":"2.5.0","search":{"href":"/presentation/search.d35157bd9efb1d89.json","sha256":"d35157bd9efb1d891ec4e544d1dfb462c3e34393c2083c867d6944d8be060e02","bytes":405387}},"dialog":"<dialog id=\"home-search\" class=\"site-search\" aria-labelledby=\"home-search-title\">\n<div class=\"site-search-panel\"><div class=\"site-search-bar\">\n<label id=\"home-search-title\" class=\"sr-only\" for=\"home-search-input\">Search the guide</label>\n<svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg>\n<input id=\"home-search-input\" class=\"site-search-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"home-search-results\" aria-describedby=\"home-search-message\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" enterkeyhint=\"go\" placeholder=\"Search\">\n<button type=\"button\" id=\"home-search-close\" class=\"site-search-close\" aria-label=\"Close search\"><svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\n</div><div class=\"site-search-content\" tabindex=\"-1\">\n<p id=\"home-search-message\" class=\"site-search-message\">Search research or companies and their products. Try a role or skill for paid work.</p>\n<div id=\"home-search-results\" class=\"site-search-results\" role=\"listbox\" aria-label=\"Search results\" tabindex=\"-1\" hidden></div>\n<p class=\"site-search-fallback\"><a href=\"/companies/\">Browse companies</a><a id=\"home-search-work-recovery\" href=\"/work/\">Browse paid work</a></p>\n<button id=\"home-search-more\" class=\"site-search-more\" type=\"button\" hidden>Show more</button>\n</div><p id=\"home-search-status\" class=\"sr-only\" role=\"status\"></p></div>\n</dialog>\n"};
   if (shell && typeof window.HTMLDialogElement?.prototype.showModal === 'function') {
     const configNode = document.createElement('script');
     configNode.id = 'home-config';
@@ -72,38 +72,74 @@
   const modelContext = document.modelContext || window.navigator?.modelContext;
   if (typeof modelContext?.registerTool === 'function') {
     let componentRetries = 0;
-    async function registerGuideSearch() {
-      await modelContext.registerTool({
-        name: 'search_guide',
-        title: 'Search ScienceToStartup',
-        description: 'Find public ScienceToStartup guide records by name, topic, or paper identifier. Returns up to seven matching pages with summaries and links.',
-        annotations: { readOnlyHint: true },
-        inputSchema: {
-          type: 'object',
-          properties: { query: { type: 'string', minLength: 1, maxLength: 256 } },
-          required: ['query'],
-          additionalProperties: false
-        },
-        async execute({ query } = {}) {
-          if (typeof query !== 'string' || !query.trim() || query.length > 256) {
-            throw new TypeError('Enter a search query of 1 to 256 characters.');
+    async function loadGuideTool(name) {
+      if (typeof window[name] === 'function') return window[name];
+      const path = componentRetries ? '/home-search.js?retry=' + componentRetries : '/home-search.js';
+      try {
+        await import(path);
+        if (typeof window[name] !== 'function') throw new Error('Guide tool unavailable.');
+        return window[name];
+      } catch (error) {
+        componentRetries++;
+        throw error;
+      }
+    }
+    async function registerGuideTools() {
+      await Promise.allSettled([
+        modelContext.registerTool({
+          name: 'search_guide',
+          title: 'Search ScienceToStartup',
+          description: 'Find guide records by name, topic, or paper identifier. Returns up to seven matching pages with summaries and links.',
+          annotations: { readOnlyHint: true, untrustedContentHint: true },
+          inputSchema: {
+            type: 'object',
+            properties: { query: { type: 'string', minLength: 1, maxLength: 256, description: 'Company name, research topic, DOI, or arXiv identifier to find.' } },
+            required: ['query'], additionalProperties: false
+          },
+          async execute({ query } = {}) {
+            if (typeof query !== 'string' || !query.trim() || query.length > 256) throw new TypeError('Enter a search query of 1 to 256 characters.');
+            const run = await loadGuideTool('searchGuideRecords');
+            return run(query);
           }
-          if (!window.searchGuideRecords) {
-            const path = componentRetries ? '/home-search.js?retry=' + componentRetries : '/home-search.js';
-            try {
-              await import(path);
-              if (!window.searchGuideRecords) throw new Error('Search component unavailable.');
-            } catch (error) {
-              componentRetries++;
-              throw error;
-            }
+        }),
+        modelContext.registerTool({
+          name: 'browse_guide',
+          title: 'Browse the guide',
+          description: 'Navigate the guide hierarchy. Lists a section’s parent and up to 12 child pages with links. Omit the URL to start at the homepage.',
+          annotations: { readOnlyHint: true, untrustedContentHint: true },
+          inputSchema: {
+            type: 'object',
+            properties: {
+              url: { type: 'string', minLength: 1, maxLength: 2048, description: 'Guide page URL or root-relative path, such as /research/.' },
+              offset: { type: 'integer', minimum: 0, description: 'First child to return, starting at zero. Use nextOffset for subsequent pages.' }
+            }, additionalProperties: false
+          },
+          async execute({ url = '/', offset = 0 } = {}) {
+            const run = await loadGuideTool('browseGuide');
+            return run(url, offset);
           }
-          return window.searchGuideRecords(query);
-        }
-      });
+        }),
+        modelContext.registerTool({
+          name: 'read_guide_page',
+          title: 'Read a guide page',
+          description: 'Read a published guide page as Markdown, including its links to sources. A fragment reads the containing page. Use nextOffset to continue a long page.',
+          annotations: { readOnlyHint: true, untrustedContentHint: true },
+          inputSchema: {
+            type: 'object',
+            properties: {
+              url: { type: 'string', minLength: 1, maxLength: 2048, description: 'Guide page URL or root-relative path returned by browse_guide or search_guide.' },
+              offset: { type: 'integer', minimum: 0, description: 'Text position returned as nextOffset by an earlier read. Omit to start at the beginning.' }
+            }, required: ['url'], additionalProperties: false
+          },
+          async execute({ url, offset = 0 } = {}) {
+            const run = await loadGuideTool('readGuidePage');
+            return run(url, offset);
+          }
+        })
+      ]);
     }
     // A denied registration leaves the native search available.
-    registerGuideSearch().catch(() => {});
+    registerGuideTools().catch(() => {});
   }
   opener.id = 'home-search-open';
   const historyField = 's2sHomeSearchReturn';

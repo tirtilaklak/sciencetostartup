@@ -1,0 +1,35 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:sciencetostartup.com:guide",
+      "displayName": "ScienceToStartup reader guide",
+      "type": "text/plain",
+      "url": "https://sciencetostartup.com/llms.txt"
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:work-records",
+      "displayName": "Paid work records",
+      "type": "application/json",
+      "url": "https://sciencetostartup.com/work-routes.json"
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:daily",
+      "displayName": "Daily scan snapshots",
+      "type": "application/json",
+      "url": "https://sciencetostartup.com/daily/index.json"
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:research",
+      "displayName": "Research reading and data guide",
+      "type": "text/plain",
+      "url": "https://sciencetostartup.com/research/llms.txt"
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:research-claims",
+      "displayName": "Research claims",
+      "type": "text/csv",
+      "url": "https://sciencetostartup.com/research/exports/research-assertions.csv"
+    }
+  ]
+}

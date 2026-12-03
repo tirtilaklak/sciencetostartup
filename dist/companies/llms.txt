@@ -1,0 +1,15 @@
+# ScienceToStartup company guide
+
+> Use this index to compare AI data suppliers and verify what a particular company sells, earns or pays contributors.
+
+## Find a company
+
+- [Company directory](https://sciencetostartup.com/companies.md) groups suppliers by business and links each profile.
+- [Scale AI](https://sciencetostartup.com/company/scale_ai.md) includes Outlier, its contributor brand. Start with the dated figures and follow the supporting source.
+- [Paid work](https://sciencetostartup.com/work/) lists the published terms for named roles, expert networks and past listings. Verify availability with the provider.
+
+## Check or reuse the evidence
+
+- [Current company records](https://sciencetostartup.com/current-companies.json) give the source links for additions and updates.
+- [Methods and downloads](https://sciencetostartup.com/method/#downloads) distinguish the historical dataset from later updates.
+- [Research data](https://sciencetostartup.com/research/llms.txt) links the research source and assertion tables.

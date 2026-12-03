@@ -362,7 +362,8 @@ The release sequence is deliberate:
    deployment configuration. Preparation and upload both verify every asset.
 3. Create an asset upload session through the connected Cloudflare API. Keep
    short-lived authorization files outside this repository. Upload those exact
-   bytes once, create an assets-only version, and test its immutable version URL.
+   bytes once and create the version with its prepared metadata, the ASSETS binding,
+   and the Worker module identified by path and SHA-256 in the receipt. Test its immutable version URL.
    Preserve `deployment.json`'s existing non-versioned logs and analytics settings.
 4. Confirm the current production predecessor, then promote that tested version
    to 100 percent. Verify identity, routes, source dialogs, downloads, redirects

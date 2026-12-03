@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 from shutil import copyfile
 from xml.etree import ElementTree as ET
+from reader_markdown import ORIGIN, markdown_pages
 
 
 DISCOVERY_FILES = (
@@ -13,6 +14,8 @@ DISCOVERY_FILES = (
     "404.md",
     "llms.txt",
     "agents.md",
+    "auth.md",
+    "companies/llms.txt",
     "research/llms.txt",
     ".well-known/ard.json",
 )
@@ -50,7 +53,7 @@ def matching_report(html: str, markdown_path: Path) -> bool:
 
 def omit_unpublished_daily(destination: Path) -> None:
     daily_url = "https://sciencetostartup.com/daily/"
-    for name in ("llms.txt", "index.md", "404.md", "agents.md"):
+    for name in ("llms.txt", "index.md", "404.md", "agents.md", "auth.md"):
         target = destination / name
         guide = target.read_text(encoding="utf-8")
         # The instructions have a whole Daily task. The other indexes have one link per line.
@@ -85,7 +88,12 @@ def write_discovery_files(root: Path, destination: Path) -> None:
         if not target.is_file():
             continue
         html = target.read_text(encoding="utf-8")
-        guide = "/research/llms.txt" if name.startswith("research/") else "/llms.txt"
+        if name.startswith("research/"):
+            guide = "/research/llms.txt"
+        elif name.startswith("companies/"):
+            guide = "/companies/llms.txt"
+        else:
+            guide = "/llms.txt"
         links = (
             '<link rel="ard" href="/.well-known/ard.json" type="application/ard+json">\n'
             f'<link rel="describedby" href="{guide}" type="text/plain">\n'
@@ -95,12 +103,36 @@ def write_discovery_files(root: Path, destination: Path) -> None:
         head, closing_tag, body = html.partition("</head>")
         if not closing_tag:
             raise ValueError(f"Missing HTML head on discovery page {name}")
-        head = head.replace(links, "")
+        for line in links.splitlines(keepends=True):
+            head = head.replace(line, "")
+        head = re.sub(r'<link rel="describedby" href="/(?:research/|companies/)?llms\.txt" type="text/plain">\n?', "", head)
         if name == REPORT_PAGE:
             head = head.replace(REPORT_MARKDOWN_LINK, "")
             if matching_report(head, destination / "publication/report.md"):
                 links += REPORT_MARKDOWN_LINK
+        if name == "index.html" and (destination / "contact/index.html").is_file():
+            contacts = '<a href="/contact/">Contact</a><a href="/privacy/">Privacy</a>'
+            footer, tag, rest = body.partition('<nav aria-label="Footer">')
+            if tag and contacts not in rest:
+                body = footer + tag + rest.replace("</nav>", contacts + "</nav>", 1)
         target.write_text(head + links + closing_tag + body, encoding="utf-8")
+    markdown_pages(destination)
+    write_data_catalog(destination)
+
+
+def write_data_catalog(destination):
+    """RFC 9727 section 3. Each documented anchor is a real public GET endpoint."""
+    documentation = {"service-doc": [{"href": ORIGIN + "/auth.md", "type": "text/markdown"}]}
+    links = [{"anchor": ORIGIN + "/" + name, **documentation} for name in
+             ("current-companies.json", "work-routes.json", "daily/index.json", "daily/feed.xml",
+              "research/atom.xml", "research/corrections/feed.xml") if (destination / name).is_file()]
+    if links:
+        (destination / ".well-known/api-catalog").write_text(json.dumps({"linkset": links}, indent=2) + "\n", encoding="utf-8")
+    ard = json.loads((destination / ".well-known/ard.json").read_bytes())
+    catalog = {"specVersion": "1.0", "entries": [
+        {k: row[k] for k in ("identifier", "displayName", "type", "url")} for row in ard["entries"]
+    ]}
+    (destination / ".well-known/ai-catalog.json").write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
 
 
 def write_feed_map(destination: Path, origin: str) -> None:

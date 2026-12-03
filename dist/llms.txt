@@ -5,6 +5,7 @@
 ## When to use this guide
 
 - [Company profiles](https://sciencetostartup.com/companies/): Compare suppliers and follow a reported figure back to its source.
+- [Company reading index](https://sciencetostartup.com/companies/llms.txt): Choose a supplier, compare what it sells and check the evidence behind its reported figures.
 - [Paid work](https://sciencetostartup.com/work/): Find a project or expert network. Check the employer’s page for current openings and pay.
 - [Daily scan](https://sciencetostartup.com/daily/): Read the latest published selection of research and company news.
 - [Research index for agents](https://sciencetostartup.com/research/llms.txt): Find the report, download its evidence or cite an edition.
@@ -15,3 +16,5 @@
 - [Methods](https://sciencetostartup.com/method/#method-notes): How the guide handles estimates and figures reported by companies.
 - [Site overview in Markdown](https://sciencetostartup.com/index.md)
 - [Resource catalog](https://sciencetostartup.com/.well-known/ard.json): Public files with their URLs and media types.
+- [Public data access](https://sciencetostartup.com/auth.md) explains anonymous downloads and dated feeds.
+- [Source repository](https://github.com/tirtilaklak/sciencetostartup) contains the site generator, validation tests and contribution instructions.

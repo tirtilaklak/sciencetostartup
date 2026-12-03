@@ -1,0 +1,17 @@
+---
+title: "Contact ScienceToStartup"
+description: "Send Musa Ozdem a source-backed correction, a review or a request about a public record."
+canonical: "https://sciencetostartup.com/contact/"
+url: "https://sciencetostartup.com/contact/"
+last-updated: "2026-12-02"
+---
+
+# Contact ScienceToStartup
+
+Musa Ozdem publishes this guide. To correct a figure, send the link to the page, the figure as printed, the change you propose and the original source. Include the reporting period and business unit when those affect the number.
+
+## Send evidence or a correction
+
+Use the [public issue forms](https://github.com/tirtilaklak/sciencetostartup/issues/new/choose) to correct a record, review a research section or document reuse. Include the edition and claim or section ID when you have one. GitHub issues are public. For a personal correction or removal request, use the [email contact on the methods page](https://sciencetostartup.com/method/#corrections).
+
+We review correction requests within seven days. The [research correction log](https://sciencetostartup.com/research/corrections/) records accepted changes. The [review page](https://sciencetostartup.com/review/) explains what happens to submitted evidence and how contributors receive credit.

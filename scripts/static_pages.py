@@ -2293,6 +2293,45 @@ def render_method(research, sizes, modified):
     return document(research, title, description, canonical, "".join(body), structured, current="about")
 
 
+def reader_information(research, modified):
+    """Contact and privacy pages share the guide's correction and publication policies."""
+    contact = (
+        '<h1>Contact ScienceToStartup</h1><p>Musa Ozdem publishes this guide. '
+        'To correct a figure, send the link to the page, the figure as printed, the change you propose and the original source. '
+        'Include the reporting period and business unit when those affect the number.</p>'
+        '<h2>Send evidence or a correction</h2>'
+        '<p>Use the <a href="https://github.com/tirtilaklak/sciencetostartup/issues/new/choose">public issue forms</a> '
+        'to correct a record, review a research section or document reuse. Include the edition and claim or section ID when you have one. '
+        'GitHub issues are public. For a personal correction or removal request, use the '
+        '<a href="/method/#corrections">email contact on the methods page</a>.</p>'
+        '<p>We review correction requests within seven days. The <a href="/research/corrections/">research correction log</a> '
+        'records accepted changes. The <a href="/review/">review page</a> explains what happens to submitted evidence and how contributors receive credit.</p>'
+    )
+    privacy = (
+        '<h1>Privacy at ScienceToStartup</h1><h2>Reading the guide</h2>'
+        f'<p>The guide and its downloads are publicly readable. {VISITS_NOTE} '
+        'Following a source, job listing or GitHub link takes you to another publisher’s site. '
+        'Applications for paid work go to the provider named in the listing.</p>'
+        '<h2>People in company and research records</h2>'
+        '<p>Company profiles identify founders and executives from public company sources. '
+        'The public profiles omit personal contact details. If a record names you and you want to correct or remove information, '
+        'send its URL through the <a href="/method/#corrections">corrections contact</a>. '
+        'The <a href="/method/#disclosures">publisher disclosures</a> explain how the guide uses public sources.</p>'
+        '<h2>Submitting a correction</h2><p>The GitHub issue forms create public records. Share public evidence there and keep private documents '
+        'and contact details out of a submission. Public contributor credit requires your explicit consent. '
+        'The <a href="/contact/">contact page</a> also lists the email route for correction requests.</p>'
+    )
+    pages = {}
+    for slug, label, description, body in (
+            ("contact", "Contact", "Send Musa Ozdem a source-backed correction, a review or a request about a public record.", contact),
+            ("privacy", "Privacy", "How the guide counts visits, publishes public-source records and handles correction submissions.", privacy)):
+        canonical = f"{ORIGIN}/{slug}/"
+        crumbs = [("Overview", ORIGIN + "/"), (label, canonical)]
+        node = page_node("ContactPage" if slug == "contact" else "WebPage", label, description, canonical, modified, crumbs)
+        pages[slug] = document(research, label + SUFFIX, description, canonical, body, [node])
+    return pages
+
+
 def render_not_found(research, directory_count=None, markdown_url=None):
     count = len(research.companies) if directory_count is None else directory_count
     pages = (("Daily scan and archive", "/daily/", "browse the published editions by date"), ("Research", "/research/", "the current report, evidence and open data"), ("Papers", "/research/papers/", "current paper records and their source versions"), ("Companies", "/companies/", f"profiles of all {plural(count, 'company', 'companies')}" if count else "company profiles"), ("Paid work", "/work/", "public listings with pay and location"), ("Search", "/?search=#browse-guide", "search the current guide"), ("Method", "/method/", "how we check figures and how to request a correction"), ("About the publisher", "/method/#about", "who publishes the guide and how to get in touch"), ("Overview", "/", "what the guide covers"))
@@ -2385,6 +2424,10 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     method_modified = latest(research.as_of, SITE_REVISED) or research.as_of
     sizes = {path.name: file_size(path.stat().st_size) for path in sorted(destination.iterdir()) if path.is_file() and (path.suffix == ".csv" or path.name in {d[0] for d in DOWNLOADS})}
     pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified)}
+    if not_found_markdown:
+        info_pages = reader_information(research, method_modified)
+        pages.update(info_pages)
+        entries.extend((f"{ORIGIN}/{name}/", method_modified) for name in info_pages)
     for name, page in pages.items():
         (destination / name).mkdir(parents=True, exist_ok=True)
         (destination / name / "index.html").write_text(page, encoding="utf-8")

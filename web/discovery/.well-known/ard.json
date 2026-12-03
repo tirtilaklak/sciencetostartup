@@ -9,7 +9,14 @@
       "representativeQueries": [
         "Where can I compare AI data suppliers?",
         "Where can I find recorded pay for AI training work?"
-      ]
+      ],
+      "trustManifest": {
+        "identity": "https://sciencetostartup.com/#publisher",
+        "provenance": {
+          "publisherRecord": "https://sciencetostartup.com/public-identity.json",
+          "releaseManifest": "https://sciencetostartup.com/manifest.json"
+        }
+      }
     },
     {
       "identifier": "urn:air:sciencetostartup.com:work-records",
@@ -20,7 +27,14 @@
       "representativeQueries": [
         "What pay units did these listings use?",
         "Which source reported a program’s eligibility requirements?"
-      ]
+      ],
+      "trustManifest": {
+        "identity": "https://sciencetostartup.com/#publisher",
+        "provenance": {
+          "publisherRecord": "https://sciencetostartup.com/public-identity.json",
+          "releaseManifest": "https://sciencetostartup.com/manifest.json"
+        }
+      }
     },
     {
       "identifier": "urn:air:sciencetostartup.com:daily",
@@ -31,7 +45,14 @@
       "representativeQueries": [
         "What was in the latest published scan?",
         "Where is the reading list for a particular date?"
-      ]
+      ],
+      "trustManifest": {
+        "identity": "https://sciencetostartup.com/#publisher",
+        "provenance": {
+          "publisherRecord": "https://sciencetostartup.com/public-identity.json",
+          "releaseManifest": "https://sciencetostartup.com/manifest.json"
+        }
+      }
     },
     {
       "identifier": "urn:air:sciencetostartup.com:research",
@@ -42,7 +63,14 @@
       "representativeQueries": [
         "Where can I download the source table for the research?",
         "How do I cite the report edition I used?"
-      ]
+      ],
+      "trustManifest": {
+        "identity": "https://sciencetostartup.com/#publisher",
+        "provenance": {
+          "publisherRecord": "https://sciencetostartup.com/public-identity.json",
+          "releaseManifest": "https://sciencetostartup.com/manifest.json"
+        }
+      }
     },
     {
       "identifier": "urn:air:sciencetostartup.com:research-claims",
@@ -53,7 +81,14 @@
       "representativeQueries": [
         "Which source supports this finding?",
         "What qualifications accompany a reported result?"
-      ]
+      ],
+      "trustManifest": {
+        "identity": "https://sciencetostartup.com/#publisher",
+        "provenance": {
+          "publisherRecord": "https://sciencetostartup.com/public-identity.json",
+          "releaseManifest": "https://sciencetostartup.com/manifest.json"
+        }
+      }
     }
   ]
 }
