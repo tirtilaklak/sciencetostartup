@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  const shell = {"config":{"schemaVersion":"1.0.0","buildId":"ed21b774ad0809dc4ec9","editorialReleaseId":"2026-11-22.10","datasetVersion":"2.5.0","search":{"href":"/presentation/search.2d205760a728c74b.json","sha256":"2d205760a728c74bc257f75437a178a215f1260b84547733c6a4b3c078324014","bytes":393457}},"dialog":"<dialog id=\"home-search\" class=\"site-search\" aria-labelledby=\"home-search-title\">\n<div class=\"site-search-panel\"><div class=\"site-search-bar\">\n<label id=\"home-search-title\" class=\"sr-only\" for=\"home-search-input\">Search the guide</label>\n<svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg>\n<input id=\"home-search-input\" class=\"site-search-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"home-search-results\" aria-describedby=\"home-search-message\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" enterkeyhint=\"go\" placeholder=\"Search\">\n<button type=\"button\" id=\"home-search-close\" class=\"site-search-close\" aria-label=\"Close search\"><svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\n</div><div class=\"site-search-content\" tabindex=\"-1\">\n<p id=\"home-search-message\" class=\"site-search-message\">Search research or companies and their products. Try a role or skill for paid work.</p>\n<div id=\"home-search-results\" class=\"site-search-results\" role=\"listbox\" aria-label=\"Search results\" tabindex=\"-1\" hidden></div>\n<p class=\"site-search-fallback\"><a href=\"/companies/\">Browse companies</a><a id=\"home-search-work-recovery\" href=\"/work/\">Browse paid work</a></p>\n<button id=\"home-search-more\" class=\"site-search-more\" type=\"button\" hidden>Show more</button>\n</div><p id=\"home-search-status\" class=\"sr-only\" role=\"status\"></p></div>\n</dialog>\n"};
+  const shell = {"config":{"schemaVersion":"1.0.0","buildId":"7a43142c63c0d189882a","editorialReleaseId":"2026-11-22.10","datasetVersion":"2.5.0","search":{"href":"/presentation/search.3b4299c1feb40c54.json","sha256":"3b4299c1feb40c54bcc289dd9f45c5c42d7a277407c3abde983f8c9805e8ad47","bytes":393457}},"dialog":"<dialog id=\"home-search\" class=\"site-search\" aria-labelledby=\"home-search-title\">\n<div class=\"site-search-panel\"><div class=\"site-search-bar\">\n<label id=\"home-search-title\" class=\"sr-only\" for=\"home-search-input\">Search the guide</label>\n<svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg>\n<input id=\"home-search-input\" class=\"site-search-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"home-search-results\" aria-describedby=\"home-search-message\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" enterkeyhint=\"go\" placeholder=\"Search\">\n<button type=\"button\" id=\"home-search-close\" class=\"site-search-close\" aria-label=\"Close search\"><svg class=\"ui-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\n</div><div class=\"site-search-content\" tabindex=\"-1\">\n<p id=\"home-search-message\" class=\"site-search-message\">Search research or companies and their products. Try a role or skill for paid work.</p>\n<div id=\"home-search-results\" class=\"site-search-results\" role=\"listbox\" aria-label=\"Search results\" tabindex=\"-1\" hidden></div>\n<p class=\"site-search-fallback\"><a href=\"/companies/\">Browse companies</a><a id=\"home-search-work-recovery\" href=\"/work/\">Browse paid work</a></p>\n<button id=\"home-search-more\" class=\"site-search-more\" type=\"button\" hidden>Show more</button>\n</div><p id=\"home-search-status\" class=\"sr-only\" role=\"status\"></p></div>\n</dialog>\n"};
   if (shell && typeof window.HTMLDialogElement?.prototype.showModal === 'function') {
     const configNode = document.createElement('script');
     configNode.id = 'home-config';
@@ -68,6 +68,43 @@
   const results = document.getElementById('home-search-results');
   const recovery = document.getElementById('home-search-work-recovery') || dialog?.querySelector('.site-search-fallback a[href="/work/"]');
   if (!opener || typeof dialog?.showModal !== 'function' || !input || !message || !results || !recovery) return;
+
+  const modelContext = document.modelContext || window.navigator?.modelContext;
+  if (typeof modelContext?.registerTool === 'function') {
+    let componentRetries = 0;
+    async function registerGuideSearch() {
+      await modelContext.registerTool({
+        name: 'search_guide',
+        title: 'Search ScienceToStartup',
+        description: 'Find public ScienceToStartup guide records by name, topic, or paper identifier. Returns up to seven matching pages with summaries and links.',
+        annotations: { readOnlyHint: true },
+        inputSchema: {
+          type: 'object',
+          properties: { query: { type: 'string', minLength: 1, maxLength: 256 } },
+          required: ['query'],
+          additionalProperties: false
+        },
+        async execute({ query } = {}) {
+          if (typeof query !== 'string' || !query.trim() || query.length > 256) {
+            throw new TypeError('Enter a search query of 1 to 256 characters.');
+          }
+          if (!window.searchGuideRecords) {
+            const path = componentRetries ? '/home-search.js?retry=' + componentRetries : '/home-search.js';
+            try {
+              await import(path);
+              if (!window.searchGuideRecords) throw new Error('Search component unavailable.');
+            } catch (error) {
+              componentRetries++;
+              throw error;
+            }
+          }
+          return window.searchGuideRecords(query);
+        }
+      });
+    }
+    // A denied registration leaves the native search available.
+    registerGuideSearch().catch(() => {});
+  }
   opener.id = 'home-search-open';
   const historyField = 's2sHomeSearchReturn';
   const recoveryOpener = document.querySelector('[data-full-guide-search]');

@@ -68,6 +68,43 @@
   const results = document.getElementById('home-search-results');
   const recovery = document.getElementById('home-search-work-recovery') || dialog?.querySelector('.site-search-fallback a[href="/work/"]');
   if (!opener || typeof dialog?.showModal !== 'function' || !input || !message || !results || !recovery) return;
+
+  const modelContext = document.modelContext || window.navigator?.modelContext;
+  if (typeof modelContext?.registerTool === 'function') {
+    let componentRetries = 0;
+    async function registerGuideSearch() {
+      await modelContext.registerTool({
+        name: 'search_guide',
+        title: 'Search ScienceToStartup',
+        description: 'Find public ScienceToStartup guide records by name, topic, or paper identifier. Returns up to seven matching pages with summaries and links.',
+        annotations: { readOnlyHint: true },
+        inputSchema: {
+          type: 'object',
+          properties: { query: { type: 'string', minLength: 1, maxLength: 256 } },
+          required: ['query'],
+          additionalProperties: false
+        },
+        async execute({ query } = {}) {
+          if (typeof query !== 'string' || !query.trim() || query.length > 256) {
+            throw new TypeError('Enter a search query of 1 to 256 characters.');
+          }
+          if (!window.searchGuideRecords) {
+            const path = componentRetries ? '/home-search.js?retry=' + componentRetries : '/home-search.js';
+            try {
+              await import(path);
+              if (!window.searchGuideRecords) throw new Error('Search component unavailable.');
+            } catch (error) {
+              componentRetries++;
+              throw error;
+            }
+          }
+          return window.searchGuideRecords(query);
+        }
+      });
+    }
+    // A denied registration leaves the native search available.
+    registerGuideSearch().catch(() => {});
+  }
   opener.id = 'home-search-open';
   const historyField = 's2sHomeSearchReturn';
   const recoveryOpener = document.querySelector('[data-full-guide-search]');

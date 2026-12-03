@@ -1,0 +1,18 @@
+# ScienceToStartup research
+
+> The report *State of AI Data Labs and Human Feedback* examines AI data suppliers and the people who train and evaluate models. Its data files link research claims to public evidence.
+
+## Read the research
+
+- [Report and chapters](https://sciencetostartup.com/research/state-of-ai-data-labs/)
+- [Report in Markdown](https://sciencetostartup.com/publication/report.md)
+- [Research data](https://sciencetostartup.com/research/data/): Look up a claim or source and find the downloads for an edition.
+- [Corrections](https://sciencetostartup.com/research/corrections/): Check for an amendment before quoting a finding.
+
+## Use the data
+
+- [Research claims (CSV)](https://sciencetostartup.com/research/exports/research-assertions.csv): Each claim carries its date and links to evidence by source ID.
+- [Sources (CSV)](https://sciencetostartup.com/research/exports/research-sources.csv): Match a source ID to its original URL.
+- [Citation (CSL JSON)](https://sciencetostartup.com/publication/current-citation.csl.json): Cite the archived edition identified in this file.
+- [Reuse notes](https://sciencetostartup.com/publication/current-REUSE.md): Credit the source and record the version you used.
+- [Research feed (Atom)](https://sciencetostartup.com/research/atom.xml): Follow published research editions.
