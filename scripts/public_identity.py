@@ -25,7 +25,8 @@ def validate_identity(identity):
     if identity["origin"] != "https://sciencetostartup.com":
         raise ValueError("public identity: canonical origin changed")
     publisher = identity["publisher"]
-    if set(publisher) != {"id", "name", "given_names", "family_names", "url", "website", "type"} or publisher["type"] != "Person":
+    required_fields = {"id", "name", "given_names", "family_names", "url", "website", "type"}
+    if set(publisher) - {"profiles", "description"} != required_fields or publisher["type"] != "Person":
         raise ValueError("public identity: publisher must be the disclosed person")
     if publisher["name"] != publisher["given_names"] + " " + publisher["family_names"]:
         raise ValueError("public identity: citation author names disagree with the disclosed byline")
@@ -33,6 +34,11 @@ def validate_identity(identity):
         raise ValueError("public identity: publisher identifiers drifted")
     if not publisher["name"].strip() or not all(_https(publisher[k]) for k in ("id", "url", "website")):
         raise ValueError("public identity: invalid publisher")
+    profiles = publisher.get("profiles", [])
+    if not isinstance(profiles, list) or not all(isinstance(url, str) and _https(url) for url in profiles):
+        raise ValueError("public identity: invalid publisher profile")
+    if "description" in publisher and (not isinstance(publisher["description"], str) or not publisher["description"].strip()):
+        raise ValueError("public identity: invalid publisher description")
     repo = identity["repository"]
     if set(repo) != {"url", "owner", "name"} or repo["url"] != f'https://github.com/{repo["owner"]}/{repo["name"]}':
         raise ValueError("public identity: invalid repository")
@@ -65,7 +71,11 @@ def load_identity(root=ROOT):
 def publisher_node(identity=None):
     identity = identity or load_identity()
     person = identity["publisher"]
-    return {"@type": "Person", "@id": person["id"], "name": person["name"], "url": person["url"], "sameAs": [person["website"]]}
+    node = {"@type": "Person", "@id": person["id"], "name": person["name"], "url": person["url"],
+            "sameAs": [person["website"], *person.get("profiles", [])]}
+    if "description" in person:
+        node["description"] = person["description"]
+    return node
 
 
 def review_contributions(root=ROOT):

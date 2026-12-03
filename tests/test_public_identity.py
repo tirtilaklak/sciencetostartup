@@ -17,6 +17,16 @@ class PublicIdentityTests(unittest.TestCase):
         self.assertTrue(all(p["status"] != "verified_current" for p in identity["external_profiles"] if p["service"] != "GitHub"))
         self.assertEqual(review_contributions(), [])
 
+    def test_personal_profiles_are_distinct_from_company_affiliations(self):
+        identity = load_identity()
+        person = publisher_node(identity)
+        self.assertEqual(person["sameAs"], [identity["publisher"]["website"], "https://github.com/tirtilaklak",
+                                             "https://www.linkedin.com/in/musa-emin-ozdem/"])
+        self.assertIn("publishes ScienceToStartup", person["description"])
+        identity["publisher"].pop("profiles")
+        identity["publisher"].pop("description")
+        self.assertEqual(publisher_node(validate_identity(identity))["sameAs"], [identity["publisher"]["website"]])
+
     def test_publisher_and_review_claim_drift_is_rejected(self):
         for mutate in (lambda i: i["publisher"].update(type="Organization"),
                        lambda i: i["publisher"].update(url="https://example.com"),

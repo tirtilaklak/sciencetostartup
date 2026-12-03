@@ -1,0 +1,59 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:sciencetostartup.com:guide",
+      "displayName": "ScienceToStartup reader guide",
+      "type": "text/plain",
+      "url": "https://sciencetostartup.com/llms.txt",
+      "description": "An index of company profiles, paid work listings and published research on AI training data.",
+      "representativeQueries": [
+        "Where can I compare AI data suppliers?",
+        "Where can I find recorded pay for AI training work?"
+      ]
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:work-records",
+      "displayName": "Paid work records",
+      "type": "application/json",
+      "url": "https://sciencetostartup.com/work-routes.json",
+      "description": "Recorded terms and source links for training work and expert programs. The employer sets current pay and eligibility.",
+      "representativeQueries": [
+        "What pay units did these listings use?",
+        "Which source reported a program’s eligibility requirements?"
+      ]
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:daily",
+      "displayName": "Daily scan snapshots",
+      "type": "application/json",
+      "url": "https://sciencetostartup.com/daily/index.json",
+      "description": "Dates and URLs for published editions of the Daily scan.",
+      "representativeQueries": [
+        "What was in the latest published scan?",
+        "Where is the reading list for a particular date?"
+      ]
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:research",
+      "displayName": "Research reading and data guide",
+      "type": "text/plain",
+      "url": "https://sciencetostartup.com/research/llms.txt",
+      "description": "A guide to the research report, original evidence and citation files.",
+      "representativeQueries": [
+        "Where can I download the source table for the research?",
+        "How do I cite the report edition I used?"
+      ]
+    },
+    {
+      "identifier": "urn:air:sciencetostartup.com:research-claims",
+      "displayName": "Research claims",
+      "type": "text/csv",
+      "url": "https://sciencetostartup.com/research/exports/research-assertions.csv",
+      "description": "Research assertions with the date and source references for each claim.",
+      "representativeQueries": [
+        "Which source supports this finding?",
+        "What qualifications accompany a reported result?"
+      ]
+    }
+  ]
+}

@@ -22,6 +22,12 @@
   Content-Type: application/rss+xml; charset=utf-8
 /daily/feed.json
   Content-Type: application/feed+json; charset=utf-8
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: </>; rel="canonical"
+/404.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
 /publication/report.html
   X-Robots-Tag: noindex
 /publication/report

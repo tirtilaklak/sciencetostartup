@@ -44,7 +44,7 @@ TITLE_LIMIT = 59
 METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
-SITE_REVISED = "2026-11-23"
+SITE_REVISED = "2026-12-02"
 COMPANY_ID = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 ISO_DAY = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\b")
 ISO_MONTH = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])\b")
@@ -1087,12 +1087,14 @@ def page_node(page_type, title, description, canonical, modified, crumbs, **extr
     return node
 
 
-def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None):
+def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None):
     """One static page: its head tags, the site header, the body and the footer."""
     head = ['<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="color-scheme" content="light">\n',
             f"<title>{escape(title)}</title>\n<meta name=\"description\" content=\"{escape(description)}\">\n"]
     if robots: head.append(f'<meta name="robots" content="{escape(robots)}">\n')
     if canonical: head.append(f'<link rel="canonical" href="{escape(canonical)}">\n')
+    if markdown_url:
+        head.append(f'<link rel="alternate" type="text/markdown" href="{escape(markdown_url)}">\n')
     if canonical == ORIGIN + '/companies/':
         head.append('<script>document.documentElement.setAttribute("data-page-enhancement","pending");addEventListener("error",function(event){if(event.error||event.target.hasAttribute&&event.target.hasAttribute("data-page-enhancement-script"))document.documentElement.removeAttribute("data-page-enhancement")},true)</script>\n')
     if work_script is not None:
@@ -2294,12 +2296,14 @@ def render_not_found(research, directory_count=None):
     body = (f'<p class="eyebrow">Page not found</p>\n<h1>We could not find that page.</h1>\n'
             '<p class="lede">The link may be old or mistyped. Choose a current section or search the guide:</p>\n'
             f'<ul>{items}</ul>\n'
+            '<p><a type="application/xml" href="/sitemap.xml">Sitemap</a> · '
+            '<a type="text/markdown" href="/404.md">Page recovery links in Markdown</a></p>\n'
             '<details class="not-found-retirement"><summary>Looking for the former platform?</summary>'
             '<p>The earlier paper-commercialization platform and its tools are retired. Its API and MCP endpoint are unavailable.</p>'
             '<p>ScienceToStartup now publishes research on AI data companies and paid AI training work. '
             'Current paper records show evidence and review status; they do not restore the former platform’s scores or reports.</p>'
             '</details>\n')
-    return document(research, f"Page not found{SUFFIX}", "The page you asked for does not exist on ScienceToStartup.", "", body, robots="noindex")
+    return document(research, f"Page not found{SUFFIX}", "The page you asked for does not exist on ScienceToStartup.", "", body, robots="noindex", markdown_url="/404.md")
 
 # ---------------------------------------------------------------------------
 # Sitemap and the build entry point

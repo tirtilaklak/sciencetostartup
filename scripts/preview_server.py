@@ -13,9 +13,28 @@ class Server(ThreadingHTTPServer):
     daemon_threads = True
 
 
+def preview_handler(directory):
+    """Use the artifact's exact-path metadata while keeping the local cache policy."""
+    exact_headers = {}
+    source = Path(directory) / '_headers'
+    lines = source.read_text(encoding='utf-8').splitlines() if source.is_file() else []
+    route = None
+    for line in lines:
+        if not line.strip() or line.lstrip().startswith('#'):
+            continue
+        if not line[0].isspace():
+            route = line.strip()
+            continue
+        name, _, value = line.strip().partition(':')
+        if route and '*' not in route and name in ('Content-Type', 'Link', 'X-Robots-Tag'):
+            exact_headers.setdefault(route, {})[name] = value.strip()
+    return functools.partial(Handler, directory=directory, exact_headers=exact_headers)
+
+
 class Handler(BaseHTTPRequestHandler):
-    def __init__(self, *args, directory=None, **kwargs):
+    def __init__(self, *args, directory=None, exact_headers=None, **kwargs):
         self.directory = Path(directory).resolve()
+        self.exact_headers = exact_headers or {}
         super().__init__(*args, **kwargs)
 
     def log_message(self, *_):
@@ -47,12 +66,17 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404)
             return
         data = path.read_bytes()
+        headers = self.exact_headers.get(url.path, {}) if status == 200 else {}
         media = mimetypes.guess_type(str(path))[0] or 'application/octet-stream'
-        compress = 'gzip' in self.headers.get('Accept-Encoding', '') and (media.startswith('text/') or path.suffix in ('.js', '.json', '.svg', '.xml'))
+        content_type = headers.get('Content-Type', media + ('; charset=utf-8' if media.startswith('text/') else ''))
+        compress = 'gzip' in self.headers.get('Accept-Encoding', '') and (content_type.startswith('text/') or path.suffix in ('.js', '.json', '.svg', '.xml'))
         if compress:
             data = gzip.compress(data, compresslevel=6, mtime=0)
         self.send_response(status)
-        self.send_header('Content-Type', media + ('; charset=utf-8' if media.startswith('text/') else ''))
+        self.send_header('Content-Type', content_type)
+        for name, value in headers.items():
+            if name != 'Content-Type':
+                self.send_header(name, value)
         self.send_header('Content-Length', str(len(data)))
         self.send_header('Cache-Control', 'no-cache')
         self.send_header('Vary', 'Accept-Encoding')
@@ -71,7 +95,7 @@ def main():
     parser.add_argument('--directory', type=Path, required=True)
     parser.add_argument('--port', type=int, default=18769)
     args = parser.parse_args()
-    handler = functools.partial(Handler, directory=args.directory)
+    handler = preview_handler(args.directory)
     with Server(('127.0.0.1', args.port), handler) as server:
         print(f'Static audit artifact: {args.directory.resolve()} on port {args.port}', flush=True)
         try:

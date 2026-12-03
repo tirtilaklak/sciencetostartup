@@ -100,12 +100,30 @@ class PublicEntrypointTests(unittest.TestCase):
         self.assertLess(len(self.html.encode("utf-8")), 4 * 1024 * 1024,
                         "Entrypoint exceeds the observed 4 MiB web-fetch limit")
 
+    def test_schema_map_lists_the_published_rss_feeds(self):
+        from agent_discovery import write_feed_map
+        root = ET.parse(self.dist / "schemamap.xml").getroot()
+        ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9", "sf": "http://schema.org/schemas/schemafeed/0.1"}
+        feeds = []
+        for entry in root.findall("sm:url", ns):
+            url = entry.findtext("sm:loc", namespaces=ns)
+            self.assertEqual(entry.findtext("sf:contentType", namespaces=ns), "structuredData/rss")
+            path = url.removeprefix(ORIGIN + "/")
+            feeds.append(path)
+            rss = ET.parse(self.dist / path).getroot()
+            self.assertEqual((rss.tag, rss.get("version")), ("rss", "2.0"))
+        self.assertEqual(feeds, ["daily/feed.xml", "research/feed.xml", "research/corrections/feed.xml"])
+        with tempfile.TemporaryDirectory() as folder:
+            write_feed_map(Path(folder), ORIGIN)
+            self.assertFalse((Path(folder) / "schemamap.xml").exists())
+
     def test_real_crawler_files_identify_the_canonical_document(self):
         self.assertEqual(HeadLinks(self.html).canonicals, [ORIGIN + "/"])
         robots = (self.dist / "robots.txt").read_text()
         directives = [line.strip() for line in robots.splitlines() if line.strip()]
         self.assertEqual(directives,
-                         ["User-agent: *", "Allow: /", "Sitemap: " + ORIGIN + "/sitemap.xml"])
+                         ["User-agent: *", "Allow: /", "Sitemap: " + ORIGIN + "/sitemap.xml",
+                          "schemamap: " + ORIGIN + "/schemamap.xml"])
         root = ET.parse(self.dist / "sitemap.xml").getroot()
         namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
         self.assertEqual(root.tag, namespace + "urlset")
@@ -141,7 +159,7 @@ class PublicEntrypointTests(unittest.TestCase):
                 self.assertRegex(modified, r'^\d{4}-\d{2}-\d{2}$', loc)
         manifest = json.loads((self.dist / "manifest.json").read_text())["sha256"]
         robots_raw = (self.dist / "robots.txt").read_bytes()
-        self.assertEqual(robots_raw, (ROOT / "web/robots.txt").read_bytes())
+        self.assertTrue(robots_raw.startswith((ROOT / "web/robots.txt").read_bytes()))
         for name in ("robots.txt", "sitemap.xml", "favicon.ico", "404.html"):
             self.assertEqual(hashlib.sha256((self.dist / name).read_bytes()).hexdigest(), manifest[name])
         self.assertEqual((self.dist / "favicon.ico").read_bytes(), (ROOT / "web/favicon.ico").read_bytes())

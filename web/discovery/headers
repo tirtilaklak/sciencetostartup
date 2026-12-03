@@ -1,0 +1,10 @@
+/
+  Link: </index.md>; rel="alternate"; type="text/markdown", </.well-known/ard.json>; rel="ard"; type="application/ard+json", </llms.txt>; rel="describedby"; type="text/plain"
+/.well-known/ard.json
+  Content-Type: application/ard+json
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/research/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/agents.md
+  Content-Type: text/markdown; charset=utf-8

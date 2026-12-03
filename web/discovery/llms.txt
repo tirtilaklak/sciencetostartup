@@ -1,0 +1,17 @@
+# ScienceToStartup
+
+> ScienceToStartup is Musa Ozdem’s public-source field guide to the business of AI training data. It tracks what suppliers sell and what employers publish about paid training work.
+
+## When to use this guide
+
+- [Company profiles](https://sciencetostartup.com/companies/): Compare suppliers and follow a reported figure back to its source.
+- [Paid work](https://sciencetostartup.com/work/): Find a project or expert network. Check the employer’s page for current openings and pay.
+- [Daily scan](https://sciencetostartup.com/daily/): Read the latest published selection of research and company news.
+- [Research index for agents](https://sciencetostartup.com/research/llms.txt): Find the report, download its evidence or cite an edition.
+
+## Using the evidence
+
+- [Reader instructions](https://sciencetostartup.com/agents.md): How to check a company claim, interpret a pay figure or cite research.
+- [Methods](https://sciencetostartup.com/method/#method-notes): How the guide handles estimates and figures reported by companies.
+- [Site overview in Markdown](https://sciencetostartup.com/index.md)
+- [Resource catalog](https://sciencetostartup.com/.well-known/ard.json): Public files with their URLs and media types.
