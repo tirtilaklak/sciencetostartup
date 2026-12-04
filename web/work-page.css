@@ -177,8 +177,8 @@ main:not(:has(.work-page-filter-options[open])) .work-page-disclosures:not(:has(
  .work-listing-columns{display:none}
 }
 @media(min-width:760px) and (max-height:460px) and (orientation:landscape){
- .static-page:has(.work-page-intro) .site-header{min-height:44px;padding-block:4px}
- .static-page:has(.work-page-intro) .site-header>.site-nav{min-height:44px}
+ .static-page:has(.work-page-intro) .site-header{min-height:44px;padding-block:4px;column-gap:clamp(12px,1.5vw,24px)}
+ .static-page:has(.work-page-intro) .site-header>.site-nav{min-height:44px;column-gap:clamp(12px,1.5vw,24px)}
  .static-page:has(.work-page-intro) .site-header>.site-nav a{min-width:44px;justify-content:center}
  .static-page main:has(.work-page-intro){padding-top:4px}
  /* The heading shares a row with the breadcrumb when both fit. */
