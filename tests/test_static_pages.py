@@ -301,6 +301,7 @@ class StaticPageTests(unittest.TestCase):
         context = build_context(ROOT)
         from daily_scan import load_editions
         newest = max(newest, context['report']['updated_on'], context['graph']['as_of'][:10], *(row['date'] for row in load_editions(ROOT)))
+        about_review = json.loads((ROOT / "data/about-institutions.json").read_text())["reviewed_on"]
         from datetime import datetime, timezone
         from zoneinfo import ZoneInfo
         from research_operating_status import with_operating_status
@@ -325,6 +326,8 @@ class StaticPageTests(unittest.TestCase):
                 self.assertLessEqual(lastmod, max(newest, observed_day), loc)
                 page = self.dist / loc.removeprefix(ORIGIN).lstrip('/') / 'index.html'
                 self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
+            elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
+                self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
             else:
                 self.assertLessEqual(lastmod, newest, loc)
         # Events reviewed after the dataset change the pages that show them, and dateModified agrees with lastmod.
