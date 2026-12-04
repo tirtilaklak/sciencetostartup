@@ -3,7 +3,7 @@ title: "About"
 description: "How ScienceToStartup grades each claim and how to request a correction. Published by Musa Ozdem. The research data is free to download."
 canonical: "https://sciencetostartup.com/method/"
 url: "https://sciencetostartup.com/method/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # About

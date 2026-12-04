@@ -3,7 +3,7 @@ title: "Surge AI"
 description: "Surge AI uses expert work to train and test AI. It also builds practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/surge_ai/"
 url: "https://sciencetostartup.com/company/surge_ai/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Surge AI

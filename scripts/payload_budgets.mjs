@@ -237,7 +237,7 @@ export async function checkPayloadBudgets({dist, budgets, budgetsSha256 = null})
       manifestedFiles: Object.keys(artifact.manifest.sha256).length, checkedResourceReferences: referenceCount},
     compression: {...compression, method: 'sum of independently compressed HTTP payloads', node: process.version, zlib: process.versions.zlib},
     bootstrap: {files: bootstrap, total}, heroes, checks, problems,
-    note: 'The mobile Lighthouse report checks requests for the removed homepage portrait.',
+    note: 'The mobile Lighthouse report checks the portrait that the browser requests.',
   };
 }
 

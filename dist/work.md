@@ -3,7 +3,7 @@ title: "Paid work in AI training"
 description: "52 named listings and 21 expert networks and programs at 29 AI data companies, with published pay, requirements, sources and separate review dates."
 canonical: "https://sciencetostartup.com/work/"
 url: "https://sciencetostartup.com/work/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Paid work in AI training

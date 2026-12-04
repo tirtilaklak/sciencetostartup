@@ -39,8 +39,9 @@ SECTIONS = {"about": re.compile(r'<article\b[^>]*\bid="about"[^>]*>.*?</article>
 METHOD_CORRECTIONS = re.compile(r'<aside\b[^>]*\bid="corrections"[^>]*>.*?</aside>', re.S)
 # Every address that may ship, and the only places it may appear.
 ALLOWED = {
-    # The publisher's own address, only in the interactive About panel and native correction card.
-    "musaeminozdem@gmail.com": {"explore/index.html#about", "method/index.html#corrections"},
+    # The publisher's public address for corrections and consulting inquiries.
+    "musaeminozdem@gmail.com": {"explore/index.html#about", "method/index.html#corrections",
+                                "consulting/index.html", "consulting.md"},
     # Role address Bespoke Labs publishes for domain experts on https://bespokelabs.ai/contact
     # (checked 2026-10-23); the reviewed Work route cites that page. The same
     # record's complete research now also loads through its company detail asset.

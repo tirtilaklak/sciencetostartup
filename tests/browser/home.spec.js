@@ -44,7 +44,14 @@ test('home leads with the field guide and links dated examples to their sources'
       .toHaveAttribute('href', 'https://snorkel.ai/blog/data-2-0-and-the-research-era-of-ai-data/');
     const figure = await company.locator('.example-pay').boundingBox();
     expect(figure.y).toBeLessThan((await company.locator('.example-summary').boundingBox()).y);
-    if (viewport.width === 320) expect(figure.y).toBeLessThan(viewport.height);
+    const researchLink = main.getByRole('link', { name: 'Research', exact: true });
+    const portrait = main.getByRole('img', { name: 'Three monochrome portraits layered with equations and gold geometric lines' });
+    await expect(portrait).toBeVisible();
+    await expect.poll(() => portrait.evaluate(image => image.naturalWidth)).toBeGreaterThan(0);
+    const researchBox = await researchLink.boundingBox();
+    const portraitBox = await portrait.boundingBox();
+    expect(portraitBox.y).toBeGreaterThanOrEqual(researchBox.y + researchBox.height);
+    expect(portraitBox.y + portraitBox.height).toBeLessThan((await company.boundingBox()).y);
 
     const program = page.locator(recordedProgram);
     await expect(program).toBeVisible();
@@ -342,7 +349,7 @@ test.describe('home keyboard controls in compact viewports', () => {
       await page.evaluate(() => document.fonts.ready);
       const menu = page.locator('.home-menu');
       const nav = menu.getByRole('navigation', { name: 'Main' });
-      const menuLinks = ['Daily scan', 'Research', 'Companies', 'Paid work', 'About']
+      const menuLinks = ['Daily scan', 'Research', 'Consulting', 'Companies', 'Paid work', 'About']
         .map(name => nav.getByRole('link', { name, exact: true }));
       const target = page.locator(`main a[href="${path}"], footer a[href="${path}"]`).first();
 

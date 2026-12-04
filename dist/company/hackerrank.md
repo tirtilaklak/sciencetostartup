@@ -3,7 +3,7 @@ title: "HackerRank Bench"
 description: "HackerRank Bench sells software that tests developers’ skills. Its AI business also supplies coding data and practice tasks for AI."
 canonical: "https://sciencetostartup.com/company/hackerrank/"
 url: "https://sciencetostartup.com/company/hackerrank/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # HackerRank Bench

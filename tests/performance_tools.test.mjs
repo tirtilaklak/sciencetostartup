@@ -125,7 +125,7 @@ async function fixture(t) {
   const webp = Buffer.alloc(32);
   webp.write('RIFF', 0); webp.writeUInt32LE(24, 4); webp.write('WEBP', 8);
   const files = {
-    'index.html': '<!doctype html><script src="/home-runtime.js"></script>',
+    'index.html': '<!doctype html><script src="/home-runtime.js"></script><picture><source srcset="/assets/human-depth-portrait-400.webp 400w, /assets/human-depth-portrait-600.webp 600w"></picture>',
     'explore/index.html': '<!doctype html><script id="research-data" type="application/json">{"claims":[],"sources":[],"raw_inputs":[]}</script><script src="/js/data.12345678.js"></script><script src="/js/app.87654321.js"></script>',
     'work/index.html': '<!doctype html><p>Browse work</p>',
     'home-runtime.js': 'console.log("small runtime");',
@@ -173,8 +173,11 @@ test('fixed gates retain the approved limits across field-guide and research rou
   assert.equal(policy.payload.bootstrap.maximumGzipBytes, 360 * 1024);
   assert.equal(policy.payload.home.maximumGzipBytes, 12 * 1024);
   assert.equal(policy.payload.home.maximumRuntimeGzipBytes, 5 * 1024);
-  assert.deepEqual(policy.payload.home.heroVariants, []);
-  assert.equal(policy.payload.home.maximumSelectedMobileHeroBytes, 0);
+  assert.deepEqual(policy.payload.home.heroVariants.map(variant => [variant.role, variant.maximumBytes]), [
+    ['mobile', 150000],
+    ['desktop', 250000],
+  ]);
+  assert.equal(policy.payload.home.maximumSelectedMobileHeroBytes, 150000);
 });
 
 test('median does not convert missing or invalid measurements to passing zeros', () => {
@@ -313,13 +316,13 @@ test('payload checks sum independently compressed HTTP files and pass a valid ma
   assert.equal(report.budgetsSha256, policySha256);
 });
 
-test('homepage fails the payload gate if it references the removed portrait', async t => {
+test('homepage fails the payload gate if it omits the mobile portrait variant', async t => {
   const f = await fixture(t);
-  f.files['index.html'] += '<img src="/assets/human-depth-portrait-400.webp">';
+  f.files['index.html'] = f.files['index.html'].replace('/assets/human-depth-portrait-400.webp 400w, ', '');
   await f.save();
   const report = await checkPayloadBudgets({dist: f.directory, budgets: policy});
   assert.equal(report.passed, false);
-  assert(report.problems.includes('Home references a removed portrait asset: assets/human-depth-portrait-400.webp'));
+  assert(report.problems.includes('Home does not reference the mobile hero variant: assets/human-depth-portrait-400.webp'));
 });
 
 test('manifest validation rejects byte changes and unlisted assets', async t => {
@@ -340,7 +343,7 @@ test('full canonical graph fails even when its raw input slot is empty', async t
   assert(report.problems.includes('Complete canonical claim/source graph is embedded in bootstrap'));
 });
 
-test('mobile hero records flag bytes spent on the removed portrait even when manifested', () => {
+test('mobile hero records the selected portrait payload and its byte limit', () => {
   const artifact = {manifest: {sha256: {'assets/human-depth-portrait-600.webp': 'digest'}}};
   const lhr = {audits: {'network-requests': {details: {items: [{
     url: 'http://localhost/assets/human-depth-portrait-600.webp', resourceSize: 102940, transferSize: 103100,
@@ -349,7 +352,7 @@ test('mobile hero records flag bytes spent on the removed portrait even when man
   assert.equal(hero.path, 'assets/human-depth-portrait-600.webp');
   assert.equal(hero.manifested, true);
   assert.equal(hero.resourceBytes, 102940);
-  assert.equal(hero.maximumBytes, 0);
+  assert.equal(hero.maximumBytes, 150000);
 });
 
 test('served-artifact preflight compares decoded gzip bytes with the frozen manifest', async t => {

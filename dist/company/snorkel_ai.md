@@ -3,7 +3,7 @@ title: "Snorkel AI"
 description: "Snorkel AI builds specialist training data and tools to test AI. It also creates practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/snorkel_ai/"
 url: "https://sciencetostartup.com/company/snorkel_ai/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Snorkel AI

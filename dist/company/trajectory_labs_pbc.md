@@ -3,7 +3,7 @@ title: "Trajectory Labs, PBC"
 description: "Trajectory Labs, PBC builds tests that look for harmful AI behavior. It also creates practice tasks for AI training."
 canonical: "https://sciencetostartup.com/company/trajectory_labs_pbc/"
 url: "https://sciencetostartup.com/company/trajectory_labs_pbc/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Trajectory Labs, PBC

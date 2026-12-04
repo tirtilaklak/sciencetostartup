@@ -3,7 +3,7 @@ title: "Polymath"
 description: "Polymath builds simulated software tasks that train AI to complete extended engineering work."
 canonical: "https://sciencetostartup.com/company/polymath_ai_labs/"
 url: "https://sciencetostartup.com/company/polymath_ai_labs/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Polymath

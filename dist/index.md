@@ -3,7 +3,7 @@ title: "The business of AI training data"
 description: "Explore 95 AI data companies and paid AI training work with published pay and requirements. Read research and check the original sources."
 canonical: "https://sciencetostartup.com/"
 url: "https://sciencetostartup.com/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # The business of AI training data
@@ -13,6 +13,8 @@ See what suppliers sell. Check the pay and terms for training work.
 [Companies**95** profiles](https://sciencetostartup.com/companies/) [Paid work**73** listings and programs](https://sciencetostartup.com/work/) [ResearchPapers and data](https://sciencetostartup.com/research/)
 
 [Research report 12 Nov 2026 snapshot ## State of AI Data Labs and Human Feedback Prolific, for example, sells participant access and managed collection. Read the report](https://sciencetostartup.com/research/state-of-ai-data-labs/)
+
+   Three monochrome portraits layered with equations and gold geometric lines
 
 ## Selected company and work records
 

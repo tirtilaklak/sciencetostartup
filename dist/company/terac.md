@@ -3,7 +3,7 @@ title: "Terac"
 description: "Terac connects verified specialists with paid research and AI training work."
 canonical: "https://sciencetostartup.com/company/terac/"
 url: "https://sciencetostartup.com/company/terac/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Terac

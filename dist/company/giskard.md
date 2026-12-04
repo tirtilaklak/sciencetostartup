@@ -3,7 +3,7 @@ title: "Giskard"
 description: "Giskard tests business AI software for security weaknesses and unreliable answers."
 canonical: "https://sciencetostartup.com/company/giskard/"
 url: "https://sciencetostartup.com/company/giskard/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Giskard

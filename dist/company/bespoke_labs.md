@@ -3,7 +3,7 @@ title: "Bespoke Labs"
 description: "Bespoke Labs builds realistic practice tasks for AI programs that carry out work. Its tools help teams train and test those programs."
 canonical: "https://sciencetostartup.com/company/bespoke_labs/"
 url: "https://sciencetostartup.com/company/bespoke_labs/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Bespoke Labs

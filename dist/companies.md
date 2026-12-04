@@ -3,7 +3,7 @@ title: "AI data companies"
 description: "Profiles of 95 AI data companies, grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
 canonical: "https://sciencetostartup.com/companies/"
 url: "https://sciencetostartup.com/companies/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # AI data companies

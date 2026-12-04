@@ -3,7 +3,7 @@ title: "A.Team"
 description: "A.Team places experienced engineering teams inside businesses to build and run AI systems that carry out work."
 canonical: "https://sciencetostartup.com/company/a-team/"
 url: "https://sciencetostartup.com/company/a-team/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # A.Team

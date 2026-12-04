@@ -4,7 +4,7 @@
 The interactive guide is one large HTML document routed by URL fragments, so
 search engines see a single URL. This module writes small static pages: one per
 company at /company/<id>/, the company list at /companies/, the paid work
-listings at /work/, the method at /method/, the 404 page and the sitemap. Pages
+listings at /work/, consulting, the method at /method/, the 404 page and the sitemap. Pages
 embed no dataset and no application script. Every string is escaped and the
 output is deterministic, so rebuilds stay byte-identical.
 
@@ -44,7 +44,7 @@ TITLE_LIMIT = 59
 METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
-SITE_REVISED = "2026-12-02"
+SITE_REVISED = "2026-12-04"
 COMPANY_ID = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 ISO_DAY = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\b")
 ISO_MONTH = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])\b")
@@ -1002,7 +1002,11 @@ STYLE = (
     "@media(forced-colors:active){.ext::after{background:LinkText}}"
 )
 RIGHT_ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>'
-NAV = (("daily", "Daily scan", "/daily/"), ("research", "Research", "/research/"), ("companies", "Companies", "/companies/"), ("work", "Paid work", "/work/"), ("about", "About", "/method/#about"))
+NAV = (("daily", "Daily scan", "/daily/"), ("research", "Research", "/research/"),
+       ("consulting", "Consulting", "/consulting/"), ("companies", "Companies", "/companies/"),
+       ("work", "Paid work", "/work/"), ("about", "About", "/method/#about"))
+# Keep the navigation emitted with the frozen research editions.
+FROZEN_EDITION_NAV = tuple(item for item in NAV if item[0] != "consulting")
 
 
 def json_ld(payload):
@@ -1024,8 +1028,8 @@ def cta(href, label):
     return f'<a class="cta" href="{escape(href)}">{escape(label)}{RIGHT_ARROW}</a>'
 
 
-def site_header(current=None, state="page", *, browse_fallback=False, editorial=False):
-    links = "".join(f'<a href="{ORIGIN}{path}"' + (f' aria-current="{state}"' if key == current else "") + f">{label}</a>" for key, label, path in NAV)
+def site_header(current=None, state="page", *, browse_fallback=False, editorial=False, navigation=NAV):
+    links = "".join(f'<a href="{ORIGIN}{path}"' + (f' aria-current="{state}"' if key == current else "") + f">{label}</a>" for key, label, path in navigation)
     nav = f'<nav class="site-nav" aria-label="Main">{links}</nav>'
     search_label = "Browse" if browse_fallback else "Search"
     search_href = "/#browse-guide" if browse_fallback else "/?search=#browse-guide"
@@ -1087,7 +1091,7 @@ def page_node(page_type, title, description, canonical, modified, crumbs, **extr
     return node
 
 
-def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None):
+def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None, *, stylesheet=None):
     """One static page: its head tags, the site header, the body and the footer."""
     head = ['<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="color-scheme" content="light">\n',
             f"<title>{escape(title)}</title>\n<meta name=\"description\" content=\"{escape(description)}\">\n"]
@@ -1107,6 +1111,8 @@ def document(research, title, description, canonical, body, structured=None, cur
                     f'<meta property="og:image" content="{SHARE_IMAGE}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{escape(SHARE_ALT)}">\n'
                     f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{escape(title)}">\n<meta name="twitter:description" content="{escape(description)}">\n<meta name="twitter:image:alt" content="{escape(SHARE_ALT)}">\n')
     head.append('<link rel="stylesheet" href="/static-pages.css">\n<link rel="stylesheet" href="/field-guide.css">\n<link rel="stylesheet" href="/page-layout.css">\n')
+    if stylesheet:
+        head.append(f'<link rel="stylesheet" href="{escape(stylesheet)}">\n')
     if structured: head.append(f'<script type="application/ld+json">{json_ld(structured)}</script>\n')
     details_script = '<script src="/native-details.js" defer></script>\n' if re.search(r'class="[^"]*\b(?:company-dossier|method-page)\b', body) else ""
     search_exclusions = ("/research/editions/", "/research/data/assertions/", "/research/data/sources/")
@@ -1115,10 +1121,11 @@ def document(research, title, description, canonical, body, structured=None, cur
                      if canonical and not path.startswith(search_exclusions) else "")
     # Keep the archived Daily header markup in dated issues.
     browse_fallback = bool(search_script) and (path == "/daily/" or not path.startswith("/daily/"))
-    editorial = (path in ("/companies/", "/work/", "/research/", "/research/data/", "/daily/", "/method/")
+    editorial = (path in ("/companies/", "/work/", "/research/", "/research/data/", "/daily/", "/method/", "/consulting/")
                  or path.startswith("/research/state-of-ai-data-labs/")
                  or bool(re.fullmatch(r"/company/[^/]+/", path)))
-    header = site_header(current, state, browse_fallback=browse_fallback, editorial=editorial)
+    navigation = FROZEN_EDITION_NAV if path.startswith("/research/editions/") else NAV
+    header = site_header(current, state, browse_fallback=browse_fallback, editorial=editorial, navigation=navigation)
     return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note) + details_script + search_script + '</body>\n</html>\n'
 
 # ---------------------------------------------------------------------------
@@ -2293,6 +2300,19 @@ def render_method(research, sizes, modified):
     return document(research, title, description, canonical, "".join(body), structured, current="about")
 
 
+def render_consulting(research, modified, root):
+    title = "AI data and RLHF consulting"
+    description = "Consulting for AI training data, human feedback and model evaluation. Scope an RLHF pilot or compare suppliers."
+    canonical = ORIGIN + "/consulting/"
+    contact = cta(f"mailto:{CORRECTION_EMAIL}?subject={quote('AI data consulting')}", "Discuss a project")
+    template = (root / "web/consulting.html").read_text(encoding="utf-8")
+    body = '<div class="consulting wide">' + template.replace("{{PROJECT_CONTACT}}", contact) + "</div>"
+    crumbs = [("Overview", ORIGIN + "/"), ("Consulting", canonical)]
+    node = page_node("WebPage", title, description, canonical, modified, crumbs)
+    return document(research, title + SUFFIX, description, canonical, body, [node],
+                    current="consulting", stylesheet="/consulting.css")
+
+
 def reader_information(research, modified):
     """Contact and privacy pages share the guide's correction and publication policies."""
     contact = (
@@ -2424,6 +2444,8 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     method_modified = latest(research.as_of, SITE_REVISED) or research.as_of
     sizes = {path.name: file_size(path.stat().st_size) for path in sorted(destination.iterdir()) if path.is_file() and (path.suffix == ".csv" or path.name in {d[0] for d in DOWNLOADS})}
     pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified)}
+    pages["consulting"] = render_consulting(research, SITE_REVISED, root)
+    entries.append((f"{ORIGIN}/consulting/", SITE_REVISED))
     if not_found_markdown:
         info_pages = reader_information(research, method_modified)
         pages.update(info_pages)

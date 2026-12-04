@@ -3,7 +3,7 @@ title: "Labelbox"
 description: "Labelbox builds practice tasks and expert feedback for AI training. Its business software runs AI programs that carry out tasks."
 canonical: "https://sciencetostartup.com/company/labelbox/"
 url: "https://sciencetostartup.com/company/labelbox/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Labelbox

@@ -3,7 +3,7 @@ title: "Elorian"
 description: "Elorian researches AI systems that reason from images about physical space and design."
 canonical: "https://sciencetostartup.com/company/elorian/"
 url: "https://sciencetostartup.com/company/elorian/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Elorian

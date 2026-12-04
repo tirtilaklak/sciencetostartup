@@ -3,7 +3,7 @@ title: "AfterQuery"
 description: "AfterQuery turns professional expertise into AI training data and practice tasks. Annualized pace: more than $100M (9 Apr 2026)."
 canonical: "https://sciencetostartup.com/company/afterquery/"
 url: "https://sciencetostartup.com/company/afterquery/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # AfterQuery

@@ -3,7 +3,7 @@ title: "APTO"
 description: "APTO creates AI training data with specialist workers and its harBest software."
 canonical: "https://sciencetostartup.com/company/apto/"
 url: "https://sciencetostartup.com/company/apto/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # APTO

@@ -3,7 +3,7 @@ title: "Scale AI"
 description: "Scale AI provides expert training data and AI testing. It also builds AI applications for businesses and governments."
 canonical: "https://sciencetostartup.com/company/scale_ai/"
 url: "https://sciencetostartup.com/company/scale_ai/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Scale AI

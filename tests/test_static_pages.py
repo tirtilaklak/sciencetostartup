@@ -285,6 +285,7 @@ class StaticPageTests(unittest.TestCase):
         self.assertTrue(legacy <= set(locs))
         self.assertEqual(len(locs), len(set(locs)))
         self.assertIn(ORIGIN + '/research/', locs)
+        self.assertIn(ORIGIN + '/consulting/', locs)
         reviewed = self.events["reviewed_on"]
         profiles = json.loads((self.dist / "profile-content.json").read_text())["entries"]
         health = json.loads((ROOT / "data/business-health.json").read_text())
@@ -391,7 +392,9 @@ class StaticPageTests(unittest.TestCase):
             self.assertEqual(sorted(re.findall(r'/company/([^/]+)/"', related)), sorted(peers), cid)
 
     def test_header_footer_and_icons_are_shared_by_every_page(self):
-        expected_nav = [f"{ORIGIN}/daily/", f"{ORIGIN}/research/", f"{ORIGIN}/companies/", f"{ORIGIN}/work/", f"{ORIGIN}/method/#about"]
+        expected_nav = [f"{ORIGIN}{route}" for route in (
+            "/daily/", "/research/", "/consulting/", "/companies/", "/work/", "/method/#about",
+        )]
         for path in self.html_files():
             text, label = path.read_text(), str(path.relative_to(self.dist))
             facts = PageFacts(text)
@@ -413,6 +416,7 @@ class StaticPageTests(unittest.TestCase):
         self.assertIn('aria-current="page">Companies<', (self.dist / "companies/index.html").read_text())
         self.assertIn('aria-current="true">Companies<', self.pages["mercor"])
         self.assertIn('aria-current="page">Paid work<', (self.dist / "work/index.html").read_text())
+        self.assertIn('aria-current="page">Consulting<', (self.dist / "consulting/index.html").read_text())
 
     def test_footer_links_are_big_enough_to_tap_on_phones(self):
         """Coordinator C5: footer links were 16 px tall on phones; at 700 px and below each one is at least 44 px."""

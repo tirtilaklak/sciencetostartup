@@ -14,7 +14,7 @@ const chapterIds = ['executive-assessment', 'weekly-developments', 'market-struc
   'human-expertise-and-operations', 'commercial-evidence', 'governance',
   'buyer-decision-guides', 'research-outlook', 'methods-and-appendices'];
 const readingPages = chapterIds.map((id, index) => index ? reportPath + 'chapters/' + id + '/' : reportPath);
-const publicPages = ['/', '/daily/', '/daily/2026-11-16/', '/research/', ...readingPages, '/research/data/', '/review/', '/company/scale_ai/'];
+const publicPages = ['/', '/daily/', '/daily/2026-11-16/', '/research/', ...readingPages, '/research/data/', '/review/', '/consulting/', '/company/scale_ai/'];
 
 async function openRecordCorrection(page, report) {
   await page.goto(report);
@@ -573,7 +573,7 @@ test('at 320 pixels the public header, navigation and page fit without horizonta
     await expect(menu).toBeVisible();
     await menu.press('Enter');
     const nav = header.getByRole('navigation', { name: 'Main', exact: true });
-    for (const name of ['Daily scan', 'Research', 'Companies', 'Paid work', 'About']) {
+    for (const name of ['Daily scan', 'Research', 'Consulting', 'Companies', 'Paid work', 'About']) {
       const link = nav.getByRole('link', { name, exact: true });
       await expect(link, path).toBeVisible();
       const box = await link.boundingBox();
@@ -588,6 +588,7 @@ test('at 320 pixels the public header, navigation and page fit without horizonta
   // Advanced app flows stay available by hash; the primary site nav opens the native pages.
   for (const [name, target, heading] of [
     ['Daily scan', '/daily/', 'Daily scan'],
+    ['Consulting', '/consulting/', 'AI data and RLHF consulting'],
     ['Companies', '/companies/', 'AI data companies'],
     ['Paid work', '/work/', 'Paid work in AI training'],
     ['About', '/method/#about', 'About'],

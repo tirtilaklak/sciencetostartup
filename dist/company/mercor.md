@@ -3,7 +3,7 @@ title: "Mercor"
 description: "Mercor connects specialists with AI training and testing work. It also helps businesses put AI programs to work. Annualized pace: $2B (Jun 2026)."
 canonical: "https://sciencetostartup.com/company/mercor/"
 url: "https://sciencetostartup.com/company/mercor/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Mercor

@@ -3,7 +3,7 @@ title: "Alinia AI"
 description: "Alinia AI builds software that checks business AI against company rules and legal requirements."
 canonical: "https://sciencetostartup.com/company/alinia/"
 url: "https://sciencetostartup.com/company/alinia/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Alinia AI

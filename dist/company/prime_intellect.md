@@ -3,7 +3,7 @@ title: "Prime Intellect"
 description: "Prime Intellect provides computing resources and tools for teams that train and run their own AI systems. Annualized pace: more than $100M (8 Jul 2026)."
 canonical: "https://sciencetostartup.com/company/prime_intellect/"
 url: "https://sciencetostartup.com/company/prime_intellect/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Prime Intellect

@@ -3,7 +3,7 @@ title: "RWS / TrainAI"
 description: "RWS / TrainAI prepares AI training data in many languages. Specialists also review AI answers and test systems for harmful behavior."
 canonical: "https://sciencetostartup.com/company/rws_trainai/"
 url: "https://sciencetostartup.com/company/rws_trainai/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # RWS / TrainAI

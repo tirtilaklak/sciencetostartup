@@ -3,7 +3,7 @@ title: "AIXI Labs"
 description: "AIXI Labs studies the mathematics behind AI decision-making and ways to reduce AI risks."
 canonical: "https://sciencetostartup.com/company/aixi/"
 url: "https://sciencetostartup.com/company/aixi/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # AIXI Labs

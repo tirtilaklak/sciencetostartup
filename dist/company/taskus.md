@@ -3,7 +3,7 @@ title: "TaskUs"
 description: "TaskUs runs customer support and content safety services for other businesses. Its AI work supplies training data and tests AI systems."
 canonical: "https://sciencetostartup.com/company/taskus/"
 url: "https://sciencetostartup.com/company/taskus/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # TaskUs

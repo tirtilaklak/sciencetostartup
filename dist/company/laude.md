@@ -3,7 +3,7 @@ title: "Laude Institute / Terminal-Bench"
 description: "Laude Institute / Terminal-Bench funds public computing research and helps develop Terminal-Bench, which tests AI on practical computer tasks."
 canonical: "https://sciencetostartup.com/company/laude/"
 url: "https://sciencetostartup.com/company/laude/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Laude Institute / Terminal-Bench

@@ -3,7 +3,7 @@ title: "Ooak Data"
 description: "Ooak Data turns real business work into AI practice tasks while removing identifying details from the data."
 canonical: "https://sciencetostartup.com/company/ooak/"
 url: "https://sciencetostartup.com/company/ooak/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Ooak Data

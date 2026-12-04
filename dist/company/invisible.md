@@ -3,7 +3,7 @@ title: "Invisible Technologies"
 description: "Invisible Technologies combines expert data and AI testing with software that helps businesses automate their work."
 canonical: "https://sciencetostartup.com/company/invisible/"
 url: "https://sciencetostartup.com/company/invisible/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Invisible Technologies

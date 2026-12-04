@@ -3,7 +3,7 @@ title: "G2i"
 description: "G2i supplies experienced engineers who build AI practice tasks and training data. Their work also includes AI testing."
 canonical: "https://sciencetostartup.com/company/g2i/"
 url: "https://sciencetostartup.com/company/g2i/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # G2i

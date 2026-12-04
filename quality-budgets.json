@@ -57,8 +57,11 @@
       "maximumGzipBytes": 12288,
       "runtime": "home-runtime.js",
       "maximumRuntimeGzipBytes": 5120,
-      "heroVariants": [],
-      "maximumSelectedMobileHeroBytes": 0
+      "heroVariants": [
+        { "role": "mobile", "path": "assets/human-depth-portrait-400.webp", "maximumBytes": 150000 },
+        { "role": "desktop", "path": "assets/human-depth-portrait-600.webp", "maximumBytes": 250000 }
+      ],
+      "maximumSelectedMobileHeroBytes": 150000
     },
     "requireManifestCoverage": true,
     "verifyAllManifestDigests": true

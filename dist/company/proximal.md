@@ -3,7 +3,7 @@ title: "Proximal"
 description: "Proximal turns records of human and AI work into training data. Its tests measure AI performance on demanding technical tasks."
 canonical: "https://sciencetostartup.com/company/proximal/"
 url: "https://sciencetostartup.com/company/proximal/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Proximal

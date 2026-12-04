@@ -3,7 +3,7 @@ title: "Refresh"
 description: "Refresh creates software practice tasks for AI, including Blender (software for making and animating three-dimensional scenes)."
 canonical: "https://sciencetostartup.com/company/refresh/"
 url: "https://sciencetostartup.com/company/refresh/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Refresh

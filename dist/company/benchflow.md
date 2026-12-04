@@ -3,7 +3,7 @@ title: "BenchFlow"
 description: "BenchFlow builds practice tasks and tests for AI programs that carry out work. It also provides tools to run those tests."
 canonical: "https://sciencetostartup.com/company/benchflow/"
 url: "https://sciencetostartup.com/company/benchflow/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # BenchFlow

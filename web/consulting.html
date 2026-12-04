@@ -1,0 +1,64 @@
+<header class="consulting-hero">
+  <div class="consulting-hero-copy">
+    <h1>AI data and RLHF consulting</h1>
+    <p class="consulting-intro">I help model teams specify training data and test whether it improves the behavior they care about. Start with a focused pilot before committing to a larger collection.</p>
+    <div class="actions">
+      {{PROJECT_CONTACT}}
+      <a class="consulting-link" href="#services">Explore services</a>
+    </div>
+  </div>
+  <figure class="consulting-example">
+    <figcaption>Example preference task</figcaption>
+    <p>Which answer preserves what Snorkel AI reported?</p>
+    <dl>
+      <div><dt>Answer A</dt><dd>Snorkel AI reported an annualized revenue run rate above $375 million.</dd></div>
+      <div><dt>Answer B</dt><dd>Snorkel AI reported $375 million in annual revenue.</dd></div>
+    </dl>
+    <p class="consulting-example-note">Prefer A. A run rate and reported annual revenue measure different things.</p>
+    <a href="/company/snorkel_ai/">See the company record</a>
+  </figure>
+</header>
+
+<section class="consulting-section" id="services" aria-labelledby="services-heading">
+  <h2 id="services-heading">Where I can help</h2>
+  <div class="consulting-services">
+    <article>
+      <h3>Training data design</h3>
+      <p>Audit a sample for gaps and inconsistent labels. Turn the findings into a collection spec with examples and acceptance checks.</p>
+    </article>
+    <article>
+      <h3>Human feedback for RLHF</h3>
+      <p>Design response comparisons for reinforcement learning from human feedback. Run a small pilot with a ranking rubric and review where annotators disagree.</p>
+    </article>
+    <article>
+      <h3>Model evaluation</h3>
+      <p>Build a held-out test set around failures that matter to your product. Use a scorecard to see where a model change helps and where it introduces regressions.</p>
+    </article>
+    <article>
+      <h3>Supplier diligence</h3>
+      <p>Compare data vendors against the work you need done. Get a sourced shortlist and questions to use in vendor calls.</p>
+    </article>
+  </div>
+</section>
+
+<section class="consulting-section consulting-pilot" aria-labelledby="pilot-heading">
+  <h2 id="pilot-heading">Start with one model failure</h2>
+  <div>
+    <p>Bring a few examples of the behavior you want to change. We’ll agree on what a good answer looks like and how to judge it.</p>
+    <p>A pilot gives you reviewed examples and a record of where reviewers disagreed. Use that evidence to decide whether to revise the task or collect more data.</p>
+  </div>
+</section>
+
+<aside class="consulting-research" aria-labelledby="research-heading">
+  <div>
+    <h2 id="research-heading">The research behind the work</h2>
+    <p>ScienceToStartup tracks AI data suppliers and publishes the sources behind its company records.</p>
+  </div>
+  <a class="consulting-link" href="/research/state-of-ai-data-labs/">Read the AI data and human feedback report</a>
+</aside>
+
+<section class="consulting-contact" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Tell me what you’re building</h2>
+  <p>Email Musa Ozdem with the model task and the behavior you want to improve. A short description is enough to start.</p>
+  {{PROJECT_CONTACT}}
+</section>

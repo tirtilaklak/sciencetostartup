@@ -3,7 +3,7 @@ title: "Sama"
 description: "Sama uses people to label and check training data. It also tests AI performance on image and other data."
 canonical: "https://sciencetostartup.com/company/sama/"
 url: "https://sciencetostartup.com/company/sama/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Sama

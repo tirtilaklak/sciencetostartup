@@ -3,7 +3,7 @@ title: "micro1"
 description: "micro1 uses specialist knowledge to create AI training data and realistic practice tasks. It also tests how AI performs those tasks."
 canonical: "https://sciencetostartup.com/company/micro1/"
 url: "https://sciencetostartup.com/company/micro1/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # micro1

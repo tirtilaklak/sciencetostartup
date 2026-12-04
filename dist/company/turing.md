@@ -3,7 +3,7 @@ title: "Turing"
 description: "Turing uses specialist knowledge to build AI training data and practice tasks. It also helps businesses use AI in their existing work."
 canonical: "https://sciencetostartup.com/company/turing/"
 url: "https://sciencetostartup.com/company/turing/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Turing

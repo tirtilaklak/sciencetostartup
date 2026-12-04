@@ -3,7 +3,7 @@ title: "Contact ScienceToStartup"
 description: "Send Musa Ozdem a source-backed correction, a review or a request about a public record."
 canonical: "https://sciencetostartup.com/contact/"
 url: "https://sciencetostartup.com/contact/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Contact ScienceToStartup

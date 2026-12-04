@@ -3,7 +3,7 @@ title: "Pareto AI"
 description: "Pareto AI uses specialists’ judgment to create AI training data and tests."
 canonical: "https://sciencetostartup.com/company/pareto/"
 url: "https://sciencetostartup.com/company/pareto/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Pareto AI

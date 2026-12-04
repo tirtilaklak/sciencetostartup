@@ -3,7 +3,7 @@ title: "Prolific"
 description: "Prolific connects researchers and AI teams with verified participants who are paid to provide feedback."
 canonical: "https://sciencetostartup.com/company/prolific/"
 url: "https://sciencetostartup.com/company/prolific/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Prolific

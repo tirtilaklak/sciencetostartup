@@ -3,7 +3,7 @@ title: "Abundant"
 description: "Abundant builds simulated tasks and training data for AI programs that carry out work."
 canonical: "https://sciencetostartup.com/company/abundant_ai/"
 url: "https://sciencetostartup.com/company/abundant_ai/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Abundant

@@ -3,7 +3,7 @@ title: "Appen"
 description: "Appen uses people to prepare and check AI training data. Its work includes speech data and AI programs that act in the physical world."
 canonical: "https://sciencetostartup.com/company/appen/"
 url: "https://sciencetostartup.com/company/appen/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Appen

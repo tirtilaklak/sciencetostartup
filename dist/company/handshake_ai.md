@@ -3,7 +3,7 @@ title: "Handshake AI"
 description: "Handshake AI brings professionals into AI training and testing work. Their expertise also shapes practice tasks for AI."
 canonical: "https://sciencetostartup.com/company/handshake_ai/"
 url: "https://sciencetostartup.com/company/handshake_ai/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Handshake AI

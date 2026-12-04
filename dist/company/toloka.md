@@ -3,7 +3,7 @@ title: "Toloka"
 description: "Toloka uses specialist work to create training data and test AI. It also builds practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/toloka/"
 url: "https://sciencetostartup.com/company/toloka/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Toloka

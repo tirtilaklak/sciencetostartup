@@ -3,7 +3,7 @@ title: "iMerit / EXL"
 description: "iMerit / EXL combines specialist workers and software to prepare AI training data and test AI systems. Revenue: about $59M (1 Apr 2025 to 31 Mar 2026)."
 canonical: "https://sciencetostartup.com/company/imerit/"
 url: "https://sciencetostartup.com/company/imerit/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # iMerit / EXL
