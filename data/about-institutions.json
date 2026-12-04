@@ -1,0 +1,68 @@
+{
+  "reviewed_on": "2026-12-04",
+  "groups": [
+    {
+      "country": "Türkiye",
+      "institutions": [
+        {
+          "name": "Sabancı Holding",
+          "description": "A Turkish group with investments in Akbank and Enerjisa. Its other businesses include building materials and retail.",
+          "url": "https://www.sabanci.com/en/about-us/detail/Sabanci-Holding/117/129/0",
+          "logo": "sabanci-holding.svg",
+          "logo_source": "https://www.sabanci.com/en/images/logo/sabanci_logo1.svg"
+        },
+        {
+          "name": "Yıldız Holding",
+          "description": "A Turkish group in food manufacturing and retail. Its brands include Ülker.",
+          "url": "https://www.yildizholding.com.tr/en/corporate/about-us",
+          "logo": "yildiz-holding.svg",
+          "logo_source": "https://www.yildizholding.com.tr/Templates/Default/assets/img/logo.svg",
+          "reported_fact": {
+            "text": "TRY 657.8 billion in 2025 consolidated sales",
+            "url": "https://www.yildizholding.com.tr/documents/rapor/yh_surdurulebilirlik_raporu_2025.pdf#page=79"
+          }
+        },
+        {
+          "name": "ENKA İnşaat ve Sanayi",
+          "description": "A Turkish engineering and construction group with projects in Türkiye and abroad.",
+          "url": "https://www.enka.com/about-us/company-profile/",
+          "logo": "enka.svg",
+          "logo_source": "https://www.enka.com/wp-content/uploads/revslider/enka_media/ENKA-Logo_final-1.svg"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "institutions": [
+        {
+          "name": "Asset Management One",
+          "description": "A Japanese asset manager formed by combining businesses from Mizuho Financial Group and Dai-ichi Life Group.",
+          "url": "https://www.am-one.co.jp/english/company/about/quick-facts/",
+          "logo": "asset-management-one.svg",
+          "logo_source": "https://www.am-one.co.jp/common/images/common/img-header-logo-en.svg"
+        },
+        {
+          "name": "Daiwa Asset Management",
+          "description": "A Daiwa Securities Group company that manages investment trusts and ETFs.",
+          "url": "https://www.jpx.co.jp/english/equities/products/etfs/mgt-companies/index.html#heading_27",
+          "logo": "daiwa-asset-management.svg",
+          "logo_source": "https://www.daiwa-am.co.jp/assets/images/header--logo_link_img-dam.svg"
+        },
+        {
+          "name": "Amova Asset Management",
+          "description": "A global asset manager based in Japan. It changed its name from Nikko Asset Management in 2025.",
+          "url": "https://global.amova-am.com/institutional/about-us",
+          "logo": "amova-asset-management.svg",
+          "logo_source": "https://global.amova-am.com/images/default-source/global-library/logos/nam_website_logo.svg?sfvrsn=ac8df17a_4"
+        },
+        {
+          "name": "Nissay Asset Management",
+          "description": "A wholly owned subsidiary of Nippon Life Insurance Company. It uses Nippon Life Asset Management as its English brand.",
+          "url": "https://www.nam.co.jp/english/companyprofile.html",
+          "logo": "nippon-life-asset-management.svg",
+          "logo_source": "https://www.nam.co.jp/english/common/images/logo.svg"
+        }
+      ]
+    }
+  ]
+}

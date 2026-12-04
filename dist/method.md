@@ -1,14 +1,55 @@
 ---
 title: "About"
-description: "How ScienceToStartup grades each claim and how to request a correction. Published by Musa Ozdem. The research data is free to download."
+description: "Musa Ozdem publishes ScienceToStartup, a guide to AI data companies and paid work. Browse the directory and learn how we check sources."
 canonical: "https://sciencetostartup.com/method/"
 url: "https://sciencetostartup.com/method/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # About
 
-A public-source guide to AI data companies and paid work, published by Musa Ozdem.
+The work behind AI training
+
+ScienceToStartup is a public-source guide to AI data companies and paid work. Published by [Musa Ozdem](https://musaeminozdem.com).
+
+[Read the research](https://sciencetostartup.com/research/)[Browse the directory](https://sciencetostartup.com/method/#investors)
+
+## Companies and investors
+
+A reference list of Turkish business groups and Japanese asset managers.
+
+### Türkiye
+
+- #### [Sabancı Holding](https://www.sabanci.com/en/about-us/detail/Sabanci-Holding/117/129/0)
+
+  A Turkish group with investments in Akbank and Enerjisa. Its other businesses include building materials and retail.
+- #### [Yıldız Holding](https://www.yildizholding.com.tr/en/corporate/about-us)
+
+  A Turkish group in food manufacturing and retail. Its brands include Ülker.
+
+  [TRY 657.8 billion in 2025 consolidated sales](https://www.yildizholding.com.tr/documents/rapor/yh_surdurulebilirlik_raporu_2025.pdf#page=79)
+- #### [ENKA İnşaat ve Sanayi](https://www.enka.com/about-us/company-profile/)
+
+  A Turkish engineering and construction group with projects in Türkiye and abroad.
+
+### Japan
+
+- #### [Asset Management One](https://www.am-one.co.jp/english/company/about/quick-facts/)
+
+  A Japanese asset manager formed by combining businesses from Mizuho Financial Group and Dai-ichi Life Group.
+- #### [Daiwa Asset Management](https://www.jpx.co.jp/english/equities/products/etfs/mgt-companies/index.html#heading_27)
+
+  A Daiwa Securities Group company that manages investment trusts and ETFs.
+- #### [Amova Asset Management](https://global.amova-am.com/institutional/about-us)
+
+  A global asset manager based in Japan. It changed its name from Nikko Asset Management in 2025.
+- #### [Nissay Asset Management](https://www.nam.co.jp/english/companyprofile.html)
+
+  A wholly owned subsidiary of Nippon Life Insurance Company. It uses Nippon Life Asset Management as its English brand.
+
+## Research methods
+
+How we check sources and what the data covers.
 
 **How we check figures**
 

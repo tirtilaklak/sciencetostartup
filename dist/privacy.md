@@ -3,7 +3,7 @@ title: "Privacy at ScienceToStartup"
 description: "How the guide counts visits, publishes public-source records and handles correction submissions."
 canonical: "https://sciencetostartup.com/privacy/"
 url: "https://sciencetostartup.com/privacy/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-04"
 ---
 
 # Privacy at ScienceToStartup

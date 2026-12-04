@@ -2206,10 +2206,32 @@ DOWNLOADS = (("research.json", "JSON", "application/json", "The core research da
 GRADES = (("A", "Public filing, independent evidence or buyer confirmation."), ("B", "The company, an investor or another named first-hand source says it."), ("C", "Reporting by others, an estimate, or indirect evidence."), ("U", "Not confirmed. The fact may be undisclosed or still unresolved."))
 
 
-def render_method(research, sizes, modified):
+def institution_directory(groups):
+    body = ['<section class="method-institutions" id="investors" aria-labelledby="institutions-title">'
+            '<div class="method-section-heading"><h2 id="institutions-title">Companies and investors</h2>'
+            '<p>A reference list of Turkish business groups and Japanese asset managers.</p></div>']
+    for group in groups:
+        body.append(f'<h3>{escape(group["country"])}</h3><ul class="method-institution-grid" role="list">')
+        for institution in group["institutions"]:
+            name = institution["name"]
+            details = f'<p>{escape(institution["description"])}</p>'
+            if fact := institution.get("reported_fact"):
+                details += f'<p class="method-institution-fact">{external_link(fact["url"], fact["text"])}</p>'
+            body.append('<li><div class="method-institution-mark">'
+                        f'<img src="/assets/institutions/{escape(institution["logo"])}" alt="" '
+                        'width="160" height="48" loading="lazy" decoding="async"></div>'
+                        f'<h4>{external_link(institution["url"], name)}</h4>{details}</li>')
+        body.append('</ul>')
+    body.append('</section>\n')
+    return ''.join(body)
+
+
+def render_method(research, sizes, modified, institution_groups=None):
     data, canonical = research.data, f"{ORIGIN}/method/"
+    if institution_groups is None:
+        institution_groups = read_json(ROOT / "data/about-institutions.json")["groups"]
     title = f"About{SUFFIX}"
-    description = f"How {SITE_NAME} grades each claim and how to request a correction. Published by {PUBLISHER_NAME}. The research data is free to download."
+    description = f"{PUBLISHER_NAME} publishes {SITE_NAME}, a guide to AI data companies and paid work. Browse the directory and learn how we check sources."
     crumbs = [("Overview", f"{ORIGIN}/"), ("About", canonical)]
     year = re.match(r"[0-9]{4}", research.as_of)
     claims = data.get("claims", [])
@@ -2220,8 +2242,16 @@ def render_method(research, sizes, modified):
     email_link = f"mailto:{CORRECTION_EMAIL}?subject={subject}&body={request}"
     github_link = PUBLIC_IDENTITY["repository"]["url"] + "/issues/new?template=correction.yml"
     body = ['<link rel="stylesheet" href="/method-page.css">\n<div class="method-page">\n',
-            '<header class="method-intro"><h1 id="about">About</h1>\n'
-            f'<p>A public-source guide to AI data companies and paid work, published by {escape(PUBLISHER_NAME)}.</p></header>\n',
+            '<header class="method-intro"><div class="method-lead"><h1 id="about">About</h1>\n'
+            '<p class="method-title">The work behind AI training</p>'
+            '<p class="method-deck">ScienceToStartup is a public-source guide to AI data companies and paid work. '
+            f'Published by {external_link(PUBLIC_IDENTITY["publisher"]["website"], PUBLISHER_NAME)}.</p>'
+            f'<div class="method-intro-links">{cta("/research/", "Read the research")}'
+            '<a href="#investors">Browse the directory</a></div></div>'
+            '<div class="method-cover" aria-hidden="true"><span></span></div></header>\n',
+            institution_directory(institution_groups),
+            '<section class="method-reference" aria-labelledby="methods"><div class="method-section-heading">'
+            '<h2 id="methods">Research methods</h2><p>How we check sources and what the data covers.</p></div>',
             '<div class="method-sections">',
             '<details class="method-detail" id="method-notes"><summary>How we check figures</summary><div class="method-detail-body"><h2 id="figures">How figures are shown</h2>\n'
             '<p>Each claim links to its evidence. Missing figures stay unknown.</p><ul>'
@@ -2270,7 +2300,7 @@ def render_method(research, sizes, modified):
                 f'<p>{escape(WORK_DISCLOSURE)}</p>\n'
                 f'<p><strong>Disclosure.</strong> {disclosure_html()}</p>\n'
                 '<p><strong>Personal data and removal.</strong> Company profiles name founders and executives from public company sources only. Profiles do not show personal contact details. If you are named here and want a record corrected or removed, <a href="#corrections">send a correction request</a>. '
-                f'{VISITS_NOTE}</p></div></details></div>\n'
+                f'{VISITS_NOTE}</p></div></details></div></section>\n'
                 '<aside id="corrections" tabindex="-1" aria-labelledby="corrections-title"><h2 id="corrections-title">Corrections</h2>'
                 '<p>Include the record or page link, what needs correcting, and a source. We review requests within seven days.</p>'
                 '<p id="correction-record" hidden>Record to correct <a href="#corrections"></a></p>'
@@ -2421,9 +2451,10 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
             company_entries.append((f"{ORIGIN}/company/{cid}/work-sources/", modified))
     index_modified = latest(research.as_of, SITE_REVISED, *reviewed, *((e.get("current_facts") or {}).get("reviewed_on") for e in profile_by_id.values()), (business_health or {}).get("dashboard_curated_on"), (current_companies or {}).get("reviewed_on")) or research.as_of
     work_modified = latest(research.as_of, SITE_REVISED, *(d for r in routes for d in route_dates(r))) or research.as_of
-    method_modified = latest(research.as_of, SITE_REVISED) or research.as_of
+    institutions = read_json(root / "data/about-institutions.json")
+    method_modified = latest(research.as_of, SITE_REVISED, institutions["reviewed_on"]) or research.as_of
     sizes = {path.name: file_size(path.stat().st_size) for path in sorted(destination.iterdir()) if path.is_file() and (path.suffix == ".csv" or path.name in {d[0] for d in DOWNLOADS})}
-    pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified)}
+    pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
     if not_found_markdown:
         info_pages = reader_information(research, method_modified)
         pages.update(info_pages)
