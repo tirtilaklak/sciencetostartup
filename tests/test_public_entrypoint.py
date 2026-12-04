@@ -130,7 +130,7 @@ class PublicEntrypointTests(unittest.TestCase):
         locs = [node.text for node in root.iter(namespace + "loc")]
         companies = json.loads((ROOT / "data/canonical.json").read_text())["companies"]
         self.assertEqual(locs[0], ORIGIN + "/", "The app document stays first")
-        guide_pages = {ORIGIN + path for path in ("/", "/companies/", "/work/", "/method/", "/contact/", "/privacy/")}
+        guide_pages = {ORIGIN + path for path in ("/", "/companies/", "/work/", "/method/", "/contact/", "/privacy/", "/consulting/")}
         self.assertTrue(guide_pages.issubset(locs))
         self.assertEqual(len(locs), len(set(locs)), "Every canonical URL appears once")
         research_locs = [loc for loc in locs if "/research/" in loc or loc.endswith("/review/")]
