@@ -30,7 +30,7 @@ test.describe('Explore without JavaScript', () => {
     }
     await page.keyboard.press('Enter');
     await expect(menu).toHaveAttribute('open', '');
-    for (const name of ['Daily scan', 'Research', 'Companies']) {
+    for (const name of ['Daily scan', 'Research', 'Consulting', 'Companies']) {
       await page.keyboard.press('Tab');
       await expect(nav.getByRole('link', { name, exact: true })).toBeFocused();
     }
