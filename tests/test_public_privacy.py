@@ -40,7 +40,7 @@ METHOD_CORRECTIONS = re.compile(r'<aside\b[^>]*\bid="corrections"[^>]*>.*?</asid
 # Every address that may ship, and the only places it may appear.
 ALLOWED = {
     # The publisher's public address for corrections and consulting inquiries.
-    "musaeminozdem@gmail.com": {"explore/index.html#about", "method/index.html#corrections",
+    "musa@sciencetostartup.com": {"explore/index.html#about", "method/index.html#corrections",
                                 "consulting/index.html", "consulting.md"},
     # Role address Bespoke Labs publishes for domain experts on https://bespokelabs.ai/contact
     # (checked 2026-10-23); the reviewed Work route cites that page. The same
@@ -171,7 +171,7 @@ def places(dist):
 class PrivacySectionTests(unittest.TestCase):
     def test_native_contact_allowlist_stays_within_the_correction_card(self):
         """The public publisher contact must not make the rest of Method an allowed email location."""
-        address = "musaeminozdem@gmail.com"
+        address = "musa@sciencetostartup.com"
         with tempfile.TemporaryDirectory(prefix="privacy-sections-") as directory:
             root = Path(directory)
             (root / "method").mkdir()

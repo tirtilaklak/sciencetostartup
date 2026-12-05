@@ -37,7 +37,7 @@ SUFFIX = f" · {SITE_NAME}"
 from public_identity import load_identity, publisher_node
 PUBLIC_IDENTITY = load_identity()
 PUBLISHER_NAME = PUBLIC_IDENTITY["publisher"]["name"]
-CORRECTION_EMAIL = "musaeminozdem@gmail.com"
+CORRECTION_EMAIL = "musa@sciencetostartup.com"
 DESCRIPTION_LIMIT = 155
 # Search results show about 60 characters of a title, so every title stays under 60.
 TITLE_LIMIT = 59

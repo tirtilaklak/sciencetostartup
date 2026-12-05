@@ -10,7 +10,7 @@ last-updated: "2026-12-04"
 
 ScienceToStartup helps AI teams design training data and evaluate how their models perform on real tasks. We start with a small pilot focused on one behavior you want to improve.
 
-[Discuss a project](mailto:musaeminozdem@gmail.com?subject=AI%20data%20consulting) [Explore services](https://sciencetostartup.com/consulting/#services)
+[Discuss a project](mailto:musa@sciencetostartup.com?subject=AI%20data%20consulting) [Explore services](https://sciencetostartup.com/consulting/#services)
 
 ## Consulting services
 
@@ -46,4 +46,4 @@ Our report documents what suppliers sell and how they collect human feedback.
 
 Send us a short description of the model task and what needs to improve.
 
- [Discuss a project](mailto:musaeminozdem@gmail.com?subject=AI%20data%20consulting)
+ [Discuss a project](mailto:musa@sciencetostartup.com?subject=AI%20data%20consulting)
