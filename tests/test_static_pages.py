@@ -525,7 +525,7 @@ class StaticPageTests(unittest.TestCase):
             if path.relative_to(self.dist).as_posix() == "method/index.html":
                 pattern = r'<aside\b[^>]*\bid="corrections"[^>]*>.*?</aside>'
                 contact = re.search(pattern, text, re.S).group(0)
-                self.assertEqual(set(EMAIL.findall(contact)), {"musaeminozdem@gmail.com"})
+                self.assertEqual(set(EMAIL.findall(contact)), {"musa@sciencetostartup.com"})
                 self.assertNotIn("hidden", contact.split(">", 1)[0])
                 hrefs = [anchor.get("href") for anchor in PageFacts(contact).anchors]
                 mail, = (urlsplit(href) for href in hrefs if href.startswith("mailto:"))
