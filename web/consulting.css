@@ -10,22 +10,18 @@
 }
 
 .consulting-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
-  align-items: center;
-  gap: clamp(24px, 5vw, 72px);
-  padding-block: clamp(24px, 5vw, 72px);
+  padding-block: clamp(28px, 6vw, 76px);
 }
 
 .static-page main .consulting h1 {
-  max-width: 12ch;
+  max-width: none;
   margin-bottom: 20px;
   font: 400 clamp(3rem, 6.4vw, 5.5rem)/.97 var(--print-display);
   letter-spacing: -.025em;
 }
 
 .consulting-intro {
-  max-width: 46ch;
+  max-width: 62ch;
   margin-bottom: 24px;
   color: var(--muted);
   font-size: clamp(1rem, 1.5vw, 1.125rem);
@@ -42,39 +38,6 @@
   min-height: 44px;
   font-size: .9375rem;
 }
-
-.consulting-example {
-  margin: 0;
-  padding: clamp(20px, 3.2vw, 36px);
-  background: var(--print-ink);
-  color: var(--print-paper);
-}
-
-.consulting-example figcaption {
-  margin-bottom: 14px;
-  color: #e2cc90;
-  font-size: .875rem;
-  font-weight: 600;
-}
-
-.consulting-example > p:first-of-type {
-  font: 400 clamp(1.6rem, 2.3vw, 2.15rem)/1.08 var(--print-display);
-}
-
-.consulting-example dl { margin: 18px 0; }
-.consulting-example dl > div { padding: 10px 0; border-top: 1px solid #72847b; }
-.consulting-example dl > div:last-child { border-bottom: 1px solid #72847b; }
-.consulting-example dt { color: #e2cc90; font-size: .75rem; font-weight: 600; }
-.consulting-example dd { margin: 3px 0 0; font-size: .9375rem; line-height: 1.45; }
-.consulting-example-note { margin: 0; font-size: .875rem; }
-.consulting-example a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: #f0d99d;
-  font-size: .875rem;
-}
-.consulting-example a:focus-visible { outline-color: #f0d99d; }
 
 .consulting-section {
   padding-block: clamp(28px, 5vw, 64px);
@@ -111,6 +74,6 @@
 .consulting-contact p { max-width: 56ch; margin-bottom: 20px; }
 
 @media (max-width: 700px) {
-  .consulting-hero, .consulting-services, .consulting-pilot, .consulting-research { grid-template-columns: 1fr; }
+  .consulting-services, .consulting-pilot, .consulting-research { grid-template-columns: 1fr; }
   .consulting-research .consulting-link { justify-self: start; }
 }

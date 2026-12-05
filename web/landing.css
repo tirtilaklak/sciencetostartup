@@ -162,7 +162,8 @@
 .home-portrait {
   display: block;
   box-sizing: border-box;
-  width: min(100%, 320px);
+  width: min(100%, 672px);
+  margin-inline: auto;
   margin-block-end: clamp(20px, 3vw, 36px);
   padding: 4px;
   background: #151614;
@@ -287,7 +288,6 @@
     font-size: clamp(3rem, 11.5vw, 4.75rem);
   }
   .hero .hero-intro { margin-bottom: 15px; font-size: 1rem; }
-  .home-portrait { width: min(100%, 210px); }
 }
 @media (max-width: 600px) {
   .example-grid { grid-template-columns: minmax(0, 1fr); }

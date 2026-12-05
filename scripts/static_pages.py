@@ -2332,7 +2332,7 @@ def render_method(research, sizes, modified, institution_groups=None):
 
 def render_consulting(research, modified, root):
     title = "AI data and RLHF consulting"
-    description = "Consulting for AI training data, human feedback and model evaluation. Scope an RLHF pilot or compare suppliers."
+    description = "ScienceToStartup offers AI training data and RLHF consulting. Scope a preference data pilot or test how your model performs."
     canonical = ORIGIN + "/consulting/"
     contact = cta(f"mailto:{CORRECTION_EMAIL}?subject={quote('AI data consulting')}", "Discuss a project")
     template = (root / "web/consulting.html").read_text(encoding="utf-8")

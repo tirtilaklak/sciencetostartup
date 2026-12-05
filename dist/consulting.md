@@ -1,6 +1,6 @@
 ---
 title: "AI data and RLHF consulting"
-description: "Consulting for AI training data, human feedback and model evaluation. Scope an RLHF pilot or compare suppliers."
+description: "ScienceToStartup offers AI training data and RLHF consulting. Scope a preference data pilot or test how your model performs."
 canonical: "https://sciencetostartup.com/consulting/"
 url: "https://sciencetostartup.com/consulting/"
 last-updated: "2026-12-04"
@@ -8,58 +8,42 @@ last-updated: "2026-12-04"
 
 # AI data and RLHF consulting
 
-I help model teams specify training data and test whether it improves the behavior they care about. Start with a focused pilot before committing to a larger collection.
+ScienceToStartup helps AI teams design training data and evaluate how their models perform on real tasks. We start with a small pilot focused on one behavior you want to improve.
 
 [Discuss a project](mailto:musaeminozdem@gmail.com?subject=AI%20data%20consulting) [Explore services](https://sciencetostartup.com/consulting/#services)
 
-Example preference task
-
-Which answer preserves what Snorkel AI reported?
-
-**Answer A**
-
-Snorkel AI reported an annualized revenue run rate above $375 million.
-
-**Answer B**
-
-Snorkel AI reported $375 million in annual revenue.
-
-Prefer A. A run rate and reported annual revenue measure different things.
-
- [See the company record](https://sciencetostartup.com/company/snorkel_ai/)
-
-## Where I can help
+## Consulting services
 
 ### Training data design
 
-Audit a sample for gaps and inconsistent labels. Turn the findings into a collection spec with examples and acceptance checks.
+We review a sample for missing cases and inconsistent labels. Your team gets a collection brief with examples and criteria for accepting new data.
 
-### Human feedback for RLHF
+### Human feedback and preference data
 
-Design response comparisons for reinforcement learning from human feedback. Run a small pilot with a ranking rubric and review where annotators disagree.
+For reinforcement learning from human feedback (RLHF), we design tasks that ask reviewers to compare model responses. A small batch shows where reviewers disagree so you can clarify the rubric before collecting more data.
 
 ### Model evaluation
 
-Build a held-out test set around failures that matter to your product. Use a scorecard to see where a model change helps and where it introduces regressions.
+We build held-out test sets around failures that matter to your product. A scorecard shows where the new model version improved and where it regressed.
 
-### Supplier diligence
+### Data supplier research
 
-Compare data vendors against the work you need done. Get a sourced shortlist and questions to use in vendor calls.
+We compare vendors against the work you need done. You get a shortlist with sources and questions to ask before you sign.
 
-## Start with one model failure
+## Scope a pilot
 
-Bring a few examples of the behavior you want to change. We’ll agree on what a good answer looks like and how to judge it.
+Bring a few examples of the behavior you want to change. We’ll agree on what a good answer looks like and how reviewers will grade it.
 
-A pilot gives you reviewed examples and a record of where reviewers disagreed. Use that evidence to decide whether to revise the task or collect more data.
+You get the reviewed examples and a record of where reviewers disagreed. Use them to decide whether to revise the task or collect more data.
 
-## The research behind the work
+## Research on AI data suppliers
 
-ScienceToStartup tracks AI data suppliers and publishes the sources behind its company records.
+Our report documents what suppliers sell and how they collect human feedback.
 
  [Read the AI data and human feedback report](https://sciencetostartup.com/research/state-of-ai-data-labs/)
 
-## Tell me what you’re building
+## Project inquiries
 
-Email Musa Ozdem with the model task and the behavior you want to improve. A short description is enough to start.
+Send us a short description of the model task and what needs to improve.
 
  [Discuss a project](mailto:musaeminozdem@gmail.com?subject=AI%20data%20consulting)

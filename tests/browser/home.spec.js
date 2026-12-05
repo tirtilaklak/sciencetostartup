@@ -50,6 +50,9 @@ test('home leads with the field guide and links dated examples to their sources'
     await expect.poll(() => portrait.evaluate(image => image.naturalWidth)).toBeGreaterThan(0);
     const researchBox = await researchLink.boundingBox();
     const portraitBox = await portrait.boundingBox();
+    const frontBox = await main.locator('.home-front').boundingBox();
+    expect(portraitBox.width).toBeCloseTo(Math.min(frontBox.width, 672) - 8);
+    expect(portraitBox.x + portraitBox.width / 2).toBeCloseTo(frontBox.x + frontBox.width / 2);
     expect(portraitBox.y).toBeGreaterThanOrEqual(researchBox.y + researchBox.height);
     expect(portraitBox.y + portraitBox.height).toBeLessThan((await company.boundingBox()).y);
 
