@@ -32,6 +32,9 @@ body{font-family:var(--fg-sans);font-size:var(--fg-body);line-height:1.5;-webkit
 :where(button,.button-primary,.cta,.compare-check){min-height:44px}
 input[type=search],select,textarea{font-size:1rem}
 h1,h2,h3,h4{font-family:var(--fg-sans);color:var(--ink)}
+.postal-contacts{display:flex;flex-wrap:wrap;gap:16px 32px;padding-block:16px;color:var(--muted);font-size:var(--fg-meta)}
+.postal-contacts h2{margin:0 0 4px;font-size:inherit;font-weight:600}
+.postal-contacts address{font-style:normal}
 .page-heading{padding:32px 0 20px;margin:0}
 .page-heading h1{margin:0 0 8px;font-size:2.5rem;line-height:1.12;font-weight:600;letter-spacing:-.04em}
 .page-heading .intro{max-width:72ch;margin:0;font-size:1rem;line-height:1.5;color:var(--muted)}

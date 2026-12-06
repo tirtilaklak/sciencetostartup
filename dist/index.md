@@ -51,3 +51,13 @@ Figures come with a source and a reporting date.
 ## ScienceToStartup elsewhere
 
 [Gust](https://gust.com/companies/sciencetostartup) [Product Hunt](https://www.producthunt.com/products/sciencetostartup) [Crunchbase](https://www.crunchbase.com/organization/sciencetostartup) [Wefunder Warmup](https://wefunder.com/sciencetostartup) [Solana Devnet address](https://explorer.solana.com/address/Fggm6yrtYp914N28F4DCkcJzLMHwukCT2QeTs5jt7HPe?cluster=devnet)
+
+## Business mail and correspondence
+
+100 N Howard St PMB 10894
+Spokane, WA 99201-0508
+
+## Registered agent
+
+100 N Howard St Ste R
+Spokane, WA 99201

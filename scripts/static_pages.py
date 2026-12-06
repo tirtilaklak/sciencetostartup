@@ -2343,6 +2343,17 @@ def render_consulting(research, modified, root):
                     current="consulting", stylesheet="/consulting.css")
 
 
+def postal_contacts():
+    return (
+        '<section class="postal-contacts" aria-label="Postal addresses">'
+        '<div><h2>Business mail and correspondence</h2>'
+        '<address>100 N Howard St PMB 10894<br>Spokane, WA 99201-0508</address></div>'
+        '<div><h2>Registered agent</h2>'
+        '<address>100 N Howard St Ste R<br>Spokane, WA 99201</address></div>'
+        '</section>'
+    )
+
+
 def reader_information(research, modified):
     """Contact and privacy pages share the guide's correction and publication policies."""
     contact = (
@@ -2356,6 +2367,7 @@ def reader_information(research, modified):
         '<a href="/method/#corrections">email contact on the methods page</a>.</p>'
         '<p>We review correction requests within seven days. The <a href="/research/corrections/">research correction log</a> '
         'records accepted changes. The <a href="/review/">review page</a> explains what happens to submitted evidence and how contributors receive credit.</p>'
+        + postal_contacts()
     )
     privacy = (
         '<h1>Privacy at ScienceToStartup</h1><h2>Reading the guide</h2>'
