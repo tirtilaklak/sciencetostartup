@@ -352,7 +352,7 @@ test.describe('home keyboard controls in compact viewports', () => {
       await page.evaluate(() => document.fonts.ready);
       const menu = page.locator('.home-menu');
       const nav = menu.getByRole('navigation', { name: 'Main' });
-      const menuLinks = ['Daily scan', 'Research', 'AI Evaluation & Technical Consulting', 'Companies', 'Paid work', 'About']
+      const menuLinks = ['Daily scan', 'Research', 'Consulting', 'Companies', 'Paid work', 'About']
         .map(name => nav.getByRole('link', { name, exact: true }));
       const target = page.locator(`main a[href="${path}"], footer a[href="${path}"]`).first();
 

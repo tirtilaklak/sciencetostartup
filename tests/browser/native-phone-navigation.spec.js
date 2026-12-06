@@ -5,7 +5,7 @@ test.use({ launchOptions: { firefoxUserPrefs: {
   'font.minimum-size.x-unicode': 32,
 } } });
 
-const destinations = ['Daily scan', 'Research', 'AI Evaluation & Technical Consulting', 'Companies', 'Paid work', 'About'];
+const destinations = ['Daily scan', 'Research', 'Consulting', 'Companies', 'Paid work', 'About'];
 
 function navigation(page, searchLabel = 'Search the guide') {
   const header = page.locator('body > header.site-header');

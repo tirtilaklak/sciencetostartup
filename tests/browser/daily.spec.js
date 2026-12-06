@@ -441,7 +441,7 @@ test('Daily cold Back restores the open mobile menu and the chosen link', async 
   await expect(story).toHaveJSProperty('open', true);
   await expect(research).toBeFocused();
   await page.keyboard.press('Tab');
-  await expect(menu.getByRole('link', { name: 'AI Evaluation & Technical Consulting', exact: true })).toBeFocused();
+  await expect(menu.getByRole('link', { name: 'Consulting', exact: true })).toBeFocused();
   await page.keyboard.press('Tab');
   await expect(menu.getByRole('link', { name: 'Companies', exact: true })).toBeFocused();
 });

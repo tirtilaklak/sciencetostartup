@@ -201,3 +201,67 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Keep the long consulting navigation label in the existing menu on short screens. */
+@media (min-width: 701px) and (max-width: 900px) and (max-height: 460px) and (orientation: landscape) {
+  .static-page .editorial-masthead {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0 8px;
+    min-height: 56px;
+    padding-block: 4px;
+  }
+
+  .static-page .editorial-masthead > .wordmark {
+    flex: 1 1 auto;
+    max-width: 100%;
+    font-size: 1.25rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .static-page .editorial-masthead > .site-nav { display: none; }
+  .static-page .editorial-masthead > .site-search-open { flex: none; margin-inline-start: auto; }
+  .static-page .editorial-masthead:has(> .site-menu[open]) { align-items: flex-start; }
+
+  .static-page .editorial-masthead .site-menu { display: block; flex: none; }
+  .editorial-masthead .site-menu > summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max-content;
+    min-width: 44px;
+    margin-inline-start: auto;
+    padding-inline: 4px;
+    color: var(--ink);
+  }
+
+  .editorial-masthead .site-menu > .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 8px;
+    width: max-content;
+    max-width: calc(100vw - 2 * var(--gutter));
+    margin-inline-start: auto;
+    padding: 2px 10px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    overflow-wrap: anywhere;
+  }
+
+  .editorial-masthead .site-menu > .site-nav a {
+    min-width: 44px;
+    max-width: 100%;
+    padding-inline: 4px;
+  }
+
+  @supports selector(::details-content) and (contain: inline-size) {
+    .editorial-masthead .site-menu::details-content {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: end;
+      contain: inline-size;
+    }
+    .editorial-masthead .site-menu > .site-nav { margin-inline-start: 0; }
+  }
+}

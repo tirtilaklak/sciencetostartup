@@ -1005,10 +1005,12 @@ STYLE = (
 )
 RIGHT_ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>'
 NAV = (("daily", "Daily scan", "/daily/"), ("research", "Research", "/research/"),
-       ("consulting", CONSULTING_TITLE, "/consulting/"), ("companies", "Companies", "/companies/"),
+       ("consulting", "Consulting", "/consulting/"), ("companies", "Companies", "/companies/"),
        ("work", "Paid work", "/work/"), ("about", "About", "/method/#about"))
 # Keep the navigation emitted with the frozen research editions.
 FROZEN_EDITION_NAV = tuple(item for item in NAV if item[0] != "consulting")
+CONSULTING_NAV = tuple((key, CONSULTING_TITLE if key == "consulting" else label, path)
+                       for key, label, path in NAV)
 
 
 def json_ld(payload):
@@ -1126,7 +1128,11 @@ def document(research, title, description, canonical, body, structured=None, cur
     editorial = (path in ("/companies/", "/work/", "/research/", "/research/data/", "/daily/", "/method/", "/consulting/")
                  or path.startswith("/research/state-of-ai-data-labs/")
                  or bool(re.fullmatch(r"/company/[^/]+/", path)))
-    navigation = FROZEN_EDITION_NAV if path.startswith("/research/editions/") else NAV
+    navigation = NAV
+    if path == "/consulting/":
+        navigation = CONSULTING_NAV
+    elif path.startswith("/research/editions/"):
+        navigation = FROZEN_EDITION_NAV
     header = site_header(current, state, browse_fallback=browse_fallback, editorial=editorial, navigation=navigation)
     return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note) + details_script + search_script + '</body>\n</html>\n'
 
