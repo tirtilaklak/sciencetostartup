@@ -14,10 +14,11 @@
 }
 
 .static-page main .consulting h1 {
-  max-width: none;
+  max-width: 17ch;
   margin-bottom: 20px;
   font: 400 clamp(3rem, 6.4vw, 5.5rem)/.97 var(--print-display);
   letter-spacing: -.025em;
+  overflow-wrap: anywhere;
 }
 
 .consulting-intro {
@@ -30,6 +31,7 @@
 .consulting .cta {
   padding-inline: 16px;
   border-radius: 0;
+  text-align: start;
 }
 
 .consulting-link {
@@ -50,30 +52,216 @@
   gap: 0 clamp(20px, 4vw, 48px);
 }
 
-.consulting-services article { padding-block: 20px; border-bottom: 1px solid var(--border); }
-.consulting :is(.consulting-services, .consulting-pilot, .consulting-research) p { max-width: 58ch; color: var(--muted); }
-.consulting :is(.consulting-services, .consulting-pilot, .consulting-research) p:last-child { margin-bottom: 0; }
+.consulting-services article {
+  padding-block: 20px;
+  border-bottom: 1px solid var(--border);
+}
 
-.consulting-pilot, .consulting-research {
+.consulting-section p {
+  max-width: 63ch;
+}
+
+.consulting-section :is(.consulting-services, .consulting-sample) p {
+  color: var(--muted);
+}
+
+.consulting-services p:last-child {
+  margin-bottom: 0;
+}
+
+.consulting-pilot, .consulting-founder {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   align-items: start;
   gap: 10px clamp(24px, 5vw, 72px);
 }
-.consulting-pilot h2 { max-width: 15ch; }
 
-.consulting-research {
+.consulting-sample {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   align-items: center;
+  gap: 12px clamp(24px, 5vw, 72px);
   padding: clamp(20px, 4vw, 40px);
+  margin-block: clamp(28px, 5vw, 64px);
   background: #ede8da;
 }
-.consulting-research h2 { margin-bottom: 10px; font-size: clamp(1.85rem, 3vw, 2.5rem); }
-.consulting-research .consulting-link { justify-self: end; }
 
-.consulting-contact { padding-block: clamp(32px, 6vw, 76px) clamp(8px, 3vw, 32px); }
-.consulting-contact p { max-width: 56ch; margin-bottom: 20px; }
+.consulting-sample h2 {
+  margin-bottom: 14px;
+}
+
+.consulting-sample p:last-child {
+  margin-bottom: 0;
+}
+
+.consulting-scorecard {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: .9375rem;
+  line-height: 1.4;
+}
+
+.consulting-scorecard caption {
+  margin-bottom: 10px;
+  text-align: start;
+  font-weight: 600;
+}
+
+.consulting-scorecard thead {
+  position: static;
+  display: table-header-group;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+}
+
+.consulting-scorecard tbody { display: table-row-group; }
+.consulting-scorecard tr { display: table-row; }
+.consulting-scorecard thead th:first-child { width: 43%; }
+
+.consulting-scorecard :is(th, td) {
+  display: table-cell;
+  padding: 8px clamp(4px, 1vw, 12px) 8px 0;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  white-space: normal;
+}
+
+.consulting-sample-note {
+  margin-top: 10px;
+  font-size: .8125rem;
+}
+
+.consulting-sample-downloads, .consulting-resource-links {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+}
+
+.consulting-entity {
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.consulting-contact > p:last-of-type {
+  overflow-wrap: anywhere;
+}
+
+.consulting-form {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  max-width: 38rem;
+  margin-block: 22px 0;
+}
+
+.consulting-form > p {
+  margin-bottom: 4px;
+  color: var(--muted);
+}
+
+.consulting-form > label {
+  margin-top: 8px;
+  font-size: .9375rem;
+  font-weight: 600;
+}
+
+.consulting-form > :is(input, textarea) {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 12px;
+  border: 1px solid var(--print-control);
+  border-radius: 0;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.consulting-form > textarea {
+  resize: vertical;
+}
+
+.consulting-form > :is(button, a) {
+  margin-top: 6px;
+}
+
+.consulting-draft {
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
 
 @media (max-width: 700px) {
-  .consulting-services, .consulting-pilot, .consulting-research { grid-template-columns: 1fr; }
-  .consulting-research .consulting-link { justify-self: start; }
+  .consulting-services, .consulting-pilot, .consulting-founder, .consulting-sample {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Keep the long consulting navigation label in the existing menu on short screens. */
+@media (min-width: 701px) and (max-width: 900px) and (max-height: 460px) and (orientation: landscape) {
+  .static-page .editorial-masthead {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0 8px;
+    min-height: 56px;
+    padding-block: 4px;
+  }
+
+  .static-page .editorial-masthead > .wordmark {
+    flex: 1 1 auto;
+    max-width: 100%;
+    font-size: 1.25rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .static-page .editorial-masthead > .site-nav { display: none; }
+  .static-page .editorial-masthead > .site-search-open { flex: none; margin-inline-start: auto; }
+  .static-page .editorial-masthead:has(> .site-menu[open]) { align-items: flex-start; }
+
+  .static-page .editorial-masthead .site-menu { display: block; flex: none; }
+  .editorial-masthead .site-menu > summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max-content;
+    min-width: 44px;
+    margin-inline-start: auto;
+    padding-inline: 4px;
+    color: var(--ink);
+  }
+
+  .editorial-masthead .site-menu > .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 8px;
+    width: max-content;
+    max-width: calc(100vw - 2 * var(--gutter));
+    margin-inline-start: auto;
+    padding: 2px 10px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    overflow-wrap: anywhere;
+  }
+
+  .editorial-masthead .site-menu > .site-nav a {
+    min-width: 44px;
+    max-width: 100%;
+    padding-inline: 4px;
+  }
+
+  @supports selector(::details-content) and (contain: inline-size) {
+    .editorial-masthead .site-menu::details-content {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: end;
+      contain: inline-size;
+    }
+    .editorial-masthead .site-menu > .site-nav { margin-inline-start: 0; }
+  }
 }

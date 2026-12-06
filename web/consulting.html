@@ -1,52 +1,103 @@
 <header class="consulting-hero">
-  <h1>AI data and RLHF consulting</h1>
-  <p class="consulting-intro">ScienceToStartup helps AI teams design training data and evaluate how their models perform on real tasks. We start with a small pilot focused on one behavior you want to improve.</p>
+  <h1>AI Evaluation &amp; Technical Consulting</h1>
+  <p class="consulting-intro">Before you ship a model or give an agent more responsibility, give it the work it will have to do. I build the tests and check the grading. Your team sees which cases failed and why.</p>
   <div class="actions">
-    {{PROJECT_CONTACT}}
-    <a class="consulting-link" href="#services">Explore services</a>
+    <a class="cta" href="#project-inquiries">Discuss a project</a>
+    <a class="consulting-link" href="#work-sample">See the evaluation sample</a>
   </div>
 </header>
 
 <section class="consulting-section" id="services" aria-labelledby="services-heading">
-  <h2 id="services-heading">Consulting services</h2>
+  <h2 id="services-heading">What I can help you test</h2>
   <div class="consulting-services">
     <article>
-      <h3>Training data design</h3>
-      <p>We review a sample for missing cases and inconsistent labels. Your team gets a collection brief with examples and criteria for accepting new data.</p>
+      <h3>Coding agents and technical assistants</h3>
+      <p>Run the same tasks in Codex, Claude Code, or an assistant your team is building. I write reference solutions and test the grader against valid alternatives and plausible mistakes. You get the failed cases, the evidence behind each decision, and tests your engineers can rerun after a fix.</p>
     </article>
     <article>
-      <h3>Human feedback and preference data</h3>
-      <p>For reinforcement learning from human feedback (RLHF), we design tasks that ask reviewers to compare model responses. A small batch shows where reviewers disagree so you can clarify the rubric before collecting more data.</p>
+      <h3>Models and business workflows</h3>
+      <p>Compare a new model with the current one on a held-out set. For spreadsheet and reporting work, I reconcile the outputs with the source records. For a workflow that spans several tools, I check what survives a retry and what goes wrong at the handoff.</p>
     </article>
     <article>
-      <h3>Model evaluation</h3>
-      <p>We build held-out test sets around failures that matter to your product. A scorecard shows where the new model version improved and where it regressed.</p>
+      <h3>Training data and human feedback</h3>
+      <p>I solve benchmark questions independently and check the evidence for the expected answers. I flag items with more than one defensible answer. For reinforcement learning from human feedback (RLHF), I build preference rubrics and use a small batch to find where reviewers interpret them differently.</p>
     </article>
     <article>
-      <h3>Data supplier research</h3>
-      <p>We compare vendors against the work you need done. You get a shortlist with sources and questions to ask before you sign.</p>
+      <h3>Expert demonstrations and supplier selection</h3>
+      <p>For training agents on longer jobs, I design expert demonstrations that carry a finished file into the next task and record the decisions that affect the result. If you are choosing a data supplier, I compare what vendors offer and give you questions and acceptance checks to use in a pilot.</p>
     </article>
   </div>
 </section>
 
-<section class="consulting-section consulting-pilot" aria-labelledby="pilot-heading">
+<section class="consulting-section consulting-sample" id="work-sample" aria-labelledby="sample-heading">
+  <div>
+    <h2 id="sample-heading">When an invoice looks ready to pay</h2>
+    <p>In this synthetic evaluation, an agent checks an invoice and hands its decision to accounts payable. The invoice billed for 10 cables and 10 sensors. The receiving log showed eight cables and 12 sensors. The invoice-wide check cleared $100 because the total quantity matched.</p>
+    <p>The line-level implementation checks quantities and prices by item. The verifier compares each decision with a reference answer and checks the cited records. It also catches a duplicate handoff after a retry.</p>
+  </div>
+  <div>
+    <table class="consulting-scorecard">
+      <caption>How two handwritten implementations scored</caption>
+      <thead>
+        <tr><th scope="col">Check</th><th scope="col">Invoice totals</th><th scope="col">Line-level evidence</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Format only</th><td>13/13</td><td>13/13</td></tr>
+        <tr><th scope="row">Full acceptance</th><td>6/13</td><td>13/13</td></tr>
+        <tr><th scope="row">Incorrect approvals</th><td>5/7</td><td>0/7</td></tr>
+      </tbody>
+    </table>
+    <p class="consulting-sample-note">Seven of the 13 scored cases should have gone to review. Two additional cases had source failures and were excluded before scoring.</p>
+    <div class="consulting-sample-downloads">
+      <a class="cta" href="/consulting/invoice-agent-evaluation-report.pdf">Read the sample report (PDF)</a>
+      <a class="consulting-link" href="/consulting/invoice-agent-evaluation-source.zip" download>Download the runnable demo (ZIP)</a>
+    </div>
+  </div>
+</section>
+
+<section class="consulting-section consulting-founder" aria-labelledby="founder-heading">
+  <h2 id="founder-heading">Musa Ozdem</h2>
+  <div>
+    <p>At Snorkel AI, I built and reviewed coding tasks with reference solutions and automated grading. At Mercor, I audited benchmark questions, compared assistants on the same troubleshooting scenarios, and checked agent-produced business analyses against source records.</p>
+    <p>My earlier work includes warehouse systems at Amazon and predictive maintenance at Boeing. At Carnival, I led AI engineering and evaluated automation pilots against the baseline workflow.</p>
+    <p class="consulting-entity">ScienceToStartup LLC · Washington formation filing under review</p>
+    <div class="actions">
+      <a class="consulting-link" href="/consulting/capability-statement.pdf">Capability statement (PDF)</a>
+      <a class="ext" href="https://musaeminozdem.com/">Founder portfolio</a>
+    </div>
+  </div>
+</section>
+
+<section class="consulting-section consulting-pilot" id="working-together" aria-labelledby="pilot-heading">
   <h2 id="pilot-heading">Scope a pilot</h2>
   <div>
-    <p>Bring a few examples of the behavior you want to change. We’ll agree on what a good answer looks like and how reviewers will grade it.</p>
-    <p>You get the reviewed examples and a record of where reviewers disagreed. Use them to decide whether to revise the task or collect more data.</p>
+    <p>Start with one decision your team needs to make. We agree on the examples, scoring rules, and what would cause you to hold a release or revise a training task. You get the results, the cases behind the scores, and a checklist for the next run.</p>
+    <div class="consulting-resource-links">
+      <a class="consulting-link" href="/consulting/consulting-proposal-and-vendor-templates.zip" download>Download editable proposal and vendor templates (ZIP)</a>
+      <p>The download includes a fixed-fee statement of work, a one-page qualifications sheet, and an onboarding form. Adapt the scope and acceptance criteria to your buyer. The onboarding form records how the parties will share project data.</p>
+      <a class="consulting-link" href="/research/state-of-ai-data-labs/">Research on AI data suppliers</a>
+    </div>
   </div>
 </section>
 
-<aside class="consulting-research" aria-labelledby="research-heading">
-  <div>
-    <h2 id="research-heading">Research on AI data suppliers</h2>
-    <p>Our report documents what suppliers sell and how they collect human feedback.</p>
-  </div>
-  <a class="consulting-link" href="/research/state-of-ai-data-labs/">Read the AI data and human feedback report</a>
-</aside>
-
-<section class="consulting-contact" aria-labelledby="contact-heading">
+<section class="consulting-section consulting-contact" id="project-inquiries" aria-labelledby="contact-heading">
   <h2 id="contact-heading">Project inquiries</h2>
-  <p>Send us a short description of the model task and what needs to improve.</p>
-  {{PROJECT_CONTACT}}
+  <p>Tell me what your team is trying to decide and which workflow you want to test. A short description is enough for the first conversation.</p>
+  <p>Email <a id="consulting-inquiry-email" href="{{PROJECT_CONTACT}}">{{PROJECT_EMAIL}}</a>.</p>
+  <form id="consulting-inquiry" class="consulting-form" aria-label="Project inquiry draft" aria-describedby="consulting-inquiry-hint" hidden>
+    <p id="consulting-inquiry-hint">This form prepares an email draft. You send the message from your own email app. Use a summary you can share by email.</p>
+    <label for="consulting-email">Your email</label>
+    <input id="consulting-email" name="email" type="email" autocomplete="email" required maxlength="160">
+    <label for="consulting-organization">Organization (optional)</label>
+    <input id="consulting-organization" name="organization" autocomplete="organization" maxlength="100">
+    <label for="consulting-project">What are you evaluating?</label>
+    <textarea id="consulting-project" name="project" rows="5" required maxlength="500"></textarea>
+    <button class="cta" type="submit">Prepare email</button>
+  </form>
+  <div class="consulting-form consulting-draft" id="consulting-draft" hidden>
+    <label for="consulting-draft-body">Your draft message</label>
+    <textarea id="consulting-draft-body" rows="6" readonly></textarea>
+    <a class="cta" id="consulting-draft-link" href="{{PROJECT_CONTACT}}">Open email draft</a>
+  </div>
 </section>
+<script src="/consulting-inquiry.js" defer></script>

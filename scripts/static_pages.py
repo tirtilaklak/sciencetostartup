@@ -45,6 +45,8 @@ METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
 SITE_REVISED = "2026-12-04"
+CONSULTING_REVISED = "2026-12-05"
+CONSULTING_TITLE = "AI Evaluation & Technical Consulting"
 COMPANY_ID = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 ISO_DAY = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\b")
 ISO_MONTH = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])\b")
@@ -1007,6 +1009,8 @@ NAV = (("daily", "Daily scan", "/daily/"), ("research", "Research", "/research/"
        ("work", "Paid work", "/work/"), ("about", "About", "/method/#about"))
 # Keep the navigation emitted with the frozen research editions.
 FROZEN_EDITION_NAV = tuple(item for item in NAV if item[0] != "consulting")
+CONSULTING_NAV = tuple((key, CONSULTING_TITLE if key == "consulting" else label, path)
+                       for key, label, path in NAV)
 
 
 def json_ld(payload):
@@ -1029,7 +1033,7 @@ def cta(href, label):
 
 
 def site_header(current=None, state="page", *, browse_fallback=False, editorial=False, navigation=NAV):
-    links = "".join(f'<a href="{ORIGIN}{path}"' + (f' aria-current="{state}"' if key == current else "") + f">{label}</a>" for key, label, path in navigation)
+    links = "".join(f'<a href="{ORIGIN}{path}"' + (f' aria-current="{state}"' if key == current else "") + f">{escape(label)}</a>" for key, label, path in navigation)
     nav = f'<nav class="site-nav" aria-label="Main">{links}</nav>'
     search_label = "Browse" if browse_fallback else "Search"
     search_href = "/#browse-guide" if browse_fallback else "/?search=#browse-guide"
@@ -1124,7 +1128,11 @@ def document(research, title, description, canonical, body, structured=None, cur
     editorial = (path in ("/companies/", "/work/", "/research/", "/research/data/", "/daily/", "/method/", "/consulting/")
                  or path.startswith("/research/state-of-ai-data-labs/")
                  or bool(re.fullmatch(r"/company/[^/]+/", path)))
-    navigation = FROZEN_EDITION_NAV if path.startswith("/research/editions/") else NAV
+    navigation = NAV
+    if path == "/consulting/":
+        navigation = CONSULTING_NAV
+    elif path.startswith("/research/editions/"):
+        navigation = FROZEN_EDITION_NAV
     header = site_header(current, state, browse_fallback=browse_fallback, editorial=editorial, navigation=navigation)
     return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note) + details_script + search_script + '</body>\n</html>\n'
 
@@ -2331,13 +2339,14 @@ def render_method(research, sizes, modified, institution_groups=None):
 
 
 def render_consulting(research, modified, root):
-    title = "AI data and RLHF consulting"
-    description = "ScienceToStartup offers AI training data and RLHF consulting. Scope a preference data pilot or test how your model performs."
+    title = CONSULTING_TITLE
+    description = "Musa Ozdem evaluates coding agents, models, and business workflows. See a runnable evaluation and scope a pilot with ScienceToStartup."
     canonical = ORIGIN + "/consulting/"
-    contact = cta(f"mailto:{CORRECTION_EMAIL}?subject={quote('AI data consulting')}", "Discuss a project")
+    contact = f"mailto:{CORRECTION_EMAIL}?subject={quote('ScienceToStartup project inquiry')}"
     template = (root / "web/consulting.html").read_text(encoding="utf-8")
-    body = '<div class="consulting wide">' + template.replace("{{PROJECT_CONTACT}}", contact) + "</div>"
-    crumbs = [("Overview", ORIGIN + "/"), ("Consulting", canonical)]
+    body = ('<div class="consulting wide">' + template.replace("{{PROJECT_CONTACT}}", escape(contact))
+            .replace("{{PROJECT_EMAIL}}", escape(CORRECTION_EMAIL)) + "</div>")
+    crumbs = [("Overview", ORIGIN + "/"), (title, canonical)]
     node = page_node("WebPage", title, description, canonical, modified, crumbs)
     return document(research, title + SUFFIX, description, canonical, body, [node],
                     current="consulting", stylesheet="/consulting.css")
@@ -2487,8 +2496,8 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     method_modified = latest(research.as_of, SITE_REVISED, institutions["reviewed_on"]) or research.as_of
     sizes = {path.name: file_size(path.stat().st_size) for path in sorted(destination.iterdir()) if path.is_file() and (path.suffix == ".csv" or path.name in {d[0] for d in DOWNLOADS})}
     pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
-    pages["consulting"] = render_consulting(research, SITE_REVISED, root)
-    entries.append((f"{ORIGIN}/consulting/", SITE_REVISED))
+    pages["consulting"] = render_consulting(research, CONSULTING_REVISED, root)
+    entries.append((f"{ORIGIN}/consulting/", CONSULTING_REVISED))
     if not_found_markdown:
         info_pages = reader_information(research, method_modified)
         pages.update(info_pages)

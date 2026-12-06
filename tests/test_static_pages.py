@@ -326,6 +326,9 @@ class StaticPageTests(unittest.TestCase):
                 self.assertLessEqual(lastmod, max(newest, observed_day), loc)
                 page = self.dist / loc.removeprefix(ORIGIN).lstrip('/') / 'index.html'
                 self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
+            elif loc == ORIGIN + '/consulting/':
+                self.assertEqual(lastmod, sp.CONSULTING_REVISED, loc)
+                self.assertIn(f'"dateModified":"{lastmod}"', (self.dist / 'consulting/index.html').read_text(), loc)
             elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
             else:
@@ -419,7 +422,7 @@ class StaticPageTests(unittest.TestCase):
         self.assertIn('aria-current="page">Companies<', (self.dist / "companies/index.html").read_text())
         self.assertIn('aria-current="true">Companies<', self.pages["mercor"])
         self.assertIn('aria-current="page">Paid work<', (self.dist / "work/index.html").read_text())
-        self.assertIn('aria-current="page">Consulting<', (self.dist / "consulting/index.html").read_text())
+        self.assertIn('aria-current="page">AI Evaluation &amp; Technical Consulting<', (self.dist / "consulting/index.html").read_text())
 
     def test_footer_links_are_big_enough_to_tap_on_phones(self):
         """Coordinator C5: footer links were 16 px tall on phones; at 700 px and below each one is at least 44 px."""
