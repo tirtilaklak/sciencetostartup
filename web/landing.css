@@ -13,7 +13,7 @@
 }
 .landing-page :is(h1, h2, h3, p, figure) { margin: 0; }
 
-.site-header, .home-front, .home-methods, .home-profiles, .landing-page .site-footer {
+.site-header, .home-front, .home-methods, .home-profiles, .postal-contacts, .landing-page .site-footer {
   width: var(--home-width);
   margin-inline: auto;
 }
@@ -236,6 +236,7 @@
 .home-profiles { border-bottom: 1px solid var(--border); }
 .home-profile-links { display: flex; flex: 1 1 540px; flex-wrap: wrap; gap: 0 20px; min-width: 0; }
 .home-profile-links img { flex: none; object-fit: contain; }
+.landing-page .postal-contacts { border-bottom: 1px solid var(--border); }
 .landing-page .site-footer {
   padding-block: 16px 24px;
   color: var(--muted);

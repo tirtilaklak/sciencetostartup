@@ -4,7 +4,7 @@ from html import escape
 import json
 
 from editorial_work import RECEIPT_RESULTS, primary_routes
-from static_pages import PUBLISHER, json_ld, work_location
+from static_pages import PUBLISHER, json_ld, postal_contacts, work_location
 
 EXTERNAL_ARROW = '<svg class="home-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg>'
 SNORKEL_METRIC = "snorkel_ai.metric.major-growth_metrics-0"
@@ -173,6 +173,7 @@ def render_home(html, data, sidecars, release, summary, current_companies=None):
     directory_count = len(companies.keys() | {row["entity_id"] for row in (current_companies or {}).get("entries", [])})
     html = (html.replace('{"@id":"{{PUBLISHER_IDENTITY}}"}', json_ld(PUBLISHER))
             .replace("{{HOME_COMPANY_EXAMPLE}}", company).replace("{{HOME_WORK_EXAMPLE}}", work)
+            .replace("{{POSTAL_CONTACTS}}", postal_contacts())
             .replace("{{PRIMARY_WORK_COUNT}}", str(primary))
             .replace("{{DIRECTORY_COUNT}}", str(directory_count)))
     config_json = json.dumps(config, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")

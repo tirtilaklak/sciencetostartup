@@ -15,3 +15,13 @@ Musa Ozdem publishes this guide. To correct a figure, send the link to the page,
 Use the [public issue forms](https://github.com/tirtilaklak/sciencetostartup/issues/new/choose) to correct a record, review a research section or document reuse. Include the edition and claim or section ID when you have one. GitHub issues are public. For a personal correction or removal request, use the [email contact on the methods page](https://sciencetostartup.com/method/#corrections).
 
 We review correction requests within seven days. The [research correction log](https://sciencetostartup.com/research/corrections/) records accepted changes. The [review page](https://sciencetostartup.com/review/) explains what happens to submitted evidence and how contributors receive credit.
+
+## Business mail and correspondence
+
+100 N Howard St PMB 10894
+Spokane, WA 99201-0508
+
+## Registered agent
+
+100 N Howard St Ste R
+Spokane, WA 99201
