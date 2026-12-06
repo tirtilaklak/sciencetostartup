@@ -326,6 +326,9 @@ class StaticPageTests(unittest.TestCase):
                 self.assertLessEqual(lastmod, max(newest, observed_day), loc)
                 page = self.dist / loc.removeprefix(ORIGIN).lstrip('/') / 'index.html'
                 self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
+            elif loc == ORIGIN + '/consulting/':
+                self.assertEqual(lastmod, sp.CONSULTING_REVISED, loc)
+                self.assertIn(f'"dateModified":"{lastmod}"', (self.dist / 'consulting/index.html').read_text(), loc)
             elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
             else:
