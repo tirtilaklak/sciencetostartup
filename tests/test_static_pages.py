@@ -419,7 +419,7 @@ class StaticPageTests(unittest.TestCase):
         self.assertIn('aria-current="page">Companies<', (self.dist / "companies/index.html").read_text())
         self.assertIn('aria-current="true">Companies<', self.pages["mercor"])
         self.assertIn('aria-current="page">Paid work<', (self.dist / "work/index.html").read_text())
-        self.assertIn('aria-current="page">Consulting<', (self.dist / "consulting/index.html").read_text())
+        self.assertIn('aria-current="page">AI Evaluation &amp; Technical Consulting<', (self.dist / "consulting/index.html").read_text())
 
     def test_footer_links_are_big_enough_to_tap_on_phones(self):
         """Coordinator C5: footer links were 16 px tall on phones; at 700 px and below each one is at least 44 px."""

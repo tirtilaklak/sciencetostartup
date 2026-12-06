@@ -1016,7 +1016,7 @@ def build(data, destination):
     (destination / "profile-content.json").write_text(json.dumps(profile_content, indent=2, ensure_ascii=False) + "\n")
     if current_companies and (ROOT / "data/current-companies.json").exists():
         (destination / "current-companies.json").write_text(json.dumps(current_companies, indent=2, ensure_ascii=False, allow_nan=False) + "\n")
-    for name in ("landing.css", "field-guide.css", "home-search.js", "home-runtime.js", "page-layout.css", "native-details.js", "companies-page.css", "companies-page.js", "work-page.css", "method-page.css", "method-correction.js", "company-profile.css", "daily-scan.css", "daily-scan.js", "consulting.css"):
+    for name in ("landing.css", "field-guide.css", "home-search.js", "home-runtime.js", "page-layout.css", "native-details.js", "companies-page.css", "companies-page.js", "work-page.css", "method-page.css", "method-correction.js", "company-profile.css", "daily-scan.css", "daily-scan.js", "consulting.css", "consulting-inquiry.js"):
         path = ROOT / "web" / name
         if path.exists():
             if name in ("home-search.js", "companies-page.js"):
@@ -1048,6 +1048,9 @@ def build(data, destination):
                        link_health=link_health, business_health=health, current_companies=current_companies,
                        work_results=summary["workResults"], work_script=summary["modules"]["nativeWork"],
                        not_found_markdown="/404.md" if research_context is not None else None)
+    for name in ("capability-statement.pdf", "consulting-proposal-and-vendor-templates.zip",
+                 "invoice-agent-evaluation-report.pdf", "invoice-agent-evaluation-source.zip"):
+        shutil.copy2(ROOT / "web" / "consulting-downloads" / name, destination / "consulting" / name)
     if research_context is not None:
         from research_graph import write_exports
         from research_citations import write_publication_assets, publication_asset_inventory

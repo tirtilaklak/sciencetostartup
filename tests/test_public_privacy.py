@@ -10,6 +10,7 @@ import struct
 import tempfile
 import unittest
 import zipfile
+from xml.etree import ElementTree
 from pathlib import Path
 from pypdf import PdfReader, PdfWriter
 from pypdf.generic import TextStringObject, IndirectObject
@@ -41,7 +42,8 @@ METHOD_CORRECTIONS = re.compile(r'<aside\b[^>]*\bid="corrections"[^>]*>.*?</asid
 ALLOWED = {
     # The publisher's public address for corrections and consulting inquiries.
     "musa@sciencetostartup.com": {"explore/index.html#about", "method/index.html#corrections",
-                                "consulting/index.html", "consulting.md"},
+                                "consulting/index.html", "consulting.md", "consulting/capability-statement.pdf",
+                                "consulting/consulting-proposal-and-vendor-templates.zip"},
     # Role address Bespoke Labs publishes for domain experts on https://bespokelabs.ai/contact
     # (checked 2026-10-23); the reviewed Work route cites that page. The same
     # record's complete research now also loads through its company detail asset.
@@ -123,6 +125,30 @@ def pdf_text(content):
     return '\n'.join(strings)
 
 
+def docx_text(content):
+    """Scan Word text, hyperlinks and document properties, including text split across runs."""
+    strings = []
+    with zipfile.ZipFile(io.BytesIO(content)) as document:
+        for part in document.infolist():
+            if part.is_dir():
+                continue
+            payload = document.read(part)
+            if part.filename.endswith((".xml", ".rels")):
+                root = ElementTree.fromstring(payload)
+                strings.append(payload.decode("utf-8"))
+                for node in root.iter():
+                    strings.extend(node.attrib.values())
+                    if node.text:
+                        strings.append(node.text)
+                for paragraph in root.iter("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}p"):
+                    strings.append("".join(paragraph.itertext()))
+            elif Path(part.filename).suffix.lower() in {".jpg", ".jpeg", ".png"}:
+                strings.extend(run.decode("ascii") for run in PRINTABLE.findall(payload))
+            else:
+                raise AssertionError("Unscanned Word document part: " + part.filename)
+    return "\n".join(strings)
+
+
 def places(dist):
     for path in sorted(p for p in dist.rglob("*") if p.is_file()):
         name = stable_name(path.relative_to(dist).as_posix())
@@ -141,6 +167,8 @@ def places(dist):
                             collected.extend(sqlite_text(Path(extracted.name)))
                     elif suffix in TEXT or not suffix:
                         collected.append(content.decode("utf-8"))
+                    elif suffix == ".docx":
+                        collected.append(docx_text(content))
                     elif suffix == '.pdf':
                         collected.append(pdf_text(content))
                     elif suffix == '.ttf':
@@ -150,6 +178,8 @@ def places(dist):
                     else:
                         raise AssertionError("Unscanned archive member: " + member.filename)
             yield name, "\n".join(collected)
+        elif path.suffix == ".docx":
+            yield name, docx_text(path.read_bytes())
         elif path.suffix == '.pdf':
             yield name, pdf_text(path.read_bytes())
         elif path.suffix == '.ttf':
@@ -184,6 +214,29 @@ class PrivacySectionTests(unittest.TestCase):
         self.assertIn("method/index.html#corrections", ALLOWED[address])
         self.assertNotIn("method/index.html", ALLOWED[address])
         self.assertNotIn("method/index.html#corrections", ALLOWED.get("someone@example.com", ()))
+
+
+class WordPrivacyTests(unittest.TestCase):
+    def test_word_parts_inside_a_download_are_scanned(self):
+        document = io.BytesIO()
+        with zipfile.ZipFile(document, "w") as inner:
+            inner.writestr("word/document.xml", (
+                '<w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+                '<w:r><w:t>private@</w:t></w:r><w:r><w:t>example.org</w:t></w:r></w:p>'
+            ))
+            inner.writestr("word/_rels/document.xml.rels", '<rel Target="mailto:link@example.org"/>')
+            inner.writestr("docProps/core.xml", "<creator>metadata@example.org</creator>")
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder) / "materials.zip"
+            with zipfile.ZipFile(target, "w") as outer:
+                outer.writestr("example.docx", document.getvalue())
+            text = dict(places(Path(folder)))["materials.zip"]
+        for address in ("private@example.org", "link@example.org", "metadata@example.org"):
+            self.assertIn(address, text)
+        with zipfile.ZipFile(document, "a") as inner:
+            inner.writestr("word/embeddings/private.bin", b"unreviewed")
+        with self.assertRaisesRegex(AssertionError, "Unscanned Word document part"):
+            docx_text(document.getvalue())
 
 
 class FontMetadataTests(unittest.TestCase):
