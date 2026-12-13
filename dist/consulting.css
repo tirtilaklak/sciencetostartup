@@ -1,3 +1,9 @@
+.consulting {
+  --consult-forest: #183d35;
+  --consult-paper: #fbf8ef;
+  --consult-rule: #b8b6a6;
+}
+
 .consulting :is(h2, h3) {
   margin-top: 0;
   padding: 0;
@@ -7,30 +13,59 @@
 .consulting h2 {
   font: 400 clamp(2.25rem, 4vw, 3.5rem)/1.05 var(--print-display);
   letter-spacing: -.02em;
+  text-wrap: balance;
+}
+
+.consulting h3 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+
+.consulting-hero,
+.consulting-sample,
+.consulting-pilot,
+.consulting-founder,
+.consulting-contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(20px, 5vw, 72px);
 }
 
 .consulting-hero {
-  padding-block: clamp(28px, 6vw, 76px);
+  align-items: center;
+  padding-block: clamp(24px, 4vw, 60px) clamp(32px, 5vw, 76px);
 }
 
 .static-page main .consulting h1 {
-  max-width: 17ch;
-  margin-bottom: 20px;
-  font: 400 clamp(3rem, 6.4vw, 5.5rem)/.97 var(--print-display);
-  letter-spacing: -.025em;
-  overflow-wrap: anywhere;
+  max-width: 15ch;
+  margin: 0 0 18px;
+  font: 400 clamp(3.15rem, 6.15vw, 5.65rem)/.98 var(--print-display);
+  letter-spacing: -.03em;
+  overflow-wrap: break-word;
 }
 
+.consulting-byline,
+.consulting-exhibit figcaption {
+  margin: 0 0 13px;
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.consulting-byline span { padding-inline: .17em; }
+
 .consulting-intro {
-  max-width: 62ch;
+  max-width: 52ch;
   margin-bottom: 24px;
   color: var(--muted);
   font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.55;
 }
 
 .consulting .cta {
-  padding-inline: 16px;
   border-radius: 0;
+  padding-inline: 16px;
   text-align: start;
 }
 
@@ -41,60 +76,25 @@
   font-size: .9375rem;
 }
 
-.consulting-section {
-  padding-block: clamp(28px, 5vw, 64px);
-  border-top: 1px solid var(--border);
+.consulting-exhibit {
+  margin: 0;
+  padding: clamp(20px, 3.4vw, 40px);
+  border: 1px solid var(--consult-rule);
+  border-top: 4px solid var(--consult-forest);
+  background: var(--consult-paper);
+  box-shadow: 4px 5px 0 #e4e1d4;
 }
 
-.consulting-services {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 clamp(20px, 4vw, 48px);
+.consulting-exhibit figcaption {
+  margin-bottom: 8px;
 }
 
-.consulting-services article {
-  padding-block: 20px;
-  border-bottom: 1px solid var(--border);
+.consulting-exhibit p {
+  margin: 16px 0 0;
+  font-size: .9375rem;
 }
 
-.consulting-section p {
-  max-width: 63ch;
-}
-
-.consulting-section :is(.consulting-services, .consulting-sample) p {
-  color: var(--muted);
-}
-
-.consulting-services p:last-child {
-  margin-bottom: 0;
-}
-
-.consulting-pilot, .consulting-founder {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  align-items: start;
-  gap: 10px clamp(24px, 5vw, 72px);
-}
-
-.consulting-sample {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  align-items: center;
-  gap: 12px clamp(24px, 5vw, 72px);
-  padding: clamp(20px, 4vw, 40px);
-  margin-block: clamp(28px, 5vw, 64px);
-  background: #ede8da;
-}
-
-.consulting-sample h2 {
-  margin-bottom: 14px;
-}
-
-.consulting-sample p:last-child {
-  margin-bottom: 0;
-}
-
-.consulting-scorecard {
+.consulting :is(.consulting-scorecard, .consulting-ledger) {
   display: table;
   width: 100%;
   margin: 0;
@@ -102,15 +102,20 @@
   table-layout: fixed;
   font-size: .9375rem;
   line-height: 1.4;
+  font-variant-numeric: tabular-nums;
 }
 
-.consulting-scorecard caption {
-  margin-bottom: 10px;
+.consulting table caption {
+  padding: 0 0 14px;
   text-align: start;
   font-weight: 600;
 }
 
-.consulting-scorecard thead {
+.consulting-ledger caption {
+  font: 400 clamp(1.75rem, 3.1vw, 2.75rem)/1.08 var(--print-display);
+}
+
+.consulting table thead {
   position: static;
   display: table-header-group;
   width: auto;
@@ -120,57 +125,96 @@
   white-space: normal;
 }
 
-.consulting-scorecard tbody { display: table-row-group; }
-.consulting-scorecard tr { display: table-row; }
-.consulting-scorecard thead th:first-child { width: 43%; }
+.consulting table tbody { display: table-row-group; }
+.consulting table tfoot { display: table-footer-group; }
+.consulting table tr { display: table-row; }
+.consulting table thead th:first-child { width: 40%; }
 
-.consulting-scorecard :is(th, td) {
+.consulting table :is(th, td) {
   display: table-cell;
-  padding: 8px clamp(4px, 1vw, 12px) 8px 0;
-  border-bottom: 1px solid var(--border);
-  text-align: start;
+  padding: 9px 4px;
+  border-bottom: 1px solid var(--consult-rule);
+  color: inherit;
+  text-align: end;
   white-space: normal;
 }
 
-.consulting-sample-note {
-  margin-top: 10px;
-  font-size: .8125rem;
+.consulting table th:first-child { padding-inline-start: 0; text-align: start; }
+.consulting table :is(td, th):last-child { padding-inline-end: 0; }
+.consulting table thead th { font-size: .8125rem; }
+.consulting-ledger tfoot { border-top: 2px solid var(--consult-forest); }
+.consulting-ledger tfoot :is(th, td) { font-weight: 700; }
+
+.consulting-section {
+  padding-block: clamp(32px, 5vw, 64px);
+  border-top: 1px solid var(--border);
 }
 
-.consulting-sample-downloads, .consulting-resource-links {
-  display: grid;
-  justify-items: start;
-  gap: 4px;
+.consulting-section p { max-width: 62ch; }
+
+.consulting-sample {
+  align-items: center;
+  margin-bottom: clamp(10px, 2vw, 24px);
+  padding: clamp(24px, 4.3vw, 54px);
+  border: 0;
+  background: var(--consult-forest);
+  color: var(--consult-paper);
+  --consult-rule: #688578;
 }
 
-.consulting-entity {
-  margin: 20px 0 0;
-  color: var(--muted);
+.consulting-sample :is(h2, p, caption, a, .consulting-link) { color: inherit; }
+.consulting-sample .cta { background: var(--consult-paper); color: #16362e; border-color: var(--consult-paper); }
+.consulting-sample a:focus-visible { outline: 3px solid #f5cf82; outline-offset: 3px; }
+.consulting-sample table :is(tr, th, td) { background: transparent; }
+.consulting-sample :is(th, td)::before { content: none; }
+
+.consulting-sample-note,
+.consulting-resource-note {
+  margin-top: 12px;
   font-size: .875rem;
 }
 
-.consulting-contact > p:last-of-type {
-  overflow-wrap: anywhere;
+.consulting-sample-downloads,
+.consulting-resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
 }
 
+.consulting-services {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(24px, 4vw, 54px);
+}
+
+.consulting-services article {
+  padding: 20px 0 10px;
+  border-top: 1px solid var(--border);
+}
+
+.consulting-services p,
+.consulting-resource-note { color: var(--muted); }
+
+.consulting-founder,
+.consulting-contact {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+.consulting-pilot { align-items: start; }
+.consulting-company { border-left: 2px solid var(--consult-forest); padding-left: clamp(16px, 2.8vw, 36px); }
+.consulting-company .consulting-resource-links { display: grid; justify-items: start; gap: 0; }
+.consulting-company .consulting-resource-note { margin-block: 4px 12px; }
+.consulting-contact a { overflow-wrap: anywhere; }
 .consulting-form {
   display: grid;
   justify-items: start;
   gap: 8px;
   max-width: 38rem;
-  margin-block: 22px 0;
 }
 
-.consulting-form > p {
-  margin-bottom: 4px;
-  color: var(--muted);
-}
-
-.consulting-form > label {
-  margin-top: 8px;
-  font-size: .9375rem;
-  font-weight: 600;
-}
+.consulting-form > p { margin-bottom: 4px; color: var(--muted); }
+.consulting-form > label { margin-top: 8px; font-size: .9375rem; font-weight: 600; }
 
 .consulting-form > :is(input, textarea) {
   width: 100%;
@@ -183,23 +227,20 @@
   font: inherit;
 }
 
-.consulting-form > textarea {
-  resize: vertical;
+.consulting-form > textarea { resize: vertical; }
+.consulting-form > :is(button, a) { margin-top: 6px; }
+.consulting-draft { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); }
+
+@media (max-width: 720px) {
+  .consulting-hero, .consulting-services, .consulting-pilot, .consulting-founder,
+  .consulting-sample, .consulting-contact { grid-template-columns: minmax(0, 1fr); }
+  .consulting-results { max-width: 32rem; }
+  .consulting-exhibit { max-width: 32rem; }
 }
 
-.consulting-form > :is(button, a) {
-  margin-top: 6px;
-}
-
-.consulting-draft {
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
-}
-
-@media (max-width: 700px) {
-  .consulting-services, .consulting-pilot, .consulting-founder, .consulting-sample {
-    grid-template-columns: minmax(0, 1fr);
-  }
+@media print {
+  .consulting-sample { background: white; color: black; border: 1px solid #999; }
+  .consulting-exhibit { box-shadow: none; }
 }
 
 /* Keep the long consulting navigation label in the existing menu on short screens. */

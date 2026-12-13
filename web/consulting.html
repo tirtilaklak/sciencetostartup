@@ -1,41 +1,39 @@
 <header class="consulting-hero">
-  <h1>AI Evaluation &amp; Technical Consulting</h1>
-  <p class="consulting-intro">Before you ship a model or give an agent more responsibility, give it the work it will have to do. I build the tests and check the grading. Your team sees which cases failed and why.</p>
-  <div class="actions">
-    <a class="cta" href="#project-inquiries">Discuss a project</a>
-    <a class="consulting-link" href="#work-sample">See the evaluation sample</a>
+  <div>
+    <p class="consulting-byline">ScienceToStartup LLC <span>·</span> Snohomish, Washington</p>
+    <h1>AI Evaluation &amp; Technical Consulting</h1>
+    <p class="consulting-intro">I help teams decide whether an AI system is ready to use. I test it on the work your users do today. You see where it improves on the current workflow and which failures should hold up a release.</p>
+    <div class="actions">
+      <a class="cta" href="#project-inquiries">Discuss a project</a>
+      <a class="consulting-link" href="#work-sample">See the evaluation sample</a>
+    </div>
   </div>
+  <figure class="consulting-exhibit">
+    <figcaption>Inside the invoice evaluation</figcaption>
+    <table class="consulting-ledger">
+      <caption>One shipment, two records</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">Billed</th><th scope="col">Received</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Cables</th><td>10</td><td>8</td></tr>
+        <tr><th scope="row">Sensors</th><td>10</td><td>12</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total units</th><td>20</td><td>20</td></tr></tfoot>
+    </table>
+    <p>The receiving log lists two fewer cables than the invoice.</p>
+  </figure>
 </header>
-
-<section class="consulting-section" id="services" aria-labelledby="services-heading">
-  <h2 id="services-heading">What I can help you test</h2>
-  <div class="consulting-services">
-    <article>
-      <h3>Coding agents and technical assistants</h3>
-      <p>Run the same tasks in Codex, Claude Code, or an assistant your team is building. I write reference solutions and test the grader against valid alternatives and plausible mistakes. You get the failed cases, the evidence behind each decision, and tests your engineers can rerun after a fix.</p>
-    </article>
-    <article>
-      <h3>Models and business workflows</h3>
-      <p>Compare a new model with the current one on a held-out set. For spreadsheet and reporting work, I reconcile the outputs with the source records. For a workflow that spans several tools, I check what survives a retry and what goes wrong at the handoff.</p>
-    </article>
-    <article>
-      <h3>Training data and human feedback</h3>
-      <p>I solve benchmark questions independently and check the evidence for the expected answers. I flag items with more than one defensible answer. For reinforcement learning from human feedback (RLHF), I build preference rubrics and use a small batch to find where reviewers interpret them differently.</p>
-    </article>
-    <article>
-      <h3>Expert demonstrations and supplier selection</h3>
-      <p>For training agents on longer jobs, I design expert demonstrations that carry a finished file into the next task and record the decisions that affect the result. If you are choosing a data supplier, I compare what vendors offer and give you questions and acceptance checks to use in a pilot.</p>
-    </article>
-  </div>
-</section>
 
 <section class="consulting-section consulting-sample" id="work-sample" aria-labelledby="sample-heading">
   <div>
     <h2 id="sample-heading">When an invoice looks ready to pay</h2>
-    <p>In this synthetic evaluation, an agent checks an invoice and hands its decision to accounts payable. The invoice billed for 10 cables and 10 sensors. The receiving log showed eight cables and 12 sensors. The invoice-wide check cleared $100 because the total quantity matched.</p>
-    <p>The line-level implementation checks quantities and prices by item. The verifier compares each decision with a reference answer and checks the cited records. It also catches a duplicate handoff after a retry.</p>
+    <p>In this synthetic example, a check on total quantity cleared a $100 invoice. Checking each item against the receiving log flagged the cable line for review.</p>
+    <p>The full evaluation also checks prices, citations to source records, and what happens if an agent retries the payment handoff. The report shows the decisions. The download contains the cases and the code to rerun them.</p>
+    <div class="consulting-sample-downloads">
+      <a class="cta" href="/consulting/invoice-agent-evaluation-report.pdf">Read the sample report (PDF)</a>
+      <a class="consulting-link" href="/consulting/invoice-agent-evaluation-source.zip" download>Download the runnable demo (ZIP)</a>
+    </div>
   </div>
-  <div>
+  <div class="consulting-results">
     <table class="consulting-scorecard">
       <caption>How two handwritten implementations scored</caption>
       <thead>
@@ -48,56 +46,83 @@
       </tbody>
     </table>
     <p class="consulting-sample-note">Seven of the 13 scored cases should have gone to review. Two additional cases had source failures and were excluded before scoring.</p>
-    <div class="consulting-sample-downloads">
-      <a class="cta" href="/consulting/invoice-agent-evaluation-report.pdf">Read the sample report (PDF)</a>
-      <a class="consulting-link" href="/consulting/invoice-agent-evaluation-source.zip" download>Download the runnable demo (ZIP)</a>
-    </div>
+  </div>
+</section>
+
+<section class="consulting-section" id="services" aria-labelledby="services-heading">
+  <h2 id="services-heading">What I can help you test</h2>
+  <div class="consulting-services">
+    <article>
+      <h3>Coding agents and technical assistants</h3>
+      <p>Compare Codex, Claude Code, or your own assistant on the same engineering tasks. I write reference solutions and check that the grader accepts valid alternatives. Your engineers get the failing cases and tests they can rerun after a fix.</p>
+    </article>
+    <article>
+      <h3>Machine learning and business workflows</h3>
+      <p>Compare a candidate model with the one in use on examples held out for testing. For a reporting workflow, I trace the output back to source records. For a workflow that uses several tools, I check what breaks at handoff or runs twice after a retry.</p>
+    </article>
+    <article>
+      <h3>Training data and human feedback</h3>
+      <p>I solve benchmark questions independently and flag cases with more than one defensible answer. For reinforcement learning from human feedback (RLHF), I write scoring rubrics and use a trial batch to find where reviewers disagree.</p>
+    </article>
+    <article>
+      <h3>Expert demonstrations and supplier pilots</h3>
+      <p>I design multi-step demonstrations in which an agent must carry a finished file into its next task. If you are choosing a data supplier, I help define what a sample must contain and how your team will check it before accepting a larger order.</p>
+    </article>
   </div>
 </section>
 
 <section class="consulting-section consulting-founder" aria-labelledby="founder-heading">
-  <h2 id="founder-heading">Musa Ozdem</h2>
   <div>
-    <p>At Snorkel AI, I built and reviewed coding tasks with reference solutions and automated grading. At Mercor, I audited benchmark questions, compared assistants on the same troubleshooting scenarios, and checked agent-produced business analyses against source records.</p>
-    <p>My earlier work includes warehouse systems at Amazon and predictive maintenance at Boeing. At Carnival, I led AI engineering and evaluated automation pilots against the baseline workflow.</p>
-    <p class="consulting-entity">ScienceToStartup LLC · Washington formation filing under review</p>
-    <div class="actions">
-      <a class="consulting-link" href="/consulting/capability-statement.pdf">Capability statement (PDF)</a>
-      <a class="ext" href="https://musaeminozdem.com/">Founder portfolio</a>
-    </div>
+    <h2 id="founder-heading">Musa Ozdem</h2>
+    <p class="consulting-byline">Founder, ScienceToStartup LLC</p>
+    <a class="consulting-link" href="https://musaeminozdem.com/">Founder portfolio</a>
+  </div>
+  <div>
+    <p>At Carnival, I led AI engineering and compared automation pilots with the workflows people were already using. My earlier work includes predictive maintenance at Boeing and warehouse systems at Amazon.</p>
+    <p>At Snorkel AI, I built and reviewed coding tasks with reference solutions and automated grading. At Mercor, I audited benchmark questions and checked agent-produced business analyses against source records.</p>
   </div>
 </section>
 
 <section class="consulting-section consulting-pilot" id="working-together" aria-labelledby="pilot-heading">
-  <h2 id="pilot-heading">Scope a pilot</h2>
   <div>
-    <p>Start with one decision your team needs to make. We agree on the examples, scoring rules, and what would cause you to hold a release or revise a training task. You get the results, the cases behind the scores, and a checklist for the next run.</p>
+    <h2 id="pilot-heading">Working together</h2>
+    <p>Start with one decision, such as whether a new model is ready to replace the current one. We agree on the cases and what would make you hold a release. You receive the results and the tests behind them.</p>
+  </div>
+  <div class="consulting-company">
+    <h3>Contracting information</h3>
+    <p><strong>ScienceToStartup LLC</strong><br>Washington limited liability company, formed December 11, 2026.<br>Washington UBI <strong>606 338 847</strong></p>
+    <p>Find ScienceToStartup LLC in Washington’s <a href="https://pr-webs-vendor.des.wa.gov/VendorSearch.aspx">WEBS vendor directory</a> under Micro Business / Small Business. Primary NAICS <strong>541511</strong> (Custom Computer Programming Services).</p>
     <div class="consulting-resource-links">
-      <a class="consulting-link" href="/consulting/consulting-proposal-and-vendor-templates.zip" download>Download editable proposal and vendor templates (ZIP)</a>
-      <p>The download includes a fixed-fee statement of work, a one-page qualifications sheet, and an onboarding form. Adapt the scope and acceptance criteria to your buyer. The onboarding form records how the parties will share project data.</p>
-      <a class="consulting-link" href="/research/state-of-ai-data-labs/">Research on AI data suppliers</a>
+      <a class="consulting-link" href="/consulting/capability-statement.pdf">Capability statement (PDF)</a>
+      <a class="consulting-link" href="/consulting/consulting-proposal-and-vendor-templates.zip" download>Proposal and vendor templates (ZIP)</a>
     </div>
+    <p class="consulting-resource-note">The editable packet includes a fixed-fee statement of work, a qualifications sheet, and an onboarding form.</p>
+    <a class="consulting-link" href="/research/state-of-ai-data-labs/">Research on AI data suppliers</a>
   </div>
 </section>
 
 <section class="consulting-section consulting-contact" id="project-inquiries" aria-labelledby="contact-heading">
-  <h2 id="contact-heading">Project inquiries</h2>
-  <p>Tell me what your team is trying to decide and which workflow you want to test. A short description is enough for the first conversation.</p>
-  <p>Email <a id="consulting-inquiry-email" href="{{PROJECT_CONTACT}}">{{PROJECT_EMAIL}}</a>.</p>
-  <form id="consulting-inquiry" class="consulting-form" aria-label="Project inquiry draft" aria-describedby="consulting-inquiry-hint" hidden>
-    <p id="consulting-inquiry-hint">This form prepares an email draft. You send the message from your own email app. Use a summary you can share by email.</p>
-    <label for="consulting-email">Your email</label>
-    <input id="consulting-email" name="email" type="email" autocomplete="email" required maxlength="160">
-    <label for="consulting-organization">Organization (optional)</label>
-    <input id="consulting-organization" name="organization" autocomplete="organization" maxlength="100">
-    <label for="consulting-project">What are you evaluating?</label>
-    <textarea id="consulting-project" name="project" rows="5" required maxlength="500"></textarea>
-    <button class="cta" type="submit">Prepare email</button>
-  </form>
-  <div class="consulting-form consulting-draft" id="consulting-draft" hidden>
-    <label for="consulting-draft-body">Your draft message</label>
-    <textarea id="consulting-draft-body" rows="6" readonly></textarea>
-    <a class="cta" id="consulting-draft-link" href="{{PROJECT_CONTACT}}">Open email draft</a>
+  <div>
+    <h2 id="contact-heading">Project inquiries</h2>
+    <p>Which workflow are you evaluating, and what decision will the results help you make?</p>
+    <p><a id="consulting-inquiry-email" href="{{PROJECT_CONTACT}}">{{PROJECT_EMAIL}}</a></p>
+  </div>
+  <div>
+    <form id="consulting-inquiry" class="consulting-form" aria-label="Project inquiry draft" aria-describedby="consulting-inquiry-hint" hidden>
+      <p id="consulting-inquiry-hint">Prepare a draft here, then review and send it from your email app.</p>
+      <label for="consulting-email">Your email</label>
+      <input id="consulting-email" name="email" type="email" autocomplete="email" required maxlength="160">
+      <label for="consulting-organization">Organization (optional)</label>
+      <input id="consulting-organization" name="organization" autocomplete="organization" maxlength="100">
+      <label for="consulting-project">What are you evaluating?</label>
+      <textarea id="consulting-project" name="project" rows="4" required maxlength="500"></textarea>
+      <button class="cta" type="submit">Prepare email</button>
+    </form>
+    <div class="consulting-form consulting-draft" id="consulting-draft" hidden>
+      <label for="consulting-draft-body">Your draft message</label>
+      <textarea id="consulting-draft-body" rows="6" readonly></textarea>
+      <a class="cta" id="consulting-draft-link" href="{{PROJECT_CONTACT}}">Open email draft</a>
+    </div>
   </div>
 </section>
 <script src="/consulting-inquiry.js" defer></script>

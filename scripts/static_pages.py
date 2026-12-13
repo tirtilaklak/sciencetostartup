@@ -45,7 +45,7 @@ METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
 SITE_REVISED = "2026-12-04"
-CONSULTING_REVISED = "2026-12-05"
+CONSULTING_REVISED = "2026-12-12"
 CONSULTING_TITLE = "AI Evaluation & Technical Consulting"
 COMPANY_ID = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 ISO_DAY = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\b")
@@ -2340,7 +2340,7 @@ def render_method(research, sizes, modified, institution_groups=None):
 
 def render_consulting(research, modified, root):
     title = CONSULTING_TITLE
-    description = "Musa Ozdem evaluates coding agents, models, and business workflows. See a runnable evaluation and scope a pilot with ScienceToStartup."
+    description = "ScienceToStartup LLC offers independent AI and software evaluation in Washington. Review a runnable test and the company’s contracting information."
     canonical = ORIGIN + "/consulting/"
     contact = f"mailto:{CORRECTION_EMAIL}?subject={quote('ScienceToStartup project inquiry')}"
     template = (root / "web/consulting.html").read_text(encoding="utf-8")
