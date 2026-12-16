@@ -1,7 +1,31 @@
 const { test, expect } = require('@playwright/test');
 
-test('the consulting inquiry prepares an email on the page', async ({ page }) => {
-  await page.goto('/consulting/');
+const hub = '/consulting/';
+const rlhf = '/consulting/rlhf/';
+const services = [
+  ['/consulting/ai-development/', 'AI development'],
+  ['/consulting/product-engineering/', 'Custom software and product engineering'],
+  ['/consulting/systems-integration/', 'Enterprise systems integration'],
+  ['/consulting/cloud-modernization/', 'Application modernization and cloud engineering'],
+  ['/consulting/managed-services/', 'Managed services and continuous improvement'],
+  ['/consulting/delivery-leadership/', 'Technology consulting and delivery leadership'],
+  ['/consulting/ai-readiness/', 'AI strategy and readiness'],
+];
+const consultingEmail = /^mailto:musa@sciencetostartup\.com(?:\?|$)/;
+
+function headingText(text) {
+  return new RegExp(`^\\s*${text.split(' ').join('\\s+')}\\s*$`, 'i');
+}
+
+async function expectProjectContact(page) {
+  const contact = page.locator('#project-inquiries');
+  const email = contact.locator('a[href^="mailto:"]');
+  await expect(email).toBeVisible();
+  await expect(email).toHaveAttribute('href', consultingEmail);
+}
+
+test('the RLHF inquiry prepares an email on the page', async ({ page }) => {
+  await page.goto(rlhf);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('AI Evaluation & Technical Consulting');
   const form = page.getByRole('form', { name: 'Project inquiry draft' });
   const submit = form.getByRole('button', { name: 'Prepare email' });
@@ -41,21 +65,159 @@ test('the consulting inquiry prepares an email on the page', async ({ page }) =>
   await expect(page.getByLabel('Your draft message')).toHaveValue(
     'Can you compare two models?\nWe need error rates.\n\nReply to first+quality@example.test\nOrganization A & B',
   );
-  await expect(page).toHaveURL(/\/consulting\/$/);
+  await expect(page).toHaveURL(new URL(rlhf, page.url()).href);
   expect(submissions).toEqual([]);
   await project.fill('Updated evaluation context.');
   await expect(openDraft).toBeHidden();
 });
 
+const demonstrations = [
+  ['ai-development', [
+    ['Lost bag', 'Source · Sample airport guide, section 4'],
+    ['Missing receipt', 'Staff review · No procedure in the sample guide'],
+  ]],
+  ['product-engineering', [
+    ['Open requests', 'Repair lobby lights'],
+    ['Completed', 'Install shelving'],
+  ]],
+  ['systems-integration', [
+    ['First delivery', 'One invoice created'],
+    ['Retry', 'Existing invoice found'],
+    ['Missing ID', 'Held for review'],
+  ]],
+  ['cloud-modernization', [
+    ['Pilot', '10% on the cloud service'],
+    ['Switch over', '100% on the cloud service'],
+    ['Roll back', '0% on the cloud service'],
+  ]],
+  ['managed-services', [
+    ['Incident', 'The import stopped at a row with a blank customer ID.'],
+    ['Follow-up', 'Replay the original file. Confirm valid rows load exactly once.'],
+  ]],
+  ['delivery-leadership', [
+    ['Recommendation', /Start with read-only access/],
+    ['Release check', /Ask the vendor to demonstrate a simultaneous edit/],
+  ]],
+];
+
+for (const [slug, choices] of demonstrations) {
+  test(`the ${slug} demo switches between examples`, async ({ page }) => {
+    await page.goto(`${hub}${slug}/`);
+    const demo = page.locator('[data-switch]');
+    const selected = demo.getByRole('button', { pressed: true });
+    await expect(selected).toHaveText(choices[0][0]);
+    await expect(demo.getByText(choices[0][1], { exact: true })).toBeVisible();
+
+    for (const [label, example] of choices.slice(1)) {
+      const scene = demo.getByText(example, { exact: true });
+      await expect(scene).toBeHidden();
+      await demo.getByRole('button', { name: label, exact: true }).press('Enter');
+      await expect(selected).toHaveText(label);
+      await expect(scene).toBeVisible();
+      await expect(demo.locator('[data-scene]:visible')).toHaveCount(1);
+    }
+  });
+}
+
+test('the readiness calculator updates with both sliders', async ({ page }) => {
+  await page.goto(`${hub}ai-readiness/`);
+  const cases = page.getByRole('slider', { name: /Cases per month/ });
+  const minutes = page.getByRole('slider', { name: /Minutes saved per case/ });
+  const estimate = page.locator('output[for="cases minutes"]');
+  await expect(estimate).toHaveText('40 hours per month');
+
+  await cases.press('ArrowRight');
+  await expect(cases).toHaveValue('425');
+  await expect(estimate).toHaveText('42.5 hours per month');
+
+  await minutes.press('ArrowRight');
+  await expect(minutes).toHaveValue('7');
+  await expect(estimate).toHaveText('49.6 hours per month');
+});
+
+test('the project contact handles clipboard denial and confirms a successful retry', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.consultingClipboardWrites = [];
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: {
+        async writeText(text) {
+          window.consultingClipboardWrites.push(text);
+          if (window.consultingClipboardWrites.length === 1) throw new Error('Clipboard access denied');
+        },
+      },
+    });
+  });
+  await page.goto(hub);
+  const project = page.locator('#project-inquiries');
+  const copy = project.getByRole('button', { name: 'Copy email' });
+  const status = project.getByRole('status');
+
+  await copy.click();
+  await expect(status).toHaveText('Select and copy the email address.');
+  await copy.click();
+  await expect(status).toHaveText('Email address copied.');
+  await expect(project.getByRole('button', { name: 'Email copied' })).toBeVisible();
+  expect(await page.evaluate(() => window.consultingClipboardWrites))
+    .toEqual(['musa@sciencetostartup.com', 'musa@sciencetostartup.com']);
+});
+
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('the consulting contact and scorecard stay readable', async ({ page }) => {
-    await page.goto('/consulting/');
+  test('the consulting hub links to every service and the project contact', async ({ page }) => {
+    const response = await page.goto(hub);
+    expect(response.status()).toBe(200);
+    const main = page.getByRole('main');
+    await expect(main.getByRole('heading', { level: 1 })).toHaveText(headingText('AI implementation and workflow automation'));
+    for (const route of [rlhf, ...services.map(([route]) => route)]) {
+      await expect(main.locator(`a[href$="${route}"]`).first(), route).toBeVisible();
+    }
+    await expectProjectContact(page);
+  });
+
+  for (const [route, title] of services) {
+    test(`${title} has related services and a contact at 320 pixels`, async ({ page }) => {
+      await page.setViewportSize({ width: 320, height: 720 });
+      const response = await page.goto(route);
+      expect(response.status()).toBe(200);
+      const main = page.getByRole('main');
+      await expect(main.getByRole('heading', { level: 1 })).toHaveText(headingText(title));
+      const related = [rlhf, ...services.map(([path]) => path)].filter(path => path !== route);
+      const relatedLinks = main.locator(related.map(path => `a[href$="${path}"]`).join(', '));
+      await expect(relatedLinks.first()).toBeVisible();
+      await expect(main.getByRole('link', { name: 'View planning estimates' })).toHaveAttribute('href', '/consulting/#pricing');
+      await expectProjectContact(page);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+      expect(overflow).toBeLessThanOrEqual(1);
+    });
+  }
+
+  test('the RLHF contact, scorecard and return link stay readable', async ({ page }) => {
+    await page.goto(rlhf);
+    await expect(page.getByRole('main').locator(`a[href$="${hub}"]`)).toBeVisible();
     await expect(page.getByRole('button', { name: 'Prepare email' })).toBeHidden();
     await expect(page.getByRole('link', { name: 'musa@sciencetostartup.com' }))
       .toHaveAttribute('href', /^mailto:musa@sciencetostartup\.com\?/);
     await expect(page.getByRole('table', { name: 'How two handwritten implementations scored' })
       .getByRole('row', { name: /Full acceptance/ })).toHaveText(/6\/13.*13\/13/);
   });
+});
+
+test('scope and pricing show all five estimates and the prototype conditions', async ({ page }) => {
+  await page.goto(hub);
+  await page.getByRole('link', { name: 'Pricing', exact: true }).click();
+  const prices = page.locator('#pricing');
+  await expect(prices).toBeInViewport();
+  await expect(prices.getByRole('heading')).toHaveText('Planning estimates');
+  await expect(prices).toContainText('confirm the scope and fee with you before work starts');
+  await expect(prices.locator('dd')).toHaveText([
+    '$3,500', '$4,500', '$15,000–$25,000', '$35,000–$75,000', '$6,000–$12,000',
+  ]);
+  await expect(prices.locator('dt span')).toHaveText([
+    '5 business days', '5 business days', '3–5 weeks', '6–10 weeks', 'Monthly',
+  ]);
+  await expect(prices).toContainText('The prototype covers one workflow.');
+  await expect(prices).toContainText('approved examples and test access');
+  await expect(prices).toContainText('We scope production deployment separately.');
 });

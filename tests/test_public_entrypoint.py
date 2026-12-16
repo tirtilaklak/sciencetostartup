@@ -12,6 +12,8 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 
+from consulting_contract import CONSULTING_HUB, CONSULTING_PAGES
+
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -130,7 +132,9 @@ class PublicEntrypointTests(unittest.TestCase):
         locs = [node.text for node in root.iter(namespace + "loc")]
         companies = json.loads((ROOT / "data/canonical.json").read_text())["companies"]
         self.assertEqual(locs[0], ORIGIN + "/", "The app document stays first")
-        guide_pages = {ORIGIN + path for path in ("/", "/companies/", "/work/", "/method/", "/contact/", "/privacy/", "/consulting/")}
+        guide_pages = {ORIGIN + path for path in ("/", "/companies/", "/work/", "/method/", "/contact/", "/privacy/")}
+        consulting_locs = {ORIGIN + path for path in CONSULTING_PAGES}
+        self.assertEqual({loc for loc in locs if loc.startswith(ORIGIN + CONSULTING_HUB)}, consulting_locs)
         self.assertTrue(guide_pages.issubset(locs))
         self.assertEqual(len(locs), len(set(locs)), "Every canonical URL appears once")
         research_locs = [loc for loc in locs if "/research/" in loc or loc.endswith("/review/")]
@@ -144,7 +148,7 @@ class PublicEntrypointTests(unittest.TestCase):
         for loc in daily_locs:
             page = self.dist / loc.removeprefix(ORIGIN).lstrip("/") / "index.html"
             self.assertEqual(HeadLinks(page.read_text()).canonicals, [loc])
-        self.assertEqual(set(locs), guide_pages | set(company_locs) | set(research_locs) | set(daily_locs))
+        self.assertEqual(set(locs), guide_pages | consulting_locs | set(company_locs) | set(research_locs) | set(daily_locs))
         for company in companies:
             self.assertIn(ORIGIN + "/company/" + company["id"] + "/", locs)
             self.assertTrue((self.dist / "company" / company["id"] / "index.html").is_file(), company["id"])

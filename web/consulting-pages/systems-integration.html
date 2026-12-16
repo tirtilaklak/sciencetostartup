@@ -1,0 +1,43 @@
+<div class="studio wide integration">
+  <header class="intro">
+    <div class="pitch">
+      <a class="back" href="/consulting/#services">All services</a>
+      <h1>Enterprise <em>systems integration</em></h1>
+      <p class="deck">We connect enterprise platforms so staff enter a record once. If a transfer fails, your team can see what arrived and retry the missing step without creating a duplicate.</p>
+      <div class="links"><a class="primary" href="#project-inquiries">Discuss a project</a> <a class="down" href="#scope">Integration plan</a></div>
+    </div>
+    <figure class="sample" data-switch>
+      <figcaption>Example · Order 4821</figcaption>
+      <div class="route-map" aria-hidden="true">
+        <img src="/assets/consulting/software.svg" alt=""><i></i>
+        <img src="/assets/consulting/integration.svg" alt=""><i></i>
+        <img src="/assets/consulting/evaluation.svg" alt="">
+      </div>
+      <div class="map-labels"><span>Sales</span> <span>Connector</span> <span>Billing</span></div>
+      <div class="choices" hidden>
+        <button type="button">First delivery</button><button type="button">Retry</button><button type="button">Missing ID</button>
+      </div>
+      <div class="transfer" aria-live="polite">
+        <div data-scene><strong>One invoice created</strong><p>Billing records order 4821 and sends the invoice number back to Sales.</p></div>
+        <div data-scene><strong>Existing invoice found</strong><p>Sales missed the confirmation. The connector checks the order ID and returns the original invoice number.</p></div>
+        <div data-scene><strong>Held for review</strong><p>Without an order ID, the connector can’t check for a duplicate. The sales team gets the record to correct.</p></div>
+      </div>
+    </figure>
+  </header>
+  <section class="scope" id="scope">
+    <div class="split">
+      <div><p class="label">Integration plan</p><h2>What happens at each handoff</h2>
+        <p>We start with one record that crosses two systems. You get a working connector and the rules for resolving conflicting records.</p></div>
+      <dl class="pairs">
+        <div><dt>Field map</dt><dd>Which system owns each value and who can change it.</dd></div>
+        <div><dt>Test records</dt><dd>Examples of valid transfers, missing fields and repeat submissions.</dd></div>
+        <div><dt>Recovery guide</dt><dd>How staff can correct a failed transfer and confirm both systems agree.</dd></div>
+      </dl>
+    </div>
+    <div class="related">
+      <a class="more" href="/consulting/managed-services/">Plan support for a live integration</a>
+      <a class="more" href="/consulting/#pricing">View planning estimates</a>
+    </div>
+  </section>
+  {{SERVICE_CONTACT}}
+</div>

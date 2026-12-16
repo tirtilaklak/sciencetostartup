@@ -16,6 +16,8 @@ from pathlib import Path
 from threading import Thread
 from urllib.parse import parse_qs, urlsplit
 
+from consulting_contract import CONSULTING_HUB, CONSULTING_PAGES, CONSULTING_RLHF
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from observatory import PRESENTATION_JS, build
@@ -285,7 +287,8 @@ class StaticPageTests(unittest.TestCase):
         self.assertTrue(legacy <= set(locs))
         self.assertEqual(len(locs), len(set(locs)))
         self.assertIn(ORIGIN + '/research/', locs)
-        self.assertIn(ORIGIN + '/consulting/', locs)
+        consulting_locs = {ORIGIN + path for path in CONSULTING_PAGES}
+        self.assertEqual({loc for loc in locs if loc.startswith(ORIGIN + CONSULTING_HUB)}, consulting_locs)
         reviewed = self.events["reviewed_on"]
         profiles = json.loads((self.dist / "profile-content.json").read_text())["entries"]
         health = json.loads((ROOT / "data/business-health.json").read_text())
@@ -326,9 +329,10 @@ class StaticPageTests(unittest.TestCase):
                 self.assertLessEqual(lastmod, max(newest, observed_day), loc)
                 page = self.dist / loc.removeprefix(ORIGIN).lstrip('/') / 'index.html'
                 self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
-            elif loc == ORIGIN + '/consulting/':
+            elif loc in consulting_locs:
                 self.assertEqual(lastmod, sp.CONSULTING_REVISED, loc)
-                self.assertIn(f'"dateModified":"{lastmod}"', (self.dist / 'consulting/index.html').read_text(), loc)
+                page = self.dist / urlsplit(loc).path.lstrip('/') / 'index.html'
+                self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
             elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
             else:
@@ -339,6 +343,36 @@ class StaticPageTests(unittest.TestCase):
         for path in self.indexable_files():
             canonical = PageFacts(path.read_text()).canonicals[0]
             self.assertIn(f'"dateModified":"{lastmods[canonical]}"', path.read_text(), canonical)
+
+    def test_consulting_pages_use_their_own_urls_and_expected_assets(self):
+        for route in CONSULTING_PAGES:
+            with self.subTest(route=route):
+                page = self.dist / route.lstrip('/') / 'index.html'
+                facts = PageFacts(page.read_text())
+                self.assertEqual(facts.canonicals, [ORIGIN + route])
+                self.assertEqual(len(facts.headings), 1)
+                self.assertTrue(facts.headings[0].strip())
+                markdown = self.dist / (route.strip('/') + '.md')
+                self.assertIn(f'canonical: "{ORIGIN}{route}"', markdown.read_text())
+
+                legacy = route == CONSULTING_RLHF
+                css = '/consulting.css' if legacy else '/consulting-services.css'
+                js = '/consulting-inquiry.js' if legacy else '/consulting-services.js'
+                self.assertIn(css, [link.get('href') for link in facts.links if link.get('rel') == 'stylesheet'])
+                self.assertIn(js, [script.get('src') for script in facts.scripts])
+                self.assertTrue((self.dist / css.lstrip('/')).is_file())
+                self.assertTrue((self.dist / js.lstrip('/')).is_file())
+
+    def test_rlhf_page_keeps_the_original_downloads(self):
+        page = self.dist / CONSULTING_RLHF.lstrip('/') / 'index.html'
+        links = {urlsplit(anchor.get('href', '')).path for anchor in PageFacts(page.read_text()).anchors}
+        for name in ('capability-statement.pdf', 'invoice-agent-evaluation-report.pdf',
+                     'invoice-agent-evaluation-source.zip', 'consulting-proposal-and-vendor-templates.zip'):
+            with self.subTest(download=name):
+                href = CONSULTING_HUB + name
+                self.assertIn(href, links)
+                self.assertEqual((self.dist / href.lstrip('/')).read_bytes(),
+                                 (ROOT / 'web/consulting-downloads' / name).read_bytes())
 
     def test_index_page_groups_every_company_and_links_the_app(self):
         text = (self.dist / "companies/index.html").read_text()
@@ -422,7 +456,11 @@ class StaticPageTests(unittest.TestCase):
         self.assertIn('aria-current="page">Companies<', (self.dist / "companies/index.html").read_text())
         self.assertIn('aria-current="true">Companies<', self.pages["mercor"])
         self.assertIn('aria-current="page">Paid work<', (self.dist / "work/index.html").read_text())
-        self.assertIn('aria-current="page">AI Evaluation &amp; Technical Consulting<', (self.dist / "consulting/index.html").read_text())
+        for route in CONSULTING_PAGES:
+            with self.subTest(route=route):
+                current = 'page' if route == CONSULTING_HUB else 'location'
+                text = (self.dist / route.lstrip('/') / 'index.html').read_text()
+                self.assertIn(f'href="{ORIGIN}{CONSULTING_HUB}" aria-current="{current}">Consulting<', text)
 
     def test_footer_links_are_big_enough_to_tap_on_phones(self):
         """Coordinator C5: footer links were 16 px tall on phones; at 700 px and below each one is at least 44 px."""
