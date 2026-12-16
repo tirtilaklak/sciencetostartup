@@ -1,95 +1,115 @@
 ---
-title: "AI Evaluation & Technical Consulting"
-description: "ScienceToStartup LLC offers independent AI and software evaluation in Washington. Review a runnable test and the company’s contracting information."
+title: "AI implementation and workflow automation"
+description: "ScienceToStartup LLC helps teams implement AI and automate business workflows, with engineering support for the systems those workflows depend on."
 canonical: "https://sciencetostartup.com/consulting/"
 url: "https://sciencetostartup.com/consulting/"
-last-updated: "2026-12-12"
+last-updated: "2026-12-15"
 ---
 
-# AI Evaluation & Technical Consulting
+# AI implementation *and workflow automation*
 
-ScienceToStartup LLC · Snohomish, Washington
+Consulting · Washington State
 
 
 
-I help teams decide whether an AI system is ready to use. I test it on the work your users do today. You see where it improves on the current workflow and which failures should hold up a release.
+We help businesses and public agencies automate routine work. We build AI assistants and connect custom software to the systems your staff already use.
 
-[Discuss a project](https://sciencetostartup.com/consulting/#project-inquiries) [See the evaluation sample](https://sciencetostartup.com/consulting/#work-sample)
+[Discuss a project](https://sciencetostartup.com/consulting/#project-inquiries) [Explore services](https://sciencetostartup.com/consulting/#services)
 
-Inside the invoice evaluation
+ A ferry crossing Puget Sound with the Seattle skyline and Mount Rainier in the distance.
 
-| Item | Billed | Received |
-| --- | --- | --- |
-| Cables | 10 | 8 |
-| Sensors | 10 | 12 |
-| Total units | 20 | 20 |
+## Consulting services
 
-The receiving log lists two fewer cables than the invoice.
+ [Pricing](https://sciencetostartup.com/consulting/#pricing)
 
-## When an invoice looks ready to pay
+- ### [AI development](https://sciencetostartup.com/consulting/ai-development/)
 
-In this synthetic example, a check on total quantity cleared a $100 invoice. Checking each item against the receiving log flagged the cable line for review.
+  Build an assistant that answers questions using your own documents.
+- ### [Custom software](https://sciencetostartup.com/consulting/product-engineering/)
 
-The full evaluation also checks prices, citations to source records, and what happens if an agent retries the payment handoff. The report shows the decisions. The download contains the cases and the code to rerun them.
+  Replace a shared spreadsheet with an application your team can work in together.
+- ### [Systems integration](https://sciencetostartup.com/consulting/systems-integration/)
 
-[Read the sample report (PDF)](https://sciencetostartup.com/consulting/invoice-agent-evaluation-report.pdf) [Download the runnable demo (ZIP)](https://sciencetostartup.com/consulting/invoice-agent-evaluation-source.zip)
+  Keep records in sync so staff can stop entering the same information twice.
+- ### [AI evaluation & RLHF](https://sciencetostartup.com/consulting/rlhf/)
 
-| Check | Invoice totals | Line-level evidence |
-| --- | --- | --- |
-| Format only | 13/13 | 13/13 |
-| Full acceptance | 6/13 | 13/13 |
-| Incorrect approvals | 5/7 | 0/7 |
+  Test agents on real tasks and check where human reviewers disagree.
+- ### [AI strategy & readiness](https://sciencetostartup.com/consulting/ai-readiness/)
 
-Seven of the 13 scored cases should have gone to review. Two additional cases had source failures and were excluded before scoring.
+  Compare the cost of a pilot with the work it could save.
+- ### [Cloud modernization](https://sciencetostartup.com/consulting/cloud-modernization/)
 
-## What I can help you test
+  Move an older application in stages and test how to switch back.
+- ### [Managed services](https://sciencetostartup.com/consulting/managed-services/)
 
-### Coding agents and technical assistants
+  Maintain a live system and fix the recurring problems behind support requests.
+- ### [Delivery leadership](https://sciencetostartup.com/consulting/delivery-leadership/)
 
-Compare Codex, Claude Code, or your own assistant on the same engineering tasks. I write reference solutions and check that the grader accepts valid alternatives. Your engineers get the failing cases and tests they can rerun after a fix.
+  Bring in a technical lead to resolve blockers and manage the next release.
 
-### Machine learning and business workflows
+Work sample
 
-Compare a candidate model with the one in use on examples held out for testing. For a reporting workflow, I trace the output back to source records. For a workflow that uses several tools, I check what breaks at handoff or runs twice after a retry.
+## The totals hid a mismatch.
 
-### Training data and human feedback
+In this synthetic test, the invoice listed 10 cables and 10 sensors. The receiving log showed 8 cables and 12 sensors. The software counted 20 units on each record and cleared the $100 invoice for payment.
 
-I solve benchmark questions independently and flag cases with more than one defensible answer. For reinforcement learning from human feedback (RLHF), I write scoring rubrics and use a trial batch to find where reviewers disagree.
+ [See the test and run the code](https://sciencetostartup.com/consulting/rlhf/#work-sample)
 
-### Expert demonstrations and supplier pilots
+Incorrect approvals in seven cases that needed review
 
-I design multi-step demonstrations in which an agent must carry a finished file into its next task. If you are choosing a data supplier, I help define what a sample must contain and how your team will check it before accepting a larger order.
+Checking totals **5 of 7**
 
-## Musa Ozdem
+Checking each line **0 of 7**
 
-Founder, ScienceToStartup LLC
+## How we work
 
- [Founder portfolio](https://musaeminozdem.com/)
+You work directly with [Musa Ozdem](https://musaeminozdem.com/), founder of ScienceToStartup LLC. Musa led AI engineering at Carnival and worked on warehouse systems at Amazon.
 
-At Carnival, I led AI engineering and compared automation pilots with the workflows people were already using. My earlier work includes predictive maintenance at Boeing and warehouse systems at Amazon.
+Start with one task your staff do regularly. We’ll build a demonstration using approved examples so you can compare the results with how your team works today.
 
-At Snorkel AI, I built and reviewed coding tasks with reference solutions and automated grading. At Mercor, I audited benchmark questions and checked agent-produced business analyses against source records.
+**Ongoing support**
 
-## Working together
+For a live application, we can agree on monthly maintenance and support hours. If a project needs a part-time technical lead, we’ll define which decisions Musa will own.
 
-Start with one decision, such as whether a new model is ready to replace the current one. We agree on the cases and what would make you hold a release. You receive the results and the tests behind them.
+ [Explore managed services](https://sciencetostartup.com/consulting/managed-services/)
 
-### Contracting information
+**Public agencies and prime contractors**
 
-**ScienceToStartup LLC**
-Washington limited liability company, formed December 11, 2026.
-Washington UBI **606 338 847**
+ScienceToStartup LLC is based in Snohomish, Washington. Find us in the [Washington WEBS vendor directory](https://pr-webs-vendor.des.wa.gov/VendorSearch.aspx) under Micro Business / Small Business.
 
-Find ScienceToStartup LLC in Washington’s [WEBS vendor directory](https://pr-webs-vendor.des.wa.gov/VendorSearch.aspx) under Micro Business / Small Business. Primary NAICS **541511** (Custom Computer Programming Services).
+Washington UBI 606 338 847
+Primary NAICS 541511 · Custom Computer Programming Services
 
-[Capability statement (PDF)](https://sciencetostartup.com/consulting/capability-statement.pdf) [Proposal and vendor templates (ZIP)](https://sciencetostartup.com/consulting/consulting-proposal-and-vendor-templates.zip)
+ [AI evaluation capability statement (PDF)](https://sciencetostartup.com/consulting/capability-statement.pdf) [Proposal and vendor templates (ZIP)](https://sciencetostartup.com/consulting/consulting-proposal-and-vendor-templates.zip)
 
-The editable packet includes a fixed-fee statement of work, a qualifications sheet, and an onboarding form.
+### Planning estimates
 
- [Research on AI data suppliers](https://sciencetostartup.com/research/state-of-ai-data-labs/)
+We confirm the scope and fee with you before work starts.
 
-## Project inquiries
+**AI opportunity assessment 5 business days**
 
-Which workflow are you evaluating, and what decision will the results help you make?
+$3,500
+
+**Working prototype 5 business days**
+
+$4,500
+
+**Controlled implementation pilot 3–5 weeks**
+
+$15,000–$25,000
+
+**Production integration 6–10 weeks**
+
+$35,000–$75,000
+
+**Fractional AI technical lead Monthly**
+
+$6,000–$12,000
+
+The prototype covers one workflow. The five days start once you provide approved examples and test access. We scope production deployment separately.
+
+## Discuss a project
+
+Email Musa a short description of the work and where your team gets stuck. Please leave out confidential details.
 
 [musa@sciencetostartup.com](mailto:musa@sciencetostartup.com?subject=ScienceToStartup%20project%20inquiry)

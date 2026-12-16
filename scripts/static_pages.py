@@ -45,8 +45,53 @@ METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
 SITE_REVISED = "2026-12-04"
-CONSULTING_REVISED = "2026-12-12"
-CONSULTING_TITLE = "AI Evaluation & Technical Consulting"
+CONSULTING_REVISED = "2026-12-15"
+CONSULTING_PAGES = {
+    "consulting": (
+        "AI implementation and workflow automation",
+        "ScienceToStartup LLC helps teams implement AI and automate business workflows, "
+        "with engineering support for the systems those workflows depend on.",
+    ),
+    "consulting/ai-development": (
+        "AI development",
+        "Build AI features around a real workflow. Define where the system should use a model "
+        "and how to test its work before release.",
+    ),
+    "consulting/product-engineering": (
+        "Custom software and product engineering",
+        "Build a new software product or deliver a feature in an existing one. "
+        "Define the first release around what users need to do.",
+    ),
+    "consulting/systems-integration": (
+        "Enterprise systems integration",
+        "Connect the tools your team already uses. Test how records move between systems "
+        "and what happens when a handoff fails.",
+    ),
+    "consulting/cloud-modernization": (
+        "Application modernization and cloud engineering",
+        "Move an existing application in stages. Identify the dependencies and verify each change "
+        "before shifting production traffic.",
+    ),
+    "consulting/managed-services": (
+        "Managed services and continuous improvement",
+        "Get ongoing engineering support for a defined system. Agree on maintenance and monitoring "
+        "and decide who owns an incident.",
+    ),
+    "consulting/delivery-leadership": (
+        "Technology consulting and delivery leadership",
+        "Define what your engineering team can release and how it will resolve decisions that hold up delivery.",
+    ),
+    "consulting/ai-readiness": (
+        "AI strategy and readiness",
+        "Assess whether a workflow is a good candidate for AI. Review the available data "
+        "and decide what a pilot would need to prove.",
+    ),
+    "consulting/rlhf": (
+        "AI Evaluation & Technical Consulting",
+        "ScienceToStartup LLC offers independent AI and software evaluation in Washington. "
+        "Review a runnable test and the company’s contracting information.",
+    ),
+}
 COMPANY_ID = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 ISO_DAY = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\b")
 ISO_MONTH = re.compile(r"\b([0-9]{4})-(0[1-9]|1[0-2])\b")
@@ -1009,8 +1054,6 @@ NAV = (("daily", "Daily scan", "/daily/"), ("research", "Research", "/research/"
        ("work", "Paid work", "/work/"), ("about", "About", "/method/#about"))
 # Keep the navigation emitted with the frozen research editions.
 FROZEN_EDITION_NAV = tuple(item for item in NAV if item[0] != "consulting")
-CONSULTING_NAV = tuple((key, CONSULTING_TITLE if key == "consulting" else label, path)
-                       for key, label, path in NAV)
 
 
 def json_ld(payload):
@@ -1125,14 +1168,11 @@ def document(research, title, description, canonical, body, structured=None, cur
                      if canonical and not path.startswith(search_exclusions) else "")
     # Keep the archived Daily header markup in dated issues.
     browse_fallback = bool(search_script) and (path == "/daily/" or not path.startswith("/daily/"))
-    editorial = (path in ("/companies/", "/work/", "/research/", "/research/data/", "/daily/", "/method/", "/consulting/")
+    editorial = (path in ("/companies/", "/work/", "/research/", "/research/data/", "/daily/", "/method/")
+                 or path.startswith("/consulting/")
                  or path.startswith("/research/state-of-ai-data-labs/")
                  or bool(re.fullmatch(r"/company/[^/]+/", path)))
-    navigation = NAV
-    if path == "/consulting/":
-        navigation = CONSULTING_NAV
-    elif path.startswith("/research/editions/"):
-        navigation = FROZEN_EDITION_NAV
+    navigation = FROZEN_EDITION_NAV if path.startswith("/research/editions/") else NAV
     header = site_header(current, state, browse_fallback=browse_fallback, editorial=editorial, navigation=navigation)
     return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note) + details_script + search_script + '</body>\n</html>\n'
 
@@ -2338,18 +2378,31 @@ def render_method(research, sizes, modified, institution_groups=None):
     return document(research, title, description, canonical, "".join(body), structured, current="about")
 
 
-def render_consulting(research, modified, root):
-    title = CONSULTING_TITLE
-    description = "ScienceToStartup LLC offers independent AI and software evaluation in Washington. Review a runnable test and the company’s contracting information."
-    canonical = ORIGIN + "/consulting/"
+def render_consulting(research, root, name):
+    title, description = CONSULTING_PAGES[name]
+    canonical = f"{ORIGIN}/{name}/"
+    is_hub = name == "consulting"
+    template_path = "consulting.html" if is_hub else f"consulting-pages/{Path(name).name}.html"
     contact = f"mailto:{CORRECTION_EMAIL}?subject={quote('ScienceToStartup project inquiry')}"
-    template = (root / "web/consulting.html").read_text(encoding="utf-8")
-    body = ('<div class="consulting wide">' + template.replace("{{PROJECT_CONTACT}}", escape(contact))
-            .replace("{{PROJECT_EMAIL}}", escape(CORRECTION_EMAIL)) + "</div>")
-    crumbs = [("Overview", ORIGIN + "/"), (title, canonical)]
-    node = page_node("WebPage", title, description, canonical, modified, crumbs)
-    return document(research, title + SUFFIX, description, canonical, body, [node],
-                    current="consulting", stylesheet="/consulting.css")
+    template = (root / "web" / template_path).read_text(encoding="utf-8")
+    if "{{SERVICE_CONTACT}}" in template:
+        contact_template = (root / "web/consulting-pages/contact.html").read_text(encoding="utf-8")
+        template = template.replace("{{SERVICE_CONTACT}}", contact_template)
+    body = template.replace("{{PROJECT_CONTACT}}", escape(contact)).replace("{{PROJECT_EMAIL}}", escape(CORRECTION_EMAIL))
+    stylesheet = "/consulting-services.css"
+    if name == "consulting/rlhf":
+        stylesheet = "/consulting.css"
+        body = '<div class="consulting wide">' + body + "</div>"
+    else:
+        body += '<script src="/consulting-services.js" defer></script>\n'
+    crumbs = [("Overview", ORIGIN + "/")]
+    if not is_hub:
+        crumbs.append(("Consulting", ORIGIN + "/consulting/"))
+    crumbs.append((title, canonical))
+    node = page_node("WebPage", title, description, canonical, CONSULTING_REVISED, crumbs)
+    document_title = title + SUFFIX if len(title + SUFFIX) <= TITLE_LIMIT else title
+    return document(research, document_title, description, canonical, body, [node],
+                    current="consulting", state="page" if is_hub else "location", stylesheet=stylesheet)
 
 
 def postal_contacts():
@@ -2496,8 +2549,9 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     method_modified = latest(research.as_of, SITE_REVISED, institutions["reviewed_on"]) or research.as_of
     sizes = {path.name: file_size(path.stat().st_size) for path in sorted(destination.iterdir()) if path.is_file() and (path.suffix == ".csv" or path.name in {d[0] for d in DOWNLOADS})}
     pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
-    pages["consulting"] = render_consulting(research, CONSULTING_REVISED, root)
-    entries.append((f"{ORIGIN}/consulting/", CONSULTING_REVISED))
+    for name in CONSULTING_PAGES:
+        pages[name] = render_consulting(research, root, name)
+        entries.append((f"{ORIGIN}/{name}/", CONSULTING_REVISED))
     if not_found_markdown:
         info_pages = reader_information(research, method_modified)
         pages.update(info_pages)

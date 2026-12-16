@@ -15,6 +15,8 @@ from pathlib import Path
 from pypdf import PdfReader, PdfWriter
 from pypdf.generic import TextStringObject, IndirectObject
 
+from consulting_contract import CONSULTING_PAGES
+
 
 ROOT = Path(__file__).resolve().parents[1]
 TEXT = {".html", ".json", ".csv", ".xml", ".txt", ".js", ".svg", ".css", ".md", ".cff", ".bib", ".ris", ".py"}
@@ -42,8 +44,10 @@ METHOD_CORRECTIONS = re.compile(r'<aside\b[^>]*\bid="corrections"[^>]*>.*?</asid
 ALLOWED = {
     # The publisher's public address for corrections and consulting inquiries.
     "musa@sciencetostartup.com": {"explore/index.html#about", "method/index.html#corrections",
-                                "consulting/index.html", "consulting.md", "consulting/capability-statement.pdf",
-                                "consulting/consulting-proposal-and-vendor-templates.zip"},
+                                "consulting/capability-statement.pdf",
+                                "consulting/consulting-proposal-and-vendor-templates.zip",
+                                *(route.lstrip('/') + 'index.html' for route in CONSULTING_PAGES),
+                                *(route.strip('/') + '.md' for route in CONSULTING_PAGES)},
     # Role address Bespoke Labs publishes for domain experts on https://bespokelabs.ai/contact
     # (checked 2026-10-23); the reviewed Work route cites that page. The same
     # record's complete research now also loads through its company detail asset.
