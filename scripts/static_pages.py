@@ -46,6 +46,7 @@ PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
 SITE_REVISED = "2026-12-04"
 CONSULTING_REVISED = "2026-12-15"
+CONSULTING_HUB_REVISED = "2026-12-16"
 CONSULTING_PAGES = {
     "consulting": (
         "AI implementation and workflow automation",
@@ -2399,7 +2400,8 @@ def render_consulting(research, root, name):
     if not is_hub:
         crumbs.append(("Consulting", ORIGIN + "/consulting/"))
     crumbs.append((title, canonical))
-    node = page_node("WebPage", title, description, canonical, CONSULTING_REVISED, crumbs)
+    modified = CONSULTING_HUB_REVISED if is_hub else CONSULTING_REVISED
+    node = page_node("WebPage", title, description, canonical, modified, crumbs)
     document_title = title + SUFFIX if len(title + SUFFIX) <= TITLE_LIMIT else title
     return document(research, document_title, description, canonical, body, [node],
                     current="consulting", state="page" if is_hub else "location", stylesheet=stylesheet)
@@ -2551,7 +2553,7 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
     for name in CONSULTING_PAGES:
         pages[name] = render_consulting(research, root, name)
-        entries.append((f"{ORIGIN}/{name}/", CONSULTING_REVISED))
+        entries.append((f"{ORIGIN}/{name}/", CONSULTING_HUB_REVISED if name == "consulting" else CONSULTING_REVISED))
     if not_found_markdown:
         info_pages = reader_information(research, method_modified)
         pages.update(info_pages)

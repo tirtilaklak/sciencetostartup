@@ -170,6 +170,12 @@ test.describe('without JavaScript', () => {
     expect(response.status()).toBe(200);
     const main = page.getByRole('main');
     await expect(main.getByRole('heading', { level: 1 })).toHaveText(headingText('AI implementation and workflow automation'));
+    const experience = main.getByRole('region', { name: 'Founder experience' });
+    await expect(experience).toBeVisible();
+    await expect(experience.locator('dt')).toHaveText(['Holland America Line', 'Snorkel AI', 'Mercor', 'CompTIA']);
+    await expect(experience.locator('dd')).toHaveCount(5);
+    await expect(experience.locator('dd')).toContainText([/enterprise AI/, /automated tests/, /original records/, /AgentOps\+/, /exam questions/]);
+    await expect(experience.locator('a')).toHaveCount(0);
     for (const route of [rlhf, ...services.map(([route]) => route)]) {
       await expect(main.locator(`a[href$="${route}"]`).first(), route).toBeVisible();
     }
