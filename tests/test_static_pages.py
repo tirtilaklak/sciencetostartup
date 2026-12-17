@@ -363,11 +363,11 @@ class StaticPageTests(unittest.TestCase):
                 self.assertIn(f'canonical: "{ORIGIN}{route}"', markdown.read_text())
                 if route == CONSULTING_HUB:
                     for document in (page.read_text(), markdown.read_text()):
-                        self.assertIn('AI Assistant Acceptance Review', document)
+                        self.assertIn('AI Acceptance Review', document)
                         self.assertIn('$7,500', document)
                         self.assertIn('up to 30 scenarios for one workflow', document)
-                        self.assertIn('one retest of the agreed failed cases', document)
-                    self.assertEqual(page.read_text().count('id="ai-assistant-acceptance-review"'), 1)
+                        self.assertIn('one retest of the failed cases after fixes', document)
+                    self.assertEqual(page.read_text().count('id="ai-acceptance-review"'), 1)
 
                 legacy = route == CONSULTING_RLHF
                 css = '/consulting.css' if legacy else '/consulting-services.css'

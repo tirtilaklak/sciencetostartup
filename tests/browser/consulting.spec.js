@@ -230,24 +230,26 @@ test('pricing links the fixed-fee acceptance review and preserves prototype cond
   await page.getByRole('link', { name: 'Pricing', exact: true }).click();
   const prices = page.locator('#pricing');
   await expect(prices).toBeInViewport();
-  await expect(prices.getByRole('heading')).toHaveText('Planning estimates');
+  await expect(prices.getByRole('heading')).toHaveText('Fees and estimates');
   await expect(prices).toContainText('confirm the scope and fee with you before work starts');
   await expect(prices.locator('dd')).toHaveText([
     '$3,500', '$4,500', '$7,500', '$15,000–$25,000', '$35,000–$75,000', '$6,000–$12,000',
   ]);
   await expect(prices.locator('dt span')).toHaveText([
-    '5 business days', '5 business days', 'Up to 30 scenarios · One retest', '3–5 weeks', '6–10 weeks', 'Monthly',
+    '5 business days', '5 business days', 'Fixed fee · Up to 30 scenarios', '3–5 weeks', '6–10 weeks', 'Monthly',
   ]);
   await expect(prices).toContainText('The prototype covers one workflow.');
   await expect(prices).toContainText('approved examples and test access');
   await expect(prices).toContainText('We scope production deployment separately.');
-  await prices.getByRole('link', { name: 'AI Assistant Acceptance Review' }).click();
-  const review = page.getByRole('region', { name: 'AI Assistant Acceptance Review' });
+  await prices.getByRole('link', { name: 'AI Acceptance Review' }).click();
+  const review = page.getByRole('region', { name: 'AI Acceptance Review' });
   await expect(review).toBeInViewport();
   await expect(review).toContainText('Fixed fee · $7,500');
   await expect(review).toContainText('up to 30 scenarios for one workflow');
+  await expect(review).toContainText('recommend whether to release your AI assistant');
+  await expect(review).toContainText('additional retests require a separate agreement.');
   await expect(review).toContainText('authorized access to a test environment');
-  await expect(review).toContainText('one retest of the agreed failed cases');
+  await expect(review).toContainText('one retest of the failed cases after fixes');
   await review.getByRole('link', { name: 'Discuss an acceptance review' }).click();
   await expect(page.locator('#project-inquiries')).toBeInViewport();
   await expectProjectContact(page);

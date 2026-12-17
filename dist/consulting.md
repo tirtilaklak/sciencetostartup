@@ -1,6 +1,6 @@
 ---
 title: "AI implementation and workflow automation"
-description: "ScienceToStartup LLC builds software and automates workflows. Our $7,500 AI Assistant Acceptance Review tests up to 30 scenarios before release."
+description: "ScienceToStartup LLC builds software and automates workflows. Our $7,500 AI Acceptance Review tests up to 30 scenarios before release."
 canonical: "https://sciencetostartup.com/consulting/"
 url: "https://sciencetostartup.com/consulting/"
 last-updated: "2026-12-17"
@@ -63,23 +63,23 @@ Checking each line **0 of 7**
 
 Fixed fee · $7,500
 
-## AI Assistant Acceptance Review
+## AI Acceptance Review
 
-Which mistakes should stop a release? We test an existing AI assistant against your requirements and show your team how to reproduce each failure.
+We test up to 30 scenarios for one workflow and recommend whether to release your AI assistant. The fee includes one retest of the failed cases after fixes.
 
  [Discuss an acceptance review](https://sciencetostartup.com/consulting/#project-inquiries)
 
-### What we test
+### Before testing
 
-We agree on up to 30 scenarios for one workflow and define what passes each test. You provide the requirements and authorized access to a test environment. We confirm the schedule with you before work starts.
+We agree on the schedule and what the assistant should do in each case. You provide your requirements and authorized access to a test environment.
 
-### What you receive
+### What you get
 
-You get tests your engineers can rerun, a report comparing expected and actual results, and a release recommendation. The fee includes one retest of the agreed failed cases after your team makes corrections.
+Your engineers get tests they can rerun and a report comparing expected and actual results. For each failure, we show how to reproduce it and explain whether it should delay release.
 
-### What stays outside the review
+### Separate work
 
-Production fixes, new integrations, a security assessment of your entire environment and additional retests require separate agreements.
+Production fixes, new integrations, a full security assessment and additional retests require a separate agreement.
 
 ## Team experience
 
@@ -138,7 +138,7 @@ Primary NAICS 541511 · Custom Computer Programming Services
 
  [AI evaluation capability statement (PDF)](https://sciencetostartup.com/consulting/capability-statement.pdf) [Proposal and vendor templates (ZIP)](https://sciencetostartup.com/consulting/consulting-proposal-and-vendor-templates.zip)
 
-### Planning estimates
+### Fees and estimates
 
 We confirm the scope and fee with you before work starts.
 
@@ -150,7 +150,7 @@ $3,500
 
 $4,500
 
-**[AI Assistant Acceptance Review](https://sciencetostartup.com/consulting/#ai-assistant-acceptance-review) Up to 30 scenarios · One retest**
+**[AI Acceptance Review](https://sciencetostartup.com/consulting/#ai-acceptance-review) Fixed fee · Up to 30 scenarios**
 
 $7,500
 
