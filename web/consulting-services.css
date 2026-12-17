@@ -152,7 +152,7 @@ body.static-page:has(.studio) {
 }
 .studio h3 { font: 600 1.2rem/1.3 var(--sans); letter-spacing: -.025em }
 .studio .catalog p { margin-top: 9px; font-size: .97rem; line-height: 1.5 }
-.studio :is(.proof,.contract,.project) {
+.studio :is(.proof,.acceptance,.contract,.project) {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
   align-items: center;
@@ -178,6 +178,16 @@ body.static-page:has(.studio) {
 .studio .comparison strong { font: 400 clamp(2rem, 3.8vw, 3.75rem)/1 var(--print-display); white-space: nowrap }
 .studio .comparison div:first-of-type strong { color: #9a3a1e }
 .studio .contract { padding-block: 68px; align-items: start }
+.studio .acceptance {
+  align-items: start;
+  padding-block: clamp(40px, 5vw, 68px);
+  border-bottom: 1px solid var(--border);
+}
+.studio .acceptance h2 { max-width: 20ch }
+.studio .acceptance h2 + p { max-width: 48ch; text-wrap: pretty }
+.studio .acceptance h3 + p { margin-top: 8px }
+.studio .acceptance p + h3 { margin-top: 24px }
+.studio .acceptance .more { margin-top: 16px }
 .studio .experience {
   display: grid;
   grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
@@ -246,7 +256,7 @@ body.static-page:has(.studio) {
   .studio .intro { grid-template-columns: 1fr; gap: 26px; padding-block: 28px 32px }
   .studio .intro .panorama { width: min(96%, 480px); justify-self: center }
   .studio .intro .deck { max-width: 56ch }
-  .studio :is(.proof,.contract,.project) { grid-template-columns: minmax(0,1fr) }
+  .studio :is(.proof,.acceptance,.contract,.project) { grid-template-columns: minmax(0,1fr) }
   .studio .proof { margin-top: 32px }
   .studio .contract { padding-block: 40px }
   .studio .email-actions { align-items: flex-start }

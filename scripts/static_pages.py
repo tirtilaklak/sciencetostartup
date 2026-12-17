@@ -50,8 +50,8 @@ CONSULTING_HUB_REVISED = "2026-12-17"
 CONSULTING_PAGES = {
     "consulting": (
         "AI implementation and workflow automation",
-        "ScienceToStartup LLC helps teams implement AI and automate business workflows, "
-        "with engineering support for the systems those workflows depend on.",
+        "ScienceToStartup LLC builds software and automates workflows. Our $7,500 AI "
+        "Acceptance Review tests up to 30 scenarios before release.",
     ),
     "consulting/ai-development": (
         "AI development",
