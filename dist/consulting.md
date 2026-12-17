@@ -3,7 +3,7 @@ title: "AI implementation and workflow automation"
 description: "ScienceToStartup LLC helps teams implement AI and automate business workflows, with engineering support for the systems those workflows depend on."
 canonical: "https://sciencetostartup.com/consulting/"
 url: "https://sciencetostartup.com/consulting/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-16"
 ---
 
 # AI implementation *and workflow automation*
@@ -60,6 +60,28 @@ Incorrect approvals in seven cases that needed review
 Checking totals **5 of 7**
 
 Checking each line **0 of 7**
+
+## Founder experience
+
+Our founder’s work as an employee and independent contributor spans enterprise software, AI evaluation and technical education.
+
+**Holland America Line**
+
+Led enterprise AI software delivery and evaluated products before release.
+
+**Snorkel AI**
+
+Wrote coding tasks and automated tests to check AI-generated solutions.
+
+**Mercor**
+
+Checked AI-generated business analyses against the original records.
+
+**CompTIA**
+
+Reviewed the AgentOps+ course design for technical accuracy and coverage of practical skills.
+
+Reviewed certification exam questions.
 
 ## How we work
 

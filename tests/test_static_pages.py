@@ -330,7 +330,8 @@ class StaticPageTests(unittest.TestCase):
                 page = self.dist / loc.removeprefix(ORIGIN).lstrip('/') / 'index.html'
                 self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
             elif loc in consulting_locs:
-                self.assertEqual(lastmod, sp.CONSULTING_REVISED, loc)
+                expected = sp.CONSULTING_HUB_REVISED if loc == ORIGIN + '/consulting/' else sp.CONSULTING_REVISED
+                self.assertEqual(lastmod, expected, loc)
                 page = self.dist / urlsplit(loc).path.lstrip('/') / 'index.html'
                 self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
             elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
