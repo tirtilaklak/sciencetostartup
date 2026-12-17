@@ -180,11 +180,14 @@ body.static-page:has(.studio) {
 .studio .contract { padding-block: 68px; align-items: start }
 .studio .experience {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-  gap: 24px 6%;
+  grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+  gap: 24px 5%;
   padding-block: 64px;
   border-bottom: 1px solid var(--border);
 }
+.studio .experience > div { scroll-margin-top: 64px }
+.studio .experience p + p { margin-top: 16px }
+.studio .experience strong { color: var(--ink); font-weight: 600 }
 .studio .experience dl { border-top: 2px solid var(--green) }
 .studio .experience dl div {
   display: grid;
