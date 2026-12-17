@@ -170,12 +170,27 @@ test.describe('without JavaScript', () => {
     expect(response.status()).toBe(200);
     const main = page.getByRole('main');
     await expect(main.getByRole('heading', { level: 1 })).toHaveText(headingText('AI implementation and workflow automation'));
-    const experience = main.getByRole('region', { name: 'Founder experience' });
+    const experience = main.getByRole('region', { name: 'Team experience' });
     await expect(experience).toBeVisible();
-    await expect(experience.locator('dt')).toHaveText(['Holland America Line', 'Snorkel AI', 'Mercor', 'CompTIA']);
-    await expect(experience.locator('dd')).toHaveCount(5);
-    await expect(experience.locator('dd')).toContainText([/enterprise AI/, /automated tests/, /original records/, /AgentOps\+/, /exam questions/]);
+    await expect(experience).toHaveAttribute('id', 'team-experience');
+    await expect(experience.locator('dt')).toHaveText([
+      'Holland America Line / Carnival Corporation', 'Amazon', 'Amazon Web Services (AWS)',
+      'Boeing Research & Technology', 'Snorkel AI', 'Mercor', 'CompTIA',
+    ]);
+    await expect(experience.locator('dd')).toHaveCount(7);
+    await expect(experience.locator('dd')).toContainText([
+      /five enterprise AI products.*35%.*estimated \$24 million annually/,
+      /approximately \$45 million in additional annual revenue/,
+      /12-person.*15\+ data sources.*1 million\+ real-time customer profiles.*500 customer buying groups/,
+      /reliability by 25%.*aircraft downtime by 18%/,
+      /three incorrect solutions/, /47 quality criteria.*original records/,
+      /55-point technical review.*AgentOps\+.*nine proposed labs and simulations.*exam questions/,
+    ]);
     await expect(experience.locator('a')).toHaveCount(0);
+    for (const fragment of ['founder-experience', 'team-experience']) {
+      await page.goto(`${hub}#${fragment}`);
+      await expect(experience.getByRole('heading', { name: 'Team experience' })).toBeInViewport();
+    }
     for (const route of [rlhf, ...services.map(([route]) => route)]) {
       await expect(main.locator(`a[href$="${route}"]`).first(), route).toBeVisible();
     }

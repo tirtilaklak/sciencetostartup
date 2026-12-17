@@ -46,7 +46,7 @@ PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
 SITE_REVISED = "2026-12-04"
 CONSULTING_REVISED = "2026-12-15"
-CONSULTING_HUB_REVISED = "2026-12-16"
+CONSULTING_HUB_REVISED = "2026-12-17"
 CONSULTING_PAGES = {
     "consulting": (
         "AI implementation and workflow automation",

@@ -3,7 +3,7 @@ title: "AI implementation and workflow automation"
 description: "ScienceToStartup LLC helps teams implement AI and automate business workflows, with engineering support for the systems those workflows depend on."
 canonical: "https://sciencetostartup.com/consulting/"
 url: "https://sciencetostartup.com/consulting/"
-last-updated: "2026-12-16"
+last-updated: "2026-12-17"
 ---
 
 # AI implementation *and workflow automation*
@@ -61,27 +61,41 @@ Checking totals **5 of 7**
 
 Checking each line **0 of 7**
 
-## Founder experience
+## Team experience
 
-Our founder’s work as an employee and independent contributor spans enterprise software, AI evaluation and technical education.
+ScienceToStartup is a Washington State consulting firm based in Snohomish. We help federal, state and local government agencies and private companies build software, modernize enterprise systems and put AI to work.
 
-**Holland America Line**
+In prior roles, we led enterprise AI programs that delivered an estimated **$24 million in annual savings** and built software that generated approximately **$45 million in additional annual revenue**.
 
-Led enterprise AI software delivery and evaluated products before release.
+We take on short-term assessments and working prototypes as well as long-term implementation and technical leadership. Before you commit to a larger investment, we can measure how a proposed solution compares with your current operating costs and performance.
+
+**Holland America Line / Carnival Corporation**
+
+Led the launch of five enterprise AI products and evaluated their performance before wider deployment. Automating loyalty program workflows reduced manual processing costs by **35%**, saving an estimated **$24 million annually**.
+
+**Amazon**
+
+Led the integration of warehouse management software and custom logistics capabilities into Amazon’s platform, generating approximately **$45 million in additional annual revenue**.
+
+**Amazon Web Services (AWS)**
+
+Led a 12-person engineering and product team that integrated **15+ data sources** into a platform supporting **1 million+ real-time customer profiles**. The first deployment gave AWS visibility into more than 500 customer buying groups.
+
+**Boeing Research & Technology**
+
+Established AI platform testing and operational readiness standards that improved reliability by **25%**. Helped deliver three predictive maintenance modules that used machine learning and reduced aircraft downtime by **18%**.
 
 **Snorkel AI**
 
-Wrote coding tasks and automated tests to check AI-generated solutions.
+Developed coding tasks and automated tests to evaluate AI-generated software. The tests caught **three incorrect solutions** that the original grading system had accepted, exposing weaknesses in how AI performance was measured.
 
 **Mercor**
 
-Checked AI-generated business analyses against the original records.
+Advised on reinforcement learning from human feedback (RLHF) and AI agent evaluation. Audited evaluation questions against **47 quality criteria** and assessed three AI-generated business analyses per case against original records.
 
 **CompTIA**
 
-Reviewed the AgentOps+ course design for technical accuracy and coverage of practical skills.
-
-Reviewed certification exam questions.
+Completed a **55-point technical review** of the AgentOps+ certification course design. Evaluated nine proposed labs and simulations across five modules and reviewed certification exam questions for technical accuracy and practical relevance.
 
 ## How we work
 

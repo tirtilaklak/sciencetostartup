@@ -333,7 +333,13 @@ class StaticPageTests(unittest.TestCase):
                 expected = sp.CONSULTING_HUB_REVISED if loc == ORIGIN + '/consulting/' else sp.CONSULTING_REVISED
                 self.assertEqual(lastmod, expected, loc)
                 page = self.dist / urlsplit(loc).path.lstrip('/') / 'index.html'
-                self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
+                html = page.read_text()
+                self.assertIn(f'"dateModified":"{lastmod}"', html, loc)
+                if loc == ORIGIN + '/consulting/':
+                    self.assertEqual(html.count('id="team-experience"'), 1)
+                    self.assertEqual(html.count('id="founder-experience"'), 1)
+                    self.assertIn('>Team experience</h2>', html)
+                    self.assertNotIn('>Founder experience</h2>', html)
             elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
             else:
