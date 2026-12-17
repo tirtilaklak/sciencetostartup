@@ -1,6 +1,6 @@
 ---
 title: "AI implementation and workflow automation"
-description: "ScienceToStartup LLC helps teams implement AI and automate business workflows, with engineering support for the systems those workflows depend on."
+description: "ScienceToStartup LLC builds software and automates workflows. Our $7,500 AI Assistant Acceptance Review tests up to 30 scenarios before release."
 canonical: "https://sciencetostartup.com/consulting/"
 url: "https://sciencetostartup.com/consulting/"
 last-updated: "2026-12-17"
@@ -60,6 +60,26 @@ Incorrect approvals in seven cases that needed review
 Checking totals **5 of 7**
 
 Checking each line **0 of 7**
+
+Fixed fee · $7,500
+
+## AI Assistant Acceptance Review
+
+Which mistakes should stop a release? We test an existing AI assistant against your requirements and show your team how to reproduce each failure.
+
+ [Discuss an acceptance review](https://sciencetostartup.com/consulting/#project-inquiries)
+
+### What we test
+
+We agree on up to 30 scenarios for one workflow and define what passes each test. You provide the requirements and authorized access to a test environment. We confirm the schedule with you before work starts.
+
+### What you receive
+
+You get tests your engineers can rerun, a report comparing expected and actual results, and a release recommendation. The fee includes one retest of the agreed failed cases after your team makes corrections.
+
+### What stays outside the review
+
+Production fixes, new integrations, a security assessment of your entire environment and additional retests require separate agreements.
 
 ## Team experience
 
@@ -129,6 +149,10 @@ $3,500
 **Working prototype 5 business days**
 
 $4,500
+
+**[AI Assistant Acceptance Review](https://sciencetostartup.com/consulting/#ai-assistant-acceptance-review) Up to 30 scenarios · One retest**
+
+$7,500
 
 **Controlled implementation pilot 3–5 weeks**
 
