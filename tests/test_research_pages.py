@@ -210,7 +210,10 @@ class ResearchPageTests(unittest.TestCase):
         hub = ReaderTree(self.page('/research/'))
         actions, = hub.with_class('r-report-actions')
         self.assertEqual(ReaderTree.links(actions), [rp.REPORT_PATH, '/research/data/'])
-        self.assertEqual([ReaderTree.text(link) for link in actions['children']], ['Read the report →', 'Data & sources'])
+        links = [child for child in actions['children'] if isinstance(child, dict)]
+        self.assertEqual([link['tag'] for link in links], ['a', 'a'])
+        self.assertEqual([ReaderTree.text(link) for link in links], ['Read the report →', 'Data & sources'])
+        self.assertEqual(ReaderTree.text(actions), 'Read the report → Data & sources')
         report_head = [node['attrs'] for node in ReaderTree(self.page(rp.REPORT_PATH)).elements if node['tag'] == 'meta']
         for key, name in (('name', 'description'), ('property', 'og:description'), ('name', 'twitter:description')):
             description, = (tag['content'] for tag in report_head if tag.get(key) == name)
