@@ -3,7 +3,7 @@ title: "The business of AI training data"
 description: "Explore 95 AI data companies and paid AI training work with published pay and requirements. Read research and check the original sources."
 canonical: "https://sciencetostartup.com/"
 url: "https://sciencetostartup.com/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # The business of AI training data

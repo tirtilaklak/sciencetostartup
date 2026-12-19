@@ -2513,7 +2513,9 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     destination.mkdir(parents=True, exist_ok=True)
     (destination / 'static-pages.css').write_text(STYLE, encoding='utf-8')
     publication = read_json(root / "data/editorial-release.json") or {}
-    publication_as_of = publication.get("publication_as_of") if publication.get("canonical_dataset_version") == data["dataset_version"] else data.get("meta", {}).get("as_of")
+    if publication.get("canonical_dataset_version") != data["dataset_version"]:
+        publication = {}
+    publication_as_of = publication.get("publication_as_of") or data.get("meta", {}).get("as_of")
     research = Research(data, read_js_object(root / "web/app.js", "FINANCIAL_HEADLINES"), read_json(root / "data/source-updates.json"),
                         say=public_wording(data, load_copy_edits(root / "web/app.js")), health=link_health_index(link_health), publication_as_of=publication_as_of)
     # A company page with dated events changes when the events are reviewed, so its lastmod follows that review too.
@@ -2526,7 +2528,9 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     names = {c["id"]: clean(c["name"]) for c in companies}
     routes = [r for r in (work_data or {}).get("routes", []) if isinstance(r, dict) and r.get("company_id") in names]
     reviewed = [e.get("reviewed_on") for e in editorial_by_id.values()]
-    written, entries = [], [(f"{ORIGIN}/", latest(research.as_of, SITE_REVISED) or research.as_of)]
+    # The homepage shows counts and work examples from this editorial release.
+    home_modified = latest(research.as_of, SITE_REVISED, publication.get("as_of")) or research.as_of
+    written, entries = [], [(f"{ORIGIN}/", home_modified)]
     company_entries = []
     for company in companies:
         cid = company["id"]

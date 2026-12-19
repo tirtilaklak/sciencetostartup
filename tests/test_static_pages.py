@@ -293,7 +293,9 @@ class StaticPageTests(unittest.TestCase):
         profiles = json.loads((self.dist / "profile-content.json").read_text())["entries"]
         health = json.loads((ROOT / "data/business-health.json").read_text())
         selected_financial = [sp.selected_business_observation(health, cid) or {} for cid in self.companies]
-        newest = max(sp.SITE_REVISED, self.data["meta"]["as_of"], reviewed,
+        editorial_day = json.loads((ROOT / "data/editorial-release.json").read_text())["as_of"]
+        home_modified = max(sp.SITE_REVISED, self.data["meta"]["as_of"], editorial_day)
+        newest = max(home_modified, reviewed,
                      self.current_companies.get("reviewed_on") or "",
                      *(e.get("reviewed_on") or "" for e in self.editorial.values()),
                      *(d for r in self.routes for d in sp.route_dates(r) if d),
@@ -344,6 +346,8 @@ class StaticPageTests(unittest.TestCase):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
             else:
                 self.assertLessEqual(lastmod, newest, loc)
+        self.assertEqual(lastmods[ORIGIN + "/"], home_modified)
+        self.assertIn(f'last-updated: "{home_modified}"', (self.dist / "index.md").read_text().splitlines())
         # Events reviewed after the dataset change the pages that show them, and dateModified agrees with lastmod.
         for cid in {e["company_id"] for e in self.events["events"]} | {r for e in self.events["events"] for r in e["related_company_ids"]}:
             self.assertGreaterEqual(lastmods[f"{ORIGIN}/company/{cid}/"], reviewed, cid)
