@@ -67,7 +67,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Member of Technical Staff: Engineering**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
+- **Member of Technical Staff: Engineering**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
 
   **Terms & sources**
 
@@ -82,7 +82,7 @@ Pay and availability may have changed. Check the current terms on the company’
     > $150K - $300K
 
   [View role](https://www.ycombinator.com/companies/polymath/jobs/t8l6gRt-member-of-technical-staff-engineering)
-- **Member of Technical Staff: Research**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; post-training and publication experience requested.
+- **Member of Technical Staff: Research**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; post-training and publication experience requested.
 
   **Terms & sources**
 
@@ -97,7 +97,7 @@ Pay and availability may have changed. Check the current terms on the company’
     > $150K - $300K
 
   [View role](https://www.ycombinator.com/companies/polymath/jobs/N7ZQQxs-member-of-technical-staff-research)
-- **Software Engineer contractor**Pay not listed. Where: Remote. Page checked 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Contract work
+- **Software Engineer contractor**Pay not listed. Where: Remote. Page checked 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work
 
   **Terms & sources**
 

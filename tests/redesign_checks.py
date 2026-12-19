@@ -186,9 +186,9 @@ def main():
         'afterquery.work.college-swe': ['Rate conflict'],
         'afterquery.work.technical-content-writer-contract': ['10–15 hours/week initially', 'Board metadata says full-time'],
         'abundant_ai.work.research-product-manager': ['Pay period not stated.'],
-        'bespoke_labs.work.mts-post-training': ['$300K–350K base', 'Pay terms reviewed 28 Oct 2026'],
+        'bespoke_labs.work.mts-post-training': ['$300K–350K base', 'Pay terms reviewed 19 Dec 2026'],
         'turing.work.machine-learning': ['Country eligibility unverified', 'Recheck blocked 22 Nov 2026', 'vacancy unconfirmed'],
-        'aixi.work.machine-learning-research-scientist': ['$150K–$250K / year', 'London / Berkeley', 'Pay terms reviewed 18 Nov 2026'],
+        'aixi.work.machine-learning-research-scientist': ['$150K–$250K / year', 'London / Berkeley', 'Pay terms reviewed 19 Dec 2026'],
         'toloka.work.mindrift-code': ['hour equivalent', 'Paid per completed task'],
     }.items():
         assert all(label in visible_work[route_id] for label in labels), route_id + ': visible pay/status qualifier lost'
@@ -201,7 +201,7 @@ def main():
     assert mts['pay_basis'] == 'annual_salary' and mts['pay_terms']['unit'] == 'year' and mts['pay_terms']['currency'] == 'USD'
     assert '$300,000 – $350,000 USD / year' in rendered['workCards'][mts['id']]
     assert 'Pay period not stated.' not in visible_work[mts['id']]
-    assert mts['field_reviews']['pay']['reviewed_on'] == '2026-10-28' and mts['field_reviews']['pay']['basis'] == 'stored_evidence'
+    assert mts['field_reviews']['pay']['reviewed_on'] == '2026-12-19' and mts['field_reviews']['pay']['basis'] == 'direct_source'
     turing = route_index['turing.work.machine-learning']
     assert 'Pakistan / Turkey listing' not in visible_work[turing['id']]
     assert turing['field_reviews']['location']['state'] == 'not_researched' and turing['field_reviews']['location']['reviewed_on'] is None

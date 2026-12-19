@@ -10,7 +10,7 @@ last-updated: "2026-12-04"
 
 See what suppliers sell. Check the pay and terms for training work.
 
-[Companies**95** profiles](https://sciencetostartup.com/companies/) [Paid work**73** listings and programs](https://sciencetostartup.com/work/) [ResearchPapers and data](https://sciencetostartup.com/research/)
+[Companies**95** profiles](https://sciencetostartup.com/companies/) [Paid work**69** listings and programs](https://sciencetostartup.com/work/) [ResearchPapers and data](https://sciencetostartup.com/research/)
 
 [Research report 12 Nov 2026 snapshot ## State of AI Data Labs and Human Feedback Prolific, for example, sells participant access and managed collection. Read the report](https://sciencetostartup.com/research/state-of-ai-data-labs/)
 
@@ -36,11 +36,11 @@ Recorded expert network
 
 Pay agreed before project
 
-Remote · Page reviewed 28 Oct 2026
+Remote · Page reviewed 19 Dec 2026
 
 Check current project availability.
 
-[Read recorded terms](https://sciencetostartup.com/company/invisible/#invisible.work.meridial-network)[Official program page](https://www.meridial.ai/)
+[Read recorded terms](https://sciencetostartup.com/company/invisible/#invisible.work.meridial-network)[Official program page](https://www.meridial.ai/become-an-expert)
 
 ## Sources and methods
 

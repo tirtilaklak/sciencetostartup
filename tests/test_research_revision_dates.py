@@ -42,6 +42,21 @@ class RevisionDateTests(unittest.TestCase):
         self.a = '/research/papers/paper.a/'
         self.b = '/research/papers/paper.b/'
 
+    def test_hub_distinguishes_verified_publication_from_preparation_and_evidence(self):
+        from test_research_operating_status import synthetic_context
+        context = synthetic_context(ROOT)
+        context["graph"] = self.context["graph"]
+        report = context["report"]
+        report.update(title="Synthetic report", sections=[], summary="Synthetic", updated_on="2026-11-11")
+        self.assertEqual(rp._publication_label(context), "")
+        report["archive"]["published_on"] = "2026-11-12"
+        hub = rp._hub(context, [("/research/editions/2026-11-12/", context)])
+        self.assertIn("Published 12 Nov 2026 · Evidence snapshot 10 Nov 2026", hub)
+        self.assertIn(" · Published 12 Nov 2026</li>", hub)
+        self.assertNotIn("Published 11 Nov 2026", hub)
+        report["archive"]["verified"] = False
+        self.assertEqual(rp._publication_label(context), "")
+
     def test_weekly_publication_and_snapshot_dates_do_not_redate_evidence(self):
         before = rp._revision_dates(self.context)
         self.context['graph']['as_of'] = '2026-11-17T12:00:00Z'

@@ -3,7 +3,7 @@ title: "Oracle"
 description: "Oracle Corporation's world headquarters are located in Austin, Texas."
 canonical: "https://sciencetostartup.com/company/org.oracle/"
 url: "https://sciencetostartup.com/company/org.oracle/"
-last-updated: "2026-11-30"
+last-updated: "2026-12-19"
 ---
 
 # Oracle
@@ -23,6 +23,24 @@ From [Oracle Corporation on Wikipedia](https://en.wikipedia.org/wiki/Oracle_Corp
 **Current offerings**
 
 - OCI Data Science AI Quick Actions model evaluation (customer-operated software) [\[1\]](https://docs.oracle.com/en-us/iaas/Content/data-science/using/ai-quick-actions-evaluations.htm)
+
+**Updates checked 19 Dec 2026**
+
+**Reporting period**
+
+Q2 FY2027 · three months ended 30 Nov 2026 [\[1\]](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
+
+**Consolidated revenue**
+
+US$22.089 billion · up 38% year over year [\[1\]](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
+
+**Consolidated net income**
+
+US$4.958 billion · before preferred stock dividends [\[1\]](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
+
+**Reporting scope**
+
+Whole company · quarterly earnings release [\[1\]](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
 
 **Current source receipts**
 

@@ -10,7 +10,7 @@ EXTERNAL_ARROW = '<svg class="home-arrow" width="16" height="16" viewBox="0 0 24
 SNORKEL_METRIC = "snorkel_ai.metric.major-growth_metrics-0"
 SNORKEL_METRIC_SOURCE = "snorkel_ai.source.audit-s5"
 RECORDED_PROGRAMS = (
-    ("invisible.work.meridial-network", "invisible.work.meridial-network.review-2026-10-28", "Meridial expert network"),
+    ("invisible.work.meridial-network", "invisible.work.meridial-network.program-2026-12-19", "Meridial expert network"),
     ("snorkel_ai.work.expert-community", "snorkel_ai.work.expert-community.review-2026-10-28", "Snorkel Expert Community"),
 )
 FAILED_CHECKS = (RECEIPT_RESULTS - {"readable"}) | {"closed", "gone", "unpublished", "official_role_not_found", "official_role_not_found_redirect"}

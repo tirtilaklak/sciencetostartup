@@ -1,6 +1,6 @@
 {
-  "checked_on": "2026-11-22",
-  "scope": "Selected financial source documents were retrieved and read on 28 October 2026. Individual entries distinguish content checks, page availability and failed retrieval. This is a partial refresh, not a new audit of all 39 companies. TaskUs Q3 results published on 4 November were separately reviewed on 16 November; the October receipts retain their original dates. On 22 November, the Snorkel announcement and Nebius SEC filing were read directly. Turing’s issuer release was checked in the public index after direct retrieval returned a bot challenge. Earlier receipts retain their original dates.",
+  "checked_on": "2026-12-19",
+  "scope": "Selected financial source documents were retrieved and read on 28 October 2026. Individual entries distinguish content checks, page availability and failed retrieval. This is a partial refresh, not a new audit of all 39 companies. TaskUs Q3 results published on 4 November were separately reviewed on 16 November; the October receipts retain their original dates. On 22 November, the Snorkel announcement and Nebius SEC filing were read directly. Turing’s issuer release was checked in the public index after direct retrieval returned a bot challenge. Earlier receipts retain their original dates. The 19 December review covers RWS group and Generate segment revenue for the year ended 30 September 2026.",
   "entries": [
     {
       "source_id": "appen.source.audit-ap_2025",
@@ -308,6 +308,20 @@
       "http_status": 403,
       "status": "unavailable",
       "note": "The historical Fintel mirror returned HTTP 403. The original filing was read on SEC EDGAR."
+    },
+    {
+      "source_id": "refresh.source.rws-fy2026",
+      "url": "https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf",
+      "checked_on": "2026-12-19",
+      "checked_at": "2026-12-19T20:05:23.149968+00:00",
+      "published_on": "2026-12-15",
+      "http_status": 200,
+      "status": "content_checked",
+      "content_sha256": "4a9e25625c8929b18ab49aa3dbfa9259ae309f8a9e431f95e592fb8f7cef6cf1",
+      "response_bytes": 648036,
+      "reviewer": "Codex source review",
+      "approval_basis": "source_content_review",
+      "note": "FY2026 revenue of £701.1 million for RWS Holdings plc and £173.7 million for its Generate segment. Generate includes TrainAI and content technology."
     }
   ],
   "private_company_review": [

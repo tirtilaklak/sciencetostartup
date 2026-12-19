@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "dashboard_curated_on": "2026-11-18",
+  "dashboard_curated_on": "2026-12-19",
   "source_dataset_version": "2.5.0",
   "source_dataset_reviewed_on": "2026-10-15",
   "universe_count": 39,
@@ -54,7 +54,7 @@
     }
   ],
   "methodology": {
-    "selection": "Supported canonical claims plus separately documented fresh source excerpts for new interim financial observations. New observations preserve their exact period, scope, units and source checks; the underlying canonical release is unchanged.",
+    "selection": "The dashboard combines claims in the original research with financial observations from later source reviews. Each new entry records its reporting period and business scope alongside the amount and units. The original dataset remains unchanged.",
     "cohorts": [
       "Match period.type, period.year, currency, scope and accounting_basis before comparing revenue levels or calculating growth.",
       "Annualized revenue is a dated pace, not recognized annual revenue or subscription ARR.",
@@ -64,12 +64,12 @@
     ],
     "calculations": "Calculated observations retain formula, input observation IDs and original evidence. No interpolated revenue series, invented active-worker counts or undisclosed-margin estimates are presented as facts.",
     "estimates": "No new financial estimate is invented for missing data. A defensible future estimate must carry a range, explicit assumptions, date, scope and source inputs, and be switchable independently from reported observations.",
-    "freshness": "Selected financial statements and company disclosures were read on 28 October 2026. Each source check records its outcome separately from the reporting period. Other observations retain the October 15 research review; a page retrieval does not verify every claim. A second primary-source pass added separately dated company operating statements and corrected estimate/accounting-basis classifications; unavailable revenue sources remain flagged. TaskUs Q3 2026 reporting was separately read on 16 November 2026; that review does not refresh other companies or earlier receipts."
+    "freshness": "Each source check records its outcome separately from the reporting period. Individual entries retain their own review dates. The 19 December 2026 review covers FY2026 revenue for RWS Holdings plc and its Generate segment. A successful page request alone cannot verify a claim."
   },
   "source_checks": {
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-19",
     "status": "partial_content_refresh",
-    "notes": "Selected financial source documents were retrieved and read on 28 October 2026. Individual entries distinguish content checks, page availability and failed retrieval. This is a partial refresh, not a new audit of all 39 companies. TaskUs Q3 results published on 4 November were separately reviewed on 16 November; the October receipts retain their original dates. Second pass reviewed private-company primary news indexes; no newer revenue is inferred from product announcements, funding, commitments or network reach. Appen Q3 and nine-month 2026 revenue were separately reviewed on 18 November from the issuer report dated 29 October; prior source-check dates are retained. On 22 November, the Snorkel announcement and Nebius SEC filing were read directly. Turing’s issuer release was checked in the public index after direct retrieval returned a bot challenge. Earlier receipts retain their original dates.",
+    "notes": "Selected financial source documents were retrieved and read on 28 October 2026. Individual entries distinguish content checks, page availability and failed retrieval. This is a partial refresh, not a new audit of all 39 companies. TaskUs Q3 results published on 4 November were separately reviewed on 16 November; the October receipts retain their original dates. Second pass reviewed private-company primary news indexes; no newer revenue is inferred from product announcements, funding, commitments or network reach. Appen Q3 and nine-month 2026 revenue were separately reviewed on 18 November from the issuer report dated 29 October; prior source-check dates are retained. On 22 November, the Snorkel announcement and Nebius SEC filing were read directly. Turing’s issuer release was checked in the public index after direct retrieval returned a bot challenge. Earlier receipts retain their original dates. The 19 December review covers RWS group and Generate segment revenue for the year ended 30 September 2026.",
     "entries": [
       {
         "source_id": "appen.source.audit-ap_2025",
@@ -407,6 +407,20 @@
         "http_status": 404,
         "status": "unavailable",
         "note": "The original earningscalls.dev transcript returned HTTP 404 with “Earnings call not found.”"
+      },
+      {
+        "source_id": "refresh.source.rws-fy2026",
+        "url": "https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf",
+        "checked_on": "2026-12-19",
+        "checked_at": "2026-12-19T20:05:23.149968+00:00",
+        "published_on": "2026-12-15",
+        "http_status": 200,
+        "status": "content_checked",
+        "content_sha256": "4a9e25625c8929b18ab49aa3dbfa9259ae309f8a9e431f95e592fb8f7cef6cf1",
+        "response_bytes": 648036,
+        "reviewer": "Codex source review",
+        "approval_basis": "source_content_review",
+        "note": "FY2026 revenue of £701.1 million for RWS Holdings plc and £173.7 million for its Generate segment. Generate includes TrainAI and content technology."
       }
     ]
   },
@@ -5205,6 +5219,88 @@
       "cohort_label": "Q3 2026 · USD · Whole company · Gross/net undisclosed",
       "cohort_key": "period_revenue|quarter|2026|2026-09-30|USD|company|unspecified",
       "source_locator": "PDF page 2, Financial and Operating Performance, Summary table, Revenue row, Q3 FY26 column; page 1 currency and unaudited management accounts qualifications"
+    },
+    {
+      "id": "refresh.rws_trainai.fy2026-group-revenue",
+      "company_id": "rws_trainai",
+      "signal": "revenue",
+      "label": "Group annual revenue",
+      "qualifier": "exact",
+      "as_of": "FY2026",
+      "evidence_type": "reported",
+      "claim_ids": [
+        "refresh.rws_trainai.fy2026-group-revenue.claim"
+      ],
+      "metric_ids": [],
+      "source_ids": [
+        "refresh.source.rws-fy2026"
+      ],
+      "basis": "RWS Holdings plc group revenue of £701.1 million for the year ended 30 September 2026.",
+      "limitations": "TrainAI revenue is included in both the group and Generate segment totals. The figures overlap.",
+      "original_text": "Total revenue from contracts with customers 701.1 690.1",
+      "evidence_assurance": "RWS full-year results announcement",
+      "is_context": false,
+      "scope_label": "RWS Holdings plc group",
+      "scope_detail": "Parent group including all three segments",
+      "evidence_checked_on": "2026-12-19",
+      "measure": "period_revenue",
+      "value": 701100000,
+      "unit": "currency",
+      "currency": "GBP",
+      "period": {
+        "type": "annual",
+        "label": "FY2026 · Oct 2025–Sep 2026",
+        "year": 2026,
+        "start": "2025-10-01",
+        "end": "2026-09-30"
+      },
+      "scope": "company",
+      "accounting_basis": "unspecified",
+      "cohort": "FY2026 · Oct 2025–Sep 2026 · GBP · RWS Holdings plc group · Gross/net undisclosed",
+      "cohort_label": "FY2026 · Oct 2025–Sep 2026 · GBP · RWS Holdings plc group · Gross/net undisclosed",
+      "cohort_key": "period_revenue|annual|2026|2026-09-30|GBP|company|unspecified",
+      "source_locator": "Page 32, revenue from contracts with customers by segment. FY2026 column in £ millions. Page 9 describes Generate."
+    },
+    {
+      "id": "refresh.rws_trainai.fy2026-generate-revenue",
+      "company_id": "rws_trainai",
+      "signal": "revenue",
+      "label": "Generate segment annual revenue",
+      "qualifier": "exact",
+      "as_of": "FY2026",
+      "evidence_type": "reported",
+      "claim_ids": [
+        "refresh.rws_trainai.fy2026-generate-revenue.claim"
+      ],
+      "metric_ids": [],
+      "source_ids": [
+        "refresh.source.rws-fy2026"
+      ],
+      "basis": "Generate segment revenue of £173.7 million for the year ended 30 September 2026.",
+      "limitations": "TrainAI revenue is included in both the group and Generate segment totals. The figures overlap.",
+      "original_text": "Generate 173.7 140.4",
+      "evidence_assurance": "RWS full-year results announcement",
+      "is_context": false,
+      "scope_label": "Generate segment",
+      "scope_detail": "Includes TrainAI and Content Technology",
+      "evidence_checked_on": "2026-12-19",
+      "measure": "period_revenue",
+      "value": 173700000,
+      "unit": "currency",
+      "currency": "GBP",
+      "period": {
+        "type": "annual",
+        "label": "FY2026 · Oct 2025–Sep 2026",
+        "year": 2026,
+        "start": "2025-10-01",
+        "end": "2026-09-30"
+      },
+      "scope": "other_segment",
+      "accounting_basis": "unspecified",
+      "cohort": "FY2026 · Oct 2025–Sep 2026 · GBP · Generate segment · Gross/net undisclosed",
+      "cohort_label": "FY2026 · Oct 2025–Sep 2026 · GBP · Generate segment · Gross/net undisclosed",
+      "cohort_key": "period_revenue|annual|2026|2026-09-30|GBP|other_segment|unspecified",
+      "source_locator": "Page 32, revenue from contracts with customers by segment. FY2026 column in £ millions. Page 9 describes Generate."
     }
   ],
   "measure_definitions": [
@@ -6147,6 +6243,17 @@
       "published_on": "2026-06-24",
       "accessed_on": "2026-11-22",
       "retrieval_status": "checked"
+    },
+    {
+      "id": "refresh.source.rws-fy2026",
+      "company_id": "rws_trainai",
+      "title": "RWS Holdings plc, results for the year ended 30 September 2026",
+      "url": "https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf",
+      "publisher": "RWS Holdings plc",
+      "source_type": "filing",
+      "published_on": "2026-12-15",
+      "accessed_on": "2026-12-19",
+      "retrieval_status": "checked"
     }
   ],
   "fresh_claims": [
@@ -6848,6 +6955,70 @@
         "scope": "company",
         "accounting_basis": "unspecified"
       }
+    },
+    {
+      "id": "refresh.rws_trainai.fy2026-group-revenue.claim",
+      "company_id": "rws_trainai",
+      "status": "supported",
+      "statement": "RWS Holdings plc group revenue of £701.1 million for the year ended 30 September 2026.",
+      "source_ids": [
+        "refresh.source.rws-fy2026"
+      ],
+      "observed_on": "2026-12-19",
+      "confidence": "A",
+      "evidence_label": "RWS full-year results announcement",
+      "excerpt": "Total revenue from contracts with customers 701.1 690.1",
+      "source_locator": "Page 32, revenue from contracts with customers by segment. FY2026 column in £ millions. Page 9 describes Generate.",
+      "fact": {
+        "measure": "period_revenue",
+        "value": 701100000,
+        "unit": "currency",
+        "currency": "GBP",
+        "period": {
+          "type": "annual",
+          "label": "FY2026 · Oct 2025–Sep 2026",
+          "year": 2026,
+          "start": "2025-10-01",
+          "end": "2026-09-30"
+        },
+        "scope": "company",
+        "accounting_basis": "unspecified"
+      },
+      "qualifier": "exact",
+      "reviewer": "Codex source review",
+      "approval_basis": "source_content_review"
+    },
+    {
+      "id": "refresh.rws_trainai.fy2026-generate-revenue.claim",
+      "company_id": "rws_trainai",
+      "status": "supported",
+      "statement": "Generate segment revenue of £173.7 million for the year ended 30 September 2026.",
+      "source_ids": [
+        "refresh.source.rws-fy2026"
+      ],
+      "observed_on": "2026-12-19",
+      "confidence": "A",
+      "evidence_label": "RWS full-year results announcement",
+      "excerpt": "Generate 173.7 140.4",
+      "source_locator": "Page 32, revenue from contracts with customers by segment. FY2026 column in £ millions. Page 9 describes Generate.",
+      "fact": {
+        "measure": "period_revenue",
+        "value": 173700000,
+        "unit": "currency",
+        "currency": "GBP",
+        "period": {
+          "type": "annual",
+          "label": "FY2026 · Oct 2025–Sep 2026",
+          "year": 2026,
+          "start": "2025-10-01",
+          "end": "2026-09-30"
+        },
+        "scope": "other_segment",
+        "accounting_basis": "unspecified"
+      },
+      "qualifier": "exact",
+      "reviewer": "Codex source review",
+      "approval_basis": "source_content_review"
     }
   ],
   "private_company_review": [

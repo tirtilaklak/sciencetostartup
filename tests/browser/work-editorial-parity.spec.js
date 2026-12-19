@@ -9,12 +9,16 @@ const employerListing = 'https://ooakdata.com/careers?job_id=114405#job';
 const originalPosting = 'https://www.ycombinator.com/companies/ooak-data/jobs/Gr7Gc1x-data-quality-specialist';
 const applicationLink = 'https://www.workatastartup.com/jobs/114405';
 const signInLink = 'https://www.workatastartup.com/application?signup_job_id=114405';
-const applicationStatus = 'Application link returned 404';
+const employerBoard = 'https://ooakdata.com/careers';
+const applicationStatus = 'Past listing · absent from board';
 const security = 'afterquery.work.senior-software-engineer-security-infrastructure';
 const people = 'afterquery.work.people-programs-lead';
 const operations = 'afterquery.work.business-operations-generalist';
 const associate = 'afterquery.work.sales-operations-associate';
 const engagement = 'afterquery.work.engagement-manager';
+const marketplace = 'afterquery.work.software-engineer-marketplace';
+const researchTpm = 'afterquery.work.research-technical-program-manager';
+const g2i = 'g2i.work.senior-swe-training-7c54f48a';
 const shopping = 'terac.work.ai-evaluator-shopping-assistant';
 const closedTerac = 'terac.work.rl-environment-creation';
 const rlScenarios = 'terac.work.ml-scenarios';
@@ -84,13 +88,13 @@ test('native Work keeps the open terms and record order when filters load late',
 const cases = [
   { name: 'all records', criteria: {}, includes: [role, yearlyStaff, monthlyStaff, pastStaff], excludes: [] },
   { name: 'yearly on-site or hybrid staff listings', criteria: { kind: 'named', type: 'employment', pay: 'yearly', arrangement: 'onsite' },
-    includes: [role, yearlyStaff, security], excludes: [monthlyStaff, pastStaff, people, engagement] },
+    includes: [yearlyStaff, security, marketplace], excludes: [role, monthlyStaff, pastStaff, people, engagement, researchTpm] },
   { name: 'yearly on-site or hybrid other company jobs', criteria: { kind: 'outside', type: 'employment', pay: 'yearly', arrangement: 'onsite' },
-    includes: [operations, associate], excludes: [security, people, engagement] },
+    includes: [associate], excludes: [operations, security, people, engagement] },
   { name: 'yearly remote staff listings', criteria: { kind: 'named', type: 'employment', pay: 'yearly', arrangement: 'remote' },
     includes: [yearlyStaff], excludes: [role, monthlyStaff, pastStaff] },
-  { name: 'past records', criteria: { kind: 'closed' }, includes: [pastStaff, people, closedTerac, rlScenarios],
-    excludes: [role, yearlyStaff, monthlyStaff, security, shopping] },
+  { name: 'past records', criteria: { kind: 'closed' }, includes: [role, operations, shopping, pastStaff, people, closedTerac, rlScenarios],
+    excludes: [yearlyStaff, monthlyStaff, security] },
 ];
 
 for (const { name, criteria, includes, excludes } of cases) {
@@ -170,6 +174,18 @@ for (const { name, criteria, includes, excludes } of cases) {
       });
     }
     if (!search) {
+      expect(nativeCsv.find(row => row.route_id === g2i)).toMatchObject({
+        availability: 'Listed on employer board', terms_reviewed_on: '2026-12-19', terms_review_scope: 'key_terms',
+        advertised_pay: '$100–$200 / hour', pay_unit: 'hour',
+      });
+      expect(nativeCsv.find(row => row.route_id === marketplace)).toMatchObject({
+        advertised_pay: '$250,000–$350,000 annual salary', pay_unit: 'year',
+      });
+      expect(nativeCsv.find(row => row.route_id === researchTpm)).toMatchObject({
+        advertised_pay: '$140,000–$220,000 annual target cash', pay_unit: 'conflicting',
+        availability: 'Pay details conflict',
+        pay_qualification: expect.stringContaining('$250,000–$450,000 plus equity'),
+      });
       const exported = nativeCsv.find(row => row.route_id === engagement);
       expect(exported).toMatchObject({
         advertised_pay: '$225,000–$450,000 annual salary field (conflicting)',
@@ -193,24 +209,27 @@ for (const { name, criteria, includes, excludes } of cases) {
 async function expectSources(card, termsSummary) {
   await termsSummary.click();
   const terms = termsSummary.locator('..');
-  await expect(terms.getByRole('link', { name: 'Original unavailable posting' })).toHaveAttribute('href', originalPosting);
+  await expect(terms.locator(`a[href="${originalPosting}"]`)).toBeVisible();
   await expect(terms.getByRole('link', { name: /Data Quality Specialist · employer listing/ })).toHaveAttribute('href', employerListing);
   await expect(terms.getByRole('link', { name: /Employer’s application link · page not found/ })).toHaveAttribute('href', applicationLink);
   await expect(terms.getByRole('link', { name: /Separate application URL · sign-in required/ })).toHaveAttribute('href', signInLink);
-  await expect(terms.getByText(/OOAK still lists this role\..*404 Page not found.*empty 406.*Y Combinator sign-in.*original YC posting also returned 404/)).toBeVisible();
+  await expect(terms.getByText(/None of the ten roles listed matches the Data Quality Specialist posting/).first()).toBeVisible();
+  await expect(terms).not.toContainText('OOAK still lists this role');
   await expect(card.getByRole('link', { name: /^Apply(?: now| for| on| through|$)/i })).toHaveCount(0);
   return terms;
 }
 
-test('OOAK’s exact employer listing and application checks keep separate statuses', async ({ browser, page, baseURL }, testInfo) => {
+test('OOAK’s past role points to current careers and retains its application checks', async ({ browser, page, baseURL }, testInfo) => {
   test.setTimeout(60_000);
   await noScriptWork(browser, baseURL, async fallback => {
     const card = recordFor(fallback, nativeCards);
-    await expect(card.locator('xpath=ancestor::*[@data-work-group]')).toHaveAttribute('data-work-group', 'named');
+    const group = card.locator('xpath=ancestor::*[@data-work-group]');
+    await expect(group).toHaveAttribute('data-work-group', 'closed');
+    if (!await group.evaluate(element => element.open)) await group.locator(':scope > summary').click();
     await expect(card).toBeVisible();
     await expect(card).toHaveAttribute('data-arrangements', 'hybrid');
     await expect(card.locator('.work-status')).toHaveText(applicationStatus);
-    await expect(card.getByRole('link', { name: /^Read employer listing/ })).toHaveAttribute('href', employerListing);
+    await expect(card.getByRole('link', { name: /^Browse current company careers/ })).toHaveAttribute('href', employerBoard);
     const terms = await expectSources(card, card.locator('.work-terms > summary'));
     const linkedApplication = terms.getByRole('link', { name: /Employer’s application link · page not found/ }).locator('..');
     await expect(linkedApplication.getByText(/Application check · .*HTTP 404 · Not found/)).toBeVisible();
@@ -220,26 +239,27 @@ test('OOAK’s exact employer listing and application checks keep separate statu
     await expect(terms.getByText(/(?:Historical observation|Exact historical posting).*HTTP 404/).first()).toBeVisible();
   });
 
-  const criteria = 'kind=named&type=employment&pay=yearly&arrangement=onsite';
+  const criteria = 'kind=closed&type=employment&pay=yearly&arrangement=onsite';
   await page.goto(`/work/?${criteria}`);
   const card = recordFor(page, nativeCards);
   await expect(card).toBeVisible();
   await expect(card.locator('.work-status')).toHaveText(applicationStatus);
-  await expect(card.getByRole('link', { name: /^Read employer listing/ })).toHaveAttribute('href', employerListing);
+  await expect(card.getByRole('link', { name: /^Browse current company careers/ })).toHaveAttribute('href', employerBoard);
   await page.getByRole('link', { name: 'Compare results', exact: true }).click();
 
   const row = page.locator(`[data-compare-route="${role}"]`);
   await expect(row).toBeVisible();
   await expect(row.getByRole('rowheader')).toHaveText(`Ooak Data · Data Quality Specialist · ${applicationStatus}`);
-  await expect(row.getByRole('link', { name: /^Read employer listing/ })).toHaveAttribute('href', employerListing);
+  await expect(row.getByRole('link', { name: /^Browse current company careers/ })).toHaveAttribute('href', employerBoard);
   await expect(row.getByRole('link', { name: /^Apply/i })).toHaveCount(0);
   const nativeCsv = (await downloadRows(page)).find(row => row.route_id === role);
 
   await page.locator('[data-work-explore]').click();
   await expect(page).toHaveURL(`/explore/#work?${criteria}`);
   const explore = recordFor(page, exploreCards);
-  await expect(explore.locator('.w4-status-listed')).toHaveText(applicationStatus);
-  await expect(explore.getByRole('link', { name: /^Read employer listing/ })).toHaveAttribute('href', employerListing);
+  await expect(explore.locator('.w4-status-historical')).toHaveText(applicationStatus);
+  await explore.locator('.w4-compact-toggle > summary').click();
+  await expect(explore.getByRole('link', { name: /^Browse current company careers/ })).toHaveAttribute('href', employerBoard);
   await expectSources(explore, explore.locator('.w4-details > summary'));
 
   const rowCsv = (await downloadRows(page)).find(row => row.route_id === role);
@@ -251,19 +271,19 @@ test('OOAK’s exact employer listing and application checks keep separate statu
   });
   expect(rowCsv).toMatchObject({
     opportunity_kind: 'named_listing', engagement_type: 'employment', arrangement_filter: 'onsite', arrangements: 'hybrid',
-    availability: applicationStatus, original_application_url: '', current_action_url: employerListing, current_action_label: 'Read employer listing',
+    availability: applicationStatus, original_application_url: '', current_action_url: employerBoard, current_action_label: 'Browse current company careers',
   });
   expect(urls).toMatchObject({
     source_url: employerListing, application_url: null, recorded_url_purpose: 'description', legacy_url_purpose: null,
-    current_action_purpose: 'description', archived_source_url: originalPosting,
+    current_action_purpose: 'career_board', archived_source_url: employerListing,
     checked_destinations: [{ url: applicationLink, purpose: 'application' }, { url: signInLink, purpose: 'application' }],
   });
   expect(urls).not.toHaveProperty('application_check');
   expect(rowCsv.source_urls.split(' | ')).toEqual(expect.arrayContaining([originalPosting, employerListing, applicationLink, signInLink]));
   expect(review).toMatchObject({
-    status: 'listed',
+    status: 'historical',
     http_check: { final_url: originalPosting, date: '2026-10-28', http_status: 200, result: 'reachable' },
-    page_check: { url: employerListing, date: '2026-11-22', http_status: 200, result: 'readable' },
+    page_check: { url: employerListing, date: '2026-12-19', http_status: 200, result: 'official_role_not_found' },
     application_check: {
       url: applicationLink, final_url: applicationLink, date: '2026-11-22', http_status: 404, result: 'not_found',
       retrieval_reason: 'http_not_found', rendered_observation: { url: applicationLink, http_status: 404 },
@@ -277,6 +297,7 @@ test('OOAK’s exact employer listing and application checks keep separate statu
   expect(review.source_receipts).toEqual(expect.arrayContaining([
     expect.objectContaining({ url: originalPosting, checked_on: '2026-11-08', http_status: 200, result: 'readable' }),
     expect.objectContaining({ url: originalPosting, checked_on: '2026-11-22', http_status: 404, result: 'not_found' }),
+    expect.objectContaining({ url: originalPosting, checked_on: '2026-12-19', http_status: 404, result: 'not_found' }),
     expect.objectContaining({ url: applicationLink, checked_at: '2026-11-22T12:56:45Z', http_status: 404, result: 'not_found' }),
     expect.objectContaining({ url: applicationLink, checked_at: '2026-11-22T12:57:37Z', http_status: 406, result: 'unavailable' }),
     expect.objectContaining({ url: signInLink, checked_at: '2026-11-22T11:56:48Z', http_status: 200, result: 'blocked' }),
@@ -290,7 +311,9 @@ const shoppingStart = 'https://terac.com/apply/start/58b90b6b-a97d-478e-817c-666
 const reconciled = [
   { id: security, jobId: '99afbbe0-5ad1-4f25-a00a-049f14428ac6',
     pay: '$200,000–$350,000 annual salary', status: 'Listed again', note: /labeled fields and a Submit Application control/ },
-  { id: operations, jobId: '30b3dddf-9804-4e80-8fc6-2e2b2a511ca7', pay: '$160,000–$250,000 annual salary' },
+  { id: operations, pay: '$160,000–$250,000 annual salary', status: 'Past listing · page unavailable',
+    action: ['Browse current company careers', 'https://www.afterquery.com/careers'],
+    note: /posting and application returned 404.*Neither AfterQuery’s careers page nor its job board listed this role ID/ },
   { id: associate, jobId: 'd1236ef8-0030-4cbf-bbec-052c6eed971f', pay: '$145,000–$175,000 annual salary' },
   { id: engagement, jobId: '79185014-f08f-4520-923f-e6bb67d31973',
     pay: 'Rate conflict', status: 'Pay conflict' },
@@ -298,9 +321,10 @@ const reconciled = [
     action: ['Browse current company careers', 'https://www.afterquery.com/careers'],
     secondary: ['Original unavailable posting', peopleDescription + '/application'],
     note: /original role description and application returned HTTP 404.*Employer closure remains unconfirmed/ },
-  { id: shopping, pay: '$30 / hour', status: 'Application start available',
-    action: ['Read role details', 'https://terac.com/opportunities/TKd76RUIQxw3wy-x'],
-    secondary: ['Open application start', shoppingStart], note: /Continue with LinkedIn.*Screening and submission were unverified/ },
+  { id: shopping, pay: '$30 / hour', status: 'Closed',
+    action: ['Read archived listing', 'https://terac.com/opportunities/TKd76RUIQxw3wy-x'],
+    secondary: ['Browse current company careers', 'https://terac.com/opportunities'],
+    note: /Terac says this listing has closed.*\$30 hourly rate applied to the archived project/ },
   { id: closedTerac, pay: '$90 / hour', status: 'Closed',
     action: ['Read archived listing', 'https://terac.com/opportunities/KZwfXOQhfpdjGT8k'],
     note: /This listing has closed/ },
@@ -369,7 +393,11 @@ test('Reconciled employer listings render scoped pay and exact source actions in
         if (id === engagement) {
           await expect(card.getByText(/\$225,000–\$450,000.*\$300,000–\$450,000.*\$150,000–\$225,000/).first()).toBeVisible();
         }
-        if (id === shopping) await expect(card.getByText(/20\+ h(?:ours)?\/week/).first()).toBeVisible();
+        if (id === shopping) {
+          await expect(card.getByText(/20\+ h(?:ours)?\/week/).first()).toBeVisible();
+          await expect(card.getByRole('link', { name: /^Open application start/ })).toHaveCount(0);
+          await expect(details.locator(`a[href="${shoppingStart}"]`)).toBeVisible();
+        }
       });
     }
   };

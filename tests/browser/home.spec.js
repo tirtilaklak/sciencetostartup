@@ -59,10 +59,10 @@ test('home leads with the field guide and links dated examples to their sources'
     const program = page.locator(recordedProgram);
     await expect(program).toBeVisible();
     await expect(program).toContainText('Pay agreed before project');
-    await expect(program.locator('time')).toHaveAttribute('datetime', '2026-10-28');
+    await expect(program.locator('time')).toHaveAttribute('datetime', '2026-12-19');
     await expect(program.getByRole('link', { name: 'Read recorded terms' }))
       .toHaveAttribute('href', '/company/invisible/#invisible.work.meridial-network');
-    await expect(program.getByRole('link', { name: 'Official program page' })).toHaveAttribute('href', 'https://www.meridial.ai/');
+    await expect(program.getByRole('link', { name: 'Official program page' })).toHaveAttribute('href', 'https://www.meridial.ai/become-an-expert');
     expect((await report.boundingBox()).y).toBeLessThan((await company.boundingBox()).y);
     await expect(page.locator('a[href="/research/data/"]').first()).toBeVisible();
   }

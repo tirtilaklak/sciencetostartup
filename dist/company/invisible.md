@@ -3,7 +3,7 @@ title: "Invisible Technologies"
 description: "Invisible Technologies combines expert data and AI testing with software that helps businesses automate their work."
 canonical: "https://sciencetostartup.com/company/invisible/"
 url: "https://sciencetostartup.com/company/invisible/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # Invisible Technologies
@@ -94,7 +94,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Computer Vision Specialist / AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Contract work
+- **Computer Vision Specialist / AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work
 
   **Terms & sources**
 
@@ -102,16 +102,18 @@ Pay and availability may have changed. Check the current terms on the company’
 
   The listed range varies with skills and location; hours are not guaranteed.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
+  Meridial considers your experience, expertise and location. The final offer may fall outside the advertised range.
+
+  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Computer Vision Specialist: Freelance AI Trainer Project, US](https://job-boards.greenhouse.io/agency/jobs/4666572101)Invisible / Greenhouse · Recorded 12 Oct 2026Official listing checked 28 October 2026 · invisible · Recorded 28 Oct 2026 · Source for application destination, pay, location
+  - [Computer Vision Specialist: Freelance AI Trainer Project, US](https://job-boards.greenhouse.io/agency/jobs/4666572101)Invisible / Greenhouse · Recorded 12 Oct 2026Official listing checked 28 October 2026 · invisible · Recorded 28 Oct 2026 · Source for application destination, location · Earlier source for payComputer Vision Specialist / AI Trainer · pay terms · Invisible · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > We offer a pay range of $8 to $65 per hour
 
   [View role](https://job-boards.greenhouse.io/agency/jobs/4666572101)
-- **Full Stack Engineering AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Contract work
+- **Full Stack Engineering AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work
 
   **Terms & sources**
 
@@ -119,37 +121,37 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Official listing content was readable on 18 November 2026. Application acceptance, project allocation and current work availability were not tested.
 
-  - Reviewed 18 Nov 2026 · Source evidence recorded. Readable official posting only; application acceptance and work availability were not tested. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
+  Meridial considers your experience, expertise and location. The final offer may fall outside the advertised range.
+
+  - Reviewed 18 Nov 2026 · Source evidence recorded. Readable official posting only; application acceptance and work availability were not tested. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Full Stack Engineering Specialist: Freelance AI Trainer Project, US](https://job-boards.greenhouse.io/agency/jobs/4661534101)Invisible / Greenhouse · Recorded 12 Oct 2026Official listing checked 28 October 2026 · invisible · Recorded 28 Oct 2026 · Source for pay, location · Earlier source for application destination
+  - [Full Stack Engineering Specialist: Freelance AI Trainer Project, US](https://job-boards.greenhouse.io/agency/jobs/4661534101)Invisible / Greenhouse · Recorded 12 Oct 2026Official listing checked 28 October 2026 · invisible · Recorded 28 Oct 2026 · Source for location · Earlier source for application destination, payFull Stack Engineering AI Trainer: scoped destination review · invisible · Recorded 18 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200 · Only the named field was reviewed. No application, individual eligibility, work allocation or payment was tested; full-terms review was not renewed.Application destination · Full Stack Engineering SpecialistFull Stack Engineering AI Trainer · pay terms · Invisible · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > We offer a pay range of $8 to $65 per hour
-
-    Full Stack Engineering AI Trainer: scoped destination review · invisible · Recorded 18 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200 · Only the named field was reviewed. No application, individual eligibility, work allocation or payment was tested; full-terms review was not renewed.Application destination · Full Stack Engineering Specialist
 
   [View role](https://job-boards.greenhouse.io/agency/jobs/4661534101)
 
 ### Networks and programs
 
-- **Meridial expert network**Pay: Agreed before project. Where: Remote. Pay terms reviewed 28 Oct 2026Expert network or program · Contract workIndependent contractor; statement of work defines the rate.
+- **Meridial expert network**Pay: Agreed before project. Where: Remote. Terms checked 19 Dec 2026Expert network or program · Contract workYou see the expected length before you commit.Independent contractor. Complete a profile so Meridial can match your expertise to a project. · Meridial reviews your profile against project needs.
 
   **Terms & sources**
 
   Independent expert projects delivered remotely through Meridial.
 
-  Twice-monthly payment. Admission does not guarantee an engagement.
+  Joining the network does not guarantee a project.
 
-  - Reviewed 14 Oct 2026 · Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Not stated in the reviewed source. No numeric rate was established in the recorded reviewed source. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements)Not researched (commitment, duration and assessment)
+  - Reviewed 19 Dec 2026 · Source evidence recorded. Meridial links to projects and explains how to join. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. Meridial shows the rate before you commit and processes payments every two weeks. (pay)Reviewed 19 Dec 2026 · Source evidence recorded. Meridial describes the network as remote. Individual projects may have location limits. (location)Reviewed 19 Dec 2026 · Source evidence recorded. Experts work as independent contractors. Complete a profile for project matching. (requirements)Reviewed 19 Dec 2026 · Not stated in the reviewed source. The page gives no minimum weekly hours for the network. (commitment)Reviewed 19 Dec 2026 · Source evidence recorded. Meridial shows an expected duration for each project. There is no standard length. (duration)Reviewed 19 Dec 2026 · Source evidence recorded. The FAQ describes a review of expertise against current project needs. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Become an expert](https://www.meridial.ai/become-an-expert)Meridial / Invisible · Recorded 12 Oct 2026[Meridial expert network](https://www.meridial.ai/)Invisible Technologies · Recorded 14 Oct 2026Official listing checked 28 October 2026 · invisible · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements
+  - [Become an expert](https://www.meridial.ai/become-an-expert)Meridial / Invisible · Recorded 12 Oct 2026How to become an AI trainer · Meridial · Recorded 19 Dec 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewed · HTTP 200[Meridial expert network](https://www.meridial.ai/)Invisible Technologies · Program page · Recorded 14 Oct 2026Official listing checked 28 October 2026 · invisible · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirementsEarlier excerpt · Access to the Meridial network does not guarantee project engagements.
 
-    > Access to the Meridial network does not guarantee project engagements.
+    > Compensation is set per project.
 
-  [View program](https://www.meridial.ai/)
+  [View program](https://www.meridial.ai/become-an-expert)
 
 ### Career pages
 

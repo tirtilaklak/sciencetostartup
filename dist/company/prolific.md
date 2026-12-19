@@ -119,7 +119,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Expert Network** Waitlist before invitationPay not listed. Where: Location set per project. Pay terms reviewed 15 Oct 2026Expert network or program · Engagement varies
+- **Expert Network** Waitlist before invitationPay: Suggested $30–$100 / hour. Where: Location set per project. Pay terms reviewed 19 Dec 2026Expert network or program · Engagement variesProlific checks your qualifications and asks you to take a short skills assessment.
 
   **Terms & sources**
 
@@ -127,14 +127,18 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Join the waitlist, accept an invitation, then verify your account.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded. The program page lists the waitlist, invitation and verification steps. (application destination)Reviewed 15 Oct 2026 · Not stated in the reviewed source. No numeric rate was established in the recorded reviewed source. (pay)Source evidence recorded. The recorded route determines location per project or role; no universal country rule is established. (location)Not researched (requirements, commitment, duration and assessment)
+  Prolific recommends $30–$100 an hour for domain experts. Researchers set the reward for each study.
+
+  - Reviewed 22 Nov 2026 · Source evidence recorded. The program page lists the waitlist, invitation and verification steps. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded (pay)Source evidence recorded. The recorded route determines location per project or role; no universal country rule is established. (location)Not researched (requirements, commitment and duration)Reviewed 19 Dec 2026 · Source evidence recorded. Prolific checks your qualifications and asks you to take a short skills assessment. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Software engineering AI evaluation](https://www.prolific.com/software-engineering)Prolific · Recorded 12 Oct 2026[Prolific Expert Network](https://www.prolific.com/expert-network)Prolific · Program page · Recorded 12 Oct 2026Expert Network · October 15 source review · Prolific · Recorded 15 Oct 2026 · Source for pay, location · Earlier source for application destination, requirementsJoin the Prolific Expert Network · Prolific · Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed · Only the public signup description was read. No account was created and no application was submitted.Join our waitlist. Accept your invite. Get verified
+  - [Software engineering AI evaluation](https://www.prolific.com/software-engineering)Prolific · Recorded 12 Oct 2026[Prolific Expert Network](https://www.prolific.com/expert-network)Prolific · Program page · Recorded 12 Oct 2026Expert Network · October 15 source review · Prolific · Recorded 15 Oct 2026 · Source for location · Earlier source for application destination, pay, requirementsJoin the Prolific Expert Network · Prolific · Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed · Only the public signup description was read. No account was created and no application was submitted.Join our waitlist. Accept your invite. Get verifiedExpert Network · pay terms · Prolific · Recorded 19 Dec 2026 · Source for pay, assessment · Specific fields reviewed · HTTP 200
+
+    > Prolific recommends that researchers pay Domain Experts $30 to $100 an hour
 
   [Read expert waitlist details](https://www.prolific.com/expert-network)
-- **Prolific paid studies** Waitlist before invitationPay not listed. Where: Residents of supported countries, including the US, with occasional exceptions. Page checked 22 Nov 2026Platform study-reward policy: minimum £6/$8 per hour, recommended £9/$12 per hour.Expert network or program · Paid studyOpt-in studies; flexible, no guaranteed volumeOver 18. · Specialized AI tasks may require assessments.
+- **Prolific paid studies** Waitlist before invitationPay: Minimum £6 or $8 / hour. Where: Residents of supported countries, including the US, with occasional exceptions. Pay terms reviewed 19 Dec 2026Platform study-reward policy: minimum £6/$8 per hour, recommended £9/$12 per hour.Expert network or program · Paid studyOpt-in studies; flexible, no guaranteed volumeOver 18. · Specialized AI tasks may require assessments.
 
   **Terms & sources**
 
@@ -142,11 +146,17 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Join the waitlist, accept an invitation, then verify your account.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded. The program page lists the waitlist, invitation and verification steps. (application destination)Source evidence recorded (pay and commitment)Reviewed 22 Nov 2026 · Source evidence recorded (location and requirements)Not researched (duration)Reviewed 14 Oct 2026 · Source evidence recorded (assessment)
+  Prolific requires a minimum study rate of £6 or $8 an hour. The reward depends on the study and its estimated length. Study availability varies.
+
+  - Reviewed 22 Nov 2026 · Source evidence recorded. The program page lists the waitlist, invitation and verification steps. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded (pay)Reviewed 22 Nov 2026 · Source evidence recorded (location and requirements)Source evidence recorded (commitment)Not researched (duration)Reviewed 14 Oct 2026 · Source evidence recorded (assessment)
 
   Terms recorded · 2 Sep 2026
 
-  - [Who can participate in studies on Prolific?](https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific)Prolific · Published 2 Sep 2026 · Recorded 12 Oct 2026Who can participate in studies on Prolific? · Prolific · Terms source · Recorded 22 Nov 2026 · Source for location, requirements · Specific fields reviewed · HTTP 200 · The scope is the Prolific study participant policy. The Expert Network’s separate eligibility is outside this review.You must be over 18 years old, with a created and verified account[Prolific paid studies](https://www.prolific.com/participants)Prolific · Program page · Recorded 14 Oct 2026 · Source for assessmentOfficial listing checked 28 October 2026 · prolific · Recorded 28 Oct 2026 · Source for pay, commitment · Earlier source for application destination, location, requirements, assessmentPublic source retrieval for editorial calibration · prolific · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Get paid to take studies · Prolific · Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed · Only the public signup description was read. No account was created and no application was submitted.Join our waitlist. Accept your invite. Get verified[Prolific reward requirements](https://researcher-help.prolific.com/en/articles/445230-prolific-s-payment-model)Prolific · Published 17 Jul 2026 · Recorded 14 Oct 2026
+  - [Who can participate in studies on Prolific?](https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific)Prolific · Published 2 Sep 2026 · Recorded 12 Oct 2026Who can participate in studies on Prolific? · Prolific · Terms source · Recorded 22 Nov 2026 · Source for location, requirements · Specific fields reviewed · HTTP 200 · The scope is the Prolific study participant policy. The Expert Network’s separate eligibility is outside this review.You must be over 18 years old, with a created and verified account[Prolific paid studies](https://www.prolific.com/participants)Prolific · Program page · Recorded 14 Oct 2026 · Source for assessmentOfficial listing checked 28 October 2026 · prolific · Recorded 28 Oct 2026 · Source for commitment · Earlier source for application destination, pay, location, requirements, assessmentPublic source retrieval for editorial calibration · prolific · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Get paid to take studies · Prolific · Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed · Only the public signup description was read. No account was created and no application was submitted.Join our waitlist. Accept your invite. Get verifiedProlific paid studies · pay terms · Prolific · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
+
+    > Prolific’s minimum payment rate is £6 or $8 an hour.
+
+    [Prolific reward requirements](https://researcher-help.prolific.com/en/articles/445230-prolific-s-payment-model)Prolific · Published 17 Jul 2026 · Recorded 14 Oct 2026
 
   [Read participant waitlist details](https://www.prolific.com/participants)
 

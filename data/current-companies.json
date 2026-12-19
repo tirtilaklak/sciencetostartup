@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-19",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -1838,7 +1838,7 @@
       "entity_id": "org.ntt_data",
       "name": "NTT DATA",
       "group": "Managed AI & data services",
-      "website": "https://www.nttdata.com/",
+      "website": "https://www.nttdata.com/global/en/",
       "offerings": [
         {
           "label": "AI support services: data annotation for AI and machine learning",
@@ -1874,6 +1874,15 @@
           "response_sha256": "9c4b6175a9064713a1f8c1653cea5a62f6c8bfc13554f5768536c9d664d7be3a",
           "locator": "nttdata-profile-japanese/text.txt:L38-L45: global IT services/consulting, Japanese legal name 株式会社NTTデータグループ, English legal name and Tokyo headquarters.",
           "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://www.nttdata.com/global/en/",
+          "title": "Home | NTT DATA Group",
+          "published_on": null,
+          "observed_on": "2026-12-19",
+          "response_sha256": "786952868056b27960bae8deb860838fbacc5cd31eca8307fd7b298f8fe26200",
+          "locator": "Global English homepage and corporate profile link.",
+          "content_kind": "raw_http_body"
         }
       ],
       "current_identity": {
@@ -1883,11 +1892,12 @@
           "NTT DATA Group Corporation",
           "株式会社NTTデータグループ"
         ],
-        "website": "https://www.nttdata.com/",
+        "website": "https://www.nttdata.com/global/en/",
         "source_indexes": [
           0,
           1,
-          2
+          2,
+          3
         ]
       },
       "wikipedia": {
@@ -2789,7 +2799,55 @@
           "content_kind": "raw_http_body",
           "locator": "Form 10-Q cover: registrant and principal executive offices; Note 12, Segment Reporting; Item 2, Overview."
         }
-      ]
+      ],
+      "current_facts": {
+        "reviewed_on": "2026-12-19",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q1 FY2027 · three months ended 30 Nov 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$19.44 billion · up 4% year over year in US dollars",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated GAAP net income",
+            "value": "US$2.49 billion",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Reporting scope",
+            "value": "Whole company · unaudited · rounded to US$0.01 billion",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
+            "title": "Accenture Reports First-Quarter Fiscal 2027 Results",
+            "published_on": "2026-12-17",
+            "observed_on": "2026-12-19",
+            "response_sha256": "56b5d3500804a26342296197e3165dcd1024d0f5c913dd88524316f98365536a",
+            "locator": "Financial review on pages 2 and 3. Unaudited consolidated income statements on page 8. US dollar growth and consolidated net income before attribution.",
+            "content_kind": "raw_http_body"
+          }
+        ]
+      }
     },
     {
       "entity_id": "org.luxoft",
@@ -3933,6 +3991,46 @@
         "description": "Databricks, Inc. is an American data software and artificial intelligence company headquartered in San Francisco, California.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-19",
+        "rows": [
+          {
+            "label": "Revenue run rate",
+            "value": "Over $8 billion · annualized pace reported on 16 Dec 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Strategic funding announced",
+            "value": "$4 billion at a $236 billion valuation · company announcement",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Currency",
+            "value": "Company figures use $ without an explicit currency code",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+            "title": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing More Than 70% Year-Over-Year",
+            "published_on": "2026-12-16",
+            "observed_on": "2026-12-19",
+            "response_sha256": "c65b4a64c53bc281d7b3c67e987210a7b19e18ddde958b372ca21ab78866003e",
+            "locator": "Announcement highlights and first paragraph. The revenue figure is an annualized pace.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -4012,6 +4110,54 @@
         "description": "It operates on Amazon Web Services, Microsoft Azure, and Google Cloud Platform.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-19",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q3 FY2027 · three months ended 31 Oct 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$1,735.4 million · up 43% year over year",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated net loss",
+            "value": "US$228.8 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Reporting scope",
+            "value": "Whole company · includes services and product revenue · unaudited",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+            "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027, Exhibit 99.1",
+            "published_on": "2026-12-02",
+            "observed_on": "2026-12-19",
+            "response_sha256": "a41c8053ce7fb2ed68ea3a81f384b353c9f4b0334959e2a7a2f4d77c5c22981c",
+            "locator": "Financial highlights and unaudited consolidated statements of operations. Revenue and net loss in US$ thousands, rounded here to US$0.1 million.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -4468,6 +4614,54 @@
         "description": "Oracle Corporation's world headquarters are located in Austin, Texas.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-19",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q2 FY2027 · three months ended 30 Nov 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$22.089 billion · up 38% year over year",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated net income",
+            "value": "US$4.958 billion · before preferred stock dividends",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Reporting scope",
+            "value": "Whole company · quarterly earnings release",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+            "title": "Oracle Q2 fiscal 2027 financial results, Exhibit 99.1",
+            "published_on": "2026-12-14",
+            "observed_on": "2026-12-19",
+            "response_sha256": "7a69cae7d5d22424b6ffe027ba3d7dc4395888a852c8a855db5cf5d323cbdd09",
+            "locator": "Q2 fiscal 2027 condensed consolidated statements of operations. Total revenues and net income before preferred stock dividends, in US$ millions.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -4752,6 +4946,54 @@
         "description": "Salesforce is headquartered in San Francisco in the Salesforce Tower.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-19",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q3 FY2027 · three months ended 31 Oct 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$11.630 billion · up 13% year over year · includes US$470 million from Informatica",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Consolidated net income",
+            "value": "US$2.034 billion",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Reporting scope",
+            "value": "Whole company · unaudited",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-19"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+            "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results, Exhibit 99.1",
+            "published_on": "2026-12-02",
+            "observed_on": "2026-12-19",
+            "response_sha256": "49d410f554d7c6537be3ed524e0536b6e852270a1a087324a14e737e85c8e2e7",
+            "locator": "Financial highlights and condensed consolidated statements of operations, three months ended 31 October 2026. Total revenues and net income in US$ millions.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {

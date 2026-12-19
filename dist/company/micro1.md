@@ -3,7 +3,7 @@ title: "micro1"
 description: "micro1 uses specialist knowledge to create AI training data and realistic practice tasks. It also tests how AI performs those tasks."
 canonical: "https://sciencetostartup.com/company/micro1/"
 url: "https://sciencetostartup.com/company/micro1/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # micro1
@@ -18,19 +18,31 @@ Annualized revenue pace
 
 Valuation**$4B**12 Oct 2026 · Whole company[www.micro1.ai](https://www.micro1.ai/blog/q3) · Company-reported
 
-**Updates checked 19 Nov 2026**
+**Updates checked 19 Dec 2026**
 
 **Company update**
 
-18 Nov 2026 · flow qc [\[1\]](https://www.micro1.ai/blog/every-task-checked-against-every-public-benchmark)
+18 Nov 2026 · flow qc [\[1\]](https://www.micro1.ai/blog/every-task-checked-against-every-public-benchmark) Checked 19 Nov 2026
 
 **Stated screening scope**
 
-Benchmark contamination and duplicate tasks [\[1\]](https://www.micro1.ai/blog/every-task-checked-against-every-public-benchmark)
+Benchmark contamination and duplicate tasks [\[1\]](https://www.micro1.ai/blog/every-task-checked-against-every-public-benchmark) Checked 19 Nov 2026
 
 **Evidence basis**
 
-Company-described capability [\[1\]](https://www.micro1.ai/blog/every-task-checked-against-every-public-benchmark)
+Company-described capability [\[1\]](https://www.micro1.ai/blog/every-task-checked-against-every-public-benchmark) Checked 19 Nov 2026
+
+**Data licensing policy published**
+
+5 Dec 2026 · micro1’s stated policy for company data partnerships [\[2\]](https://www.micro1.ai/blog/company-data-partnership-principles)
+
+**Partner review**
+
+Consent and licensing rights, including when partners provide assurances [\[2\]](https://www.micro1.ai/blog/company-data-partnership-principles)
+
+**Excluded material**
+
+Attorney-client privileged material from law firms [\[2\]](https://www.micro1.ai/blog/company-data-partnership-principles)
 
 **Financial record5 recorded figures**
 

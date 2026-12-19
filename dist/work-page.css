@@ -69,7 +69,7 @@ html[data-work-load="pending"] [data-work-group] .work-load-status{position:abso
 .work-pay .sub,.work-place{font-size:.8125rem;line-height:1.5;color:var(--muted)}
 .work-place{margin:0}
 .work-listing-conditions{grid-area:conditions;min-width:0}
-.work-listing-conditions .sub{font-size:.8125rem;line-height:1.55;margin-top:3px;color:var(--muted)}
+.work-listing-conditions>p{font-size:.8125rem;line-height:1.55;margin:3px 0 0;font-weight:400;color:var(--muted)}
 .work-reviewed{grid-area:review;margin:0;align-self:start;font-size:14px;line-height:1.5;color:var(--muted)}
 .work-listing>.work-terms{grid-area:terms;min-width:0;align-self:start;margin:0}
 .work-listing>.work-terms>summary{display:list-item;width:fit-content;min-width:44px;min-height:44px;padding:8px 0;font-size:.8125rem;line-height:1.5;color:var(--green);cursor:pointer}

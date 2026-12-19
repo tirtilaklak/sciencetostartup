@@ -272,7 +272,7 @@ assert.ok(observations.length>0);
 h.render();
 assert.ok(node('bh-measure').innerHTML.includes('value="annualized_revenue"'),'Measure option IDs must retain underscores');
 assert.ok(!node('bh-measure').innerHTML.includes('value="annualized revenue"'),'Public copy formatting must not rewrite control identifiers');
-assert.match(node('bh-matrix-body').innerHTML, /<b>£360\.3M.*?<\/b><small>RWS Holdings plc group/);
+assert.match(node('bh-matrix-body').innerHTML, /<b>£701\.1M.*?<\/b><small>RWS Holdings plc group/);
 for(const signal of ['revenue','profit','customers','delivery','cash']){
  const rows=h.rows(signal);
  assert.ok(rows.every(row=>row.signal===signal&&typeof row.value==='number'&&Number.isFinite(row.value)));

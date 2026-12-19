@@ -3,7 +3,7 @@ title: "Databricks"
 description: "Databricks, Inc. is an American data software and artificial intelligence company headquartered in San Francisco, California."
 canonical: "https://sciencetostartup.com/company/org.databricks/"
 url: "https://sciencetostartup.com/company/org.databricks/"
-last-updated: "2026-11-29"
+last-updated: "2026-12-19"
 ---
 
 # Databricks
@@ -23,6 +23,20 @@ From [Databricks on Wikipedia](https://en.wikipedia.org/wiki/Databricks) by [Wik
 **Current offerings**
 
 - MLflow Review App for expert feedback and evaluation datasets [\[1\]](https://docs.databricks.com/aws/en/mlflow3/genai/human-feedback/expert-feedback/label-existing-traces)
+
+**Updates checked 19 Dec 2026**
+
+**Revenue run rate**
+
+Over $8 billion · annualized pace reported on 16 Dec 2026 [\[1\]](https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year)
+
+**Strategic funding announced**
+
+$4 billion at a $236 billion valuation · company announcement [\[1\]](https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year)
+
+**Currency**
+
+Company figures use $ without an explicit currency code [\[1\]](https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year)
 
 **Current source receipts**
 

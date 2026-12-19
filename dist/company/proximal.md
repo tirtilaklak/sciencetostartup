@@ -84,7 +84,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **FrontierSWE Research Fellow**Pay: Stipend + compute. Location not listed. Pay terms reviewed 18 Nov 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · FellowshipA few weeks to multiple months; weekly hours not published · Weeks to monthsResearchers and engineers proposing benchmark tasks, infrastructure, tooling, or publication work; proposal discussion and possibly technical interview.
+- **FrontierSWE Research Fellow**Pay: Stipend + compute. Location not listed. Pay terms reviewed 18 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · FellowshipA few weeks to multiple months; weekly hours not published · Weeks to monthsResearchers and engineers proposing benchmark tasks, infrastructure, tooling, or publication work; proposal discussion and possibly technical interview.
 
   **Terms & sources**
 

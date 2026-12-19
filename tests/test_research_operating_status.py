@@ -97,12 +97,23 @@ class OperatingStatusTests(unittest.TestCase):
                       'the scheduled edition was delayed.</summary>', html)
         self.assertIn("November 16, 2026 at 9:00 a.m. Pacific", text)
         self.assertIn("Research review was still in progress.", text)
-        self.assertIn("Latest published edition November 12, 2026", text)
+        self.assertIn("The latest published edition was dated November 12, 2026", text)
         self.assertIn("Status observed", text)
         self.assertNotIn("script", parsed.tags)
         self.assertNotIn("gate", text.lower())
         self.assertNotIn("doi", text.lower())
         self.assertIn('<time datetime="2026-11-16T17:10:00Z">', html)
+
+    def test_later_check_retains_missed_target_and_does_not_claim_active_work(self):
+        checked = datetime(2026, 12, 19, 19, tzinfo=timezone.utc)
+        status = self.validate(synthetic_status(observed_on=checked.isoformat(),
+                                               reason_codes=["source_checks", "research_review"]), now=checked)
+        html = operating.operating_status_notice({operating.CONTEXT_KEY: status})
+        self.assertIn("December 19, 2026", html)
+        self.assertIn("November 16, 2026 at 9:00 a.m. Pacific", html)
+        self.assertIn("The research review and source checks were incomplete.", html)
+        self.assertNotIn("in progress", html)
+        self.assertIn('<a href="/daily/">Daily scan</a>', html)
 
     def test_notice_leaves_last_published_report_and_archive_bytes_untouched(self):
         frozen = self.root / "SYNTHETIC-frozen-publication"

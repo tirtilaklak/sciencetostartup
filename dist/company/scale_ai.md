@@ -136,7 +136,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Outlier statistics expert**Pay: Up to $150 / hour. Where: Remote · US, Canada, Puerto Rico, UK, New Zealand, Australia, Mexico, Argentina. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Rates vary by expertise, assessment, location and project. Non-core work can pay less.Specific listing · Contract workDegree conflict: the badge says master's; ideal qualifications specify a doctorate. · Authorization to work in the country of residence is required.Requirements sources conflict.
+- **Outlier statistics expert**Pay: Up to $150 / hour. Where: Remote · US, Canada, Puerto Rico, UK, New Zealand, Australia, Mexico, Argentina. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Rates vary by expertise, assessment, location and project. Non-core work can pay less.Specific listing · Contract workDegree conflict: the badge says master's; ideal qualifications specify a doctorate. · Authorization to work in the country of residence is required.Requirements sources conflict.
 
   **Terms & sources**
 
@@ -144,11 +144,11 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Official page advertises up to $150 USD/hour. A Masters badge conflicts with the PhD ideal qualifications. Country and authorization restrictions remain; applications and allocation were not tested.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Sources conflict (requirements)Not researched (commitment, duration and assessment)
+  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. The employer lists Up to $150 USD/hr. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Sources conflict (requirements)Not researched (commitment, duration and assessment)
 
   Terms recorded · date not stated
 
-  - [Statistics contributor work](https://outlier.ai/experts/statistics)outlier.ai · Recorded 12 Oct 2026Outlier statistics expert · October 15 source review · outlier.ai · Recorded 15 Oct 2026Official listing checked 28 October 2026 · scale_ai · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements
+  - [Statistics contributor work](https://outlier.ai/experts/statistics)outlier.ai · Recorded 12 Oct 2026Outlier statistics expert · October 15 source review · outlier.ai · Recorded 15 Oct 2026Official listing checked 28 October 2026 · scale_ai · Recorded 28 Oct 2026 · Source for application destination, location, requirements · Earlier source for payOutlier statistics expert · pay terms · Outlier · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > Up to $150 USD/hr
 

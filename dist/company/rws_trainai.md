@@ -3,7 +3,7 @@ title: "RWS / TrainAI"
 description: "RWS / TrainAI prepares AI training data in many languages. Specialists also review AI answers and test systems for harmful behavior."
 canonical: "https://sciencetostartup.com/company/rws_trainai/"
 url: "https://sciencetostartup.com/company/rws_trainai/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # RWS / TrainAI
@@ -12,15 +12,31 @@ Prepares AI training data in many languages.
 
 [Website](https://www.rws.com/artificial-intelligence/train-ai-data-services/)[Paid work 1](https://sciencetostartup.com/company/rws_trainai/#work)
 
+Revenue
+
+**£701.1M**FY2026 · Oct 2025–Sep 2026 · GBP · RWS Holdings plc group · Gross/net not disclosed[RWS Holdings plc](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf) · RWS full-year results announcement
+
 Interim revenue**£360.3M**H1 FY2026, ended 31 Mar 2026 · RWS Holdings plc group · GBP · Gross/net basis undisclosedRWS Holdings plc, unaudited · [RWS half-year results for six months ended 31 March 2026](https://www.rws.com/media/images/RWS-HY26-Results-Statement-Final-260610_tcm228-298858.pdf)Source published 11 Jun 2026 · Source checked 12 Oct 2026
 
-**Updates checked 28 Nov 2026**
+**Updates checked 19 Dec 2026**
 
 **Reporting scope**
 
 RWS Holdings plc group · not standalone TrainAI [\[1\]](https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/trading-statement/9842326) Checked 25 Nov 2026
 
-**Expected FY2026 group revenue**
+**FY2026 group revenue**
+
+£701.1 million · up 2% year over year · year ended 30 Sep 2026 [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+
+**FY2026 Generate segment revenue**
+
+£173.7 million · up 24% year over year · includes TrainAI and content technology [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+
+**FY2026 group loss before tax**
+
+£31.1 million · reported loss [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+
+**October forecast for FY2026 group revenue**
 
 About £700 million · unaudited expectation [\[1\]](https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/trading-statement/9842326) Checked 25 Nov 2026
 
@@ -30,19 +46,19 @@ About £700 million · unaudited expectation [\[1\]](https://www.investegate.co.
 
 **Acogroup acquisition**
 
-RWS Holdings plc completed the purchase of Acogroup, Acolad’s parent · completion announced 2 Nov 2026 [\[2\]](https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/completion-of-the-acquisition-of-acogroup-/9851720) [\[3\]](https://www.acolad.com/en/news/acolad-is-part-of-rws)
+RWS Holdings plc completed the purchase of Acogroup, Acolad’s parent · completion announced 2 Nov 2026 [\[2\]](https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/completion-of-the-acquisition-of-acogroup-/9851720) [\[3\]](https://www.acolad.com/en/news/acolad-is-part-of-rws) Checked 28 Nov 2026
 
 **Financial record4 recorded figures**
 
 ## Selected financial evidence
 
-**£360.3M**Revenue · H1 FY2026 · Oct 2025–Mar 2026 · GBP · RWS Holdings plc group · Gross/net not disclosed[RWS](https://www.rws.com/media/images/RWS-HY26-Results-Statement-Final-260610_tcm228-298858.pdf) · Interim company reporting; unauditedSource content checked 28 Oct 2026.
+**£701.1M**Revenue · FY2026 · Oct 2025–Sep 2026 · GBP · RWS Holdings plc group · Gross/net not disclosed[RWS Holdings plc](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf) · RWS full-year results announcementSource content checked 19 Dec 2026.
 
 **Source wording and limits**
 
-Six months ended March 31, 2026: RWS group actual revenue £360.3m, +5% reported; adjusted EBITDA £45.7m; reported pre-tax loss £9.5m; net debt £32.5m. Group figures, not TrainAI revenues.
+Total revenue from contracts with customers 701.1 690.1
 
-Definitions, dates and scope are specific to the cited source; disclosure is not independent verification.
+TrainAI revenue is included in both the group and Generate segment totals. The figures overlap.
 
 ## Key figures
 

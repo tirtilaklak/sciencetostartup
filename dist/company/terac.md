@@ -3,14 +3,14 @@ title: "Terac"
 description: "Terac connects verified specialists with paid research and AI training work."
 canonical: "https://sciencetostartup.com/company/terac/"
 url: "https://sciencetostartup.com/company/terac/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # Terac
 
 Connects verified specialists with paid research and AI training work.
 
-[Website](https://terac.com/)[Paid work 2](https://sciencetostartup.com/company/terac/#work)
+[Website](https://terac.com/)[Paid work 1](https://sciencetostartup.com/company/terac/#work)
 
 Revenue**No confirmed revenue figure**In the reviewed public sources.
 
@@ -67,35 +67,13 @@ Expert network, Research tools
 
 [Open risks and disputes in Explore](https://sciencetostartup.com/explore/#company/terac/risks)
 
-**Paid work2 listings and networks**
+**Paid work1 listing or network**
 
 ## Paid work at Terac
 
 Pay and availability may have changed. Check the current terms on the company’s website.
 
 **Before you apply.** Never pay to get work. Use the employer’s official site or a form it links to. [How to spot a job scam](https://consumer.ftc.gov/articles/job-scams)
-
-### Named listings
-
-- **AI Evaluators: Assessing a Shopping Assistant** Application start availablePay: $30 / hour. Where: Remote · country rules vary. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Contract work20+ hours/weekAI evaluation, QA or data training experience plus ecommerce familiarity; H1-B and STEM OPT unsupported
-
-  **Terms & sources**
-
-  Review shopping-assistant traces and create evaluation rubrics.
-
-  The 28 October 2026 check recorded Terac’s closure notice. The exact role now appears on Terac’s opportunities board, and its description links to an application start with ‘Continue with LinkedIn’. Screening and submission were unverified.
-
-  - Reviewed 22 Nov 2026 · Source evidence recorded (application destination)Reviewed 22 Nov 2026 · Source evidence recorded. The exact listing advertises $30 per hour. The role description says payments are processed weekly for services rendered. (pay)Reviewed 22 Nov 2026 · Source evidence recorded. The description calls this a fully remote independent-contractor opportunity. (location)Reviewed 22 Nov 2026 · Source evidence recorded. The description lists evaluation, QA or AI training experience, e-commerce familiarity and 20+ hours per week. It says Terac cannot support H1-B or STEM OPT candidates. (requirements)Reviewed 22 Nov 2026 · Source evidence recorded. The description calls for 20+ hours per week. (commitment)Not researched (duration)Reviewed 22 Nov 2026 · Source evidence recorded. Terac says the application starts with a short screening interview. (assessment)
-
-  Terms recorded · date not stated
-
-  - [AI Evaluator: Shopping Assistant](https://terac.com/opportunities/TKd76RUIQxw3wy-x)Terac · Description · Recorded 14 Oct 2026Official listing checked 28 October 2026 · terac · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentEarlier excerpt · This listing has closed, but Terac posts new paid opportunities regularly.Terac role description · Terac · Description · Recorded 22 Nov 2026 · Source for application destination, pay, location, requirements, commitment, assessment · Specific fields reviewed · HTTP 200
-
-    > $30 per hour
-
-    Commitment · This is an ongoing remote engagement requiring 20+ hours per week.Assessment · You'll start with a short screening interview[Terac public opportunities board](https://terac.com/opportunities)Terac · Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Open application start](https://terac.com/apply/start/58b90b6b-a97d-478e-817c-6666a230e213)Terac · Application checked · URL checked 22 Nov 2026 · HTTP 200 · Only the application start was observed. Screening and submission were unverified.Application check · 22 Nov 2026 · HTTP 200 · Readable · Only the application start was observed. Screening and submission were unverified.
-
-  [Read role details](https://terac.com/opportunities/TKd76RUIQxw3wy-x)
 
 ### Networks and programs
 
@@ -117,6 +95,25 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Past and other records
 
+- **AI Evaluators: Assessing a Shopping Assistant** ClosedHistorical pay · $30 / hour. Where: Remote · country rules vary. Pay terms reviewed 22 Nov 2026Specific listing · Contract work20+ hours/weekAI evaluation, QA or data training experience plus ecommerce familiarity; H1-B and STEM OPT unsupported
+
+  **Terms & sources**
+
+  Review shopping-assistant traces and create evaluation rubrics.
+
+  Terac says this listing has closed. The $30 hourly rate applied to the archived project.
+
+  - Reviewed 19 Dec 2026 · Source evidence recorded. Terac lists other opportunities on its board. The original project has a closure notice. (application destination)Reviewed 22 Nov 2026 · Source evidence recorded. The exact listing advertises $30 per hour. The role description says payments are processed weekly for services rendered. (pay)Reviewed 22 Nov 2026 · Source evidence recorded. The description calls this a fully remote independent-contractor opportunity. (location)Reviewed 22 Nov 2026 · Source evidence recorded. The description lists evaluation, QA or AI training experience, e-commerce familiarity and 20+ hours per week. It says Terac cannot support H1-B or STEM OPT candidates. (requirements)Reviewed 22 Nov 2026 · Source evidence recorded. The description calls for 20+ hours per week. (commitment)Not researched (duration)Reviewed 22 Nov 2026 · Source evidence recorded. Terac says the application starts with a short screening interview. (assessment)
+
+  Terms recorded · date not stated
+
+  - [AI Evaluator: Shopping Assistant](https://terac.com/opportunities/TKd76RUIQxw3wy-x)Terac · Description · Recorded 14 Oct 2026Official listing checked 28 October 2026 · terac · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentEarlier excerpt · This listing has closed, but Terac posts new paid opportunities regularly.Terac role description · Terac · Description · Recorded 22 Nov 2026 · Source for pay, location, requirements, commitment, assessment · Earlier source for application destination · Specific fields reviewed · HTTP 200
+
+    > $30 per hour
+
+    Commitment · This is an ongoing remote engagement requiring 20+ hours per week.Assessment · You'll start with a short screening interviewShopping assistant evaluator closure notice · Terac · URL checked 19 Dec 2026 · HTTP 200[Browse current company careers](https://terac.com/opportunities)Terac · Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination · Specific fields reviewed · HTTP 200Terac opportunities · Terac · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Terac application start](https://terac.com/apply/start/58b90b6b-a97d-478e-817c-6666a230e213)Terac · Application checked · URL checked 22 Nov 2026 · HTTP 200 · Only the application start was observed. Screening and submission were unverified.Application check · 22 Nov 2026 · HTTP 200 · Readable · Only the application start was observed. Screening and submission were unverified.
+
+  [Read archived listing](https://terac.com/opportunities/TKd76RUIQxw3wy-x)
 - **RL Environment Creation** ClosedHistorical pay · $90 / hour. Where: Remote · country rules vary. Page checked 22 Nov 2026Specific listing · Contract workMinimum 10 hours/weekExperienced domain professionals; AI background helpful but not required; H1-B and STEM OPT unsupported
 
   **Terms & sources**

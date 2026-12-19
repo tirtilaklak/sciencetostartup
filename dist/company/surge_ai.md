@@ -3,7 +3,7 @@ title: "Surge AI"
 description: "Surge AI uses expert work to train and test AI. It also builds practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/surge_ai/"
 url: "https://sciencetostartup.com/company/surge_ai/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # Surge AI
@@ -14,19 +14,27 @@ Uses expert work to train and test AI.
 
 Revenue**No recent revenue figure**In the reviewed public sources.
 
-**Updates checked 18 Nov 2026**
+**Updates checked 19 Dec 2026**
 
 **Benchmark announced**
 
-DAYJOB: Law · 18 Nov 2026 [\[1\]](https://surgehq.ai/blog/dayjob-law)
+DAYJOB: Law · 18 Nov 2026 [\[1\]](https://surgehq.ai/blog/dayjob-law) Checked 18 Nov 2026
 
 **Benchmark scope**
 
-71 legal assignments · 2,638 synthetic files [\[1\]](https://surgehq.ai/blog/dayjob-law)
+71 legal assignments · 2,638 synthetic files [\[1\]](https://surgehq.ai/blog/dayjob-law) Checked 18 Nov 2026
 
 **Evidence basis**
 
-Company-published benchmark [\[1\]](https://surgehq.ai/blog/dayjob-law)
+Company-published benchmark [\[1\]](https://surgehq.ai/blog/dayjob-law) Checked 18 Nov 2026
+
+**GLM 5.3 training study**
+
+2,209 expert-built software engineering tasks · Surge AI report dated 7 Dec 2026 [\[2\]](https://surgehq.ai/blog/teaching-engineering-judgment-glm-5-3)
+
+**Score on Surge AI’s sudo L7 benchmark**
+
+14.4% before training and 30.3% after training · company-reported [\[2\]](https://surgehq.ai/blog/teaching-engineering-judgment-glm-5-3)
 
 [A former annotator sued Surge AI alleging annotators are misclassified as contractors](https://sciencetostartup.com/company/surge_ai/#risks)May 2025 · Filed, outcome not confirmed · status checked 26 Oct 2026
 
@@ -107,7 +115,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **SWE environment contractor**Pay: $100–150+ / hour. Where: Remote. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Contract work20–40+ hours/week advertised
+- **SWE environment contractor**Pay: $100–150+ / hour. Where: Remote. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work20–40+ hours/week advertised
 
   **Terms & sources**
 
@@ -115,18 +123,18 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Official page advertises a fully remote contractor role at $100–$150+/hour and links to a coding screen. Completing or passing the screen was not tested.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, duration and assessment)Source evidence recorded (commitment)
+  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. The employer lists $100–$150+/hour. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, duration and assessment)Source evidence recorded (commitment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Senior Software Engineer: Agentic Coding RL Environments](https://surgehq.ai/swe)Surge AI · Recorded 12 Oct 2026Official listing checked 28 October 2026 · surge_ai · Recorded 28 Oct 2026 · Source for application destination, pay, location, commitment
+  - [Senior Software Engineer: Agentic Coding RL Environments](https://surgehq.ai/swe)Surge AI · Recorded 12 Oct 2026Official listing checked 28 October 2026 · surge_ai · Recorded 28 Oct 2026 · Source for application destination, location, commitment · Earlier source for paySWE environment contractor · pay terms · Surge AI · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $100–$150+/hour
 
     [SWE application destination: generic signup form](https://app.surgehq.ai/worker_signup?projects=SWE_PROG)Surge AI · Recorded 12 Oct 2026
 
   [View role](https://surgehq.ai/swe)
-- **STEM Research Fellow**Pay: Hourly · rate unlisted. Location not listed. Recorded 12 Oct 2026 · Terms not rechecked · Full terms review not recorded (as of 22 Nov 2026)Specific listing · FellowshipFlexible · nonexclusivePhD-level STEM expertise.
+- **STEM Research Fellow**Pay: Hourly · rate unlisted. Location not listed. Recorded 12 Oct 2026 · Terms not rechecked · Full terms review not recorded (as of 19 Dec 2026)Specific listing · FellowshipFlexible · nonexclusivePhD-level STEM expertise.
 
   **Terms & sources**
 

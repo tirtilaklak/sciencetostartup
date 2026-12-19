@@ -3,7 +3,7 @@ title: "Snorkel AI"
 description: "Snorkel AI builds specialist training data and tools to test AI. It also creates practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/snorkel_ai/"
 url: "https://sciencetostartup.com/company/snorkel_ai/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # Snorkel AI
@@ -18,19 +18,27 @@ Annualized revenue run rate
 
 Valuation**$3.5B**22 Sep 2026 · Whole company[snorkel.ai](https://snorkel.ai/blog/data-2-0-and-the-research-era-of-ai-data/) · Company-reported
 
-**Updates checked 27 Nov 2026**
+**Updates checked 19 Dec 2026**
 
 **Open Benchmarks Grants commitment**
 
-$30 million · announced 7 Oct 2026 · company-stated plan [\[1\]](https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/)
+$30 million · announced 7 Oct 2026 · company-stated plan [\[1\]](https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/) Checked 27 Nov 2026
 
 **Commitment scope**
 
-Cash-only amount, spending and disbursement unverified [\[1\]](https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/)
+Cash-only amount, spending and disbursement unverified [\[1\]](https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/) Checked 27 Nov 2026
 
 **Currency**
 
-Source uses $ without an explicit currency code [\[1\]](https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/)
+Source uses $ without an explicit currency code [\[1\]](https://benchmarks.snorkel.ai/frontier-ai-is-accelerating-open-benchmarks-need-to-keep-up/) Checked 27 Nov 2026
+
+**Open Benchmarks Grants project**
+
+KORA Bench v3 · child safety benchmark published by KORA on 14 Dec 2026 [\[2\]](https://snorkel.ai/blog/kora-bench-v3-ai-child-safety-benchmark/)
+
+**Snorkel AI’s reported contribution**
+
+Expert time for human validation and research on how to grade responses [\[2\]](https://snorkel.ai/blog/kora-bench-v3-ai-child-safety-benchmark/)
 
 **Financial record5 recorded figures**
 
