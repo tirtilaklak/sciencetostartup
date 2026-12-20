@@ -3,7 +3,7 @@ title: "Elastic"
 description: "Elastic is publicly traded on the New York Stock Exchange under the symbol ESTC."
 canonical: "https://sciencetostartup.com/company/org.elastic/"
 url: "https://sciencetostartup.com/company/org.elastic/"
-last-updated: "2026-11-29"
+last-updated: "2026-12-20"
 ---
 
 # Elastic
@@ -23,6 +23,24 @@ From [Elastic (company) on Wikipedia](https://en.wikipedia.org/wiki/Elastic_%28c
 **Current offerings**
 
 - Elasticsearch data frame analytics evaluation API (ML software) [\[1\]](https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-evaluate-data-frame)
+
+**Updates checked 20 Dec 2026**
+
+**Reporting period**
+
+Q2 FY2027 · three months ended 31 Oct 2026 [\[1\]](https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/estc-20261031.htm)
+
+**Consolidated revenue**
+
+US$495.947 million · up 17% year over year · prior-year quarter US$423.481 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/estc-20261031.htm)
+
+**Consolidated GAAP net income**
+
+US$0.171 million · prior-year quarter net loss of US$51.284 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/estc-20261031.htm)
+
+**Reporting scope**
+
+Whole company · unaudited condensed consolidated financial statements [\[1\]](https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/estc-20261031.htm)
 
 **Current source receipts**
 

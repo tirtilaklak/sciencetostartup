@@ -3,7 +3,7 @@ title: "Mercor"
 description: "Mercor connects specialists with AI training and testing work. It also helps businesses put AI programs to work. Annualized pace: $2B (Jun 2026)."
 canonical: "https://sciencetostartup.com/company/mercor/"
 url: "https://sciencetostartup.com/company/mercor/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-20"
 ---
 
 # Mercor
@@ -18,7 +18,7 @@ Annualized revenue pace
 
 Latest announced valuation**$20B**Series D announced 10 Nov 2026 · Whole company · $750M announced round includes an employee tender. New-capital amount undisclosed.Company-reported · [Mercor Series D announcement](https://www.mercor.com/blog/series-d/)Source checked 18 Nov 2026
 
-**Updates checked 19 Dec 2026**
+**Updates checked 20 Dec 2026**
 
 **Funding announced**
 
@@ -38,11 +38,15 @@ Reported acquired in Mercor’s 10 Nov 2026 statement · exact closing date undi
 
 **Project pauses reported on 17 Dec 2026**
 
-Temporary pause on a small subset of projects during a security review, according to Mercor [\[2\]](https://www.mercor.com/blog/update-from-mercor-december-17/)
+Temporary pause on a small subset of projects during a security review, according to Mercor [\[2\]](https://www.mercor.com/blog/update-from-mercor-december-17/) Checked 19 Dec 2026
 
 **Project status**
 
-No individual projects or confirmed restart dates in the announcement [\[2\]](https://www.mercor.com/blog/update-from-mercor-december-17/)
+No individual projects or confirmed restart dates in the announcement [\[2\]](https://www.mercor.com/blog/update-from-mercor-december-17/) Checked 19 Dec 2026
+
+**Mercor Safety Index released**
+
+18 Dec 2026 · 17 open-weight models assessed across 10 public safety benchmarks in five risk domains [\[3\]](https://www.mercor.com/blog/mercor-safety-index/)
 
 [An expert sued Mercor alleging experts are misclassified as contractors](https://sciencetostartup.com/company/mercor/#risks)May 2026 · Pending · status checked 23 Oct 2026
 

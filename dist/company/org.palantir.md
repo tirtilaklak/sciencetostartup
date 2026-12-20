@@ -3,7 +3,7 @@ title: "Palantir"
 description: "Palantir Technologies Inc. (/ˈpælənˌtɪər/ PAL-ən-TEER) is an American publicly traded company that develops data integration and analytics software."
 canonical: "https://sciencetostartup.com/company/org.palantir/"
 url: "https://sciencetostartup.com/company/org.palantir/"
-last-updated: "2026-12-01"
+last-updated: "2026-12-20"
 ---
 
 # Palantir
@@ -23,6 +23,28 @@ From [Palantir on Wikipedia](https://en.wikipedia.org/wiki/Palantir) by [Wikiped
 **Current offerings**
 
 - AIP Evals (customer-operated; AIP access and usage permissions required) [\[1\]](https://www.palantir.com/docs/foundry/aip-evals/overview) [\[2\]](https://www.palantir.com/docs/foundry/aip/enable-aip-features)
+
+**Updates checked 20 Dec 2026**
+
+**Reporting period**
+
+Q3 2026 · three months ended 30 Sep 2026 [\[1\]](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)
+
+**Consolidated revenue**
+
+US$2,313.411 million · up 96% year over year · prior-year quarter US$1,181.092 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)
+
+**Consolidated GAAP net income**
+
+US$1,134.441 million · prior-year quarter US$476.748 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)
+
+**Net income attributable to common stockholders**
+
+US$1,128.012 million · prior-year quarter US$475.599 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)
+
+**Reporting scope**
+
+Whole company · unaudited condensed consolidated financial statements [\[1\]](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)
 
 **Current source receipts**
 
