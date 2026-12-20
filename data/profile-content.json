@@ -173,7 +173,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-20",
         "rows": [
           {
             "label": "CDAO agreement (company announcement)",
@@ -222,6 +222,30 @@
               1
             ],
             "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Incoming chief financial officer",
+            "value": "Paul Vogel · announced 1 Dec 2026 · appointment effective 11 Jan 2027",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-20"
+          },
+          {
+            "label": "Google Cloud partnership",
+            "value": "Announced 10 Dec 2026 · Scale to build, deploy and evaluate agents for Gemini business customers",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-20"
+          },
+          {
+            "label": "PSI Bench released",
+            "value": "17 Dec 2026 · Scale Labs benchmark for AI assistants on long-running personal tasks in simulated environments",
+            "source_indexes": [
+              4
+            ],
+            "reviewed_on": "2026-12-20"
           }
         ],
         "sources": [
@@ -242,6 +266,33 @@
             "response_sha256": "c281b2adb103b91ed460fac10275e3c24005eec9fb1bae51a35612cbddd10987",
             "content_kind": "raw_http_body",
             "locator": "Visible 20 April 2026 date; opening acquisition announcement and final body paragraph stating initial wholly owned subsidiary operation. Retained text.txt lines 10–25."
+          },
+          {
+            "url": "https://scale.com/blog/scale-appoints-paul-vogel-as-chief-financial-officer",
+            "title": "Scale Appoints Paul Vogel as Chief Financial Officer",
+            "published_on": "2026-12-01",
+            "observed_on": "2026-12-20",
+            "response_sha256": "9f29219b7c697271e2acce7f0c2b2d1eadf383a9873b8227d83fb24f9150567f",
+            "locator": "Dated issuer announcement, opening paragraph, captured text lines 8–20. Names appointee and future effective date.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://scale.com/blog/scale-google-cloud-gemini-for-business",
+            "title": "Scale Partners with Google Cloud to Deliver Enterprise AI Agents for Gemini for Business Customers",
+            "published_on": "2026-12-10",
+            "observed_on": "2026-12-20",
+            "response_sha256": "c19370020e0a2577e86a0346bf8a864a95d33685f64968b8d35fa650067e15b7",
+            "locator": "Dated issuer announcement, opening paragraph and How the Partnership Works. Scope is build, deploy and evaluate Gemini agents for business customers.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://labs.scale.com/blog/psi-bench",
+            "title": "Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)?",
+            "published_on": "2026-12-17",
+            "observed_on": "2026-12-20",
+            "response_sha256": "f4d2c53666a91d86efe22f9ab07b94b22b0a3752b8aafc16ab2623b096d1e1f4",
+            "locator": "Scale Labs dated release, lead and What PSI Bench Tests. Tests multi-step personal tasks over simulated days or weeks.",
+            "content_kind": "raw_http_body"
           }
         ]
       }
@@ -652,7 +703,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-12-19",
+        "reviewed_on": "2026-12-20",
         "rows": [
           {
             "label": "Funding announced",
@@ -701,6 +752,14 @@
               1
             ],
             "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Mercor Safety Index released",
+            "value": "18 Dec 2026 · 17 open-weight models assessed across 10 public safety benchmarks in five risk domains",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-20"
           }
         ],
         "sources": [
@@ -720,6 +779,15 @@
             "observed_on": "2026-12-19",
             "response_sha256": "8cabe366cb307b072c9926627a848200d3272f04c23b8eba43ce3af97794d57c",
             "locator": "CEO statement on customer projects during the security review. The direct request returned HTTP 403. The indexed company statement was reviewed.",
+            "content_kind": "web_tool_text_excerpt"
+          },
+          {
+            "url": "https://www.mercor.com/blog/mercor-safety-index/",
+            "title": "Mercor Safety Index (MSI)",
+            "published_on": "2026-12-18",
+            "observed_on": "2026-12-20",
+            "response_sha256": "cf86e2f745676d9e7d2a7dc6fcaa0851f5f6b4bac911a09cde63f62879f6513a",
+            "locator": "Mercor post dated 18 Dec 2026. Web tool text lines 10, 19 and 26–28 give date, 17 open-weight models, 10 public safety benchmarks and five risk domains. Direct retrieval returned HTTP 403.",
             "content_kind": "web_tool_text_excerpt"
           }
         ]
@@ -5156,7 +5224,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-20",
         "rows": [
           {
             "label": "Reporting entity",
@@ -5199,7 +5267,16 @@
             "value": "Formerly AI Task Builder · app/API availability announced 16 Nov 2026 (company stated)",
             "source_indexes": [
               3
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
+          },
+          {
+            "label": "Task Builder voice recording",
+            "value": "Announced 17 Dec 2026 · participants record in the browser for data collection and evaluation tasks · setup through app, API or CLI",
+            "source_indexes": [
+              4
+            ],
+            "reviewed_on": "2026-12-20"
           }
         ],
         "sources": [
@@ -5238,6 +5315,15 @@
             "response_sha256": "a3b72df4c8bded1020b616e6d4e1e45bb2692a35a694cb5fc1f4543e8cca091d",
             "content_kind": "raw_http_body",
             "locator": "Introduction; A new name; concluding app and API availability statement. Visible publication date: 16 November 2026."
+          },
+          {
+            "url": "https://www.prolific.com/resources/what-s-new-ai-chat-for-participant-search-new-personality-filters-voice-recording-and-more",
+            "title": "What’s New: AI chat for participant search, new personality filters, voice recording and more",
+            "published_on": "2026-12-17",
+            "observed_on": "2026-12-20",
+            "response_sha256": "f57863805c1d137f32a8e390e633857775c27858ebd8902f59a9b0ad072eb43a",
+            "locator": "Issuer product update, heading Collect speech data with voice recording in Task Builder, captured text lines 36–51. Browser recording, data collection and evaluation, and app/API/CLI setup are explicit.",
+            "content_kind": "raw_http_body"
           }
         ]
       }

@@ -3,7 +3,7 @@ title: "Wipro"
 description: "Wipro Limited is an Indian multinational corporation that provides information technology, consulting and business process services."
 canonical: "https://sciencetostartup.com/company/org.wipro/"
 url: "https://sciencetostartup.com/company/org.wipro/"
-last-updated: "2026-11-28"
+last-updated: "2026-12-20"
 ---
 
 # Wipro
@@ -25,7 +25,7 @@ From [Wipro on Wikipedia](https://en.wikipedia.org/wiki/Wipro) by [Wikipedia con
 - Data annotation and labeling [\[1\]](https://www.wipro.com/analyst-speak/wipro-named-a-leader-in-everest-groups-trust-and-safety-services-peak-matrix-assessment-2026-for-the-second-consecutive-year/)
 - RLHF, RLAIF and model evaluation [\[1\]](https://www.wipro.com/analyst-speak/wipro-named-a-leader-in-everest-groups-trust-and-safety-services-peak-matrix-assessment-2026-for-the-second-consecutive-year/)
 
-**Updates checked 28 Nov 2026**
+**Updates checked 20 Dec 2026**
 
 **Reporting period**
 
@@ -45,11 +45,19 @@ Company IFRS results announcement · 15 Oct 2026 [\[1\]](https://www.wipro.com/n
 
 **bp finance-services agreement**
 
-Announced 25 Nov 2026 · expected operating start in 2027, subject to conditions [\[2\]](https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/)
+Announced 25 Nov 2026 · expected operating start in 2027, subject to conditions [\[2\]](https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/) Checked 28 Nov 2026
 
 **Planned employee transfer**
 
-Around 3,000 bp finance staff · India, Hungary and Malaysia [\[2\]](https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/)
+Around 3,000 bp finance staff · India, Hungary and Malaysia [\[2\]](https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/) Checked 28 Nov 2026
+
+**Dutch subsidiary deregistered**
+
+Wipro CRM Services B.V. · voluntary deregistration effective 15 Dec 2026 · Wipro step-down subsidiary [\[3\]](https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/intimation-under-regulation-30-of-sebi-listing-obligations-and-disclosure-requirements-regulations-2015-15-dec-2026.pdf)
+
+**German subsidiary merger**
+
+Wipro Business Solutions GmbH merged into Wipro Technologies GmbH · effective 18 Dec 2026 · internal group restructuring [\[4\]](https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/intimation-under-regulation-30-of-sebi-listing-obligations-and-disclosure-requirements-regulations-2015-18-dec-2026.pdf)
 
 **Current source receipts**
 

@@ -3,7 +3,7 @@ title: "Cognizant"
 description: "Cognizant Technology Solutions Corporation is an American multinational information technology consulting and outsourcing company, headquartered in Teaneck, New Jersey."
 canonical: "https://sciencetostartup.com/company/org.cognizant/"
 url: "https://sciencetostartup.com/company/org.cognizant/"
-last-updated: "2026-12-02"
+last-updated: "2026-12-20"
 ---
 
 # Cognizant
@@ -25,7 +25,7 @@ From [Cognizant on Wikipedia](https://en.wikipedia.org/wiki/Cognizant) by [Wikip
 - Multimodal training-data preparation and human review [\[1\]](https://www.cognizant.com/us/en/services/ai/ai-training-data-services)
 - Model evaluation, red teaming and human feedback [\[1\]](https://www.cognizant.com/us/en/services/ai/ai-training-data-services)
 
-**Updates checked 2 Dec 2026**
+**Updates checked 20 Dec 2026**
 
 **Acquired company**
 
@@ -61,19 +61,31 @@ Company earnings release · unaudited · whole company [\[2\]](https://www.sec.g
 
 **Acquired company (2 Dec disclosure)**
 
-illumifin [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration)
+illumifin [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration) Checked 2 Dec 2026
 
 **illumifin completion announced**
 
-2 Dec 2026 · acquisition completed, according to Cognizant [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration)
+2 Dec 2026 · acquisition completed, according to Cognizant [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration) Checked 2 Dec 2026
 
 **illumifin legal closing date**
 
-Not separately disclosed in the announcement [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration)
+Not separately disclosed in the announcement [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration) Checked 2 Dec 2026
 
 **illumifin transaction terms**
 
-Financial terms undisclosed [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration)
+Financial terms undisclosed [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration) Checked 2 Dec 2026
+
+**Ohpen acquisition closed**
+
+15 Dec 2026 · closing date disclosed by Cognizant · purchase price undisclosed in the announcement [\[4\]](https://news.cognizant.com/2026-12-15-Cognizant-Launches-AI-Enabled-Mortgage-Utility-for-European-Financial-Institutions)
+
+**Rabobank investment status**
+
+Minority investment in Cognizant’s Mortgage Utility agreed · expected to close in 2027, subject to regulatory and other closing conditions [\[4\]](https://news.cognizant.com/2026-12-15-Cognizant-Launches-AI-Enabled-Mortgage-Utility-for-European-Financial-Institutions)
+
+**Agent Optimization for Gemini for CX**
+
+Announced 16 Dec 2026 · initially healthcare · designed for labeling customer conversations and specialist evaluation [\[5\]](https://news.cognizant.com/2026-12-16-Cognizant-collaborates-with-Google-Cloud-to-bring-industry-specific-intelligence-to-customer-experience-AI-agents)
 
 **Current source receipts**
 

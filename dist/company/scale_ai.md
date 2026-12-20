@@ -3,7 +3,7 @@ title: "Scale AI"
 description: "Scale AI provides expert training data and AI testing. It also builds AI applications for businesses and governments."
 canonical: "https://sciencetostartup.com/company/scale_ai/"
 url: "https://sciencetostartup.com/company/scale_ai/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-20"
 ---
 
 # Scale AI
@@ -16,7 +16,7 @@ Revenue**No recent revenue figure**In the reviewed public sources.
 
 Valuation**more than $29B**12 Jun 2025 · Whole company[www.wsgr.com](https://www.wsgr.com/en/insights/wilson-sonsini-advises-scale-ai-on-dollar1435-billion-investment-from-meta.html) · Attributed source
 
-**Updates checked 1 Dec 2026**
+**Updates checked 20 Dec 2026**
 
 **CDAO agreement (company announcement)**
 
@@ -32,15 +32,27 @@ Source uses $ without an explicit currency code [\[1\]](https://scale.com/blog/s
 
 **Acquisition announced**
 
-ICG Solutions · Scale announcement dated 20 Apr 2026 [\[2\]](https://scale.com/blog/scale-acquires-icg-solutions)
+ICG Solutions · Scale announcement dated 20 Apr 2026 [\[2\]](https://scale.com/blog/scale-acquires-icg-solutions) Checked 1 Dec 2026
 
 **Initial operation (announcement)**
 
-ICG to operate initially as a wholly owned Scale subsidiary [\[2\]](https://scale.com/blog/scale-acquires-icg-solutions)
+ICG to operate initially as a wholly owned Scale subsidiary [\[2\]](https://scale.com/blog/scale-acquires-icg-solutions) Checked 1 Dec 2026
 
 **Transaction disclosure scope**
 
-Price and exact legal closing date not separately stated in the announcement [\[2\]](https://scale.com/blog/scale-acquires-icg-solutions)
+Price and exact legal closing date not separately stated in the announcement [\[2\]](https://scale.com/blog/scale-acquires-icg-solutions) Checked 1 Dec 2026
+
+**Incoming chief financial officer**
+
+Paul Vogel · announced 1 Dec 2026 · appointment effective 11 Jan 2027 [\[3\]](https://scale.com/blog/scale-appoints-paul-vogel-as-chief-financial-officer)
+
+**Google Cloud partnership**
+
+Announced 10 Dec 2026 · Scale to build, deploy and evaluate agents for Gemini business customers [\[4\]](https://scale.com/blog/scale-google-cloud-gemini-for-business)
+
+**PSI Bench released**
+
+17 Dec 2026 · Scale Labs benchmark for AI assistants on long-running personal tasks in simulated environments [\[5\]](https://labs.scale.com/blog/psi-bench)
 
 [Scale AI sued Mercor and a former employee over trade secrets](https://sciencetostartup.com/company/scale_ai/#risks)Sep 2025 · Settled, dismissed with prejudice · status checked 23 Oct 2026
 

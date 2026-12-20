@@ -2529,7 +2529,7 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     routes = [r for r in (work_data or {}).get("routes", []) if isinstance(r, dict) and r.get("company_id") in names]
     reviewed = [e.get("reviewed_on") for e in editorial_by_id.values()]
     # The homepage shows counts and work examples from this editorial release.
-    home_modified = latest(research.as_of, SITE_REVISED, publication.get("as_of")) or research.as_of
+    home_modified = latest(research.as_of, SITE_REVISED, publication.get("as_of"), (current_companies or {}).get("reviewed_on")) or research.as_of
     written, entries = [], [(f"{ORIGIN}/", home_modified)]
     company_entries = []
     for company in companies:

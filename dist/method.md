@@ -147,7 +147,7 @@ ScienceToStartup licenses this data under the [CC BY 4.0 license](https://creati
 | --- | --- | --- | --- |
 | [work-routes.json](https://sciencetostartup.com/work-routes.json) | JSON | 1.8 MB | Paid-work records and editorial updates |
 | [source-updates.json](https://sciencetostartup.com/source-updates.json) | JSON | 117.1 kB | Later source corrections and the values they replace |
-| [profile-content.json](https://sciencetostartup.com/profile-content.json) | JSON | 204.5 kB | Profile summaries and the records they cite |
+| [profile-content.json](https://sciencetostartup.com/profile-content.json) | JSON | 209.2 kB | Profile summaries and the records they cite |
 | [editorial.json](https://sciencetostartup.com/editorial.json) | JSON | 31 kB | Business groups and plain-language summaries |
 | [business-health.json](https://sciencetostartup.com/business-health.json) | JSON | 312.7 kB | Each business health dashboard observation, with its sources and calculations |
 

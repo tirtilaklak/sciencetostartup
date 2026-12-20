@@ -3,7 +3,7 @@ title: "Prolific"
 description: "Prolific connects researchers and AI teams with verified participants who are paid to provide feedback."
 canonical: "https://sciencetostartup.com/company/prolific/"
 url: "https://sciencetostartup.com/company/prolific/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-20"
 ---
 
 # Prolific
@@ -16,7 +16,7 @@ Annualized revenue pace
 
 **at least $300M**Apr 2026 (inferred) · USD · Whole company · Gross/net not disclosed[www.linkedin.com](https://www.linkedin.com/posts/phelim-bradley-84300826_prolific-just-finished-a-10m-revenue-week-activity-7459649483899891713-2DAA) (page unavailable when checked 22 Nov 2026) · CEO-reported operating figures; unaudited
 
-**Updates checked 27 Nov 2026**
+**Updates checked 20 Dec 2026**
 
 **Reporting entity**
 
@@ -36,7 +36,11 @@ Prolific Technologies Inc · 100% owner [\[1\]](https://find-and-update.company-
 
 **Task Builder**
 
-Formerly AI Task Builder · app/API availability announced 16 Nov 2026 (company stated) [\[4\]](https://www.prolific.com/resources/evaluate-and-collect-text-images-audio-and-video-with-task-builder)
+Formerly AI Task Builder · app/API availability announced 16 Nov 2026 (company stated) [\[4\]](https://www.prolific.com/resources/evaluate-and-collect-text-images-audio-and-video-with-task-builder) Checked 27 Nov 2026
+
+**Task Builder voice recording**
+
+Announced 17 Dec 2026 · participants record in the browser for data collection and evaluation tasks · setup through app, API or CLI [\[5\]](https://www.prolific.com/resources/what-s-new-ai-chat-for-participant-search-new-personality-filters-voice-recording-and-more)
 
 **Financial record7 recorded figures**
 

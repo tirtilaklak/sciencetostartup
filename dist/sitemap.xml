@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sciencetostartup.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/consulting/</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/companies/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/a-team/</loc>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/mercor/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/micro1/</loc>
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/prolific/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/proximal/</loc>
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/scale_ai/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/snorkel_ai/</loc>
@@ -3669,11 +3669,11 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.cognizant/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.wipro/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.infosys_bpm/</loc>
@@ -3813,7 +3813,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.elastic/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.google/</loc>
@@ -3841,7 +3841,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.palantir/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.hugging_face/</loc>
@@ -3850,6 +3850,30 @@
   <url>
     <loc>https://sciencetostartup.com/company/org.cloudera/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.guidepoint/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.braintrust_data/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.coreweave/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.dynatrace/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.langchain/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.clickhouse/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/daily/</loc>

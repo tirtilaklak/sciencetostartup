@@ -294,7 +294,8 @@ class StaticPageTests(unittest.TestCase):
         health = json.loads((ROOT / "data/business-health.json").read_text())
         selected_financial = [sp.selected_business_observation(health, cid) or {} for cid in self.companies]
         editorial_day = json.loads((ROOT / "data/editorial-release.json").read_text())["as_of"]
-        home_modified = max(sp.SITE_REVISED, self.data["meta"]["as_of"], editorial_day)
+        home_modified = max(sp.SITE_REVISED, self.data["meta"]["as_of"], editorial_day,
+                            self.current_companies.get("reviewed_on") or "")
         newest = max(home_modified, reviewed,
                      self.current_companies.get("reviewed_on") or "",
                      *(e.get("reviewed_on") or "" for e in self.editorial.values()),
