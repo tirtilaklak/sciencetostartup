@@ -3,14 +3,14 @@ title: "Ooak Data"
 description: "Ooak Data turns real business work into AI practice tasks while removing identifying details from the data."
 canonical: "https://sciencetostartup.com/company/ooak/"
 url: "https://sciencetostartup.com/company/ooak/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # Ooak Data
 
 Turns real business work into AI practice tasks while removing identifying details from the data.
 
-[Website](https://ooakdata.com/)[Paid work 1](https://sciencetostartup.com/company/ooak/#work)
+[Website](https://ooakdata.com/)[Paid work](https://sciencetostartup.com/company/ooak/#work)
 
 Revenue**No confirmed revenue figure**In the reviewed public sources.
 
@@ -57,37 +57,37 @@ Copies of business tasks, Licensed training data, Removing identifying details
 
 [Open risks and disputes in Explore](https://sciencetostartup.com/explore/#company/ooak/risks)
 
-**Paid work1 listing or network**
+**Paid workNo confirmed listing**
 
 ## Paid work at Ooak Data
 
-Pay and availability may have changed. Check the current terms on the company’s website.
+No confirmed paid listing. Career pages and past records appear below.
 
 **Before you apply.** Never pay to get work. Use the employer’s official site or a form it links to. [How to spot a job scam](https://consumer.ftc.gov/articles/job-scams)
 
-### Named listings
+### Past and other records
 
-- **Data Quality Specialist** Application link returned 404Pay: €65K–€80K / year. Where: Paris, France · hybrid; 1–2 days working from home. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Staff employmentFull-time · Permanent contract (CDI)The listing header says 6+ years. The description says 4+ years in data quality, data operations or QA. · Python, SQL and fluent English are required. · Experience processing and auditing large datasets and building quality standards. · Comfort working with engineers, attention to detail and systems thinking. Daily use of LLMs and other AI tools. · Experience at a data labeling, data provider or AI company is preferred. · Preferred experience includes privacy or de-identification, annotation quality, how training data is used, or working with vendors or an annotation workforce. · Intro call, technical interview, audit of an anonymized dataset, and final interview with two founders.Requirements sources conflict. The employer’s header says 6+ years and its description says 4+ years.
+- **Data Quality Specialist** Past listing · absent from boardHistorical pay · €65K–€80K / year. Where: Paris, France · hybrid; 1–2 days working from home. Pay terms reviewed 22 Nov 2026Specific listing · Staff employmentFull-time · Permanent contract (CDI)The listing header says 6+ years. The description says 4+ years in data quality, data operations or QA. · Python, SQL and fluent English are required. · Experience processing and auditing large datasets and building quality standards. · Comfort working with engineers, attention to detail and systems thinking. Daily use of LLMs and other AI tools. · Experience at a data labeling, data provider or AI company is preferred. · Preferred experience includes privacy or de-identification, annotation quality, how training data is used, or working with vendors or an annotation workforce. · Intro call, technical interview, audit of an anonymized dataset, and final interview with two founders.Requirements sources conflict. The employer’s header says 6+ years and its description says 4+ years.
 
   **Terms & sources**
 
   Develop and improve data quality for AI systems.
 
-  OOAK still lists this role. Its Work at a Startup link showed “404 Page not found” in Chromium and in an HTML request. A default request returned an empty 406. The separate application URL reached Y Combinator sign-in. Application access remains unconfirmed. The original YC posting also returned 404.
+  OOAK now shows its general careers page at this address. None of the ten roles listed matches the Data Quality Specialist posting. The earlier salary and requirements are historical.
 
-  OOAK lists fixed salary plus BSPCE equity. The annual period comes from the earlier YC listing.
+  The earlier YC listing gave the annual period. OOAK’s previous description listed a salary and BSPCE equity.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded. The employer lists this exact role and links to Work at a Startup. Application access is unconfirmed. (application destination)Reviewed 22 Nov 2026 · Source evidence recorded. The current employer description confirms the €65–80K band and BSPCE equity. The earlier YC listing gives the annual period. (pay)Reviewed 22 Nov 2026 · Source evidence recorded (location, commitment, duration and assessment)Reviewed 22 Nov 2026 · Sources conflict (requirements)
+  - Reviewed 19 Dec 2026 · Source evidence recorded (application destination)Reviewed 22 Nov 2026 · Source evidence recorded. The current employer description confirms the €65–80K band and BSPCE equity. The earlier YC listing gives the annual period. (pay)Reviewed 22 Nov 2026 · Source evidence recorded (location, commitment, duration and assessment)Reviewed 22 Nov 2026 · Sources conflict (requirements)
 
   Terms recorded · 12 Oct 2026
 
-  - [Original unavailable posting](https://www.ycombinator.com/companies/ooak-data/jobs/Gr7Gc1x-data-quality-specialist)Ooak Data via Y Combinator · Recorded 12 Oct 2026Data Quality Specialist · Ooak Data · Recorded 14 Oct 2026Data Quality Specialist · October 15 source review · Ooak Data via Y Combinator · Recorded 15 Oct 2026Official listing checked 28 October 2026 · ooak · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationEarlier excerpt · €65K - €80K EURPublic source retrieval for editorial calibration · ooak · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Exact historical posting · HTTP 404 · Ooak · Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Careers](https://ooakdata.com/careers)Ooak Data · Recorded 12 Oct 2026[Official board checked for exact historical role](https://www.ycombinator.com/companies/ooak-data/jobs)Ooak · Official careers board · URL checked 22 Nov 2026 · HTTP 200[Data Quality Specialist · employer listing](https://ooakdata.com/careers?job_id=114405#job)OOAK Data · Description · Recorded 22 Nov 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Specific fields reviewed
+  - [Data Quality Specialist](https://www.ycombinator.com/companies/ooak-data/jobs/Gr7Gc1x-data-quality-specialist)Ooak Data via Y Combinator · Recorded 12 Oct 2026Data Quality Specialist · Ooak Data · Recorded 14 Oct 2026Data Quality Specialist · October 15 source review · Ooak Data via Y Combinator · Recorded 15 Oct 2026Official listing checked 28 October 2026 · ooak · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationEarlier excerpt · €65K - €80K EURPublic source retrieval for editorial calibration · ooak · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Exact historical posting · HTTP 404 · Ooak · Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not foundOriginal YC posting · Y Combinator · URL checked 19 Dec 2026 · HTTP 404 · Not found[Careers](https://ooakdata.com/careers)Ooak Data · Recorded 12 Oct 2026OOAK careers · OOAK · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Official board checked for exact historical role](https://www.ycombinator.com/companies/ooak-data/jobs)Ooak · Official careers board · URL checked 22 Nov 2026 · HTTP 200[Data Quality Specialist · employer listing](https://ooakdata.com/careers?job_id=114405#job)OOAK Data · Description · Recorded 22 Nov 2026 · Source for pay, location, requirements, commitment, duration, assessment · Earlier source for application destination · Specific fields reviewed
 
     > €65–80K
 
-    Application destination · Applications go through Y Combinator's Work at a Startup, where you can upload your CV.Pay · Compensation: fixed salary + equity (BSPCE).Location · Location: Paris (city center), on-site with 1 to 2 days WFH.Requirements · 6+ yearsRequirements · 4+ years in data quality, data operations, or QA, ideally at a data labeling company, a data provider, or an AI company.Requirements · Fluent English, mandatoryCommitment · Full-timeDuration · Contract: full-time (CDI).Assessment · A technical case: auditing a real anonymized dataset, debriefed with Grégoire and Thomas.[Employer’s application link · page not found](https://www.workatastartup.com/jobs/114405)Work at a Startup · Application checked · URL checked 22 Nov 2026 · HTTP 404 · Not found · An HTML request and Chromium both showed Y Combinator’s “404 Page not found” page.Employer’s application link · access unconfirmed · Work at a Startup · Application checked · URL checked 22 Nov 2026 · HTTP 406 · Unavailable · A default request returned HTTP 406 with an empty response body.Application check · 22 Nov 2026 · HTTP 404 · Not found · An HTML request and Chromium both showed Y Combinator’s “404 Page not found” page.Application check · 22 Nov 2026 · HTTP 406 · Unavailable · A default request returned HTTP 406 with an empty response body.[Separate application URL · sign-in required](https://www.workatastartup.com/application?signup_job_id=114405)Work at a Startup · Application checked · URL checked 22 Nov 2026 · HTTP 200 · BlockedApplication check · 22 Nov 2026 · HTTP 200 · Blocked · The separate Work at a Startup application URL reached Y Combinator sign-in.
+    Application destination · Applications go through Y Combinator's Work at a Startup, where you can upload your CV.Pay · Compensation: fixed salary + equity (BSPCE).Location · Location: Paris (city center), on-site with 1 to 2 days WFH.Requirements · 6+ yearsRequirements · 4+ years in data quality, data operations, or QA, ideally at a data labeling company, a data provider, or an AI company.Requirements · Fluent English, mandatoryCommitment · Full-timeDuration · Contract: full-time (CDI).Assessment · A technical case: auditing a real anonymized dataset, debriefed with Grégoire and Thomas.Former role link · OOAK · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Employer’s application link · page not found](https://www.workatastartup.com/jobs/114405)Work at a Startup · Application checked · URL checked 22 Nov 2026 · HTTP 404 · Not found · An HTML request and Chromium both showed Y Combinator’s “404 Page not found” page.Employer’s application link · access unconfirmed · Work at a Startup · Application checked · URL checked 22 Nov 2026 · HTTP 406 · Unavailable · A default request returned HTTP 406 with an empty response body.Application check · 22 Nov 2026 · HTTP 404 · Not found · An HTML request and Chromium both showed Y Combinator’s “404 Page not found” page.Application check · 22 Nov 2026 · HTTP 406 · Unavailable · A default request returned HTTP 406 with an empty response body.[Separate application URL · sign-in required](https://www.workatastartup.com/application?signup_job_id=114405)Work at a Startup · Application checked · URL checked 22 Nov 2026 · HTTP 200 · BlockedApplication check · 22 Nov 2026 · HTTP 200 · Blocked · The separate Work at a Startup application URL reached Y Combinator sign-in.
 
-  [Read employer listing](https://ooakdata.com/careers?job_id=114405#job)
+  [Browse current company careers](https://ooakdata.com/careers)
 
 **Sources & data13 sources**
 

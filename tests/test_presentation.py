@@ -146,7 +146,7 @@ const source=fs.readFileSync(process.argv[2],'utf8');
         description = next(action for action in review["actions"] if action["purpose"] == "description")
         release = {"homepage": {"work_candidate_route_ids": [route_id]}}
         self.assertEqual(promotion_candidates(work, release)[0]["route"]["id"], route_id)
-        review["receipts"].append({"scope": "retrieval", "result": "not_found", "checked_on": "2026-11-23",
+        review["receipts"].append({"scope": "retrieval", "result": "not_found", "checked_on": "2026-12-20",
                                    "source_id": description["source_id"]})
         self.assertEqual(promotion_candidates(work, release), [])
 

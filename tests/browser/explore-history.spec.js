@@ -65,7 +65,7 @@ async function openExploreWorkListing(page) {
   await page.goto('/explore/#work');
   await expect(page.locator('html')).toHaveAttribute('data-view-state', 'ready');
   const group = page.locator('section:has(> #work-listed) > details');
-  const listing = group.locator('[data-work-route="afterquery.work.product-manager"]');
+  const listing = group.locator('[data-work-route="afterquery.work.software-engineer-marketplace"]');
   const disclosures = [group, listing.locator('details.w4-compact-toggle'), listing.locator('details.w4-details')];
   const opener = listing.getByRole('link', { name: 'AfterQuery', exact: true });
 

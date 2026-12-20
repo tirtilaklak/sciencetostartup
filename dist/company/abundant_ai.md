@@ -74,7 +74,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Research Fellow** Listed · eligibility variesPay: $7,500 monthly base salary. Where: San Francisco, onsite. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · FellowshipAt least 20 hours/week · 12 weeksResearch depth in CS/ML/NLP, production research and agent-system experience; posting also requires AI safety/governance policy experience.
+- **Research Fellow** Listed · eligibility variesPay: $7,500 monthly base salary. Where: San Francisco, onsite. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · FellowshipAt least 20 hours/week · 12 weeksResearch depth in CS/ML/NLP, production research and agent-system experience; posting also requires AI safety/governance policy experience.
 
   **Terms & sources**
 
@@ -84,11 +84,11 @@ Pay and availability may have changed. Check the current terms on the company’
 
   The listing calls this monthly base salary. The reviewed text uses the dollar symbol.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 22 Nov 2026 · Source evidence recorded. The employer lists Base Salary $7500/month. The reviewed text uses the dollar symbol. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements, commitment and duration)Not researched (assessment)
+  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements, commitment and duration)Not researched (assessment)
 
   Terms recorded · date not stated
 
-  - [Research Fellow](https://jobs.ashbyhq.com/abundant/4da99916-c29b-49a2-8e2d-1964b1838e11)Abundant · Description · Recorded 14 Oct 2026Official listing checked 28 October 2026 · abundant_ai · Recorded 28 Oct 2026 · Source for application destination, location, requirements, commitment, duration · Earlier source for payOfficial Research Fellow listing · Abundant · Description · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell[Abundant employer board · Research Fellow](https://api.ashbyhq.com/posting-api/job-board/abundant?includeCompensation=true)Abundant · Terms source · Recorded 22 Nov 2026 · Source for pay · Specific fields reviewed
+  - [Research Fellow](https://jobs.ashbyhq.com/abundant/4da99916-c29b-49a2-8e2d-1964b1838e11)Abundant · Description · Recorded 14 Oct 2026Official listing checked 28 October 2026 · abundant_ai · Recorded 28 Oct 2026 · Source for application destination, location, requirements, commitment, duration · Earlier source for payOfficial Research Fellow listing · Abundant · Description · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell[Abundant employer board · Research Fellow](https://api.ashbyhq.com/posting-api/job-board/abundant?includeCompensation=true)Abundant · Terms source · Recorded 22 Nov 2026 · Earlier source for pay · Specific fields reviewedResearch Fellow · pay terms · Abundant AI · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > Base Salary $7500/month
 

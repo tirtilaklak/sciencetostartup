@@ -2,7 +2,8 @@ const { test, expect, firefox } = require('@playwright/test');
 
 const handshakeId = 'handshake_ai.metric.major-growth_metrics-0';
 const mercorRunRateId = 'mercor.metric.oct14-major-financial-2';
-const rwsGroupId = 'rws_trainai.claim.growth_metrics-0.metric-0';
+const rwsAnnualGroupId = 'refresh.rws_trainai.fy2026-group-revenue';
+const rwsInterimGroupId = 'rws_trainai.claim.growth_metrics-0.metric-0';
 const rwsSegmentId = 'rws_trainai.claim.growth_metrics-1.metric-0';
 const gradeA = 'public filing, independent evidence or buyer confirmation';
 
@@ -189,10 +190,10 @@ test('Market restores RWS focus after an alternate observation and nested claim'
   const dialog = await openMarket(page);
 
   await test.step('Close returns to the ledger source button', async () => {
-    const source = await ledgerControl(page, rwsGroupId, 'source');
+    const source = await ledgerControl(page, rwsAnnualGroupId, 'source');
     await openEvidence(source, dialog);
-    await expect(dialog.locator('.bh-facts')).toContainText('Interim company reporting; unaudited');
-    await expect(dialog.locator('[data-bh-source="rws_trainai.source.d_rws4"] a')).toHaveText(/RWS/);
+    await expect(dialog.locator('.bh-facts')).toContainText('RWS full-year results announcement');
+    await expect(dialog.locator('[data-bh-source="refresh.source.rws-fy2026"] a')).toContainText('RWS Holdings plc');
     await dialog.locator('.bh-caveats > summary').press('Enter');
     await expect(dialog.locator('.bh-caveats')).toContainText(`Research grade A: ${gradeA}.`);
     await dialog.getByRole('button', { name: 'Close figure details' }).click();
@@ -201,7 +202,8 @@ test('Market restores RWS focus after an alternate observation and nested claim'
   });
 
   await test.step('Close returns to the chart bar after switching scope and inspecting a claim', async () => {
-    const bar = await chartControl(page, rwsGroupId);
+    // The interim observations include the nested claim used to test focus restoration.
+    const bar = await chartControl(page, rwsInterimGroupId);
     await openEvidence(bar, dialog);
     const alternate = `button[data-bh-observation="${rwsSegmentId}"]`;
     const disclosure = dialog.locator('details').filter({ has: page.locator(alternate) });

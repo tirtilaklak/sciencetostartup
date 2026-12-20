@@ -3,14 +3,14 @@ title: "AfterQuery"
 description: "AfterQuery turns professional expertise into AI training data and practice tasks. Annualized pace: more than $100M (9 Apr 2026)."
 canonical: "https://sciencetostartup.com/company/afterquery/"
 url: "https://sciencetostartup.com/company/afterquery/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # AfterQuery
 
 Turns professional expertise into AI training data and practice tasks.
 
-[Website](https://www.afterquery.com/)[Paid work 31](https://sciencetostartup.com/company/afterquery/#work)
+[Website](https://www.afterquery.com/)[Paid work 29](https://sciencetostartup.com/company/afterquery/#work)
 
 Annualized revenue pace
 
@@ -87,7 +87,7 @@ AI practice tasks, Professional expertise, Training from examples
 
 [Open risks and disputes in Explore](https://sciencetostartup.com/explore/#company/afterquery/risks)
 
-**Paid work31 listings and networks**
+**Paid work29 listings and networks**
 
 ## Paid work at AfterQuery
 
@@ -99,18 +99,18 @@ Open a role name to see its full Paid work record.
 
 ### Named listings
 
-- **[AI/ML Research Intern](https://sciencetostartup.com/work/#afterquery.work.ai-ml-research-intern)**Pay: $8,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedSpecific listing · Staff employment10–40 hours/week, depending on company needsEnrolled in a relevant undergraduate or master’s program.
+- **[AI/ML Research Intern](https://sciencetostartup.com/work/#afterquery.work.ai-ml-research-intern)**Pay: $8,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Staff employment10–40 hours/week, depending on company needsEnrolled in a relevant undergraduate or master’s program.
 
   **Terms & sources**
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $8K per month
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde)
-- **[Data Acquisition Lead](https://sciencetostartup.com/work/#afterquery.work.data-acquisition-lead)**Pay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience
+- **[Data Acquisition Lead](https://sciencetostartup.com/work/#afterquery.work.data-acquisition-lead)**Pay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience
 
   **More requirements, terms & sources**
 
@@ -118,14 +118,14 @@ Open a role name to see its full Paid work record.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $200K – $350K • Offers Equity • Offers Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b)
-- **[Machine Learning Engineer, Data Privacy & Anonymization](https://sciencetostartup.com/work/#afterquery.work.machine-learning-engineer-data-privacy-anonymization)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3-6 YOE with relevant experiences · Strong software engineering background with experience shipping production systems · Experience building data pipelines at production scale, handling large volumes of data
+- **[Machine Learning Engineer, Data Privacy & Anonymization](https://sciencetostartup.com/work/#afterquery.work.machine-learning-engineer-data-privacy-anonymization)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3-6 YOE with relevant experiences · Strong software engineering background with experience shipping production systems · Experience building data pipelines at production scale, handling large volumes of data
 
   **More requirements, terms & sources**
 
@@ -133,14 +133,14 @@ Open a role name to see its full Paid work record.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $260K – $290K • Offers Equity • Offers Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1)
-- **[Product Manager](https://sciencetostartup.com/work/#afterquery.work.product-manager)**Pay: $180,000–$300,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical fluency; prior experience in software engineering, ML, or data is a strong plus · High ownership and ability to operate independently in ambiguous environments · Strong product judgment and ability to identify the underlying problem behind user requests
+- **[Product Manager](https://sciencetostartup.com/work/#afterquery.work.product-manager)**Pay: $180,000–$300,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical fluency; prior experience in software engineering, ML, or data is a strong plus · High ownership and ability to operate independently in ambiguous environments · Strong product judgment and ability to identify the underlying problem behind user requests
 
   **More requirements, terms & sources**
 
@@ -148,29 +148,14 @@ Open a role name to see its full Paid work record.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/3e8161e3-52f1-403d-8742-a687fe1c1df8/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/3e8161e3-52f1-403d-8742-a687fe1c1df8/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $180K – $300K • Offers Equity • Offers Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/3e8161e3-52f1-403d-8742-a687fe1c1df8)
-- **[Quality Control Lead](https://sciencetostartup.com/work/#afterquery.work.quality-control-lead)**Pay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience in a technical role (software engineering, data science, ML engineering, or similar) with hands-on proficiency in at least one modern programming language
-
-  **More requirements, terms & sources**
-
-  - Proven ability to review, debug, and evaluate both code and technical data and knowledge work data for correctness, structure, and quality; demonstrated rigor in reviewing others' workExperience building or leading a quality assurance/quality control function, ideally for a technical or data-centric productExtremely high attention to detail and comfort making judgment calls on ambiguous or contested technical contentStrong leadership and communication skills; able to translate technical quality issues into clear, actionable feedback across a distributed teamHigh agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environmentsGenuine passion for AI and an entrepreneurial inclinationDemonstrated competitive success
-
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
-
-    > $200K – $350K • Offers Equity • Offers Bonus
-
-    Official role descriptionRecorded 22 Nov 2026
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a)
-- **[Research Fellow](https://sciencetostartup.com/work/#afterquery.work.research-fellow)**Pay: $16,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedSpecific listing · FellowshipSchedule conflict. The requirements say full-time in San Francisco. The preferred qualifications list 20+ hours/week and prefer in-person work. · 12–16 weeksSignificant academic, clinical, legal, or industry research experience. · Clear technical communication and strong scientific writing skills.
+- **[Research Fellow](https://sciencetostartup.com/work/#afterquery.work.research-fellow)**Pay: $16,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · FellowshipSchedule conflict. The requirements say full-time in San Francisco. The preferred qualifications list 20+ hours/week and prefer in-person work. · 12–16 weeksSignificant academic, clinical, legal, or industry research experience. · Clear technical communication and strong scientific writing skills.
 
   **More requirements, terms & sources**
 
@@ -178,49 +163,34 @@ Open a role name to see its full Paid work record.
 
   - Reviewed 22 Nov 2026 · Sources conflict (commitment)
 
-  - Research FellowRecorded 14 Oct 2026Fellow · Recorded 14 Oct 2026Description · Recorded 22 Nov 2026[Research Fellow](https://www.afterquery.com/careers)Recorded 14 Oct 2026Careers · Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
+  - Research FellowRecorded 14 Oct 2026Recorded 14 Oct 2026Description · Recorded 22 Nov 2026[Research Fellow](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $16K per month
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800)
-- **[Research Program Manager](https://sciencetostartup.com/work/#afterquery.work.research-program-manager)**Pay: $175,000–$191,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time1-3+ years in research operations, technical program management, or a similar role in a fast-moving research or engineering organization. · Technical background in computer science, machine learning, statistics, or a related field, with working Python and SQL.
-
-  **More requirements, terms & sources**
-
-  - Evaluation literacy: you have taken part in evaluating a product, an agent, or a foundation model, can read a results table, and can tell when a number should not be trusted.Excellent written and verbal communication. You can distill a technical result into a summary a partner, executive, or academic collaborator can act on, and you write documents people actually read.A track record of running cross-functional programs end to end, including managing external partners, contractors, or collaborators.Comfort with ambiguity and building processes from scratch, and the judgment to keep processes light so researchers stay effective.
-
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
-
-    > $175K – $191K • Offers Equity • Offers Bonus
-
-    Official role descriptionRecorded 22 Nov 2026
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad)
-- **[Research Scholar](https://sciencetostartup.com/work/#afterquery.work.research-scholar)**Pay: $1,000–$10,000 one-time awardPayable only if a jointly authored paper from the collaboration is accepted for publication.Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedSpecific listing · Engagement not establishedFull-time undergraduate/master/PhD student with an established publication record · Ability to participate in an ongoing research collaboration throughout the academic semester.
+- **[Research Scholar](https://sciencetostartup.com/work/#afterquery.work.research-scholar)**Pay: $1,000–$10,000 one-time awardPayable only if a jointly authored paper from the collaboration is accepted for publication.Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Engagement not establishedFull-time undergraduate/master/PhD student with an established publication record · Ability to participate in an ongoing research collaboration throughout the academic semester.
 
   **Terms & sources**
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/68053d93-6d15-4b4a-8a04-65aa5646feb2/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/68053d93-6d15-4b4a-8a04-65aa5646feb2/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $1K – $10K once
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/68053d93-6d15-4b4a-8a04-65aa5646feb2)
-- **[Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/work/#afterquery.work.senior-software-engineer-security-infrastructure)** Listed againPay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered Equity · Offered BonusSpecific listing · Staff employmentFull-time
+- **[Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/work/#afterquery.work.senior-software-engineer-security-infrastructure)** Listed againPay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Offered Equity · Offered BonusSpecific listing · Staff employmentFull-time
 
   **Terms & sources**
 
   Both original URLs returned HTTP 404 on 8 November 2026. Ashby gives 9 November 2026 as the publication date for the same listing ID. The listing appears again on both AfterQuery boards. Earlier exact URL requests hit an environment proxy error. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationOfficial posting destination recheck 2026-11-08 · URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedApplication checked · URL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedURL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $200K – $350K • Offers Equity • Offers Bonus
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6)
-- **[Software Engineer - Applied AI](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-applied-ai)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeProficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS)
+- **[Software Engineer - Applied AI](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-applied-ai)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeProficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS)
 
   **More requirements, terms & sources**
 
@@ -228,14 +198,14 @@ Open a role name to see its full Paid work record.
 
   The employer advertises a separate $200,000–$400,000 bonus band and offers equity. Confirm bonus eligibility and conditions with the employer.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $260K – $290K • Offers Equity • $200K – $400K Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16)
-- **[Software Engineer - Marketplace](https://sciencetostartup.com/work/#afterquery.work.software-engineer-marketplace)**Pay: $250,000–$300,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3–5 of professional software engineering experience, ideally building high-velocity product, growth, marketplace, or workflow software. · Strong full-stack engineering ability and a track record of shipping user-facing product from ambiguous requirements.
+- **[Software Engineer - Marketplace](https://sciencetostartup.com/work/#afterquery.work.software-engineer-marketplace)**Pay: $250,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3–5 of professional software engineering experience, ideally building high-velocity product, growth, marketplace, or workflow software. · Strong full-stack engineering ability and a track record of shipping user-facing product from ambiguous requirements.
 
   **More requirements, terms & sources**
 
@@ -243,14 +213,14 @@ Open a role name to see its full Paid work record.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7df65be5-5338-4d54-bc0a-ac550633618b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7df65be5-5338-4d54-bc0a-ac550633618b/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $250K – $300K • Offers Equity • Offers BonusRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $250K – $300K • Offers Equity • Offers Bonus
+    > $250K – $350K • Offers Equity • Offers Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/7df65be5-5338-4d54-bc0a-ac550633618b)
-- **[Software Engineer - Platform Infrastructure](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-infrastructure)**Pay: $250,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded$0–$100,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeStrong experience building production distributed systems or platform infrastructure · Proficiency in Python and/or JavaScript (Node.js / Next.js) or similar backend technologies · Experience designing and operating systems in cloud environments (GCP or AWS)
+- **[Software Engineer - Platform Infrastructure](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-infrastructure)**Pay: $250,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$0–$100,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeStrong experience building production distributed systems or platform infrastructure · Proficiency in Python and/or JavaScript (Node.js / Next.js) or similar backend technologies · Experience designing and operating systems in cloud environments (GCP or AWS)
 
   **More requirements, terms & sources**
 
@@ -258,14 +228,14 @@ Open a role name to see its full Paid work record.
 
   The employer advertises a separate $0–$100,000 bonus band and offers equity. Confirm bonus eligibility and conditions with the employer.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c33f01ac-783a-4ab3-9efe-d29a060c4524/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c33f01ac-783a-4ab3-9efe-d29a060c4524/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $250K – $350K • Offers Equity • $0 – $100K Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/c33f01ac-783a-4ab3-9efe-d29a060c4524)
-- **[Software Engineer - RL Environments](https://sciencetostartup.com/work/#afterquery.work.software-engineer-rl-environments)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeAbility to design lightweight experiments, move fast, and extract actionable insights from messy results · Experience with using Docker, or similar containerization tools, to design and monitor systems at scale
+- **[Software Engineer - RL Environments](https://sciencetostartup.com/work/#afterquery.work.software-engineer-rl-environments)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeAbility to design lightweight experiments, move fast, and extract actionable insights from messy results · Experience with using Docker, or similar containerization tools, to design and monitor systems at scale
 
   **More requirements, terms & sources**
 
@@ -275,25 +245,25 @@ Open a role name to see its full Paid work record.
 
   - Reviewed 22 Nov 2026 · Not stated in the reviewed source (duration)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Rl EngineerRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/96bad96c-d7ad-4dca-9f9d-a8ae3e6f2794/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Rl EngineerRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/96bad96c-d7ad-4dca-9f9d-a8ae3e6f2794/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $260K – $290K • Offers Equity • $200K – $400K Bonus
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/96bad96c-d7ad-4dca-9f9d-a8ae3e6f2794)
-- **[Software Engineering Intern](https://sciencetostartup.com/work/#afterquery.work.software-engineering-intern)**Pay: $10,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedSpecific listing · Staff employmentAble to take a gap semester off and join our team in person in San Francisco · Proficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications
+- **[Software Engineering Intern](https://sciencetostartup.com/work/#afterquery.work.software-engineering-intern)**Pay: $10,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Staff employmentAble to take a gap semester off and join our team in person in San Francisco · Proficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications
 
   **More requirements, terms & sources**
 
   - Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS)Storage, caching & search: Hands‑on with Redis (caching), Elasticsearch (indexing), and message queues (Kafka/RabbitMQ) to build scalable, low‑latency pipelines.Any background in AI research, LLM evaluation, or human‑in‑the‑loop systems
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $10K per month
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b)
-- **[Strategic Projects Associate - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-associate-coding)**Pay: $130,000 annual target cash. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedUp to $80,000 Performance-based bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical background: CS degree, engineering experience, or equivalent demonstrated ability to ship technical projects · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
+- **[Strategic Projects Associate - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-associate-coding)**Pay: $130,000 annual target cash. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedUp to $80,000 Performance-based bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical background: CS degree, engineering experience, or equivalent demonstrated ability to ship technical projects · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
 
   **More requirements, terms & sources**
 
@@ -301,134 +271,134 @@ Open a role name to see its full Paid work record.
 
   The employer separately offers equity and a performance-based bonus of up to $80,000.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9bcf6c52-0906-485a-8b8d-95db564520d9/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9bcf6c52-0906-485a-8b8d-95db564520d9/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $130K • Offers Equity • Offers Bonus • Offers performance based bonus of up to $80k
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9bcf6c52-0906-485a-8b8d-95db564520d9)
-- **[Strategic Projects Lead](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier client-facing role (e.g., investment banking, consulting, private equity), as an ex-founder, or in the human-data industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
+- **[Strategic Projects Lead](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier client-facing role (e.g., investment banking, consulting, private equity), as an ex-founder, or in the human-data industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
 
   **More requirements, terms & sources**
 
   - Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus)Competitive nature and demonstrated past successStrong leadership experience and excellent written and verbal communication skillsThrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74)
-- **[Strategic Projects Lead - AI Safety](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-ai-safety)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ years in AI safety, red teaming, trust & safety, adversarial ML, or security research; at a frontier AI lab, FAANG, top security firm, or equivalent.
+- **[Strategic Projects Lead - AI Safety](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-ai-safety)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ years in AI safety, red teaming, trust & safety, adversarial ML, or security research; at a frontier AI lab, FAANG, top security firm, or equivalent.
 
   **More requirements, terms & sources**
 
   - Hands-on adversarial experience: jailbreaking or stress-testing frontier models, prompt injection research, offensive security, penetration testing, bug bounty, CTFs, or trust & safety investigations and enforcement.Fluency with how safety work is actually structured (harm taxonomies, evaluation design, safety frameworks and model policy).High agency and the ability to execute in ambiguity; comfort defining the problem before solving it.Strong writing. Much of this job is specifying risk precisely enough that fifty other people can execute against it.Genuine passion for AI and interest in entrepreneurship.Demonstrated track record of competitive success.Strong leadership and communication skills.Python proficiency and the ability to write production-quality code.
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8)
-- **[Strategic Projects Lead - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-coding)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier tech company (FAANG, frontier AI lab) or quantitative trading firm · Background in software engineering, ML engineering, AI research, or computer science · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
+- **[Strategic Projects Lead - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-coding)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier tech company (FAANG, frontier AI lab) or quantitative trading firm · Background in software engineering, ML engineering, AI research, or computer science · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
 
   **More requirements, terms & sources**
 
   - Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus)Competitive nature and demonstrated past successStrong leadership experience and excellent written and verbal communication skillsThrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detailProficiency in Python and comfort writing production-quality code
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/77022ff0-8e15-46e2-b94f-905d31ca1e8c/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/77022ff0-8e15-46e2-b94f-905d31ca1e8c/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/77022ff0-8e15-46e2-b94f-905d31ca1e8c)
-- **[Strategic Projects Lead - Consulting](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-consulting)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience at a top-tier management consulting firm (MBB or similar), Big 4 strategy practice, or corporate strategy team · Background in business strategy, case analysis, market research, or corporate operations
+- **[Strategic Projects Lead - Consulting](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-consulting)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience at a top-tier management consulting firm (MBB or similar), Big 4 strategy practice, or corporate strategy team · Background in business strategy, case analysis, market research, or corporate operations
 
   **More requirements, terms & sources**
 
   - Strong grasp of structured problem-solving, business frameworks, and financial/quantitative analysisHigh agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situationsDemonstrated leadership excellence and strong client-facing communication abilitiesGenuine passion for AI and an entrepreneurial inclinationDemonstrated competitive success (e.g., top-tier academic achievement, case competitions, or promotion on an accelerated track)
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b15d8616-e4fc-4fc7-8e34-8d8afb9188a7/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b15d8616-e4fc-4fc7-8e34-8d8afb9188a7/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/b15d8616-e4fc-4fc7-8e34-8d8afb9188a7)
-- **[Strategic Projects Lead - Engineering (MechE / EE / IE)](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-engineering)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeBachelor's degree or higher in Electrical Engineering, Computer Engineering, Mechanical Engineering, Industrial Engineering, Systems Engineering, or a closely related technical field.
+- **[Strategic Projects Lead - Engineering (MechE / EE / IE)](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-engineering)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeBachelor's degree or higher in Electrical Engineering, Computer Engineering, Mechanical Engineering, Industrial Engineering, Systems Engineering, or a closely related technical field.
 
   **More requirements, terms & sources**
 
   - 3+ years of experience in engineering, technical research, hardware development, or software engineering roles involving physical systems.Strong technical problem-solving abilities, with the ability to break down unfamiliar engineering problems, understand technical constraints, and reason through how complex systems work.Demonstrated hands-on engineering experience through designing, building, simulating, testing, or investigating substantial technical projects.Familiarity with engineering design, simulation, testing, or verification processes.High agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situations.Demonstrated leadership excellence and strong communication abilities.Genuine passion for AI and an entrepreneurial inclination.
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6e284af0-9eb3-49de-b92a-09d7bdc8d707/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6e284af0-9eb3-49de-b92a-09d7bdc8d707/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6e284af0-9eb3-49de-b92a-09d7bdc8d707)
-- **[Strategic Projects Lead - Healthcare](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-healthcare)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience in healthcare, medical research, health technology, a top-tier biopharma company, or another highly selective healthcare / medicine environment (having an MD is a plus)
+- **[Strategic Projects Lead - Healthcare](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-healthcare)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience in healthcare, medical research, health technology, a top-tier biopharma company, or another highly selective healthcare / medicine environment (having an MD is a plus)
 
   **More requirements, terms & sources**
 
   - Background in medicine, clinical practice, biomedical research, healthcare operations, or another relevant disciplineStrong understanding of healthcare data, systems, clinical workflows, medical research, or the healthcare industryHigh agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal directionPassion for healthcare, AI, and entrepreneurship, with an interest in using emerging technology to improve how medical knowledge is developed, evaluated, and appliedCompetitive nature and a demonstrated record of exceptional achievementStrong leadership experience and excellent written and verbal communication skillsThrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detailComfort working with data, technical systems, and AI tools
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9e817329-5627-4595-b0f9-a7361955c02f/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9e817329-5627-4595-b0f9-a7361955c02f/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performersRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9e817329-5627-4595-b0f9-a7361955c02f)
-- **[Strategic Projects Lead - Legal](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-legal)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years practicing law at a leading firm, in-house at a sophisticated company, a government or regulatory body, or a legal AI startup.
+- **[Strategic Projects Lead - Legal](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-legal)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years practicing law at a leading firm, in-house at a sophisticated company, a government or regulatory body, or a legal AI startup.
 
   **More requirements, terms & sources**
 
   - JD (or equivalent qualification) and a track record of substantive legal work: you have drafted, negotiated, litigated, or advised, not just coordinated.Deep command of legal reasoning and research methodology, and strong opinions about what separates rigorous analysis from surface-level answers.High agency and the ability to execute in ambiguity; comfort defining the problem before solving it.Analytical ability; can break down complex legal problems and work flows into component parts.Genuine passion for AI and interest in entrepreneurship.Demonstrated track record of competitive success.Strong leadership and communication skills.Comfort with data and AI tools.
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059)
-- **[Strategic Projects Lead - STEM](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-stem)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timePhD (completed or ABD) in biology, chemistry, mathematics, data analytics/statistics, or a related STEM field: or equivalent demonstrated excellence as an IOI, IMO, or USAPhO medalist, ICPC or USACO finalist, or Putnam top 500 finisher
+- **[Strategic Projects Lead - STEM](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-stem)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timePhD (completed or ABD) in biology, chemistry, mathematics, data analytics/statistics, or a related STEM field: or equivalent demonstrated excellence as an IOI, IMO, or USAPhO medalist, ICPC or USACO finalist, or Putnam top 500 finisher
 
   **More requirements, terms & sources**
 
   - Background in scientific research, computational modeling, experimental design, or quantitative/statistical analysis within your fieldDeep understanding of core fundamentals in your discipline along with strong quantitative and systems-level reasoningHigh agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situationsDemonstrated leadership excellence and strong communication abilitiesGenuine passion for AI and an entrepreneurial inclinationDemonstrated competitive success (e.g., publications, research awards, fellowships, or the medals/finals listed above)
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total comp regularly exceeds base by 2-3x (and by 4-5x for top performers)Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c)
-- **[Technical Content Writer (Contract)](https://sciencetostartup.com/work/#afterquery.work.technical-content-writer-contract)**Pay: $60 / hour. Where: Remote, US-based. Pay terms reviewed 22 Nov 2026 · Full terms review not recordedSpecific listing · Contract workSchedule conflict. The description lists part-time work at 10–15 hours/week initially, with potential expansion. Board metadata says full-time. · Six monthsExperience writing content for an AI, software, data infrastructure, or other technical organization · Working understanding of AI and machine learning, with the ability to research unfamiliar topics and explain technical concepts accurately
+- **[Technical Content Writer (Contract)](https://sciencetostartup.com/work/#afterquery.work.technical-content-writer-contract)**Pay: $60 / hour. Where: Remote, US-based. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Contract workSchedule conflict. The description lists part-time work at 10–15 hours/week initially, with potential expansion. Board metadata says full-time. · Six monthsExperience writing content for an AI, software, data infrastructure, or other technical organization · Working understanding of AI and machine learning, with the ability to research unfamiliar topics and explain technical concepts accurately
 
   **More requirements, terms & sources**
 
@@ -438,12 +408,12 @@ Open a role name to see its full Paid work record.
 
   - Reviewed 22 Nov 2026 · Sources conflict (commitment)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026WriterRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6f90701a-f9b5-4599-a288-470fcd200640/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Application checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026WriterRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6f90701a-f9b5-4599-a288-470fcd200640/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationURL checked 8 Nov 2026 · HTTP 200URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $60 per hour
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6f90701a-f9b5-4599-a288-470fcd200640)
-- **[College Software Engineering Expert](https://sciencetostartup.com/work/#afterquery.work.college-swe)** Application access unconfirmedPay: Rate conflict. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded$50/hour Listing header · $40–$60/hour Listing bodySpecific listing · Contract work10 hours/week · Sidebar commitment; asynchronous · Ongoing labelCurrent student or recent graduate in CS/software engineering or related degree · Strong programming, algorithms and data structures · Clear analytical and written communicationPay sources conflict.
+- **[College Software Engineering Expert](https://sciencetostartup.com/work/#afterquery.work.college-swe)** Application access unconfirmedPay: Rate conflict. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)$50/hour Listing header · $40–$60/hour Listing bodySpecific listing · Contract work10 hours/week · Sidebar commitment; asynchronous · Ongoing labelCurrent student or recent graduate in CS/software engineering or related degree · Strong programming, algorithms and data structures · Clear analytical and written communicationPay sources conflict.
 
   **Terms & sources**
 
@@ -451,10 +421,10 @@ Open a role name to see its full Paid work record.
 
   - Sources conflict (pay)
 
-  - [College Software Engineering Expert](https://experts.afterquery.com/apply/collegeswe)Application checked · Recorded 12 Oct 2026College Swe · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [College Software Engineering Expert](https://experts.afterquery.com/apply/collegeswe)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/collegeswe)
-- **[Research Scientist - Post Training](https://sciencetostartup.com/work/#afterquery.work.research-scientist-post-training)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-timeStrong familiarity with LLM training and evaluation methodologies. · Ability to design lightweight experiments, move fast, and extract actionable insights from messy results. · Comfort working across domains (you'll touch finance, software engineering, policy, and more).Pay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
+- **[Research Scientist - Post Training](https://sciencetostartup.com/work/#afterquery.work.research-scientist-post-training)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-timeStrong familiarity with LLM training and evaluation methodologies. · Ability to design lightweight experiments, move fast, and extract actionable insights from messy results. · Comfort working across domains (you'll touch finance, software engineering, policy, and more).Pay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
 
   **More requirements, terms & sources**
 
@@ -462,40 +432,40 @@ Open a role name to see its full Paid work record.
 
   The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
 
-  - Reviewed 22 Nov 2026 · Sources conflict (pay)Reviewed 22 Nov 2026 · Not stated in the reviewed source (duration)
+  - Reviewed 19 Dec 2026 · Sources conflict (pay)Reviewed 22 Nov 2026 · Not stated in the reviewed source (duration)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Post TrainingRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Post TrainingRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
     > $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d)
-- **[Research Technical Program Manager](https://sciencetostartup.com/work/#afterquery.work.research-technical-program-manager)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-time2-4 years project/program management experience · Experience leading complex technical programs across research, machine learning, engineering, or data organizationsPay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
+- **[Research Technical Program Manager](https://sciencetostartup.com/work/#afterquery.work.research-technical-program-manager)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$140,000–$220,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-time2-4 years project/program management experience · Experience leading complex technical programs across research, machine learning, engineering, or data organizationsPay sources conflict. AfterQuery separately lists total compensation of $250,000–$450,000 plus equity. It does not explain how the two ranges fit together.
 
   **More requirements, terms & sources**
 
   - Working knowledge of the LLM development lifecycle, including data creation, SFT, RL-based post-training, and evaluationStrong communication and an ability to turn messy technical information into clear decisions and next steps
 
-  The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
+  AfterQuery separately lists total compensation of $250,000–$450,000 plus equity. It does not explain how the two ranges fit together.
 
-  - Reviewed 22 Nov 2026 · Sources conflict (pay)
+  - Reviewed 19 Dec 2026 · Sources conflict (pay)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equityRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
 
-    > $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
+    > $140K – $220K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
 
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837)
-- **[Content Writer & AI Evaluation Specialist (UK/US)](https://sciencetostartup.com/work/#afterquery.work.content-writer-ai-evaluation-specialist-uk-us)** Application access unconfirmedPay: $35–$50 / hour. Where: UK/US remote. Recheck blocked 22 Nov 2026 · Full terms review not recordedSpecific listing · Contract work40 hours/week · Required commitment · 3–6 monthsRelated bachelor’s degree · 3+ years in English writing or copywriting · Strong LLM evaluation knowledge · Availability for 40 hours weekly
+- **[Content Writer & AI Evaluation Specialist (UK/US)](https://sciencetostartup.com/work/#afterquery.work.content-writer-ai-evaluation-specialist-uk-us)** Application access unconfirmedPay: $35–$50 / hour. Where: UK/US remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work40 hours/week · Required commitment · 3–6 monthsRelated bachelor’s degree · 3+ years in English writing or copywriting · Strong LLM evaluation knowledge · Availability for 40 hours weekly
 
   **Terms & sources**
 
   The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
 
-  - [Content Writer & AI Evaluation Specialist (UK/US)](https://experts.afterquery.com/apply/content-writing)Application checked · Recorded 14 Oct 2026Expert Writer · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [Content Writer & AI Evaluation Specialist (UK/US)](https://experts.afterquery.com/apply/content-writing)Application checked · Recorded 14 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/content-writing)
-- **[ESL Teacher Expert](https://sciencetostartup.com/work/#afterquery.work.esl-expert)** Application access unconfirmedPay: $35–$70 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recordedSpecific listing · Contract work10+ hours/week · Asynchronous; minimum weekly commitment · Ongoing project workTEFL/TESOL/CELTA certification or state ESL license · 2+ years teaching ESL · Lesson-planning and proficiency-assessment expertise · Clear written English
+- **[ESL Teacher Expert](https://sciencetostartup.com/work/#afterquery.work.esl-expert)** Application access unconfirmedPay: $35–$70 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work10+ hours/week · Asynchronous; minimum weekly commitment · Ongoing project workTEFL/TESOL/CELTA certification or state ESL license · 2+ years teaching ESL · Lesson-planning and proficiency-assessment expertise · Clear written English
 
   **Terms & sources**
 
@@ -504,7 +474,7 @@ Open a role name to see its full Paid work record.
   - [Esl](https://experts.afterquery.com/apply/esl-teacher-expert)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessmentApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/esl-teacher-expert)
-- **[Full-Stack Software Engineer - Testing & Evaluation](https://sciencetostartup.com/work/#afterquery.work.fullstack-evaluation)** Application access unconfirmedPay: $50–$100 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recordedSpecific listing · Contract work20 hours/week · Sidebar commitment · Ongoing labelModern programming language proficiency · Experience maintaining multi-file projects · Hands-on Docker/containerization · Technical writing and documentation
+- **[Full-Stack Software Engineer - Testing & Evaluation](https://sciencetostartup.com/work/#afterquery.work.fullstack-evaluation)** Application access unconfirmedPay: $50–$100 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work20 hours/week · Sidebar commitment · Ongoing labelModern programming language proficiency · Experience maintaining multi-file projects · Hands-on Docker/containerization · Technical writing and documentation
 
   **Terms & sources**
 
@@ -513,13 +483,13 @@ Open a role name to see its full Paid work record.
   - [Fullstack](https://experts.afterquery.com/apply/swe-puzzle)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/swe-puzzle)
-- **[World Models Machine Learning Expert](https://sciencetostartup.com/work/#afterquery.work.world-models)** Application access unconfirmedPay: $150–$200 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recordedSpecific listing · Contract work10–20 hours/week · For accepted projects · Description says next 2–3 weeksPhD or ABD in ML, AI, CS or related quantitative field · At least one first-author peer-reviewed publication · World-model, generative-modeling or model-based RL expertise
+- **[World Models Machine Learning Expert](https://sciencetostartup.com/work/#afterquery.work.world-models)** Application access unconfirmedPay: $150–$200 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work10–20 hours/week · For accepted projects · Description says next 2–3 weeksPhD or ABD in ML, AI, CS or related quantitative field · At least one first-author peer-reviewed publication · World-model, generative-modeling or model-based RL expertise
 
   **Terms & sources**
 
   The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
 
-  - [World Models Machine Learning Expert](https://experts.afterquery.com/apply/world-models-ml-experts)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026World Models · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [World Models Machine Learning Expert](https://experts.afterquery.com/apply/world-models-ml-experts)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/world-models-ml-experts)
 
@@ -543,46 +513,20 @@ Open a role name to see its full Paid work record.
 
   The exact listing appears on AfterQuery’s careers page and its Ashby board. Earlier exact URL requests hit an environment proxy error. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/d1236ef8-0030-4cbf-bbec-052c6eed971f/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $130K – $150K • Offers Equity • Offers BonusEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/d1236ef8-0030-4cbf-bbec-052c6eed971f/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $130K – $150K • Offers Equity • Offers BonusEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedURL checked 22 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $145K – $175K • Offers Equity • Offers Bonus
 
     Earlier proxy check of exact descriptionEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 5 Oct 2026 · Description · URL checked 22 Nov 2026 · HTTP 200
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/d1236ef8-0030-4cbf-bbec-052c6eed971f)
-- **[Business Operations Generalist](https://sciencetostartup.com/work/#afterquery.work.business-operations-generalist)**Pay: $160,000–$250,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026Offered EquitySpecific listing · Staff employmentFull-time
-
-  **Terms & sources**
-
-  The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $150K – $250K • Offers EquityApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
-
-    > $160K – $250K • Offers Equity
-
-    Official role descriptionPublished 9 Jun 2026 · URL checked 22 Nov 2026 · HTTP 200
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7)
-- **[Corporate Counsel](https://sciencetostartup.com/work/#afterquery.work.corporate-counsel)**Pay: $225,000–$250,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026Offered Equity · Offered BonusSpecific listing · Staff employmentFull-time
-
-  **Terms & sources**
-
-  The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
-
-    > $225K – $250K • Offers Equity • Offers Bonus
-
-    Official role descriptionPublished 31 Aug 2026 · Recorded 22 Nov 2026
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b)
 - **[Growth Associate](https://sciencetostartup.com/work/#afterquery.work.growth-associate)**Pay: $100,000–$130,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026Offered Equity · $20,000–$30,000 Separate annual bonus bandSpecific listing · Staff employmentFull-time
 
   **Terms & sources**
 
   The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/cddded26-a2ce-4840-a8d8-17b1ac0e3831/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/cddded26-a2ce-4840-a8d8-17b1ac0e3831/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $100K – $130K • Offers Equity • $20K – $30K Bonus
 
@@ -595,7 +539,7 @@ Open a role name to see its full Paid work record.
 
   The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/1e712fda-1c31-475b-86b3-62c3684e455c/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/1e712fda-1c31-475b-86b3-62c3684e455c/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $190K – $250K • Offers Equity • Offers Bonus
 
@@ -608,7 +552,7 @@ Open a role name to see its full Paid work record.
 
   The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/01049819-8f86-414b-9573-4f9a2bc987f5/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/01049819-8f86-414b-9573-4f9a2bc987f5/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $150K – $230K • Offers Equity • Offers Bonus
 
@@ -621,7 +565,7 @@ Open a role name to see its full Paid work record.
 
   The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/23922db4-3611-4d5f-ab57-15413e5b25ee/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/23922db4-3611-4d5f-ab57-15413e5b25ee/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $160K – $220K • Offers Equity • Offers Bonus
 
@@ -634,7 +578,7 @@ Open a role name to see its full Paid work record.
 
   The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/3c2892b3-19db-47be-bf30-1a6201985501/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/3c2892b3-19db-47be-bf30-1a6201985501/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $150K – $225K • Offers Equity • Offers Bonus
 
@@ -647,7 +591,7 @@ Open a role name to see its full Paid work record.
 
   The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/433457a8-2b1c-440c-89b9-9f5109d3c143/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/433457a8-2b1c-440c-89b9-9f5109d3c143/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $150K – $230K • Offers Equity • Offers Bonus
 
@@ -662,7 +606,7 @@ Open a role name to see its full Paid work record.
 
   - Reviewed 22 Nov 2026 · Sources conflict (pay)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/79185014-f08f-4520-923f-e6bb67d31973/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • Annual Target Compensation: $300-450k OTE (50% base / 50% variable) depending on experience.Environment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/79185014-f08f-4520-923f-e6bb67d31973/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • Annual Target Compensation: $300-450k OTE (50% base / 50% variable) depending on experience.Environment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedURL checked 22 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
 
     > $225K – $450K • Offers Equity • Offers Bonus • Annual Target Compensation: $300-450k OTE (50% base / 50% variable) depending on experience.
 
@@ -672,17 +616,60 @@ Open a role name to see its full Paid work record.
 
 ### Past and other records
 
+- **[Business Operations Generalist](https://sciencetostartup.com/work/#afterquery.work.business-operations-generalist)** Past listing · page unavailableHistorical pay · $160,000–$250,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026Offered EquitySpecific listing · Staff employmentFull-time
+
+  **Terms & sources**
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  - CareersRecorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination · Specific fields reviewed · HTTP 200Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Business Operations Generalist: public application form](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $150K – $250K • Offers EquityApplication checked · URL checked 22 Nov 2026 · HTTP 200URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, commitment · Earlier source for application destination · HTTP 200
+
+    > $160K – $250K • Offers Equity
+
+    Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7)Published 9 Jun 2026 · Description · URL checked 22 Nov 2026 · HTTP 200URL checked 19 Dec 2026 · HTTP 404 · Not found
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+- **[Corporate Counsel](https://sciencetostartup.com/work/#afterquery.work.corporate-counsel)** Past listing · page unavailableHistorical pay · $225,000–$250,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026Offered Equity · Offered BonusSpecific listing · Staff employmentFull-time
+
+  **Terms & sources**
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  - CareersRecorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination · Specific fields reviewed · HTTP 200Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Corporate Counsel: public application form](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, commitment · Earlier source for application destination · HTTP 200
+
+    > $225K – $250K • Offers Equity • Offers Bonus
+
+    Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b)Published 31 Aug 2026 · Description · Recorded 22 Nov 2026URL checked 19 Dec 2026 · HTTP 404 · Not found
+
+  [Browse current company careers](https://www.afterquery.com/careers)
 - **[People Programs Lead](https://sciencetostartup.com/work/#afterquery.work.people-programs-lead)** Past listing · page unavailableHistorical pay · $160K–$230K salary band + equity. Where: San Francisco. Pay terms reviewed 28 Oct 2026Pay period not stated.Specific listing · Staff employment
 
   **Terms & sources**
 
   The original role description and application returned HTTP 404 after an earlier environment proxy failure. Neither AfterQuery’s careers page nor its Ashby board contains this exact role ID. The earlier terms describe the past listing. Employer closure remains unconfirmed.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Original unavailable posting](https://jobs.ashbyhq.com/AfterQuery/2ba013e1-d254-4436-afd7-19d0b451424f/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for pay, location · Earlier source for application destination
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[Original unavailable posting](https://jobs.ashbyhq.com/AfterQuery/2ba013e1-d254-4436-afd7-19d0b451424f/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for pay, location · Earlier source for application destination
 
     > $160K – $230K • Offers Equity
 
-    Environment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedHistorical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[AfterQuery job board · People Programs Lead](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Earlier proxy check of exact description](https://jobs.ashbyhq.com/AfterQuery/2ba013e1-d254-4436-afd7-19d0b451424f)Environment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedHistorical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found
+    Environment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedHistorical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[AfterQuery job board · People Programs Lead](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[Earlier proxy check of exact description](https://jobs.ashbyhq.com/AfterQuery/2ba013e1-d254-4436-afd7-19d0b451424f)Environment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedHistorical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+- **[Quality Control Lead](https://sciencetostartup.com/work/#afterquery.work.quality-control-lead)** Past listing · page unavailableHistorical pay · $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience in a technical role (software engineering, data science, ML engineering, or similar) with hands-on proficiency in at least one modern programming language
+
+  **More requirements, terms & sources**
+
+  - Proven ability to review, debug, and evaluate both code and technical data and knowledge work data for correctness, structure, and quality; demonstrated rigor in reviewing others' workExperience building or leading a quality assurance/quality control function, ideally for a technical or data-centric productExtremely high attention to detail and comfort making judgment calls on ambiguous or contested technical contentStrong leadership and communication skills; able to translate technical quality issues into clear, actionable feedback across a distributed teamHigh agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environmentsGenuine passion for AI and an entrepreneurial inclinationDemonstrated competitive success
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
+
+  - CareersRecorded 14 Oct 2026Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Quality Control Lead: public application form](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, requirements, commitment · Earlier source for application destination
+
+    > $200K – $350K • Offers Equity • Offers Bonus
+
+    Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a)Description · Recorded 22 Nov 2026URL checked 19 Dec 2026 · HTTP 404 · Not found
 
   [Browse current company careers](https://www.afterquery.com/careers)
 - **[Research Engineer](https://sciencetostartup.com/work/#afterquery.work.research-engineer)** Past listing · page unavailableHistorical pay · $210K–$450K salary band + equity; bonus offered. Where: San Francisco. Pay terms reviewed 28 Oct 2026$210K–$450K; pay period not stated Compensation header · $250K–$450K total compensation + equity; pay period not stated Additional compensation text · Pay period not stated.Specific listing · Staff employmentPay sources conflict.
@@ -693,11 +680,28 @@ Open a role name to see its full Paid work record.
 
   - Reviewed 28 Oct 2026 · Sources conflict (pay)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · URL checked 22 Nov 2026 · HTTP 200[Original unavailable posting](https://jobs.ashbyhq.com/AfterQuery/ae665a77-b88d-418e-941a-6c3da870f052/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · URL checked 22 Nov 2026 · HTTP 200[Original unavailable posting](https://jobs.ashbyhq.com/AfterQuery/ae665a77-b88d-418e-941a-6c3da870f052/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location
 
     > $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
 
     Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Exact historical description · HTTP 404](https://jobs.ashbyhq.com/AfterQuery/ae665a77-b88d-418e-941a-6c3da870f052)Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Official board checked for exact historical role](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Official careers board · URL checked 22 Nov 2026 · HTTP 200
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+- **[Research Program Manager](https://sciencetostartup.com/work/#afterquery.work.research-program-manager)** Past listing · page unavailableHistorical pay · $175,000–$191,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time1-3+ years in research operations, technical program management, or a similar role in a fast-moving research or engineering organization. · Technical background in computer science, machine learning, statistics, or a related field, with working Python and SQL.
+
+  **More requirements, terms & sources**
+
+  - Evaluation literacy: you have taken part in evaluating a product, an agent, or a foundation model, can read a results table, and can tell when a number should not be trusted.Excellent written and verbal communication. You can distill a technical result into a summary a partner, executive, or academic collaborator can act on, and you write documents people actually read.A track record of running cross-functional programs end to end, including managing external partners, contractors, or collaborators.Comfort with ambiguity and building processes from scratch, and the judgment to keep processes light so researchers stay effective.
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
+
+  - CareersRecorded 14 Oct 2026Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Research Program Manager: public application form](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, requirements, commitment · Earlier source for application destination
+
+    > $175K – $191K • Offers Equity • Offers Bonus
+
+    Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad)Description · Recorded 22 Nov 2026URL checked 19 Dec 2026 · HTTP 404 · Not found
 
   [Browse current company careers](https://www.afterquery.com/careers)
 - **[Research Scientist: Frontier Evaluations](https://sciencetostartup.com/work/#afterquery.work.research-scientist-frontier-evaluations)** Past listing · page unavailableHistorical pay · $210K–$450K salary band + equity; bonus offered. Where: San Francisco. Pay terms reviewed 28 Oct 2026Pay period not stated.Specific listing · Staff employment
@@ -706,7 +710,7 @@ Open a role name to see its full Paid work record.
 
   The exact original posting returned 404. Its role ID did not appear on the checked official board. The earlier pay and requirements describe the archived listing.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · URL checked 22 Nov 2026 · HTTP 200[Original unavailable posting](https://jobs.ashbyhq.com/AfterQuery/a565ac3b-8cb6-4145-8d09-1e008203a457/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · URL checked 22 Nov 2026 · HTTP 200[Original unavailable posting](https://jobs.ashbyhq.com/AfterQuery/a565ac3b-8cb6-4145-8d09-1e008203a457/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location
 
     > $210K – $450K • Offers Equity • Offers Bonus
 

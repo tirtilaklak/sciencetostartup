@@ -3,7 +3,7 @@ title: "Salesforce"
 description: "Salesforce is headquartered in San Francisco in the Salesforce Tower."
 canonical: "https://sciencetostartup.com/company/org.salesforce/"
 url: "https://sciencetostartup.com/company/org.salesforce/"
-last-updated: "2026-12-01"
+last-updated: "2026-12-19"
 ---
 
 # Salesforce
@@ -23,6 +23,24 @@ From [Salesforce on Wikipedia](https://en.wikipedia.org/wiki/Salesforce) by [Wik
 **Current offerings**
 
 - Agentforce Testing API (customer-operated; sandbox only; Data 360 usage may be billed) [\[1\]](https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-get-started.html)
+
+**Updates checked 19 Dec 2026**
+
+**Reporting period**
+
+Q3 FY2027 · three months ended 31 Oct 2026 [\[1\]](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm)
+
+**Consolidated revenue**
+
+US$11.630 billion · up 13% year over year · includes US$470 million from Informatica [\[1\]](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm)
+
+**Consolidated net income**
+
+US$2.034 billion [\[1\]](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm)
+
+**Reporting scope**
+
+Whole company · unaudited [\[1\]](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm)
 
 **Current source receipts**
 

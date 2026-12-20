@@ -65,7 +65,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Research Engineer, Benchmarking**Pay not listed. Where: San Francisco. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Staff employmentFull-timeSan Francisco; engineering and benchmark-building experience; resume required.
+- **Research Engineer, Benchmarking**Pay not listed. Where: San Francisco. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-timeSan Francisco; engineering and benchmark-building experience; resume required.
 
   **Terms & sources**
 

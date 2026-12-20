@@ -3,7 +3,7 @@ title: "Appen"
 description: "Appen uses people to prepare and check AI training data. Its work includes speech data and AI programs that act in the physical world."
 canonical: "https://sciencetostartup.com/company/appen/"
 url: "https://sciencetostartup.com/company/appen/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # Appen
@@ -149,19 +149,6 @@ Pay and availability may have changed. Check the current terms on the company’
   - [Company careers](https://www.appen.com/careers)Appen · Recorded 14 Oct 2026 · Source for application destination, location
 
   [View career page](https://www.appen.com/careers)
-- **US project & career listings**Where: US · role-specific. Recorded 12 Oct 2026 · Terms not recheckedCareer page · Engagement varies
-
-  **Terms & sources**
-
-  Browse Appen's US listings, including data collection.
-
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Appen jobs: United States](https://jobs.lever.co/appen?location=United+States)Appen / Lever · Recorded 12 Oct 2026 · Source for application destination, location
-
-  [View career page](https://jobs.lever.co/appen?location=United+States)
 
 ### Past and other records
 
@@ -184,6 +171,21 @@ Pay and availability may have changed. Check the current terms on the company’
     Pay · Earn up to $15/hourLocation · Currently residing in the United StatesRequirements · A MacBook ProAssessment · Pass the qualification tests; Verify your identityFormer Sage project description · Appen · Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Former Sage project intake](https://app.crowdgen.com/apply/signup?p=6RA3aZSrnQdD)Appen · Historical observation · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell · The former project application rendered a migration-complete notice before reaching general Appen Experts.[Appen Experts · general network](https://appenexperts.com/)Appen · Program page · Recorded 22 Nov 2026
 
   [Explore Appen Experts](https://appenexperts.com/)
+- **Former US project and career listings** Past US board · link unavailableWhere: United States. Recheck failed 19 Dec 2026Other record · Engagement varies
+
+  **Terms & sources**
+
+  Appen’s former US job board returned 404. Its main careers page lists current openings.
+
+  The former US board returned 404. Appen lists company openings separately from its contributor network.
+
+  - Reviewed 19 Dec 2026 · Source evidence recorded (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)
+
+  Terms recorded · 12 Oct 2026
+
+  - [Appen jobs: United States](https://jobs.lever.co/appen?location=United+States)Appen / Lever · Career board · Recorded 12 Oct 2026 · Source for location · Earlier source for application destinationFormer US listings · Appen · URL checked 19 Dec 2026 · HTTP 404 · Not found[Careers at Appen](https://www.appen.com/careers)Appen · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200
+
+  [Browse Appen careers](https://www.appen.com/careers)
 
 **Sources & data29 sources**
 

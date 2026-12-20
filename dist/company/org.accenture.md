@@ -3,7 +3,7 @@ title: "Accenture"
 description: "Accenture plc is a technology consulting company headquartered in Dublin, Ireland."
 canonical: "https://sciencetostartup.com/company/org.accenture/"
 url: "https://sciencetostartup.com/company/org.accenture/"
-last-updated: "2026-11-25"
+last-updated: "2026-12-19"
 ---
 
 # Accenture
@@ -24,6 +24,24 @@ From [Accenture on Wikipedia](https://en.wikipedia.org/wiki/Accenture) by [Wikip
 
 - Expert-created AI training data and model evaluation [\[1\]](https://www.accenture.com/en/services/software-platforms/hyperscale-platforms/data-as-a-service) [\[2\]](https://newsroom.accenture.com/blogs/2026/accenture-launches-data-as-a-service-designed-to-help-organizations-build-enterprise-ready-ai)
 - Reinforcement learning environments [\[1\]](https://www.accenture.com/en/services/software-platforms/hyperscale-platforms/data-as-a-service) [\[2\]](https://newsroom.accenture.com/blogs/2026/accenture-launches-data-as-a-service-designed-to-help-organizations-build-enterprise-ready-ai)
+
+**Updates checked 19 Dec 2026**
+
+**Reporting period**
+
+Q1 FY2027 · three months ended 30 Nov 2026 [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
+
+**Consolidated revenue**
+
+US$19.44 billion · up 4% year over year in US dollars [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
+
+**Consolidated GAAP net income**
+
+US$2.49 billion [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
+
+**Reporting scope**
+
+Whole company · unaudited · rounded to US$0.01 billion [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
 
 **Current source receipts**
 

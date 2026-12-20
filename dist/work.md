@@ -1,9 +1,9 @@
 ---
 title: "Paid work in AI training"
-description: "52 named listings and 21 expert networks and programs at 29 AI data companies, with published pay, requirements, sources and separate review dates."
+description: "48 named listings and 21 expert networks and programs at 28 AI data companies, with published pay, requirements, sources and separate review dates."
 canonical: "https://sciencetostartup.com/work/"
 url: "https://sciencetostartup.com/work/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # Paid work in AI training
@@ -14,21 +14,21 @@ Filters need JavaScript. Use your browser’s Find command to search the full li
 
 **Jump to section**
 
-52 named listings · 21 networks and programs · 29 companies
+48 named listings · 21 networks and programs · 28 companies
 
-- [Named listings 52](https://sciencetostartup.com/work/#named)
+- [Named listings 48](https://sciencetostartup.com/work/#named)
 - [Networks and programs 21](https://sciencetostartup.com/work/#programs)
-- [Career pages 23](https://sciencetostartup.com/work/#boards)
-- [Non-training jobs 10](https://sciencetostartup.com/work/#outside)
-- [Past & reference 30](https://sciencetostartup.com/work/#closed)
+- [Career pages 22](https://sciencetostartup.com/work/#boards)
+- [Non-training jobs 8](https://sciencetostartup.com/work/#outside)
+- [Past & reference 37](https://sciencetostartup.com/work/#closed)
 
 **Before you apply**
 
-Check the employer’s page for current openings and pay. The employer sets eligibility. The most recent individual link check was on 22 Nov 2026. See each card for available dates.
+Check the employer’s page for current openings and pay. The employer sets eligibility. The most recent individual link check was on 19 Dec 2026. See each card for available dates.
 
 Never pay to get work. Use the employer’s official site or a form it links to. [How to spot a job scam](https://consumer.ftc.gov/articles/job-scams)
 
-## Named listings 52
+## Named listings 48
 
 Filters need JavaScript.
 
@@ -40,9 +40,13 @@ Filters need JavaScript.
 
   Remote worldwide where supported
 
-  Terms checked 22 Nov 2026
+  Terms checked 19 Dec 2026
 
-  Contract work10–20 hours/week, flexible · Ongoing projects of about two weeks to a few months each.Senior, staff or principal software engineer. TypeScript/JavaScript or Python, coding-agent experience and English at B2 or higher. · One take-home exercise with a recorded walkthrough. No interview.
+  Contract work
+
+  10–20 hours/week, flexible · Ongoing projects of about two weeks to a few months each.
+
+  Senior, staff or principal engineer, or equivalent experience. Strong TypeScript, JavaScript or Python skills. · Experience with Codex, Claude Code or Cursor. Written and spoken English at B2 or higher. · One take-home exercise with a recorded walkthrough. No interview.
 
   [Read role details](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1)
 
@@ -52,11 +56,11 @@ Filters need JavaScript.
 
   Terms recorded · 22 Nov 2026
 
-  - [G2i’s public job board](https://api.ashbyhq.com/posting-api/job-board/g2i?includeCompensation=true)Official careers board · Recorded 22 Nov 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewed
+  - [G2i’s public job board](https://api.ashbyhq.com/posting-api/job-board/g2i?includeCompensation=true)Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewedSenior Software Engineer, AI Training · Recorded 19 Dec 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewed · HTTP 200
 
     > $100-$200/hour depending on experience and location
 
-    Official role descriptionPublished 22 Nov 2026 · URL checked 22 Nov 2026 · HTTP 200[View official application](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1/application)Application checked · URL checked 22 Nov 2026 · HTTP 200
+    Official role descriptionPublished 22 Nov 2026 · URL checked 22 Nov 2026 · HTTP 200[View official application](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1/application)Application checked · URL checked 22 Nov 2026 · HTTP 200G2i application form · URL checked 19 Dec 2026 · HTTP 200
 
   AfterQuery
 
@@ -66,9 +70,13 @@ Filters need JavaScript.
 
   Remote, US-based
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Contract workSchedule conflict. The description lists part-time work at 10–15 hours/week initially, with potential expansion. Board metadata says full-time. · Six monthsExperience writing content for an AI, software, data infrastructure, or other technical organization · Working understanding of AI and machine learning, with the ability to research unfamiliar topics and explain technical concepts accurately · Strong writing and editing skills across social media, long-form articles, and company communications · Ability to adapt between founder, brand, and contributor voices and write for both technical and non-technical audiences · A portfolio demonstrating clear thinking, strong storytelling, and attention to detail · Ability to turn briefs, conversations, and source material into polished drafts while managing a part-time workload independently
+  Contract work
+
+  Schedule conflict. The description lists part-time work at 10–15 hours/week initially, with potential expansion. Board metadata says full-time. · Six months
+
+  Experience writing content for an AI, software, data infrastructure, or other technical organization · Working understanding of AI and machine learning, with the ability to research unfamiliar topics and explain technical concepts accurately · Strong writing and editing skills across social media, long-form articles, and company communications · Ability to adapt between founder, brand, and contributor voices and write for both technical and non-technical audiences · A portfolio demonstrating clear thinking, strong storytelling, and attention to detail · Ability to turn briefs, conversations, and source material into polished drafts while managing a part-time workload independently
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6f90701a-f9b5-4599-a288-470fcd200640)
 
@@ -78,33 +86,9 @@ Filters need JavaScript.
 
   - Reviewed 22 Nov 2026 · Sources conflict (commitment)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026WriterRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6f90701a-f9b5-4599-a288-470fcd200640/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Application checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026WriterRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6f90701a-f9b5-4599-a288-470fcd200640/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Application checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $60 per hour
-
-  TeracApplication start available
-
-  ### [AI Evaluators: Assessing a Shopping Assistant](https://sciencetostartup.com/company/terac/#terac.work.ai-evaluator-shopping-assistant)
-
-  **$30 / hour**
-
-  Remote · country rules vary
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
-
-  Contract work20+ hours/weekAI evaluation, QA or data training experience plus ecommerce familiarity; H1-B and STEM OPT unsupported
-
-  [Read role details](https://terac.com/opportunities/TKd76RUIQxw3wy-x)
-
-  **Terms & sources**
-
-  The 28 October 2026 check recorded Terac’s closure notice. The exact role now appears on Terac’s opportunities board, and its description links to an application start with ‘Continue with LinkedIn’. Screening and submission were unverified.
-
-  - AI Evaluator: Shopping AssistantDescription · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentEarlier excerpt · This listing has closed, but Terac posts new paid opportunities regularly.Description · Recorded 22 Nov 2026 · Source for application destination, pay, location, requirements, commitment, assessment · Specific fields reviewed · HTTP 200
-
-    > $30 per hour
-
-    Commitment · This is an ongoing remote engagement requiring 20+ hours per week.Assessment · You'll start with a short screening interview[Terac public opportunities board](https://terac.com/opportunities)Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Open application start](https://terac.com/apply/start/58b90b6b-a97d-478e-817c-6666a230e213)Application checked · URL checked 22 Nov 2026 · HTTP 200
 
   Invisible Technologies
 
@@ -114,7 +98,7 @@ Filters need JavaScript.
 
   Remote US
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
   Contract work
 
@@ -124,13 +108,13 @@ Filters need JavaScript.
 
   Official listing content was readable on 18 November 2026. Application acceptance, project allocation and current work availability were not tested.
 
+  Meridial considers your experience, expertise and location. The final offer may fall outside the advertised range.
+
   Terms recorded · 12 Oct 2026
 
-  - Full Stack Engineering Specialist: Freelance AI Trainer Project, USRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for pay, location · Earlier source for application destination
+  - Full Stack Engineering Specialist: Freelance AI Trainer Project, USRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for location · Earlier source for application destination, payFull Stack Engineering AI Trainer: scoped destination review · Recorded 18 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200Application destination · Full Stack Engineering SpecialistFull Stack Engineering AI Trainer · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > We offer a pay range of $8 to $65 per hour
-
-    Full Stack Engineering AI Trainer: scoped destination review · Recorded 18 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200Application destination · Full Stack Engineering Specialist
 
   Invisible Technologies
 
@@ -140,7 +124,7 @@ Filters need JavaScript.
 
   Remote US
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
   Contract work
 
@@ -150,9 +134,11 @@ Filters need JavaScript.
 
   The listed range varies with skills and location; hours are not guaranteed.
 
+  Meridial considers your experience, expertise and location. The final offer may fall outside the advertised range.
+
   Terms recorded · 12 Oct 2026
 
-  - Computer Vision Specialist: Freelance AI Trainer Project, USRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location
+  - Computer Vision Specialist: Freelance AI Trainer Project, USRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location · Earlier source for payComputer Vision Specialist / AI Trainer · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > We offer a pay range of $8 to $65 per hour
 
@@ -164,9 +150,13 @@ Filters need JavaScript.
 
   Remote · US, Canada, Puerto Rico, UK, New Zealand, Australia, Mexico, Argentina
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Contract workDegree conflict: the badge says master's; ideal qualifications specify a doctorate. · Authorization to work in the country of residence is required.Requirements sources conflict.
+  Contract work
+
+  Degree conflict: the badge says master's; ideal qualifications specify a doctorate. · Authorization to work in the country of residence is required.
+
+  Requirements sources conflict.
 
   [View role](https://outlier.ai/experts/statistics)
 
@@ -176,7 +166,7 @@ Filters need JavaScript.
 
   - Sources conflict (requirements)
 
-  - Statistics contributor workRecorded 12 Oct 2026Outlier statistics expert · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements
+  - Statistics contributor workRecorded 12 Oct 2026Outlier statistics expert · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements · Earlier source for payOutlier statistics expert · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > Up to $150 USD/hr
 
@@ -190,9 +180,11 @@ Filters need JavaScript.
 
   Remote
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Contract work20–40+ hours/week advertised
+  Contract work
+
+  20–40+ hours/week advertised
 
   [View role](https://surgehq.ai/swe)
 
@@ -202,7 +194,7 @@ Filters need JavaScript.
 
   Terms recorded · 12 Oct 2026
 
-  - Senior Software Engineer: Agentic Coding RL EnvironmentsRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, commitment
+  - Senior Software Engineer: Agentic Coding RL EnvironmentsRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, commitment · Earlier source for paySWE environment contractor · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $100–$150+/hour
 
@@ -216,15 +208,19 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employment10–40 hours/week, depending on company needsEnrolled in a relevant undergraduate or master’s program.
+  Staff employment
+
+  10–40 hours/week, depending on company needs
+
+  Enrolled in a relevant undergraduate or master’s program.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde)
 
   **Terms & sources**
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $8K per month
 
@@ -238,9 +234,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience · Demonstrated track record personally negotiating and closing complex, high-value enterprise deals, ideally data-purchase agreements (seven figures or more) · Deep understanding of data licensing structures, data rights/IP considerations, and data governance and compliance frameworks, or the ability to learn them quickly alongside Legal. Deal-making experience matters more than data experience · Experience designing a scalable outbound or sourcing motion to reach many potential counterparties, and pricing assets that have few public comparables · Excellent executive-level negotiation, communication, and relationship-building skills · High agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environments · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success
+  Staff employment
+
+  Full-time
+
+  5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience · Demonstrated track record personally negotiating and closing complex, high-value enterprise deals, ideally data-purchase agreements (seven figures or more) · Deep understanding of data licensing structures, data rights/IP considerations, and data governance and compliance frameworks, or the ability to learn them quickly alongside Legal. Deal-making experience matters more than data experience · Experience designing a scalable outbound or sourcing motion to reach many potential counterparties, and pricing assets that have few public comparables · Excellent executive-level negotiation, communication, and relationship-building skills · High agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environments · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b)
 
@@ -248,7 +248,7 @@ Filters need JavaScript.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $200K – $350K • Offers Equity • Offers Bonus
 
@@ -262,9 +262,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time3-6 YOE with relevant experiences · Strong software engineering background with experience shipping production systems · Experience building data pipelines at production scale, handling large volumes of data · Applied NLP: NER, sequence labeling, or information extraction on messy text. Fraud or trust/safety detection work where recall on rare events was the objective also counts · Experience with low-latency inference services: streaming pipelines, sidecars, or event systems · Ability to move quickly in a high-ownership, fast-changing environment · Deep care for quality, precision, and customer impact
+  Staff employment
+
+  Full-time
+
+  3-6 YOE with relevant experiences · Strong software engineering background with experience shipping production systems · Experience building data pipelines at production scale, handling large volumes of data · Applied NLP: NER, sequence labeling, or information extraction on messy text. Fraud or trust/safety detection work where recall on rare events was the objective also counts · Experience with low-latency inference services: streaming pipelines, sidecars, or event systems · Ability to move quickly in a high-ownership, fast-changing environment · Deep care for quality, precision, and customer impact
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1)
 
@@ -272,7 +276,7 @@ Filters need JavaScript.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $260K – $290K • Offers Equity • Offers Bonus
 
@@ -286,9 +290,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeStrong technical fluency; prior experience in software engineering, ML, or data is a strong plus · High ownership and ability to operate independently in ambiguous environments · Strong product judgment and ability to identify the underlying problem behind user requests · Excellent communication skills and ability to work across technical and operational teams · Bias toward action and comfort moving quickly with incomplete information · Strong user empathy and willingness to spend significant time understanding how people actually work · Ability to synthesize fragmented feedback into clear priorities and product direction
+  Staff employment
+
+  Full-time
+
+  Strong technical fluency; prior experience in software engineering, ML, or data is a strong plus · High ownership and ability to operate independently in ambiguous environments · Strong product judgment and ability to identify the underlying problem behind user requests · Excellent communication skills and ability to work across technical and operational teams · Bias toward action and comfort moving quickly with incomplete information · Strong user empathy and willingness to spend significant time understanding how people actually work · Ability to synthesize fragmented feedback into clear priorities and product direction
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/3e8161e3-52f1-403d-8742-a687fe1c1df8)
 
@@ -296,33 +304,9 @@ Filters need JavaScript.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/3e8161e3-52f1-403d-8742-a687fe1c1df8/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/3e8161e3-52f1-403d-8742-a687fe1c1df8/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $180K – $300K • Offers Equity • Offers Bonus
-
-    Official role descriptionRecorded 22 Nov 2026
-
-  AfterQuery
-
-  ### [Quality Control Lead](https://sciencetostartup.com/company/afterquery/#afterquery.work.quality-control-lead)
-
-  **$200,000–$350,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
-
-  Staff employmentFull-time3+ years of experience in a technical role (software engineering, data science, ML engineering, or similar) with hands-on proficiency in at least one modern programming language · Proven ability to review, debug, and evaluate both code and technical data and knowledge work data for correctness, structure, and quality; demonstrated rigor in reviewing others' work · Experience building or leading a quality assurance/quality control function, ideally for a technical or data-centric product · Extremely high attention to detail and comfort making judgment calls on ambiguous or contested technical content · Strong leadership and communication skills; able to translate technical quality issues into clear, actionable feedback across a distributed team · High agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environments · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a)
-
-  **Terms & sources**
-
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
-
-    > $200K – $350K • Offers Equity • Offers Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -334,9 +318,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  FellowshipSchedule conflict. The requirements say full-time in San Francisco. The preferred qualifications list 20+ hours/week and prefer in-person work. · 12–16 weeksSignificant academic, clinical, legal, or industry research experience. · Clear technical communication and strong scientific writing skills. · A strong record of research or publication and demonstrated ability to take a project from initial scoping to rigorous, reproducible results. · A passion for advancing frontier AI and some understanding of model evaluation.
+  Fellowship
+
+  Schedule conflict. The requirements say full-time in San Francisco. The preferred qualifications list 20+ hours/week and prefer in-person work. · 12–16 weeks
+
+  Significant academic, clinical, legal, or industry research experience. · Clear technical communication and strong scientific writing skills. · A strong record of research or publication and demonstrated ability to take a project from initial scoping to rigorous, reproducible results. · A passion for advancing frontier AI and some understanding of model evaluation.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800)
 
@@ -344,33 +332,9 @@ Filters need JavaScript.
 
   - Reviewed 22 Nov 2026 · Sources conflict (commitment)
 
-  - Research FellowRecorded 14 Oct 2026Fellow · Recorded 14 Oct 2026Description · Recorded 22 Nov 2026[Research Fellow](https://www.afterquery.com/careers)Recorded 14 Oct 2026Careers · Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
+  - Research FellowRecorded 14 Oct 2026Fellow · Recorded 14 Oct 2026Description · Recorded 22 Nov 2026[Research Fellow](https://www.afterquery.com/careers)Recorded 14 Oct 2026Careers · Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $16K per month
-
-  AfterQuery
-
-  ### [Research Program Manager](https://sciencetostartup.com/company/afterquery/#afterquery.work.research-program-manager)
-
-  **$175,000–$191,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
-
-  Staff employmentFull-time1-3+ years in research operations, technical program management, or a similar role in a fast-moving research or engineering organization. · Technical background in computer science, machine learning, statistics, or a related field, with working Python and SQL. · Evaluation literacy: you have taken part in evaluating a product, an agent, or a foundation model, can read a results table, and can tell when a number should not be trusted. · Excellent written and verbal communication. You can distill a technical result into a summary a partner, executive, or academic collaborator can act on, and you write documents people actually read. · A track record of running cross-functional programs end to end, including managing external partners, contractors, or collaborators. · Comfort with ambiguity and building processes from scratch, and the judgment to keep processes light so researchers stay effective.
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad)
-
-  **Terms & sources**
-
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
-
-    > $175K – $191K • Offers Equity • Offers Bonus
-
-    Official role descriptionRecorded 22 Nov 2026
 
   AfterQuery
 
@@ -380,41 +344,21 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Engagement not establishedFull-time undergraduate/master/PhD student with an established publication record · Ability to participate in an ongoing research collaboration throughout the academic semester.
+  Engagement not established
+
+  Full-time undergraduate/master/PhD student with an established publication record · Ability to participate in an ongoing research collaboration throughout the academic semester.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/68053d93-6d15-4b4a-8a04-65aa5646feb2)
 
   **Terms & sources**
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/68053d93-6d15-4b4a-8a04-65aa5646feb2/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/68053d93-6d15-4b4a-8a04-65aa5646feb2/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $1K – $10K once
 
     Official role descriptionRecorded 22 Nov 2026
-
-  AfterQueryListed again
-
-  ### [Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/company/afterquery/#afterquery.work.senior-software-engineer-security-infrastructure)
-
-  **$200,000–$350,000 annual salary**Offered Equity · Offered Bonus
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
-
-  Staff employmentFull-time
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6)
-
-  **Terms & sources**
-
-  Both original URLs returned HTTP 404 on 8 November 2026. Ashby gives 9 November 2026 as the publication date for the same listing ID. The listing appears again on both AfterQuery boards. Earlier exact URL requests hit an environment proxy error. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationOfficial posting destination recheck 2026-11-08 · URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedApplication checked · URL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
-
-    > $200K – $350K • Offers Equity • Offers Bonus
 
   AfterQuery
 
@@ -424,9 +368,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeProficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS) · Storage, caching & search: Hands‑on with Redis (caching), Elasticsearch (indexing), and message queues (Kafka/RabbitMQ) to build scalable, low‑latency pipelines. · Experience getting your ideas into production (founder experience preferred)
+  Staff employment
+
+  Full-time
+
+  Proficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS) · Storage, caching & search: Hands‑on with Redis (caching), Elasticsearch (indexing), and message queues (Kafka/RabbitMQ) to build scalable, low‑latency pipelines. · Experience getting your ideas into production (founder experience preferred)
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16)
 
@@ -434,7 +382,7 @@ Filters need JavaScript.
 
   The employer advertises a separate $200,000–$400,000 bonus band and offers equity. Confirm bonus eligibility and conditions with the employer.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $260K – $290K • Offers Equity • $200K – $400K Bonus
 
@@ -444,13 +392,17 @@ Filters need JavaScript.
 
   ### [Software Engineer - Marketplace](https://sciencetostartup.com/company/afterquery/#afterquery.work.software-engineer-marketplace)
 
-  **$250,000–$300,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
+  **$250,000–$350,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time3–5 of professional software engineering experience, ideally building high-velocity product, growth, marketplace, or workflow software. · Strong full-stack engineering ability and a track record of shipping user-facing product from ambiguous requirements. · Excellent product sense: you can distinguish the real problem from the first requested solution and focus on what will move the metric. · Comfort working closely with non-technical partners and translating their needs into simple, robust systems. · High ownership, strong judgment, and the ability to move quickly without creating unnecessary complexity.
+  Staff employment
+
+  Full-time
+
+  3–5 of professional software engineering experience, ideally building high-velocity product, growth, marketplace, or workflow software. · Strong full-stack engineering ability and a track record of shipping user-facing product from ambiguous requirements. · Excellent product sense: you can distinguish the real problem from the first requested solution and focus on what will move the metric. · Comfort working closely with non-technical partners and translating their needs into simple, robust systems. · High ownership, strong judgment, and the ability to move quickly without creating unnecessary complexity.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/7df65be5-5338-4d54-bc0a-ac550633618b)
 
@@ -458,9 +410,9 @@ Filters need JavaScript.
 
   The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7df65be5-5338-4d54-bc0a-ac550633618b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7df65be5-5338-4d54-bc0a-ac550633618b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $250K – $300K • Offers Equity • Offers BonusAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $250K – $300K • Offers Equity • Offers Bonus
+    > $250K – $350K • Offers Equity • Offers Bonus
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -472,9 +424,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeStrong experience building production distributed systems or platform infrastructure · Proficiency in Python and/or JavaScript (Node.js / Next.js) or similar backend technologies · Experience designing and operating systems in cloud environments (GCP or AWS) · Experience with message queues and event-driven systems (Kafka, RabbitMQ, Pub/Sub, etc.) · Experience working with high-throughput data pipelines and asynchronous processing systems · Strong understanding of system scalability, performance, and reliability · Experience owning systems running in production environments
+  Staff employment
+
+  Full-time
+
+  Strong experience building production distributed systems or platform infrastructure · Proficiency in Python and/or JavaScript (Node.js / Next.js) or similar backend technologies · Experience designing and operating systems in cloud environments (GCP or AWS) · Experience with message queues and event-driven systems (Kafka, RabbitMQ, Pub/Sub, etc.) · Experience working with high-throughput data pipelines and asynchronous processing systems · Strong understanding of system scalability, performance, and reliability · Experience owning systems running in production environments
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/c33f01ac-783a-4ab3-9efe-d29a060c4524)
 
@@ -482,7 +438,7 @@ Filters need JavaScript.
 
   The employer advertises a separate $0–$100,000 bonus band and offers equity. Confirm bonus eligibility and conditions with the employer.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c33f01ac-783a-4ab3-9efe-d29a060c4524/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c33f01ac-783a-4ab3-9efe-d29a060c4524/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $250K – $350K • Offers Equity • $0 – $100K Bonus
 
@@ -496,9 +452,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeAbility to design lightweight experiments, move fast, and extract actionable insights from messy results · Experience with using Docker, or similar containerization tools, to design and monitor systems at scale · Strong familiarity with common reinforcement learning algorithms and methods, especially with respect to post-training LLMs
+  Staff employment
+
+  Full-time
+
+  Ability to design lightweight experiments, move fast, and extract actionable insights from messy results · Experience with using Docker, or similar containerization tools, to design and monitor systems at scale · Strong familiarity with common reinforcement learning algorithms and methods, especially with respect to post-training LLMs
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/96bad96c-d7ad-4dca-9f9d-a8ae3e6f2794)
 
@@ -508,7 +468,7 @@ Filters need JavaScript.
 
   - Reviewed 22 Nov 2026 · Not stated in the reviewed source (duration)
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Rl EngineerRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/96bad96c-d7ad-4dca-9f9d-a8ae3e6f2794/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Rl EngineerRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/96bad96c-d7ad-4dca-9f9d-a8ae3e6f2794/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $260K – $290K • Offers Equity • $200K – $400K Bonus
 
@@ -520,15 +480,17 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentAble to take a gap semester off and join our team in person in San Francisco · Proficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS) · Storage, caching & search: Hands‑on with Redis (caching), Elasticsearch (indexing), and message queues (Kafka/RabbitMQ) to build scalable, low‑latency pipelines. · Any background in AI research, LLM evaluation, or human‑in‑the‑loop systems
+  Staff employment
+
+  Able to take a gap semester off and join our team in person in San Francisco · Proficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS) · Storage, caching & search: Hands‑on with Redis (caching), Elasticsearch (indexing), and message queues (Kafka/RabbitMQ) to build scalable, low‑latency pipelines. · Any background in AI research, LLM evaluation, or human‑in‑the‑loop systems
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b)
 
   **Terms & sources**
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $10K per month
 
@@ -542,9 +504,13 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeStrong technical background: CS degree, engineering experience, or equivalent demonstrated ability to ship technical projects · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus) · Competitive nature and demonstrated past success · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail · Proficiency in Python and comfort writing production-quality code
+  Staff employment
+
+  Full-time
+
+  Strong technical background: CS degree, engineering experience, or equivalent demonstrated ability to ship technical projects · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus) · Competitive nature and demonstrated past success · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail · Proficiency in Python and comfort writing production-quality code
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9bcf6c52-0906-485a-8b8d-95db564520d9)
 
@@ -552,7 +518,7 @@ Filters need JavaScript.
 
   The employer separately offers equity and a performance-based bonus of up to $80,000.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9bcf6c52-0906-485a-8b8d-95db564520d9/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9bcf6c52-0906-485a-8b8d-95db564520d9/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
     > $130K • Offers Equity • Offers Bonus • Offers performance based bonus of up to $80k
 
@@ -566,19 +532,23 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time2+ YOE in a top-tier client-facing role (e.g., investment banking, consulting, private equity), as an ex-founder, or in the human-data industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus) · Competitive nature and demonstrated past success · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail
+  Staff employment
+
+  Full-time
+
+  2+ YOE in a top-tier client-facing role (e.g., investment banking, consulting, private equity), as an ex-founder, or in the human-data industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus) · Competitive nature and demonstrated past success · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)AfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -590,19 +560,23 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time2+ years in AI safety, red teaming, trust & safety, adversarial ML, or security research; at a frontier AI lab, FAANG, top security firm, or equivalent. · Hands-on adversarial experience: jailbreaking or stress-testing frontier models, prompt injection research, offensive security, penetration testing, bug bounty, CTFs, or trust & safety investigations and enforcement. · Fluency with how safety work is actually structured (harm taxonomies, evaluation design, safety frameworks and model policy). · High agency and the ability to execute in ambiguity; comfort defining the problem before solving it. · Strong writing. Much of this job is specifying risk precisely enough that fifty other people can execute against it. · Genuine passion for AI and interest in entrepreneurship. · Demonstrated track record of competitive success. · Strong leadership and communication skills. · Python proficiency and the ability to write production-quality code.
+  Staff employment
+
+  Full-time
+
+  2+ years in AI safety, red teaming, trust & safety, adversarial ML, or security research; at a frontier AI lab, FAANG, top security firm, or equivalent. · Hands-on adversarial experience: jailbreaking or stress-testing frontier models, prompt injection research, offensive security, penetration testing, bug bounty, CTFs, or trust & safety investigations and enforcement. · Fluency with how safety work is actually structured (harm taxonomies, evaluation design, safety frameworks and model policy). · High agency and the ability to execute in ambiguity; comfort defining the problem before solving it. · Strong writing. Much of this job is specifying risk precisely enough that fifty other people can execute against it. · Genuine passion for AI and interest in entrepreneurship. · Demonstrated track record of competitive success. · Strong leadership and communication skills. · Python proficiency and the ability to write production-quality code.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)AfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -614,19 +588,23 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time2+ YOE in a top-tier tech company (FAANG, frontier AI lab) or quantitative trading firm · Background in software engineering, ML engineering, AI research, or computer science · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus) · Competitive nature and demonstrated past success · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail · Proficiency in Python and comfort writing production-quality code
+  Staff employment
+
+  Full-time
+
+  2+ YOE in a top-tier tech company (FAANG, frontier AI lab) or quantitative trading firm · Background in software engineering, ML engineering, AI research, or computer science · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for AI and interest in entrepreneurship; enjoy experimenting with new tools (experience with Claude Code is a plus) · Competitive nature and demonstrated past success · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail · Proficiency in Python and comfort writing production-quality code
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/77022ff0-8e15-46e2-b94f-905d31ca1e8c)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/77022ff0-8e15-46e2-b94f-905d31ca1e8c/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/77022ff0-8e15-46e2-b94f-905d31ca1e8c/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)AfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -638,19 +616,23 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time3+ years of experience at a top-tier management consulting firm (MBB or similar), Big 4 strategy practice, or corporate strategy team · Background in business strategy, case analysis, market research, or corporate operations · Strong grasp of structured problem-solving, business frameworks, and financial/quantitative analysis · High agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situations · Demonstrated leadership excellence and strong client-facing communication abilities · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success (e.g., top-tier academic achievement, case competitions, or promotion on an accelerated track)
+  Staff employment
+
+  Full-time
+
+  3+ years of experience at a top-tier management consulting firm (MBB or similar), Big 4 strategy practice, or corporate strategy team · Background in business strategy, case analysis, market research, or corporate operations · Strong grasp of structured problem-solving, business frameworks, and financial/quantitative analysis · High agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situations · Demonstrated leadership excellence and strong client-facing communication abilities · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success (e.g., top-tier academic achievement, case competitions, or promotion on an accelerated track)
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/b15d8616-e4fc-4fc7-8e34-8d8afb9188a7)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b15d8616-e4fc-4fc7-8e34-8d8afb9188a7/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/b15d8616-e4fc-4fc7-8e34-8d8afb9188a7/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)AfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -662,19 +644,23 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeBachelor's degree or higher in Electrical Engineering, Computer Engineering, Mechanical Engineering, Industrial Engineering, Systems Engineering, or a closely related technical field. · 3+ years of experience in engineering, technical research, hardware development, or software engineering roles involving physical systems. · Strong technical problem-solving abilities, with the ability to break down unfamiliar engineering problems, understand technical constraints, and reason through how complex systems work. · Demonstrated hands-on engineering experience through designing, building, simulating, testing, or investigating substantial technical projects. · Familiarity with engineering design, simulation, testing, or verification processes. · High agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situations. · Demonstrated leadership excellence and strong communication abilities. · Genuine passion for AI and an entrepreneurial inclination.
+  Staff employment
+
+  Full-time
+
+  Bachelor's degree or higher in Electrical Engineering, Computer Engineering, Mechanical Engineering, Industrial Engineering, Systems Engineering, or a closely related technical field. · 3+ years of experience in engineering, technical research, hardware development, or software engineering roles involving physical systems. · Strong technical problem-solving abilities, with the ability to break down unfamiliar engineering problems, understand technical constraints, and reason through how complex systems work. · Demonstrated hands-on engineering experience through designing, building, simulating, testing, or investigating substantial technical projects. · Familiarity with engineering design, simulation, testing, or verification processes. · High agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situations. · Demonstrated leadership excellence and strong communication abilities. · Genuine passion for AI and an entrepreneurial inclination.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6e284af0-9eb3-49de-b92a-09d7bdc8d707)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6e284af0-9eb3-49de-b92a-09d7bdc8d707/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/6e284af0-9eb3-49de-b92a-09d7bdc8d707/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)AfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -686,19 +672,23 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time3+ years of experience in healthcare, medical research, health technology, a top-tier biopharma company, or another highly selective healthcare / medicine environment (having an MD is a plus) · Background in medicine, clinical practice, biomedical research, healthcare operations, or another relevant discipline · Strong understanding of healthcare data, systems, clinical workflows, medical research, or the healthcare industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for healthcare, AI, and entrepreneurship, with an interest in using emerging technology to improve how medical knowledge is developed, evaluated, and applied · Competitive nature and a demonstrated record of exceptional achievement · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail · Comfort working with data, technical systems, and AI tools
+  Staff employment
+
+  Full-time
+
+  3+ years of experience in healthcare, medical research, health technology, a top-tier biopharma company, or another highly selective healthcare / medicine environment (having an MD is a plus) · Background in medicine, clinical practice, biomedical research, healthcare operations, or another relevant discipline · Strong understanding of healthcare data, systems, clinical workflows, medical research, or the healthcare industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction · Passion for healthcare, AI, and entrepreneurship, with an interest in using emerging technology to improve how medical knowledge is developed, evaluated, and applied · Competitive nature and a demonstrated record of exceptional achievement · Strong leadership experience and excellent written and verbal communication skills · Thrive in fast-moving, high-impact environments with bias towards action, while balancing attention to detail · Comfort working with data, technical systems, and AI tools
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9e817329-5627-4595-b0f9-a7361955c02f)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9e817329-5627-4595-b0f9-a7361955c02f/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9e817329-5627-4595-b0f9-a7361955c02f/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performersAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -710,19 +700,23 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-time3+ years practicing law at a leading firm, in-house at a sophisticated company, a government or regulatory body, or a legal AI startup. · JD (or equivalent qualification) and a track record of substantive legal work: you have drafted, negotiated, litigated, or advised, not just coordinated. · Deep command of legal reasoning and research methodology, and strong opinions about what separates rigorous analysis from surface-level answers. · High agency and the ability to execute in ambiguity; comfort defining the problem before solving it. · Analytical ability; can break down complex legal problems and work flows into component parts. · Genuine passion for AI and interest in entrepreneurship. · Demonstrated track record of competitive success. · Strong leadership and communication skills. · Comfort with data and AI tools.
+  Staff employment
+
+  Full-time
+
+  3+ years practicing law at a leading firm, in-house at a sophisticated company, a government or regulatory body, or a legal AI startup. · JD (or equivalent qualification) and a track record of substantive legal work: you have drafted, negotiated, litigated, or advised, not just coordinated. · Deep command of legal reasoning and research methodology, and strong opinions about what separates rigorous analysis from surface-level answers. · High agency and the ability to execute in ambiguity; comfort defining the problem before solving it. · Analytical ability; can break down complex legal problems and work flows into component parts. · Genuine passion for AI and interest in entrepreneurship. · Demonstrated track record of competitive success. · Strong leadership and communication skills. · Comfort with data and AI tools.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total cash compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total cash compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total cash cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)AfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total cash cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total cash comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
 
@@ -734,21 +728,49 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timePhD (completed or ABD) in biology, chemistry, mathematics, data analytics/statistics, or a related STEM field: or equivalent demonstrated excellence as an IOI, IMO, or USAPhO medalist, ICPC or USACO finalist, or Putnam top 500 finisher · Background in scientific research, computational modeling, experimental design, or quantitative/statistical analysis within your field · Deep understanding of core fundamentals in your discipline along with strong quantitative and systems-level reasoning · High agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situations · Demonstrated leadership excellence and strong communication abilities · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success (e.g., publications, research awards, fellowships, or the medals/finals listed above)
+  Staff employment
+
+  Full-time
+
+  PhD (completed or ABD) in biology, chemistry, mathematics, data analytics/statistics, or a related STEM field: or equivalent demonstrated excellence as an IOI, IMO, or USAPhO medalist, ICPC or USACO finalist, or Putnam top 500 finisher · Background in scientific research, computational modeling, experimental design, or quantitative/statistical analysis within your field · Deep understanding of core fundamentals in your discipline along with strong quantitative and systems-level reasoning · High agency and strong work ethic; comfort defining problems and thriving with minimal direction in ambiguous situations · Demonstrated leadership excellence and strong communication abilities · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success (e.g., publications, research awards, fellowships, or the medals/finals listed above)
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c)
 
   **Terms & sources**
 
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified. The employer says total compensation regularly exceeds base by 2–3× on average and by 4–5× for top performers.
+  AfterQuery offers equity and a bonus. The multiples it cites for total compensation depend on performance.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $150K – $225K • Offers Equity • Offers Bonus • On average, total comp regularly exceeds base by 2-3x (and by 4-5x for top performers)AfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
 
-    > $150K – $225K • Offers Equity • Offers Bonus • On average, total comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
+    > $150K – $225K • Offers Equity • Offers Bonus • Total comp regularly exceeds base by 2-3x (and by 4-5x for top performers)
 
     Official role descriptionRecorded 22 Nov 2026
+
+  AfterQueryListed again
+
+  ### [Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/company/afterquery/#afterquery.work.senior-software-engineer-security-infrastructure)
+
+  **$200,000–$350,000 annual salary**Offered Equity · Offered Bonus
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
+
+  Staff employment
+
+  Full-time
+
+  [Read role details](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6)
+
+  **Terms & sources**
+
+  Both original URLs returned HTTP 404 on 8 November 2026. Ashby gives 9 November 2026 as the publication date for the same listing ID. The listing appears again on both AfterQuery boards. Earlier exact URL requests hit an environment proxy error. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
+
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationOfficial posting destination recheck 2026-11-08 · URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedApplication checked · URL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+
+    > $200K – $350K • Offers Equity • Offers Bonus
 
   AIXI LabsGoogle sign-in required
 
@@ -758,9 +780,13 @@ Filters need JavaScript.
 
   Remote (worldwide), or Berkeley, US or London, UK
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  FellowshipApproximately one quarter; weekly hours unspecified · Approximately three monthsA research background at the level of a current PhD student. · For primarily empirical projects, a master’s-level command of the relevant mathematics paired with substantial industry or applied research experience can also qualify.
+  Fellowship
+
+  Approximately one quarter; weekly hours unspecified · Approximately three months
+
+  A research background at the level of a current PhD student. · For primarily empirical projects, a master’s-level command of the relevant mathematics paired with substantial industry or applied research experience can also qualify.
 
   [Read role details](https://www.aixi.uk/team/opportunities/aixi-labs-fellowship/)
 
@@ -770,11 +796,11 @@ Filters need JavaScript.
 
   Terms recorded · 12 Oct 2026
 
-  - AIXI Labs FellowshipDescription · Recorded 12 Oct 2026AIXI research fellowship · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for pay, commitment, duration · Earlier source for application destination, location, requirements
+  - AIXI Labs FellowshipDescription · Recorded 12 Oct 2026AIXI research fellowship · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for commitment, duration · Earlier source for application destination, pay, location, requirementsPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Description · URL checked 22 Nov 2026 · Source for application destination, location, requirements · HTTP 200 · Specific fields reviewedLocation · Remote (worldwide), or Berkeley, US or London, UKLocation · you may work from anywhere in the world, or from our Berkeley or London basesRequirements · A research background at the level of a current PhD student. For primarily empirical projects, a master’s-level command of the relevant mathematics paired with substantial industry or applied research experience can also qualify.AIXI research fellowship · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > £2,000 – £3,500 / month
 
-    Public source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Description · URL checked 22 Nov 2026 · Source for application destination, location, requirements · HTTP 200 · Specific fields reviewedLocation · Remote (worldwide), or Berkeley, US or London, UKLocation · you may work from anywhere in the world, or from our Berkeley or London basesRequirements · A research background at the level of a current PhD student. For primarily empirical projects, a master’s-level command of the relevant mathematics paired with substantial industry or applied research experience can also qualify.[Opens Google Forms (sign-in required)](https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform)Application checked · URL checked 22 Nov 2026 · HTTP 401 · BlockedApplication check · 22 Nov 2026 · HTTP 401 · Blocked
+    [Opens Google Forms (sign-in required)](https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform)Application checked · URL checked 22 Nov 2026 · HTTP 401 · BlockedApplication check · 22 Nov 2026 · HTTP 401 · Blocked
 
   AIXI LabsGoogle sign-in required
 
@@ -784,9 +810,13 @@ Filters need JavaScript.
 
   London / Berkeley
 
-  Pay terms reviewed 18 Nov 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeLondon or Berkeley; independent LLM-agent experimentation and mathematical foundations
+  Staff employment
+
+  Full-time
+
+  London or Berkeley; independent LLM-agent experimentation and mathematical foundations
 
   [Read role details](https://www.aixi.uk/team/opportunities/ml-research-scientist/)
 
@@ -794,11 +824,11 @@ Filters need JavaScript.
 
   The role description links to a shared Google Forms application. Google requires sign-in before showing the form.
 
-  - Machine Learning Research ScientistDescription · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · £120,000 – £160,000 / yearMachine Learning Research Scientist: scoped pay review · Recorded 18 Nov 2026 · Source for pay · Specific fields reviewed · HTTP 200
+  - Machine Learning Research ScientistDescription · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · £120,000 – £160,000 / yearMachine Learning Research Scientist: scoped pay review · Recorded 18 Nov 2026 · Earlier source for pay · Specific fields reviewed · HTTP 200Pay · "currency": "USD"; "unitText": "YEAR"Description · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewedMachine Learning Research Scientist · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $150,000 – $250,000 / year
 
-    Pay · "currency": "USD"; "unitText": "YEAR"Description · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[Opens Google Forms (sign-in required)](https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform)Application checked · URL checked 22 Nov 2026 · HTTP 401 · BlockedApplication check · 22 Nov 2026 · HTTP 401 · Blocked
+    [Opens Google Forms (sign-in required)](https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform)Application checked · URL checked 22 Nov 2026 · HTTP 401 · BlockedApplication check · 22 Nov 2026 · HTTP 401 · Blocked
 
   Bespoke Labs
 
@@ -808,7 +838,7 @@ Filters need JavaScript.
 
   On-site preferred · remote considered
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
   Staff employment
 
@@ -818,7 +848,7 @@ Filters need JavaScript.
 
   Terms recorded · 12 Oct 2026
 
-  - MTS, Post-Training (Enterprise)Recorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location
+  - MTS, Post-Training (Enterprise)Recorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location · Earlier source for pay[MTS, Post-Training · pay terms](https://api.ashbyhq.com/posting-api/job-board/bespokelabs?includeCompensation=true)Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $300,000 – $350,000 USD / year
 
@@ -830,21 +860,25 @@ Filters need JavaScript.
 
   Remote · country eligibility requires confirmation
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Contract work10–40 hours/week advertisedMaster’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
+  Contract work
+
+  10–40 hours/week advertised
+
+  Master’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
 
   [View role](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)
 
   **Terms & sources**
 
-  Assignments can pay hourly or per accepted task; rejected tasks can be unpaid.
+  This listing specifies an hourly contract. Alignerr’s general payment FAQ also covers work paid per accepted task.
 
-  - Mechanical engineering listingRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  - Mechanical engineering listingRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements, commitment · Earlier source for payPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Alignerr mechanical engineer · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $35-60/hr
 
-    Public source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200[Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)Published 16 Apr 2026 · Recorded 23 Oct 2026
+    [Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)Published 16 Apr 2026 · Recorded 23 Oct 2026
 
   Polymath
 
@@ -854,9 +888,13 @@ Filters need JavaScript.
 
   San Francisco · US citizen / visa
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
+  Staff employment
+
+  Full-time; weekly hours not specified
+
+  San Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
 
   [View role](https://www.ycombinator.com/companies/polymath/jobs/t8l6gRt-member-of-technical-staff-engineering)
 
@@ -874,9 +912,13 @@ Filters need JavaScript.
 
   San Francisco · US citizen / visa
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; post-training and publication experience requested.
+  Staff employment
+
+  Full-time; weekly hours not specified
+
+  San Francisco; US citizen/visa only; post-training and publication experience requested.
 
   [View role](https://www.ycombinator.com/companies/polymath/jobs/N7ZQQxs-member-of-technical-staff-research)
 
@@ -894,7 +936,7 @@ Filters need JavaScript.
 
   Remote
 
-  Page checked 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Page checked 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
   Contract work
 
@@ -914,9 +956,13 @@ Filters need JavaScript.
 
   Location not listed
 
-  Pay terms reviewed 18 Nov 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 18 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  FellowshipA few weeks to multiple months; weekly hours not published · Weeks to monthsResearchers and engineers proposing benchmark tasks, infrastructure, tooling, or publication work; proposal discussion and possibly technical interview.
+  Fellowship
+
+  A few weeks to multiple months; weekly hours not published · Weeks to months
+
+  Researchers and engineers proposing benchmark tasks, infrastructure, tooling, or publication work; proposal discussion and possibly technical interview.
 
   [View role](https://www.frontierswe.com/contribute)
 
@@ -936,9 +982,13 @@ Filters need JavaScript.
 
   San Francisco
 
-  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Staff employmentFull-timeSan Francisco; engineering and benchmark-building experience; resume required.
+  Staff employment
+
+  Full-time
+
+  San Francisco; engineering and benchmark-building experience; resume required.
 
   [View role](https://refresh.dev/careers/research-engineer-benchmarking)
 
@@ -956,9 +1006,13 @@ Filters need JavaScript.
 
   Location not listed
 
-  Recorded 12 Oct 2026 · Terms not rechecked · Full terms review not recorded (as of 22 Nov 2026)
+  Recorded 12 Oct 2026 · Terms not rechecked · Full terms review not recorded (as of 19 Dec 2026)
 
-  FellowshipFlexible · nonexclusivePhD-level STEM expertise.
+  Fellowship
+
+  Flexible · nonexclusive
+
+  PhD-level STEM expertise.
 
   [Read application instructions](https://surgehq.ai/fellowship)
 
@@ -980,9 +1034,13 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded
+  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Contract work10–20 hours/week · For accepted projects · Description says next 2–3 weeksPhD or ABD in ML, AI, CS or related quantitative field · At least one first-author peer-reviewed publication · World-model, generative-modeling or model-based RL expertise
+  Contract work
+
+  10–20 hours/week · For accepted projects · Description says next 2–3 weeks
+
+  PhD or ABD in ML, AI, CS or related quantitative field · At least one first-author peer-reviewed publication · World-model, generative-modeling or model-based RL expertise
 
   [View recorded application](https://experts.afterquery.com/apply/world-models-ml-experts)
 
@@ -1000,9 +1058,13 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded
+  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Contract work20 hours/week · Sidebar commitment · Ongoing labelModern programming language proficiency · Experience maintaining multi-file projects · Hands-on Docker/containerization · Technical writing and documentation
+  Contract work
+
+  20 hours/week · Sidebar commitment · Ongoing label
+
+  Modern programming language proficiency · Experience maintaining multi-file projects · Hands-on Docker/containerization · Technical writing and documentation
 
   [View recorded application](https://experts.afterquery.com/apply/swe-puzzle)
 
@@ -1020,9 +1082,13 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded
+  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Contract work10+ hours/week · Asynchronous; minimum weekly commitment · Ongoing project workTEFL/TESOL/CELTA certification or state ESL license · 2+ years teaching ESL · Lesson-planning and proficiency-assessment expertise · Clear written English
+  Contract work
+
+  10+ hours/week · Asynchronous; minimum weekly commitment · Ongoing project work
+
+  TEFL/TESOL/CELTA certification or state ESL license · 2+ years teaching ESL · Lesson-planning and proficiency-assessment expertise · Clear written English
 
   [View recorded application](https://experts.afterquery.com/apply/esl-teacher-expert)
 
@@ -1040,9 +1106,13 @@ Filters need JavaScript.
 
   UK/US remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded
+  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Contract work40 hours/week · Required commitment · 3–6 monthsRelated bachelor’s degree · 3+ years in English writing or copywriting · Strong LLM evaluation knowledge · Availability for 40 hours weekly
+  Contract work
+
+  40 hours/week · Required commitment · 3–6 months
+
+  Related bachelor’s degree · 3+ years in English writing or copywriting · Strong LLM evaluation knowledge · Availability for 40 hours weekly
 
   [View recorded application](https://experts.afterquery.com/apply/content-writing)
 
@@ -1052,6 +1122,68 @@ Filters need JavaScript.
 
   - [Content Writer & AI Evaluation Specialist (UK/US)](https://experts.afterquery.com/apply/content-writing)Application checked · Recorded 14 Oct 2026Expert Writer · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
+  AfterQueryPay details conflict
+
+  ### [Research Scientist - Post Training](https://sciencetostartup.com/company/afterquery/#afterquery.work.research-scientist-post-training)
+
+  **Rate conflict**$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statement
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+
+  Staff employment
+
+  Full-time
+
+  Strong familiarity with LLM training and evaluation methodologies. · Ability to design lightweight experiments, move fast, and extract actionable insights from messy results. · Comfort working across domains (you'll touch finance, software engineering, policy, and more). · A bias toward building over theorizing.
+
+  Pay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
+
+  [Read role details](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d)
+
+  **Terms & sources**
+
+  The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
+
+  - Reviewed 19 Dec 2026 · Sources conflict (pay)Reviewed 22 Nov 2026 · Not stated in the reviewed source (duration)
+
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Post TrainingRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment, duration · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
+
+    > $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
+
+  AfterQueryPay details conflict
+
+  ### [Research Technical Program Manager](https://sciencetostartup.com/company/afterquery/#afterquery.work.research-technical-program-manager)
+
+  **Rate conflict**$140,000–$220,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statement
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+
+  Staff employment
+
+  Full-time
+
+  2-4 years project/program management experience · Experience leading complex technical programs across research, machine learning, engineering, or data organizations · Working knowledge of the LLM development lifecycle, including data creation, SFT, RL-based post-training, and evaluation · Strong communication and an ability to turn messy technical information into clear decisions and next steps
+
+  Pay sources conflict. AfterQuery separately lists total compensation of $250,000–$450,000 plus equity. It does not explain how the two ranges fit together.
+
+  [Read role details](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837)
+
+  **Terms & sources**
+
+  AfterQuery separately lists total compensation of $250,000–$450,000 plus equity. It does not explain how the two ranges fit together.
+
+  - Reviewed 19 Dec 2026 · Sources conflict (pay)
+
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payEarlier excerpt · $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equityAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
+
+    > $140K – $220K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
+
+    Official role descriptionRecorded 22 Nov 2026
+
   AbundantListed · eligibility varies
 
   ### [Research Fellow](https://sciencetostartup.com/company/abundant_ai/#abundant_ai.work.research-fellow)
@@ -1060,9 +1192,13 @@ Filters need JavaScript.
 
   San Francisco, onsite
 
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  FellowshipAt least 20 hours/week · 12 weeksResearch depth in CS/ML/NLP, production research and agent-system experience; posting also requires AI safety/governance policy experience.
+  Fellowship
+
+  At least 20 hours/week · 12 weeks
+
+  Research depth in CS/ML/NLP, production research and agent-system experience; posting also requires AI safety/governance policy experience.
 
   [Read fellowship details](https://jobs.ashbyhq.com/abundant/4da99916-c29b-49a2-8e2d-1964b1838e11)
 
@@ -1072,89 +1208,9 @@ Filters need JavaScript.
 
   The listing calls this monthly base salary. The reviewed text uses the dollar symbol.
 
-  - Research FellowDescription · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements, commitment, duration · Earlier source for payDescription · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell[Abundant employer board](https://api.ashbyhq.com/posting-api/job-board/abundant?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay
+  - Research FellowDescription · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements, commitment, duration · Earlier source for payDescription · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell[Abundant employer board](https://api.ashbyhq.com/posting-api/job-board/abundant?includeCompensation=true)Terms source · Recorded 22 Nov 2026 · Earlier source for pay · Specific fields reviewedResearch Fellow · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > Base Salary $7500/month
-
-  AfterQueryPay details conflict
-
-  ### [Research Scientist - Post Training](https://sciencetostartup.com/company/afterquery/#afterquery.work.research-scientist-post-training)
-
-  **Rate conflict**$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statement
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
-
-  Staff employmentFull-timeStrong familiarity with LLM training and evaluation methodologies. · Ability to design lightweight experiments, move fast, and extract actionable insights from messy results. · Comfort working across domains (you'll touch finance, software engineering, policy, and more). · A bias toward building over theorizing.Pay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d)
-
-  **Terms & sources**
-
-  The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
-
-  - Reviewed 22 Nov 2026 · Sources conflict (pay)Reviewed 22 Nov 2026 · Not stated in the reviewed source (duration)
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Post TrainingRecorded 14 Oct 2026Description · Recorded 22 Nov 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment, duration
-
-    > $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
-
-  AfterQueryPay details conflict
-
-  ### [Research Technical Program Manager](https://sciencetostartup.com/company/afterquery/#afterquery.work.research-technical-program-manager)
-
-  **Rate conflict**$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statement
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
-
-  Staff employmentFull-time2-4 years project/program management experience · Experience leading complex technical programs across research, machine learning, engineering, or data organizations · Working knowledge of the LLM development lifecycle, including data creation, SFT, RL-based post-training, and evaluation · Strong communication and an ability to turn messy technical information into clear decisions and next stepsPay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837)
-
-  **Terms & sources**
-
-  The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
-
-  - Reviewed 22 Nov 2026 · Sources conflict (pay)
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, requirements, commitment
-
-    > $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
-
-    Official role descriptionRecorded 22 Nov 2026
-
-  Ooak DataApplication link returned 404
-
-  ### [Data Quality Specialist](https://sciencetostartup.com/company/ooak/#ooak.work.data-quality-specialist)
-
-  **€65K–€80K / year**
-
-  Paris, France · hybrid; 1–2 days working from home
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded
-
-  Staff employmentFull-time · Permanent contract (CDI)The listing header says 6+ years. The description says 4+ years in data quality, data operations or QA. · Python, SQL and fluent English are required. · Experience processing and auditing large datasets and building quality standards. · Comfort working with engineers, attention to detail and systems thinking. Daily use of LLMs and other AI tools. · Experience at a data labeling, data provider or AI company is preferred. · Preferred experience includes privacy or de-identification, annotation quality, how training data is used, or working with vendors or an annotation workforce. · Intro call, technical interview, audit of an anonymized dataset, and final interview with two founders.Requirements sources conflict. The employer’s header says 6+ years and its description says 4+ years.
-
-  [Read employer listing](https://ooakdata.com/careers?job_id=114405#job)
-
-  **Terms & sources**
-
-  OOAK still lists this role. Its Work at a Startup link showed “404 Page not found” in Chromium and in an HTML request. A default request returned an empty 406. The separate application URL reached Y Combinator sign-in. Application access remains unconfirmed. The original YC posting also returned 404.
-
-  OOAK lists fixed salary plus BSPCE equity. The annual period comes from the earlier YC listing.
-
-  - Reviewed 22 Nov 2026 · Sources conflict (requirements)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Original unavailable posting](https://www.ycombinator.com/companies/ooak-data/jobs/Gr7Gc1x-data-quality-specialist)Recorded 12 Oct 2026Data Quality Specialist · Recorded 14 Oct 2026Data Quality Specialist · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationEarlier excerpt · €65K - €80K EURPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Careers](https://ooakdata.com/careers)Recorded 12 Oct 2026[Official board checked for exact historical role](https://www.ycombinator.com/companies/ooak-data/jobs)Official careers board · URL checked 22 Nov 2026 · HTTP 200[Data Quality Specialist · employer listing](https://ooakdata.com/careers?job_id=114405#job)Description · Recorded 22 Nov 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Specific fields reviewed
-
-    > €65–80K
-
-    Application destination · Applications go through Y Combinator's Work at a Startup, where you can upload your CV.Pay · Compensation: fixed salary + equity (BSPCE).Location · Location: Paris (city center), on-site with 1 to 2 days WFH.Requirements · 6+ yearsRequirements · 4+ years in data quality, data operations, or QA, ideally at a data labeling company, a data provider, or an AI company.Requirements · Fluent English, mandatoryCommitment · Full-timeDuration · Contract: full-time (CDI).Assessment · A technical case: auditing a real anonymized dataset, debriefed with Grégoire and Thomas.[Employer’s application link · page not found](https://www.workatastartup.com/jobs/114405)Application checked · URL checked 22 Nov 2026 · HTTP 404 · Not foundApplication checked · URL checked 22 Nov 2026 · HTTP 406 · UnavailableApplication check · 22 Nov 2026 · HTTP 404 · Not foundApplication check · 22 Nov 2026 · HTTP 406 · Unavailable[Separate application URL · sign-in required](https://www.workatastartup.com/application?signup_job_id=114405)Application checked · URL checked 22 Nov 2026 · HTTP 200 · BlockedApplication check · 22 Nov 2026 · HTTP 200 · Blocked
 
   Bespoke LabsAvailability unconfirmed
 
@@ -1164,15 +1220,19 @@ Filters need JavaScript.
 
   LATAM, remote
 
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
 
-  Staff employmentFull-timeExperience running scaled expert/contractor fulfillment, onboarding, matching, satisfaction, and retention.
+  Staff employment
+
+  Full-time
+
+  Experience running scaled expert/contractor fulfillment, onboarding, matching, satisfaction, and retention.
 
   [View role](https://jobs.ashbyhq.com/bespokelabs/300df43d-3ec2-4652-a2ac-de17b739d373)
 
   **Terms & sources**
 
-  - Fulfillment Operations AssociateRecorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements, duration
+  - Fulfillment Operations AssociateRecorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements, duration · Earlier source for pay[Fulfillment Operations Associate · pay terms](https://api.ashbyhq.com/posting-api/job-board/bespokelabs?includeCompensation=true)Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $35,000 – $55,000 USD / year
 
@@ -1184,9 +1244,15 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded
+  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Contract work10 hours/week · Sidebar commitment; asynchronous · Ongoing labelCurrent student or recent graduate in CS/software engineering or related degree · Strong programming, algorithms and data structures · Clear analytical and written communicationPay sources conflict.
+  Contract work
+
+  10 hours/week · Sidebar commitment; asynchronous · Ongoing label
+
+  Current student or recent graduate in CS/software engineering or related degree · Strong programming, algorithms and data structures · Clear analytical and written communication
+
+  Pay sources conflict.
 
   [View recorded application](https://experts.afterquery.com/apply/collegeswe)
 
@@ -1206,9 +1272,11 @@ Filters need JavaScript.
 
   Remote
 
-  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Contract workRemote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · Paid work test; rolling applications.
+  Contract work
+
+  Remote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · Paid work test; rolling applications.
 
   [Read role details](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)
 
@@ -1230,9 +1298,11 @@ Filters need JavaScript.
 
   Remote
 
-  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)
+  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
 
-  Contract workRemote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · Paid work test; rolling applications.
+  Contract work
+
+  Remote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · Paid work test; rolling applications.
 
   [Read role details](https://www.trajectorylabs.com/careers/ai-red-teamer)
 
@@ -1252,7 +1322,37 @@ Filters need JavaScript.
 
 Membership and intake routes. Joining a network does not guarantee a project.
 
-- MercorProgram · project intake varies
+- Invisible Technologies
+
+  ### [Meridial expert network](https://sciencetostartup.com/company/invisible/#invisible.work.meridial-network)
+
+  **Agreed before project**
+
+  Remote
+
+  Terms checked 19 Dec 2026
+
+  Contract work
+
+  You see the expected length before you commit.
+
+  Independent contractor. Complete a profile so Meridial can match your expertise to a project. · Meridial reviews your profile against project needs.
+
+  [View program](https://www.meridial.ai/become-an-expert)
+
+  **Terms & sources**
+
+  Joining the network does not guarantee a project.
+
+  - Reviewed 19 Dec 2026 · Not stated in the reviewed source (commitment)
+
+  Terms recorded · 12 Oct 2026
+
+  - Become an expertRecorded 12 Oct 2026How to become an AI trainer · Recorded 19 Dec 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewed · HTTP 200[Meridial expert network](https://www.meridial.ai/)Program page · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirementsEarlier excerpt · Access to the Meridial network does not guarantee project engagements.
+
+    > Compensation is set per project.
+
+  MercorProgram · project intake varies
 
   ### [Expert project network](https://sciencetostartup.com/company/mercor/#mercor.work.expert-network)
 
@@ -1262,7 +1362,11 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Terms checked 8 Nov 2026
 
-  Engagement variesFlexible schedule; individual projects determine available work. · Weeks to months; projects may be extended, shortened or ended early.Undergraduate-level expertise is typically required; some projects require professional experience or advanced degrees. · Professional profile and AI assessments; selection and project matching apply.
+  Engagement varies
+
+  Flexible schedule; individual projects determine available work. · Weeks to months; projects may be extended, shortened or ended early.
+
+  Undergraduate-level expertise is typically required; some projects require professional experience or advanced degrees. · Professional profile and AI assessments; selection and project matching apply.
 
   [Explore Mercor experts](https://www.mercor.com/experts/)
 
@@ -1282,7 +1386,11 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 28 Oct 2026
 
-  Contract workPart-time to full-time; overlap agreed by missionSenior production experience; portfolio review, interview, and additional AI evaluation for AI roles · Senior experience; project review and 30–45 minute AI evaluation.
+  Contract work
+
+  Part-time to full-time; overlap agreed by mission
+
+  Senior production experience; portfolio review, interview, and additional AI evaluation for AI roles · Senior experience; project review and 30–45 minute AI evaluation.
 
   [View program](https://www.a.team/join)
 
@@ -1304,7 +1412,11 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 28 Oct 2026
 
-  Contract workFlexible; specific commitment varies by roleExperienced software developers; no prior AI/annotation required; countries supported through Deel; vetting may include take-home task · Vetted independent contractor; engagement through Deel.
+  Contract work
+
+  Flexible; specific commitment varies by role
+
+  Experienced software developers; no prior AI/annotation required; countries supported through Deel; vetting may include take-home task · Vetted independent contractor; engagement through Deel.
 
   [View program](https://www.g2i.ai/for-talent)
 
@@ -1326,7 +1438,9 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 28 Oct 2026
 
-  Engagement variesApplicants must be based in the US and authorized to work there. · STEM OPT (a US work extension for certain international graduates) is not supported.
+  Engagement varies
+
+  Applicants must be based in the US and authorized to work there. · STEM OPT (a US work extension for certain international graduates) is not supported.
 
   [View program](https://joinhandshake.com/ai/)
 
@@ -1337,32 +1451,6 @@ Membership and intake routes. Joining a network does not guarantee a project.
   - Reviewed 14 Oct 2026 (application destination)
 
   - Handshake AI work programRecorded 12 Oct 2026AI training program · Recorded 14 Oct 2026AI training program · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements
-
-  Invisible Technologies
-
-  ### [Meridial expert network](https://sciencetostartup.com/company/invisible/#invisible.work.meridial-network)
-
-  **Agreed before project**
-
-  Remote
-
-  Pay terms reviewed 28 Oct 2026
-
-  Contract workIndependent contractor; statement of work defines the rate.
-
-  [View program](https://www.meridial.ai/)
-
-  **Terms & sources**
-
-  Twice-monthly payment. Admission does not guarantee an engagement.
-
-  - Reviewed 14 Oct 2026 (application destination)Reviewed 28 Oct 2026 · Not stated in the reviewed source (pay)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Become an expert](https://www.meridial.ai/become-an-expert)Recorded 12 Oct 2026Meridial expert networkRecorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements
-
-    > Access to the Meridial network does not guarantee project engagements.
 
   micro1
 
@@ -1396,7 +1484,9 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 28 Oct 2026
 
-  Contract workTypically an advanced degree; country and US-state restrictions can apply.
+  Contract work
+
+  Typically an advanced degree; country and US-state restrictions can apply.
 
   [View program](https://snorkel.ai/expert-community/)
 
@@ -1458,13 +1548,15 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   ### [Expert Network](https://sciencetostartup.com/company/prolific/#prolific.work.expert-network)
 
-  **Pay not listed**
+  **Suggested $30–$100 / hour**
 
   Location set per project
 
-  Pay terms reviewed 15 Oct 2026
+  Pay terms reviewed 19 Dec 2026
 
   Engagement varies
+
+  Prolific checks your qualifications and asks you to take a short skills assessment.
 
   [Read expert waitlist details](https://www.prolific.com/expert-network)
 
@@ -1472,23 +1564,29 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Join the waitlist, accept an invitation, then verify your account.
 
-  - Reviewed 15 Oct 2026 · Not stated in the reviewed source (pay)
+  Prolific recommends $30–$100 an hour for domain experts. Researchers set the reward for each study.
 
   Terms recorded · 12 Oct 2026
 
-  - [Software engineering AI evaluation](https://www.prolific.com/software-engineering)Recorded 12 Oct 2026Prolific Expert NetworkProgram page · Recorded 12 Oct 2026Expert Network · October 15 source review · Recorded 15 Oct 2026 · Source for pay, location · Earlier source for application destination, requirementsProgram page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewedJoin our waitlist. Accept your invite. Get verified
+  - [Software engineering AI evaluation](https://www.prolific.com/software-engineering)Recorded 12 Oct 2026Prolific Expert NetworkProgram page · Recorded 12 Oct 2026Expert Network · October 15 source review · Recorded 15 Oct 2026 · Source for location · Earlier source for application destination, pay, requirementsProgram page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewedJoin our waitlist. Accept your invite. Get verifiedExpert Network · pay terms · Recorded 19 Dec 2026 · Source for pay, assessment · Specific fields reviewed · HTTP 200
+
+    > Prolific recommends that researchers pay Domain Experts $30 to $100 an hour
 
   ProlificWaitlist before invitation
 
   ### [Prolific paid studies](https://sciencetostartup.com/company/prolific/#prolific.work.study-participant)
 
-  **Pay not listed**Platform study-reward policy: minimum £6/$8 per hour, recommended £9/$12 per hour.
+  **Minimum £6 or $8 / hour**Platform study-reward policy: minimum £6/$8 per hour, recommended £9/$12 per hour.
 
   Residents of supported countries, including the US, with occasional exceptions
 
-  Page checked 22 Nov 2026
+  Pay terms reviewed 19 Dec 2026
 
-  Paid studyOpt-in studies; flexible, no guaranteed volumeOver 18. · Specialized AI tasks may require assessments.
+  Paid study
+
+  Opt-in studies; flexible, no guaranteed volume
+
+  Over 18. · Specialized AI tasks may require assessments.
 
   [Read participant waitlist details](https://www.prolific.com/participants)
 
@@ -1496,9 +1594,15 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Join the waitlist, accept an invitation, then verify your account.
 
+  Prolific requires a minimum study rate of £6 or $8 an hour. The reward depends on the study and its estimated length. Study availability varies.
+
   Terms recorded · 2 Sep 2026
 
-  - [Who can participate in studies on Prolific?](https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific)Published 2 Sep 2026 · Recorded 12 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements · HTTP 200You must be over 18 years old, with a created and verified accountProlific paid studiesProgram page · Recorded 14 Oct 2026 · Source for assessmentListing checked 28 Oct 2026 · Source for pay, commitment · Earlier source for application destination, location, requirements, assessmentPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewedJoin our waitlist. Accept your invite. Get verified[Prolific reward requirements](https://researcher-help.prolific.com/en/articles/445230-prolific-s-payment-model)Published 17 Jul 2026 · Recorded 14 Oct 2026
+  - [Who can participate in studies on Prolific?](https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific)Published 2 Sep 2026 · Recorded 12 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements · HTTP 200You must be over 18 years old, with a created and verified accountProlific paid studiesProgram page · Recorded 14 Oct 2026 · Source for assessmentListing checked 28 Oct 2026 · Source for commitment · Earlier source for application destination, pay, location, requirements, assessmentPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewedJoin our waitlist. Accept your invite. Get verifiedProlific paid studies · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
+
+    > Prolific’s minimum payment rate is £6 or $8 an hour.
+
+    [Prolific reward requirements](https://researcher-help.prolific.com/en/articles/445230-prolific-s-payment-model)Published 17 Jul 2026 · Recorded 14 Oct 2026
 
   TuringGeneral network intake
 
@@ -1530,7 +1634,11 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 14 Oct 2026
 
-  Contribution bountyNo public minimum verifiedAt least 18, legal capacity to contract, and one active account; project access depends on skills and invitation.
+  Contribution bounty
+
+  No public minimum verified
+
+  At least 18, legal capacity to contract, and one active account; project access depends on skills and invitation.
 
   [View program](https://shipd.ai/sign-up)
 
@@ -1572,7 +1680,11 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 14 Oct 2026
 
-  Contract workRemote, part-time and flexible; assignments depend on fit18+; no experience needed for entry; Windows/Mac computer, Chrome and high-speed internet; project-specific qualifications · Project qualification and training; joining is free.
+  Contract work
+
+  Remote, part-time and flexible; assignments depend on fit
+
+  18+; no experience needed for entry; Windows/Mac computer, Chrome and high-speed internet; project-specific qualifications · Project qualification and training; joining is free.
 
   [View program](https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/)
 
@@ -1594,7 +1706,11 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 14 Oct 2026
 
-  Engagement variesFlexible availability; no guaranteed volumeGeneral tasks plus qualification-gated specialist projects; geographic restrictions apply
+  Engagement varies
+
+  Flexible availability; no guaranteed volume
+
+  General tasks plus qualification-gated specialist projects; geographic restrictions apply
 
   [View program](https://mindrift.ai/)
 
@@ -1634,7 +1750,11 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Pay terms reviewed 28 Oct 2026
 
-  Contract work5–20 hours/week, demand-dependentSenior coding experience and assessments.
+  Contract work
+
+  5–20 hours/week, demand-dependent
+
+  Senior coding experience and assessments.
 
   [View coding program](https://mindrift.ai/project/code)
 
@@ -1660,7 +1780,9 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Page checked 22 Nov 2026
 
-  Engagement variesJapanese-language workflow.
+  Engagement varies
+
+  Japanese-language workflow.
 
   [Open harBest registration](https://expert.harbest.io/sign-up)
 
@@ -1702,7 +1824,9 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Pay terms reviewed 14 Oct 2026
 
-  Engagement variesShare a résumé that shows your domain expertise. Pareto reviews applications as they arrive and contacts applicants when it finds a project match.
+  Engagement varies
+
+  Share a résumé that shows your domain expertise. Pareto reviews applications as they arrive and contacts applicants when it finds a project match.
 
   [Read expert program details](https://pareto.ai/experts)
 
@@ -1716,7 +1840,7 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   - Join as an ExpertRecorded 12 Oct 2026Description · URL checked 22 Nov 2026 · Source for application destination, requirements · HTTP 200 · Specific fields reviewedCreate an account and share your resume.Applications are reviewed on a rolling basis. We’ll reach out when there’s a strong match for your background.[Former Forte registration](https://forte.pareto.ai/register)Registration · Recorded 14 Oct 2026 · Source for pay, location · Earlier source for application destination, requirementsRegistration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell[Forte registration · guided](https://forte.pareto.ai/register?redirect-to=%2Fdocs)Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell
 
-**Career pages 23**
+**Career pages 22**
 
 ## Career pages
 
@@ -1730,7 +1854,9 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   Page checked 14 Oct 2026
 
-  Engagement variesResearch, engineering and commercial roles; requirements vary · Twice-yearly week-long team gatherings.
+  Engagement varies
+
+  Research, engineering and commercial roles; requirements vary · Twice-yearly week-long team gatherings.
 
   [View career page](https://jobs.gem.com/alinia-ai)
 
@@ -1764,7 +1890,9 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   Page checked 14 Oct 2026
 
-  Engagement variesEngineering, AI research, sales and operations; role-specific
+  Engagement varies
+
+  Engineering, AI research, sales and operations; role-specific
 
   [View career page](https://www.giskard.ai/about)
 
@@ -1830,7 +1958,9 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   Pay terms reviewed 14 Oct 2026
 
-  Engagement variesEngineering/research, operations, communications and internships
+  Engagement varies
+
+  Engineering/research, operations, communications and internships
 
   [View career page](https://www.laude.org/careers)
 
@@ -1880,7 +2010,9 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   Page checked 14 Oct 2026
 
-  Engagement variesRL, inference, distributed systems and compute roles
+  Engagement varies
+
+  RL, inference, distributed systems and compute roles
 
   [View career page](https://www.primeintellect.ai/careers)
 
@@ -1896,7 +2028,11 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   Page checked 14 Oct 2026
 
-  Engagement variesFull-timeSan Francisco and Bangalore roles
+  Engagement varies
+
+  Full-time
+
+  San Francisco and Bangalore roles
 
   [View career page](https://www.proximal.ai/careers/)
 
@@ -1912,7 +2048,11 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   Pay terms reviewed 14 Oct 2026
 
-  Engagement variesFull-timeSan Francisco; Ex-Founder, GTM Engineer, or propose a role.
+  Engagement varies
+
+  Full-time
+
+  San Francisco; Ex-Founder, GTM Engineer, or propose a role.
 
   [View career page](https://refresh.dev/careers)
 
@@ -2010,7 +2150,11 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   Page checked 14 Oct 2026
 
-  Engagement variesFull-timeBerkeley or remote; Head of Evals, Evals Lead, Tech Lead, MTS
+  Engagement varies
+
+  Full-time
+
+  Berkeley or remote; Head of Evals, Evals Lead, Tech Lead, MTS
 
   [View career page](https://www.trajectorylabs.com/#careers)
 
@@ -2052,22 +2196,6 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   - CareersRecorded 12 Oct 2026 · Source for application destination, location
 
-  Appen
-
-  ### [US project & career listings](https://sciencetostartup.com/company/appen/#appen.work.us-job-board)
-
-  Recorded 12 Oct 2026 · Terms not rechecked
-
-  Engagement varies
-
-  [View career page](https://jobs.lever.co/appen?location=United+States)
-
-  **Terms & sources**
-
-  Terms recorded · 12 Oct 2026
-
-  - Appen jobs: United StatesRecorded 12 Oct 2026 · Source for application destination, location
-
   Datacurve
 
   ### [Engineering & operations careers](https://sciencetostartup.com/company/datacurve/#datacurve.work.engineering-careers)
@@ -2098,7 +2226,7 @@ Each link opens a company’s full list of openings. We did not record pay for t
 
   - Careers boardRecorded 14 Oct 2026 · Source for application destination, location[Careers board](https://www.abundant.ai/)Recorded 14 Oct 2026
 
-**Non-training jobs 10**
+**Non-training jobs 8**
 
 ## Non-training jobs
 
@@ -2116,7 +2244,9 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time
+  Specific listing · Staff employment
+
+  Full-time
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/d1236ef8-0030-4cbf-bbec-052c6eed971f)
 
@@ -2132,54 +2262,6 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   AfterQuery
 
-  ### [Business Operations Generalist](https://sciencetostartup.com/company/afterquery/#afterquery.work.business-operations-generalist)
-
-  **$160,000–$250,000 annual salary**Offered Equity
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026
-
-  Specific listing · Staff employmentFull-time
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7)
-
-  **Terms & sources**
-
-  The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $150K – $250K • Offers EquityApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
-
-    > $160K – $250K • Offers Equity
-
-    Official role descriptionPublished 9 Jun 2026 · URL checked 22 Nov 2026 · HTTP 200
-
-  AfterQuery
-
-  ### [Corporate Counsel](https://sciencetostartup.com/company/afterquery/#afterquery.work.corporate-counsel)
-
-  **$225,000–$250,000 annual salary**Offered Equity · Offered Bonus
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026
-
-  Specific listing · Staff employmentFull-time
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b)
-
-  **Terms & sources**
-
-  The exact listing appears on AfterQuery’s careers page and its Ashby board. The original application URL is linked by both boards. Current form access and application acceptance are unconfirmed.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
-
-    > $225K – $250K • Offers Equity • Offers Bonus
-
-    Official role descriptionPublished 31 Aug 2026 · Recorded 22 Nov 2026
-
-  AfterQuery
-
   ### [Growth Associate](https://sciencetostartup.com/company/afterquery/#afterquery.work.growth-associate)
 
   **$100,000–$130,000 annual salary**Offered Equity · $20,000–$30,000 Separate annual bonus band
@@ -2188,7 +2270,9 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time
+  Specific listing · Staff employment
+
+  Full-time
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/cddded26-a2ce-4840-a8d8-17b1ac0e3831)
 
@@ -2212,7 +2296,9 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time
+  Specific listing · Staff employment
+
+  Full-time
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/1e712fda-1c31-475b-86b3-62c3684e455c)
 
@@ -2236,7 +2322,9 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time
+  Specific listing · Staff employment
+
+  Full-time
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/01049819-8f86-414b-9573-4f9a2bc987f5)
 
@@ -2260,7 +2348,9 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time
+  Specific listing · Staff employment
+
+  Full-time
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/23922db4-3611-4d5f-ab57-15413e5b25ee)
 
@@ -2284,7 +2374,9 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time
+  Specific listing · Staff employment
+
+  Full-time
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/3c2892b3-19db-47be-bf30-1a6201985501)
 
@@ -2308,7 +2400,9 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time
+  Specific listing · Staff employment
+
+  Full-time
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/433457a8-2b1c-440c-89b9-9f5109d3c143)
 
@@ -2332,7 +2426,11 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
   Pay terms reviewed 22 Nov 2026
 
-  Specific listing · Staff employmentFull-timePay sources conflict. AfterQuery’s structured annual salary field says $225,000–$450,000. The same listing gives annual on-target earnings of $300,000–$450,000, split 50/50 between base and variable pay. That split implies $150,000–$225,000 in base pay. The two salary figures conflict.
+  Specific listing · Staff employment
+
+  Full-time
+
+  Pay sources conflict. AfterQuery’s structured annual salary field says $225,000–$450,000. The same listing gives annual on-target earnings of $300,000–$450,000, split 50/50 between base and variable pay. That split implies $150,000–$225,000 in base pay. The two salary figures conflict.
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/79185014-f08f-4520-923f-e6bb67d31973)
 
@@ -2348,7 +2446,7 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
     Earlier proxy check of exact descriptionEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 6 Aug 2026 · Description · URL checked 22 Nov 2026 · HTTP 200
 
-**Past & reference 30**
+**Past & reference 37**
 
 ## Past & reference
 
@@ -2356,7 +2454,35 @@ Filters need JavaScript.
 
 Past, paused and information-only records. These stay outside the paid work route count.
 
-- AppenPast listing · project intake superseded
+- TeracClosed
+
+  ### [AI Evaluators: Assessing a Shopping Assistant](https://sciencetostartup.com/company/terac/#terac.work.ai-evaluator-shopping-assistant)
+
+  Historical advertised pay · **$30 / hour**
+
+  Remote · country rules vary
+
+  Pay terms reviewed 22 Nov 2026
+
+  Specific listing · Contract work
+
+  20+ hours/week
+
+  AI evaluation, QA or data training experience plus ecommerce familiarity; H1-B and STEM OPT unsupported
+
+  [Read archived listing](https://terac.com/opportunities/TKd76RUIQxw3wy-x)
+
+  **Terms & sources**
+
+  Terac says this listing has closed. The $30 hourly rate applied to the archived project.
+
+  - [AI Evaluator: Shopping Assistant](https://terac.com/opportunities/TKd76RUIQxw3wy-x)Description · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentEarlier excerpt · This listing has closed, but Terac posts new paid opportunities regularly.Description · Recorded 22 Nov 2026 · Source for pay, location, requirements, commitment, assessment · Earlier source for application destination · Specific fields reviewed · HTTP 200
+
+    > $30 per hour
+
+    Commitment · This is an ongoing remote engagement requiring 20+ hours per week.Assessment · You'll start with a short screening interviewShopping assistant evaluator closure notice · URL checked 19 Dec 2026 · HTTP 200[Browse current company careers](https://terac.com/opportunities)Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination · Specific fields reviewed · HTTP 200Terac opportunities · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Terac application start](https://terac.com/apply/start/58b90b6b-a97d-478e-817c-6666a230e213)Application checked · URL checked 22 Nov 2026 · HTTP 200
+
+  AppenPast listing · project intake superseded
 
   ### [Sage media-quality evaluator](https://sciencetostartup.com/company/appen/#appen.work.sage-media)
 
@@ -2366,7 +2492,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Terms checked 8 Nov 2026
 
-  Specific listing · Contract workUS residence and a MacBook Pro. · Qualification tests and identity verification
+  Specific listing · Contract work
+
+  US residence and a MacBook Pro. · Qualification tests and identity verification
 
   [Explore Appen Experts](https://appenexperts.com/)
 
@@ -2394,7 +2522,13 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Pay terms reviewed 28 Oct 2026
 
-  Specific listing · Contract work10–20 hours/weekSenior/staff/principal experience; TypeScript/JavaScript or Python. · Take-home evaluation and recorded walkthrough.Location sources conflict. Recorded US location and the source description’s worldwide wording differ. Confirm role-specific country and location rules.
+  Specific listing · Contract work
+
+  10–20 hours/week
+
+  Senior/staff/principal experience; TypeScript/JavaScript or Python. · Take-home evaluation and recorded walkthrough.
+
+  Location sources conflict. Recorded US location and the source description’s worldwide wording differ. Confirm role-specific country and location rules.
 
   [Browse current company careers](https://jobs.ashbyhq.com/g2i)
 
@@ -2422,7 +2556,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 22 Nov 2026
 
-  Specific listing · Contract workML/research and simulation or reinforcement-learning experience. · No H1-B or STEM OPT support.
+  Specific listing · Contract work
+
+  ML/research and simulation or reinforcement-learning experience. · No H1-B or STEM OPT support.
 
   [Browse current company careers](https://jobs.ashbyhq.com/terac)
 
@@ -2444,7 +2580,11 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 22 Nov 2026
 
-  Specific listing · Contract workMinimum 10 hours/weekExperienced domain professionals; AI background helpful but not required; H1-B and STEM OPT unsupported
+  Specific listing · Contract work
+
+  Minimum 10 hours/week
+
+  Experienced domain professionals; AI background helpful but not required; H1-B and STEM OPT unsupported
 
   [Read archived listing](https://terac.com/opportunities/KZwfXOQhfpdjGT8k)
 
@@ -2464,7 +2604,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 18 Nov 2026
 
-  Specific listing · Contract workEnglish US project eligibility.
+  Specific listing · Contract work
+
+  English US project eligibility.
 
   [View TrainAI opportunities](https://app.tai.rws.com/opportunities)
 
@@ -2486,7 +2628,11 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 23 Oct 2026
 
-  Specific listing · Contract workEstimated 40 hours/weekRemote or Palo Alto; experience in LLM safety evaluation, red teaming, or safety data annotation; harm taxonomies and clear writing. · LLM safety, red-teaming or data-annotation experience.
+  Specific listing · Contract work
+
+  Estimated 40 hours/week
+
+  Remote or Palo Alto; experience in LLM safety evaluation, red teaming, or safety data annotation; harm taxonomies and clear writing. · LLM safety, red-teaming or data-annotation experience.
 
   [View source](https://jobs.ashbyhq.com/elorian-ai-inc)
 
@@ -2499,6 +2645,154 @@ Past, paused and information-only records. These stay outside the paid work rout
   - [Model Safety Contractor](https://jobs.ashbyhq.com/elorian-ai-inc/69acef27-d755-4b22-8257-94759edb0efb)Unavailable 23 Oct 2026Recorded 12 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
 
     > Compensation: $75-125/hr, depending on experience.
+
+  AfterQueryPast listing · page unavailable
+
+  ### [Business Operations Generalist](https://sciencetostartup.com/company/afterquery/#afterquery.work.business-operations-generalist)
+
+  Historical advertised pay · **$160,000–$250,000 annual salary**Offered Equity
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 22 Nov 2026
+
+  Specific listing · Staff employment
+
+  Full-time
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+
+  **Terms & sources**
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  - CareersRecorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination · Specific fields reviewed · HTTP 200AfterQuery careers · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Business Operations Generalist: public application form](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationEarlier excerpt · $150K – $250K • Offers EquityApplication checked · URL checked 22 Nov 2026 · HTTP 200Original application · URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, commitment · Earlier source for application destination · HTTP 200
+
+    > $160K – $250K • Offers Equity
+
+    Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7)Published 9 Jun 2026 · Description · URL checked 22 Nov 2026 · HTTP 200Original role description · URL checked 19 Dec 2026 · HTTP 404 · Not found
+
+  AfterQueryPast listing · page unavailable
+
+  ### [Corporate Counsel](https://sciencetostartup.com/company/afterquery/#afterquery.work.corporate-counsel)
+
+  Historical advertised pay · **$225,000–$250,000 annual salary**Offered Equity · Offered Bonus
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 22 Nov 2026
+
+  Specific listing · Staff employment
+
+  Full-time
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+
+  **Terms & sources**
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  - CareersRecorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination · Specific fields reviewed · HTTP 200AfterQuery careers · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Corporate Counsel: public application form](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationBoard link · Recorded 22 Nov 2026Original application · URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, commitment · Earlier source for application destination · HTTP 200
+
+    > $225K – $250K • Offers Equity • Offers Bonus
+
+    Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b)Published 31 Aug 2026 · Description · Recorded 22 Nov 2026Original role description · URL checked 19 Dec 2026 · HTTP 404 · Not found
+
+  AfterQueryPast listing · page unavailable
+
+  ### [Quality Control Lead](https://sciencetostartup.com/company/afterquery/#afterquery.work.quality-control-lead)
+
+  Historical advertised pay · **$200,000–$350,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 22 Nov 2026
+
+  Specific listing · Staff employment
+
+  Full-time
+
+  3+ years of experience in a technical role (software engineering, data science, ML engineering, or similar) with hands-on proficiency in at least one modern programming language · Proven ability to review, debug, and evaluate both code and technical data and knowledge work data for correctness, structure, and quality; demonstrated rigor in reviewing others' work · Experience building or leading a quality assurance/quality control function, ideally for a technical or data-centric product · Extremely high attention to detail and comfort making judgment calls on ambiguous or contested technical content · Strong leadership and communication skills; able to translate technical quality issues into clear, actionable feedback across a distributed team · High agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environments · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+
+  **Terms & sources**
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
+
+  - CareersRecorded 14 Oct 2026AfterQuery careers · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Quality Control Lead: public application form](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200Original application · URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, requirements, commitment · Earlier source for application destination
+
+    > $200K – $350K • Offers Equity • Offers Bonus
+
+    AfterQuery job board · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/4acfc5fd-bbd1-4edd-8506-aeec6a1cc94a)Description · Recorded 22 Nov 2026Original role description · URL checked 19 Dec 2026 · HTTP 404 · Not found
+
+  AfterQueryPast listing · page unavailable
+
+  ### [Research Program Manager](https://sciencetostartup.com/company/afterquery/#afterquery.work.research-program-manager)
+
+  Historical advertised pay · **$175,000–$191,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 22 Nov 2026
+
+  Specific listing · Staff employment
+
+  Full-time
+
+  1-3+ years in research operations, technical program management, or a similar role in a fast-moving research or engineering organization. · Technical background in computer science, machine learning, statistics, or a related field, with working Python and SQL. · Evaluation literacy: you have taken part in evaluating a product, an agent, or a foundation model, can read a results table, and can tell when a number should not be trusted. · Excellent written and verbal communication. You can distill a technical result into a summary a partner, executive, or academic collaborator can act on, and you write documents people actually read. · A track record of running cross-functional programs end to end, including managing external partners, contractors, or collaborators. · Comfort with ambiguity and building processes from scratch, and the judgment to keep processes light so researchers stay effective.
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+
+  **Terms & sources**
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
+
+  - CareersRecorded 14 Oct 2026AfterQuery careers · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Research Program Manager: public application form](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200Original application · URL checked 19 Dec 2026 · HTTP 404 · Not found[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: pay, location, requirements, commitment · Earlier source for application destination
+
+    > $175K – $191K • Offers Equity • Offers Bonus
+
+    AfterQuery job board · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/a3b974a9-e5ca-4850-aed6-e80daea1d3ad)Description · Recorded 22 Nov 2026Original role description · URL checked 19 Dec 2026 · HTTP 404 · Not found
+
+  Ooak DataPast listing · absent from board
+
+  ### [Data Quality Specialist](https://sciencetostartup.com/company/ooak/#ooak.work.data-quality-specialist)
+
+  Historical advertised pay · **€65K–€80K / year**
+
+  Paris, France · hybrid; 1–2 days working from home
+
+  Pay terms reviewed 22 Nov 2026
+
+  Specific listing · Staff employment
+
+  Full-time · Permanent contract (CDI)
+
+  The listing header says 6+ years. The description says 4+ years in data quality, data operations or QA. · Python, SQL and fluent English are required. · Experience processing and auditing large datasets and building quality standards. · Comfort working with engineers, attention to detail and systems thinking. Daily use of LLMs and other AI tools. · Experience at a data labeling, data provider or AI company is preferred. · Preferred experience includes privacy or de-identification, annotation quality, how training data is used, or working with vendors or an annotation workforce. · Intro call, technical interview, audit of an anonymized dataset, and final interview with two founders.
+
+  Requirements sources conflict. The employer’s header says 6+ years and its description says 4+ years.
+
+  [Browse current company careers](https://ooakdata.com/careers)
+
+  **Terms & sources**
+
+  OOAK now shows its general careers page at this address. None of the ten roles listed matches the Data Quality Specialist posting. The earlier salary and requirements are historical.
+
+  The earlier YC listing gave the annual period. OOAK’s previous description listed a salary and BSPCE equity.
+
+  - Reviewed 22 Nov 2026 · Sources conflict (requirements)
+
+  Terms recorded · 12 Oct 2026
+
+  - [Data Quality Specialist](https://www.ycombinator.com/companies/ooak-data/jobs/Gr7Gc1x-data-quality-specialist)Recorded 12 Oct 2026Recorded 14 Oct 2026Data Quality Specialist · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, durationEarlier excerpt · €65K - €80K EURPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not foundOriginal YC posting · URL checked 19 Dec 2026 · HTTP 404 · Not foundCareersRecorded 12 Oct 2026OOAK careers · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Official board checked for exact historical role](https://www.ycombinator.com/companies/ooak-data/jobs)Official careers board · URL checked 22 Nov 2026 · HTTP 200[Data Quality Specialist · employer listing](https://ooakdata.com/careers?job_id=114405#job)Description · Recorded 22 Nov 2026 · Source for pay, location, requirements, commitment, duration, assessment · Earlier source for application destination · Specific fields reviewed
+
+    > €65–80K
+
+    Application destination · Applications go through Y Combinator's Work at a Startup, where you can upload your CV.Pay · Compensation: fixed salary + equity (BSPCE).Location · Location: Paris (city center), on-site with 1 to 2 days WFH.Requirements · 6+ yearsRequirements · 4+ years in data quality, data operations, or QA, ideally at a data labeling company, a data provider, or an AI company.Requirements · Fluent English, mandatoryCommitment · Full-timeDuration · Contract: full-time (CDI).Assessment · A technical case: auditing a real anonymized dataset, debriefed with Grégoire and Thomas.Former role link · Recorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Employer’s application link · page not found](https://www.workatastartup.com/jobs/114405)Application checked · URL checked 22 Nov 2026 · HTTP 404 · Not foundApplication checked · URL checked 22 Nov 2026 · HTTP 406 · UnavailableApplication check · 22 Nov 2026 · HTTP 404 · Not foundApplication check · 22 Nov 2026 · HTTP 406 · Unavailable[Separate application URL · sign-in required](https://www.workatastartup.com/application?signup_job_id=114405)Application checked · URL checked 22 Nov 2026 · HTTP 200 · BlockedApplication check · 22 Nov 2026 · HTTP 200 · Blocked
 
   AfterQueryPast listing · page unavailable
 
@@ -2534,7 +2828,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Pay terms reviewed 28 Oct 2026
 
-  Specific listing · Staff employmentPay sources conflict.
+  Specific listing · Staff employment
+
+  Pay sources conflict.
 
   [Browse current company careers](https://www.afterquery.com/careers)
 
@@ -2574,6 +2870,26 @@ Past, paused and information-only records. These stay outside the paid work rout
 
     Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Exact historical description · HTTP 404](https://jobs.ashbyhq.com/AfterQuery/a565ac3b-8cb6-4145-8d09-1e008203a457)Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Official board checked for exact historical role](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Official careers board · URL checked 22 Nov 2026 · HTTP 200
 
+  AppenPast US board · link unavailable
+
+  ### [Former US project and career listings](https://sciencetostartup.com/company/appen/#appen.work.us-job-board)
+
+  United States
+
+  Recheck failed 19 Dec 2026
+
+  Other record · Engagement varies
+
+  [Browse Appen careers](https://www.appen.com/careers)
+
+  **Terms & sources**
+
+  The former US board returned 404. Appen lists company openings separately from its contributor network.
+
+  Terms recorded · 12 Oct 2026
+
+  - [Appen jobs: United States](https://jobs.lever.co/appen?location=United+States)Career board · Recorded 12 Oct 2026 · Source for location · Earlier source for application destinationFormer US listings · URL checked 19 Dec 2026 · HTTP 404 · Not foundCareers at AppenRecorded 19 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200
+
   APTOHistorical · application unpublished
 
   ### [AI Data Research Engineer](https://sciencetostartup.com/company/apto/#apto.work.ai-data-research-engineer)
@@ -2584,7 +2900,11 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 22 Nov 2026
 
-  Specific listing · Staff employmentFull-time; flex-time core 10:00–15:00Tokyo; ML/deep learning, Python and PyTorch/TensorFlow; role-dependent hybrid work
+  Specific listing · Staff employment
+
+  Full-time; flex-time core 10:00–15:00
+
+  Tokyo; ML/deep learning, Python and PyTorch/TensorFlow; role-dependent hybrid work
 
   [View APTO careers](https://apto.co.jp/en/careers/)
 
@@ -2620,7 +2940,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 19 Oct 2026
 
-  Specific listing · Contract work35–40 hours/week · 1–2 months; possible extension
+  Specific listing · Contract work
+
+  35–40 hours/week · 1–2 months; possible extension
 
   [View source](https://jobs.ashbyhq.com/bespokelabs)
 
@@ -2640,7 +2962,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 19 Oct 2026
 
-  Specific listing · Contract workAWS, Kubernetes and production infrastructure experience.
+  Specific listing · Contract work
+
+  AWS, Kubernetes and production infrastructure experience.
 
   [View source](https://jobs.ashbyhq.com/bespokelabs)
 
@@ -2662,7 +2986,11 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 19 Oct 2026
 
-  Specific listing · Staff employmentFull-timePalo Alto; 3+ years distributed systems including RL pipelines; Python and PyTorch/JAX; GPU orchestration.
+  Specific listing · Staff employment
+
+  Full-time
+
+  Palo Alto; 3+ years distributed systems including RL pipelines; Python and PyTorch/JAX; GPU orchestration.
 
   [View source](https://jobs.ashbyhq.com/elorian-ai-inc)
 
@@ -2680,7 +3008,11 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 19 Oct 2026
 
-  Specific listing · Contract workFull- or part-timeCurrent MS/PhD student with RL or post-training and publication experience.
+  Specific listing · Contract work
+
+  Full- or part-time
+
+  Current MS/PhD student with RL or post-training and publication experience.
 
   [View source](https://jobs.ashbyhq.com/polymath)
 
@@ -2726,7 +3058,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Pay terms reviewed 14 Oct 2026
 
-  Other record · Engagement not establishedDomain experts interested in curating RL environments.
+  Other record · Engagement not established
+
+  Domain experts interested in curating RL environments.
 
   [Contact page](https://bespokelabs.ai/contact)
 
@@ -2746,7 +3080,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 14 Oct 2026
 
-  Other record · Engagement not establishedSenior engineers, researchers and domain specialists · Qualification can include realistic samples and paid trials.
+  Other record · Engagement not established
+
+  Senior engineers, researchers and domain specialists · Qualification can include realistic samples and paid trials.
 
   [Program details](https://www.hackerrank.com/bench#expert-network)
 
@@ -2768,7 +3104,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 14 Oct 2026
 
-  Other record · Engagement not establishedExperienced practitioners contributing realistic agent tasks
+  Other record · Engagement not established
+
+  Experienced practitioners contributing realistic agent tasks
 
   [View research](https://www.tbench.ai/news)
 
@@ -2786,7 +3124,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 14 Oct 2026
 
-  Other record · Engagement not establishedResearchers/developers building reusable RL environments
+  Other record · Engagement not established
+
+  Researchers/developers building reusable RL environments
 
   [View research](https://www.primeintellect.ai/blog/environments)
 
@@ -2822,7 +3162,11 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Page checked 14 Oct 2026
 
-  Specific listing · Contract work10–20 active-project hours/week estimated5+ years of experience and own professional CAD license.
+  Specific listing · Contract work
+
+  10–20 active-project hours/week estimated
+
+  5+ years of experience and own professional CAD license.
 
   [View source](https://apply.workable.com/toloka-ai/j/051BA2E412)
 
@@ -2906,7 +3250,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Recheck blocked 28 Oct 2026
 
-  Specific listing · Contract work12 hours/week · Four weeks
+  Specific listing · Contract work
+
+  12 hours/week · Four weeks
 
   [View source](https://jobs.macventurecapital.com/companies/pareto/jobs/49736312-investment-analyst-associate-ai-trainer-fully-remote)
 
@@ -2926,7 +3272,9 @@ Past, paused and information-only records. These stay outside the paid work rout
 
   Recheck blocked 22 Nov 2026
 
-  Other record · Contract workRole-specific technical experience and time overlap.
+  Other record · Contract work
+
+  Role-specific technical experience and time overlap.
 
   [Browse Turing roles](https://work.turing.com/jobs)
 

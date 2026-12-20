@@ -3,7 +3,7 @@ title: "Research data and sources"
 description: "Browse findings and the sources behind them. Download or cite the research."
 canonical: "https://sciencetostartup.com/research/data/"
 url: "https://sciencetostartup.com/research/data/"
-last-updated: "2026-11-16"
+last-updated: "2026-12-19"
 ---
 
 # Research data and sources
@@ -50,15 +50,17 @@ Reuse owned research under [CC BY 4.0](https://creativecommons.org/licenses/by/4
 - [Package SHA-256 inventory](https://sciencetostartup.com/publication/MANIFEST.json)
 - [Archive & mirror status](https://sciencetostartup.com/publication/package-status.json)
 
-**As of November 16, 2026, the scheduled edition was delayed.**
+**As of December 19, 2026, the scheduled edition was delayed.**
 
 The target was November 16, 2026 at 9:00 a.m. Pacific.
 
-Research review was still in progress. Source checks were still in progress.
+The research review and source checks were incomplete.
 
-Latest published edition November 12, 2026 (research-2026-11-12.1).
+The latest published edition was dated November 12, 2026 (research-2026-11-12.1).
 
-Status observed November 16, 2026 at 18:14:58 UTC.
+For individual papers and company news, see the [Daily scan](https://sciencetostartup.com/daily/).
+
+Status observed December 19, 2026 at 20:06:42 UTC.
 
 **Publication checks and coverage**
 

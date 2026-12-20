@@ -3,18 +3,18 @@ title: "AI data research"
 description: "Papers and datasets on AI training, with evidence about the suppliers."
 canonical: "https://sciencetostartup.com/research/"
 url: "https://sciencetostartup.com/research/"
-last-updated: "2026-11-16"
+last-updated: "2026-12-19"
 ---
 
 # AI data research
 
-Evidence snapshot · 12 Nov 2026
+Published 15 Nov 2026 · Evidence snapshot 12 Nov 2026
 
 ## State of AI Data Labs and Human Feedback
 
 See what AI data suppliers sell. Check which claims buyers can verify.
 
-[Read the report →](https://sciencetostartup.com/research/state-of-ai-data-labs/)[Data & sources](https://sciencetostartup.com/research/data/)
+[Read the report →](https://sciencetostartup.com/research/state-of-ai-data-labs/) [Data & sources](https://sciencetostartup.com/research/data/)
 
 **Report contents 12 chapters**
 
@@ -33,20 +33,22 @@ See what AI data suppliers sell. Check which claims buyers can verify.
 
 ## Research index
 
-- [**Papers**Papers, source versions and the findings they support.377 approved works and versions · 79 candidates](https://sciencetostartup.com/research/papers/)
-- [**Datasets**Dataset families, provenance, access and limits.154 approved catalog records](https://sciencetostartup.com/research/datasets/)
-- [**Benchmarks**Benchmark tasks, versions and test conditions.118 approved records](https://sciencetostartup.com/research/benchmarks/)
-- [**Workflows**Recruitment, labeling, review and evaluation.6 approved records · 5 candidates](https://sciencetostartup.com/research/workflows/)
+- [**Papers** Papers, source versions and the findings they support. 377 approved works and versions · 79 candidates](https://sciencetostartup.com/research/papers/)
+- [**Datasets** Dataset families, provenance, access and limits. 154 approved catalog records](https://sciencetostartup.com/research/datasets/)
+- [**Benchmarks** Benchmark tasks, versions and test conditions. 118 approved records](https://sciencetostartup.com/research/benchmarks/)
+- [**Workflows** Recruitment, labeling, review and evaluation. 6 approved records · 5 candidates](https://sciencetostartup.com/research/workflows/)
 
-**As of November 16, 2026, the scheduled edition was delayed.**
+**As of December 19, 2026, the scheduled edition was delayed.**
 
 The target was November 16, 2026 at 9:00 a.m. Pacific.
 
-Research review was still in progress. Source checks were still in progress.
+The research review and source checks were incomplete.
 
-Latest published edition November 12, 2026 (research-2026-11-12.1).
+The latest published edition was dated November 12, 2026 (research-2026-11-12.1).
 
-Status observed November 16, 2026 at 18:14:58 UTC.
+For individual papers and company news, see the [Daily scan](https://sciencetostartup.com/daily/).
+
+Status observed December 19, 2026 at 20:06:42 UTC.
 
 **Publication status and coverage**
 
@@ -90,4 +92,4 @@ Found something to correct? [Review a claim or suggest a source →](https://sci
 
 ## Published editions
 
-- [research-2026-11-12.1](https://sciencetostartup.com/research/editions/2026-11-12/) · 15 Nov 2026
+- [research-2026-11-12.1](https://sciencetostartup.com/research/editions/2026-11-12/) · Published 15 Nov 2026

@@ -67,7 +67,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **AI Cyber Red Teamer** Application access unconfirmedPay not listed. Where: Remote. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Contract workRemote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · Paid work test; rolling applications.
+- **AI Cyber Red Teamer** Application access unconfirmedPay not listed. Where: Remote. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract workRemote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · Paid work test; rolling applications.
 
   **Terms & sources**
 
@@ -82,7 +82,7 @@ Pay and availability may have changed. Check the current terms on the company’
   - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Trajectory Labs · Recorded 12 Oct 2026[AI Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-red-teamer)Trajectory Labs · Recorded 12 Oct 2026[AI Cyber Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)Trajectory Labs · Description · Recorded 12 Oct 2026AI Cyber Red Teamer · Trajectory Labs, PBC · Recorded 14 Oct 2026 · Source for pay, location, requirements, assessment · Earlier source for application destinationOfficial role description · Trajectory Labs · Description · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[Application access unconfirmed](https://terminal.trajectorylabs.net/apply/ai-cyber-red-teamer)Trajectory Labs · Application checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication check · 22 Nov 2026 · HTTP 403 · Blocked · Linked application returned HTTP 403 with a provider denial during this check.
 
   [Read role details](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)
-- **AI Red Teamer** Application access unconfirmedPay not listed. Where: Remote. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Contract workRemote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · Paid work test; rolling applications.
+- **AI Red Teamer** Application access unconfirmedPay not listed. Where: Remote. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract workRemote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · Paid work test; rolling applications.
 
   **Terms & sources**
 

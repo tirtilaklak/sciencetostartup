@@ -489,26 +489,40 @@ def _browse(context):
         candidate_label = "candidate" if candidate == 1 else "candidates"
         candidate_count = f' · {candidate} {candidate_label}' if candidate else ''
         entries.append(f'<li><a href="/research/{slug}/" aria-labelledby="browse-{slug}">'
-                       f'<strong id="browse-{slug}">{sp.escape(title)}</strong>'
-                       f'<span>{sp.escape(description)}</span>'
+                       f'<strong id="browse-{slug}">{sp.escape(title)}</strong> '
+                       f'<span>{sp.escape(description)}</span> '
                        f'<small>{approved} {approval_label}{candidate_count}</small></a></li>')
     return '<ul class="r-editorial-directory-list">' + "".join(entries) + "</ul>"
 
 
+def _publication_label(context):
+    """Never substitute a draft date or the evidence cutoff for publication."""
+    published = publication_metadata(context).get("published_on")
+    return f"Published {_date(published)}" if published else ""
+
+
+def _edition_item(path, snapshot):
+    link = _link(path, snapshot["report"]["release_id"])
+    label = _publication_label(snapshot)
+    return f'<li>{link} · {label}</li>' if label else f'<li>{link}</li>'
+
+
 def _hub(context, editions=()):
     report = context["report"]
+    dates = " · ".join(filter(None, (_publication_label(context),
+                                     f'Evidence snapshot {_date(context["graph"].get("as_of"))}')))
     chapters = "".join(f'<li>{_link(_reader_path(section), section["title"], disclosure_return=True)}</li>'
                        for section in report["sections"])
     archive_links = ('<section class="r-section"><h2>Published editions</h2><ul class="r-entity-list">'
-                     + ''.join(f'<li>{_link(path, snapshot["report"]["release_id"])} · {_date(snapshot["report"]["updated_on"])}</li>'
-                               for path, snapshot in editions) + '</ul></section>') if editions else ''
+                     + ''.join(_edition_item(path, snapshot) for path, snapshot in editions)
+                     + '</ul></section>') if editions else ''
     return ('<div class="r-editorial-front"><header class="r-editorial-feature">'
             '<h1>AI data research</h1>'
-            f'<p class="r-kicker">Evidence snapshot · {_date(context["graph"].get("as_of"))}</p>'
+            f'<p class="r-kicker">{dates}</p>'
             f'<h2>{sp.escape(report["title"])}</h2>'
             '<p class="r-editorial-deck">See what AI data suppliers sell. Check which claims buyers can verify.</p>'
             '<div class="r-report-actions r-editorial-actions">'
-            f'{_link(REPORT_PATH, "Read the report →")}'
+            f'{_link(REPORT_PATH, "Read the report →")} '
             f'{_link("/research/data/", "Data & sources")}</div>'
             '<details class="r-disclosure" id="chapters">'
             f'<summary>Report contents <span>{len(report["sections"])} chapters</span></summary>'

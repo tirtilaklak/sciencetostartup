@@ -67,7 +67,7 @@ const yearly = ids({type:'employment',pay:'yearly',arrangement:'onsite'});
 const outside = ids({kind:'outside'});
 const hourly = ids({kind:'named',type:'contract',pay:'hourly',arrangement:'remote'});
 for(const slug of [
-  'business-operations-generalist','corporate-counsel','growth-associate','gtm-operations-lead','head-of-growth',
+  'growth-associate','gtm-operations-lead','head-of-growth',
   'marketing-lead','recruiter','sales-operations-associate','senior-software-engineer-security-infrastructure','technical-recruiter'
 ]){
   const id = 'afterquery.work.' + slug;
@@ -78,12 +78,23 @@ const engagement = 'afterquery.work.engagement-manager';
 assert.ok(outside.includes(engagement));
 assert.ok(!yearly.includes(engagement), 'Conflicting annual salary and OTE cannot enter the yearly filter');
 assert.ok(named.includes('afterquery.work.senior-software-engineer-security-infrastructure'));
+assert.ok(hourly.includes('g2i.work.senior-swe-training-7c54f48a'));
+assert.ok(!hourly.includes('g2i.work.senior-swe-training'));
+assert.ok(past.includes('g2i.work.senior-swe-training'));
+const boards = ids({kind:'boards'});
+assert.ok(boards.includes('appen.work.company-careers'));
+assert.ok(!boards.includes('appen.work.us-job-board'));
+assert.ok(past.includes('appen.work.us-job-board'));
 const shopping = 'terac.work.ai-evaluator-shopping-assistant';
-assert.ok(hourly.includes(shopping));
-assert.ok(!past.includes(shopping));
+assert.ok(!hourly.includes(shopping));
+assert.ok(past.includes(shopping));
 const range = plain(run(`w4HourlyRange(workRouteRows().find(r=>r.id===${JSON.stringify(shopping)}))`));
 assert.deepEqual(range, {currency:'$',low:30,high:30,open:false});
-for(const id of ['afterquery.work.people-programs-lead', 'terac.work.rl-environment-creation']){
+for(const id of ['afterquery.work.people-programs-lead', 'terac.work.rl-environment-creation',
+                 'afterquery.work.business-operations-generalist','afterquery.work.corporate-counsel',
+                 'afterquery.work.quality-control-lead','afterquery.work.research-program-manager',
+                 'ooak.work.data-quality-specialist']){
+  assert.ok(!outside.includes(id), id);
   assert.ok(past.includes(id), id);
   assert.ok(!named.includes(id), id);
 }

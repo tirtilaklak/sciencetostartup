@@ -293,7 +293,9 @@ class StaticPageTests(unittest.TestCase):
         profiles = json.loads((self.dist / "profile-content.json").read_text())["entries"]
         health = json.loads((ROOT / "data/business-health.json").read_text())
         selected_financial = [sp.selected_business_observation(health, cid) or {} for cid in self.companies]
-        newest = max(sp.SITE_REVISED, self.data["meta"]["as_of"], reviewed,
+        editorial_day = json.loads((ROOT / "data/editorial-release.json").read_text())["as_of"]
+        home_modified = max(sp.SITE_REVISED, self.data["meta"]["as_of"], editorial_day)
+        newest = max(home_modified, reviewed,
                      self.current_companies.get("reviewed_on") or "",
                      *(e.get("reviewed_on") or "" for e in self.editorial.values()),
                      *(d for r in self.routes for d in sp.route_dates(r) if d),
@@ -344,6 +346,8 @@ class StaticPageTests(unittest.TestCase):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
             else:
                 self.assertLessEqual(lastmod, newest, loc)
+        self.assertEqual(lastmods[ORIGIN + "/"], home_modified)
+        self.assertIn(f'last-updated: "{home_modified}"', (self.dist / "index.md").read_text().splitlines())
         # Events reviewed after the dataset change the pages that show them, and dateModified agrees with lastmod.
         for cid in {e["company_id"] for e in self.events["events"]} | {r for e in self.events["events"] for r in e["related_company_ids"]}:
             self.assertGreaterEqual(lastmods[f"{ORIGIN}/company/{cid}/"], reviewed, cid)
@@ -1098,8 +1102,12 @@ class StaticPageTests(unittest.TestCase):
                         self.assertEqual(sum(a.get("href") == actions[0][0] for a in anchors), 1)
                         evidence = plain(terms.group(1))
                         self.assertIn("Official role description Recorded 22 Nov 2026", evidence)
-                        self.assertIn("Terms fields reviewed: application destination, pay, location, requirements, commitment", evidence)
-                        self.assertIn('data-field-source="afterquery.work.ai-ml-research-intern.review-2026-10-28"', terms.group(1))
+                        self.assertIn("Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location", evidence)
+                        self.assertIn("Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment", evidence)
+                        self.assertIn("Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay", evidence)
+                        self.assertNotIn("Recorded 19 Dec 2026 · Terms fields reviewed: application destination, pay, location", evidence)
+                        detail = sp.work_terms_html(self.research, route, employer)
+                        self.assertIn('data-field-source="afterquery.work.ai-ml-research-intern.review-2026-10-28"', detail)
                     if rid == scholar:
                         self.assertIn("$1,000–$10,000 one-time award", preview)
                         self.assertIn(route["pay_terms"]["note"], preview)

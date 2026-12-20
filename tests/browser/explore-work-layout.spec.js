@@ -243,6 +243,10 @@ test('native Work shows the complete first role and hourly rate on the first scr
         const first = page.locator('[data-work-route]:visible').first();
         const { role, company_id: company, pay_label: pay } = routes.find(route => route.id === firstId);
         await expect(first).toHaveAttribute('data-work-route', firstId);
+        if (firstId === firstDefaultRole) {
+          await expect(first.locator('.work-status')).toHaveText('Listed on employer board');
+          await expect(first.locator('.work-reviewed')).toHaveText('Terms checked 19 Dec 2026');
+        }
         const title = first.getByRole('heading', { name: role, exact: true })
           .getByRole('link', { name: role, exact: true });
         const profile = `/company/${company}/#${firstId}`;

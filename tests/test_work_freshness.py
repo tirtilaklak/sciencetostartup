@@ -55,9 +55,10 @@ process.stdout.write(vm.runInContext("JSON.stringify(Object.fromEntries(rows.map
                 self.assertEqual(sp.work_terms_review_date(row), self.runtime[row["id"]]["terms"])
 
     def test_current_scoped_pay_uses_its_source_date_without_renewing_full_terms(self):
-        for rid in ("aixi.work.machine-learning-research-scientist", "proximal.work.frontierswe-fellowship"):
+        for rid, day in (("aixi.work.machine-learning-research-scientist", "19 Dec 2026"),
+                         ("proximal.work.frontierswe-fellowship", "18 Nov 2026")):
             row = self.routes[rid]
-            self.assertEqual(sp.work_freshness(row), "Pay terms reviewed 18 Nov 2026")
+            self.assertEqual(sp.work_freshness(row), f"Pay terms reviewed {day}")
             self.assertEqual(sp.work_terms_age(row, self.release["publication_as_of"])["state"], "not_reviewed")
         for rid in ("mercor.work.expert-network", "appen.work.sage-media"):
             row = self.routes[rid]

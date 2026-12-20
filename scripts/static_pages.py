@@ -1334,7 +1334,7 @@ def work_requirements(route):
     return requirements
 
 
-def work_conditions(route, requirements=None, *, include_kind=True):
+def work_conditions(route, requirements=None, *, include_kind=True, directory=False):
     """Show the source terms before the destination on both plain surfaces."""
     if requirements is None: requirements = work_requirements(route)
     hours_record = ((route.get("research_record") or {}).get("route") or {}).get("hours") or {}
@@ -1347,15 +1347,18 @@ def work_conditions(route, requirements=None, *, include_kind=True):
     classification = WORK_ENGAGEMENT_LABELS[work_engagement(route)]
     if include_kind:
         classification = f"{WORK_KIND_LABELS[work_kind(route)]} · {classification}"
-    parts = [f'<span class="sub">{escape(classification)}</span>']
-    if commitment: parts.append('<span class="sub">' + escape(" · ".join(commitment)) + '</span>')
-    if requirements:
-        parts.append('<span class="sub">' + escape(" · ".join(requirements)) + '</span>')
+    lines = [classification]
+    if commitment: lines.append(" · ".join(commitment))
+    if requirements: lines.append(" · ".join(requirements))
     for field, review in field_reviews.items():
         if field == "commitment" and conflict: continue
         if field in WORK_FIELD_LABELS and review.get("state") == "conflicting":
-            parts.append('<span class="sub">' + escape(WORK_FIELD_LABELS[field] + " sources conflict." + (" " + clean(review["note"]) if review.get("note") else "")) + '</span>')
-    return "".join(parts)
+            lines.append(WORK_FIELD_LABELS[field] + " sources conflict." + (" " + clean(review["note"]) if review.get("note") else ""))
+    if directory:
+        # The next paragraph or end of the conditions container closes each line.
+        return "".join(f"<p>{escape(line)}" for line in lines)
+    return "".join(f'<span class="sub">{escape(line)}</span>' for line in lines)
+
 
 
 def work_pay_qualification(route):
@@ -1389,7 +1392,7 @@ def work_action_name(label, route, employer):
     return f"{label} for {clean(route.get('role')) or 'Listing'}, {employer}"
 
 
-def work_source_lines(research, route, employer, detailed, primary_action_url=None):
+def work_source_lines(research, route, employer, detailed, primary_action_url=None, *, directory=False):
     """One URL per list item with every distinct observation and field binding."""
     fields, earlier_fields, receipts, grouped, prior_quotes = {}, {}, {}, {}, {}
     review = route.get("editorial_review") or {}
@@ -1430,6 +1433,7 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
     for url in (*applications, *secondary):
         grouped.setdefault(url, [])
     lines = []
+    compact_profile = not detailed and not directory
     for url, sources in grouped.items():
         first = sources[0] if sources else {}
         label = secondary.get(url) or clean(first.get("title") or first.get("publisher")) or ("Application checked" if url in applications else "Source")
@@ -1460,19 +1464,19 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
             recorded = format_date(source.get("accessed_on"))
             short_title = re.sub(r"([A-Z][a-z]{2})[a-z]+(?= \d{4}$)", r"\1", title)
             check_title = bool(recorded) and short_title == "Official listing checked " + recorded
-            details = [title] if index and (detailed or not source.get("purpose") and not check_title and title != label) else []
+            details = [title] if index and (detailed or directory and not source.get("purpose") and not check_title and title != label) else []
             if detailed and source.get("publisher"): details.append(clean(source["publisher"]))
             if published and published != "undated": details.append("Published " + format_date(published))
             purpose = source.get("purpose")
             if not index and url == route.get("url"):
                 purpose = purpose or review.get("recorded_url_purpose")
             entry_receipts = receipts.get(sid, [])
-            terms_review = primary_action_url and purpose == "terms" and sid in fields and recorded and any(
+            terms_review = primary_action_url and (purpose == "terms" or compact_profile) and sid in fields and recorded and any(
                 check.get("scope") == "field_review" and check.get("checked_on") == source.get("accessed_on")
                 for check in entry_receipts
             )
             repeats_description = repeats_action and not index and purpose == "description" and label.lower().endswith("description")
-            if purpose and not terms_review and not repeats_description:
+            if purpose and not terms_review and not repeats_description and not (compact_profile and purpose == "application" and url in secondary):
                 details.append(WORK_SOURCE_PURPOSES.get(purpose) or readable(purpose))
             if recorded:
                 verb = "URL checked" if any(r.get("scope") == "retrieval" for r in entry_receipts) else "Recorded"
@@ -1492,7 +1496,13 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                            clean(check.get("note") or check.get("limits")) if detailed else ""]
                 details.extend(p for p in summary if p and not any(d.startswith(p) for d in details if d))
             if details:
-                attribute = f' data-field-source="{escape(sid)}"' if (sid in fields or sid in earlier_fields) and index < len(sources) - 1 else f' data-work-source="{escape(sid)}"' if detailed else ""
+                # Compact cards keep the sources and dates. The detailed record
+                # also includes machine-readable IDs for each field review.
+                attribute = ""
+                if detailed and (sid in fields or sid in earlier_fields) and index < len(sources) - 1:
+                    attribute = f' data-field-source="{escape(sid)}"'
+                elif detailed:
+                    attribute = f' data-work-source="{escape(sid)}"'
                 observations.append(f'<small{attribute}>{escape(" · ".join(dict.fromkeys(p for p in details if p)))}</small>')
             if record_quote_html and sid and sid == quote_source:
                 observations.append(record_quote_html)
@@ -1521,7 +1531,7 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
     return record_quote_html + ("<ul>" + "".join(lines) + "</ul>" if lines else "")
 
 
-def work_terms_html(research, route, employer, detailed=True, more_requirements=(), primary_action_url=None):
+def work_terms_html(research, route, employer, detailed=True, more_requirements=(), primary_action_url=None, *, directory=False):
     """One native source disclosure; a replaced original URL remains in its history."""
     label = "More requirements, terms &amp; sources" if more_requirements else "Terms &amp; sources"
     parts = [f'<details class="work-terms"><summary>{label}</summary>']
@@ -1567,7 +1577,7 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
         parts.append('<ul>' + "".join(f'<li>{escape(f"{text} ({join_words(labels)})")}' for text, labels in reviews.items()) + '</ul>')
     if route.get("as_of") and (detailed or route["as_of"] != "undated"):
         parts.append('<p>Terms recorded · ' + escape(format_date(route["as_of"]) if route["as_of"] != "undated" else "date not stated"))
-    parts.append(work_source_lines(research, route, employer, detailed, primary_action_url))
+    parts.append(work_source_lines(research, route, employer, detailed, primary_action_url, directory=directory))
     disposition = (route.get("editorial_review") or {}).get("disposition") or {}
     if detailed and disposition.get("note"): parts.append('<p>' + escape(clean(disposition["note"])))
     parts.append('</details>')
@@ -2159,8 +2169,8 @@ def work_table(research, rows, names, key, *, include_kind=True, ordered_ids=Non
         out[r["id"]] = (f'<li class="work-listing" id="{rid}" tabindex="-1" data-work-route="{rid}"{arrangement_attr}>'
                         f'<div class="work-heading"><span class="work-company" id="{company_label}">{escape(company)}</span>{tag}'
                         f'<h3><a href="/company/{escape(cid)}/#{rid}" aria-describedby="{company_label}">{escape(role)}</a></h3></div>{offer_html}'
-                        f'<p class="work-reviewed">{review_html}<div class="work-listing-conditions">{work_conditions(r, include_kind=include_kind)}</div>'
-                        f'{action_html}{work_terms_html(research, r, company, detailed=False, primary_action_url=destination)}')
+                        f'<p class="work-reviewed">{review_html}<div class="work-listing-conditions">{work_conditions(r, include_kind=include_kind, directory=True)}</div>'
+                        f'{action_html}{work_terms_html(research, r, company, detailed=False, primary_action_url=destination, directory=True)}')
     if ordered_ids is not None and (len(ordered_ids) != len(out) or set(ordered_ids) != out.keys()):
         raise ValueError(f"Work card membership differs from the browser's {key} group")
     render_order = out if ordered_ids is None else ordered_ids
@@ -2503,7 +2513,9 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     destination.mkdir(parents=True, exist_ok=True)
     (destination / 'static-pages.css').write_text(STYLE, encoding='utf-8')
     publication = read_json(root / "data/editorial-release.json") or {}
-    publication_as_of = publication.get("publication_as_of") if publication.get("canonical_dataset_version") == data["dataset_version"] else data.get("meta", {}).get("as_of")
+    if publication.get("canonical_dataset_version") != data["dataset_version"]:
+        publication = {}
+    publication_as_of = publication.get("publication_as_of") or data.get("meta", {}).get("as_of")
     research = Research(data, read_js_object(root / "web/app.js", "FINANCIAL_HEADLINES"), read_json(root / "data/source-updates.json"),
                         say=public_wording(data, load_copy_edits(root / "web/app.js")), health=link_health_index(link_health), publication_as_of=publication_as_of)
     # A company page with dated events changes when the events are reviewed, so its lastmod follows that review too.
@@ -2516,7 +2528,9 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     names = {c["id"]: clean(c["name"]) for c in companies}
     routes = [r for r in (work_data or {}).get("routes", []) if isinstance(r, dict) and r.get("company_id") in names]
     reviewed = [e.get("reviewed_on") for e in editorial_by_id.values()]
-    written, entries = [], [(f"{ORIGIN}/", latest(research.as_of, SITE_REVISED) or research.as_of)]
+    # The homepage shows counts and work examples from this editorial release.
+    home_modified = latest(research.as_of, SITE_REVISED, publication.get("as_of")) or research.as_of
+    written, entries = [], [(f"{ORIGIN}/", home_modified)]
     company_entries = []
     for company in companies:
         cid = company["id"]

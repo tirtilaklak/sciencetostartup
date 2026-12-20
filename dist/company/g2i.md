@@ -3,7 +3,7 @@ title: "G2i"
 description: "G2i supplies experienced engineers who build AI practice tasks and training data. Their work also includes AI testing."
 canonical: "https://sciencetostartup.com/company/g2i/"
 url: "https://sciencetostartup.com/company/g2i/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-19"
 ---
 
 # G2i
@@ -70,7 +70,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Senior Software Engineer, AI Training** Listed on employer boardPay: $100–$200 / hour. Where: Remote worldwide where supported. Terms checked 22 Nov 2026Specific listing · Contract work10–20 hours/week, flexible · Ongoing projects of about two weeks to a few months each.Senior, staff or principal software engineer. TypeScript/JavaScript or Python, coding-agent experience and English at B2 or higher. · One take-home exercise with a recorded walkthrough. No interview.
+- **Senior Software Engineer, AI Training** Listed on employer boardPay: $100–$200 / hour. Where: Remote worldwide where supported. Terms checked 19 Dec 2026Specific listing · Contract work10–20 hours/week, flexible · Ongoing projects of about two weeks to a few months each.Senior, staff or principal engineer, or equivalent experience. Strong TypeScript, JavaScript or Python skills. · Experience with Codex, Claude Code or Cursor. Written and spoken English at B2 or higher. · One take-home exercise with a recorded walkthrough. No interview.
 
   **Terms & sources**
 
@@ -78,15 +78,15 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Start depends on passing the assessment and an open project seat.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded. The G2i board lists this exact role and its application URL. (application destination)Reviewed 22 Nov 2026 · Source evidence recorded. The role body quotes $100–$200 per hour, depending on experience and location. (pay)Reviewed 22 Nov 2026 · Source evidence recorded. The listing says remote worldwide and notes that some locations may be unsupported. (location)Reviewed 22 Nov 2026 · Source evidence recorded. The listing specifies senior engineering experience, a relevant programming language, experience with a coding agent and English at B2 or higher. (requirements)Reviewed 22 Nov 2026 · Source evidence recorded. The listing specifies one take-home exercise with a recorded walkthrough and no interview. (assessment)Reviewed 22 Nov 2026 · Source evidence recorded. The listing specifies a flexible 10–20 hours per week. (commitment)Reviewed 22 Nov 2026 · Source evidence recorded. The listing describes ongoing work on projects lasting about two weeks to a few months each. (duration)
+  - Reviewed 19 Dec 2026 · Source evidence recorded. The G2i board lists this exact role and its application URL. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. The role body quotes $100–$200 per hour, depending on experience and location. (pay)Reviewed 19 Dec 2026 · Source evidence recorded. The listing says remote worldwide and notes that some locations may be unsupported. (location)Reviewed 19 Dec 2026 · Source evidence recorded. The listing specifies senior engineering experience, a relevant programming language, experience with a coding agent and English at B2 or higher. (requirements)Reviewed 19 Dec 2026 · Source evidence recorded. The listing specifies one take-home exercise with a recorded walkthrough and no interview. (assessment)Reviewed 19 Dec 2026 · Source evidence recorded. The listing specifies a flexible 10–20 hours per week. (commitment)Reviewed 19 Dec 2026 · Source evidence recorded. The listing describes ongoing work on projects lasting about two weeks to a few months each. (duration)
 
   Terms recorded · 22 Nov 2026
 
-  - [G2i’s public job board](https://api.ashbyhq.com/posting-api/job-board/g2i?includeCompensation=true)G2i · Official careers board · Recorded 22 Nov 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewed
+  - [G2i’s public job board](https://api.ashbyhq.com/posting-api/job-board/g2i?includeCompensation=true)G2i · Official careers board · Recorded 22 Nov 2026 · Earlier source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewedSenior Software Engineer, AI Training · G2i · Recorded 19 Dec 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewed · HTTP 200
 
     > $100-$200/hour depending on experience and location
 
-    [Official role description](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1)G2i · Published 22 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[View official application](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1/application)G2i · Application checked · URL checked 22 Nov 2026 · HTTP 200Application check · 22 Nov 2026 · HTTP 200 · Readable · The page displayed Submit Application. Application acceptance is unconfirmed.
+    [Official role description](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1)G2i · Published 22 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[View official application](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1/application)G2i · Application checked · URL checked 22 Nov 2026 · HTTP 200G2i application form · G2i · URL checked 19 Dec 2026 · HTTP 200Application check · 19 Dec 2026 · HTTP 200 · Readable · The application form loaded. Acceptance is unconfirmed.
 
   [Read role details](https://jobs.ashbyhq.com/g2i/7c54f48a-bd33-491a-8130-f1c9b1dfccb1)
 

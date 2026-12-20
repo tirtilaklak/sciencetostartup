@@ -33,20 +33,48 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
     def test_release_binds_exact_work_bytes_and_unchanged_frozen_canonical(self):
         self.assertEqual(hashlib.sha256((ROOT / "data/canonical.json").read_bytes()).hexdigest(),
                          "948e69229fa24a4a1e6b5eed6d9c11570568a3c05bf9512e442d19611061a061")
-        self.assertEqual(self.release["release_id"], "2026-11-22.10")
-        self.assertEqual(self.release["as_of"], "2026-11-22")
-        self.assertEqual(self.release["publication_as_of"], "2026-11-22T23:57:15Z")
+        self.assertEqual(self.release["release_id"], "2026-12-19.1")
+        self.assertEqual(self.release["as_of"], "2026-12-19")
+        self.assertEqual(self.release["publication_as_of"], "2026-12-19T20:16:56Z")
         self.assertEqual(self.release["work_routes_sha256"],
-                         "70c1e632b03320591cee3d54b52b5fe74c6c1962326c82605890b5973911deb7")
+                         "bb13c368f2510b7acddd2c0eba89b655cf90846f58a6c7e2fa1379f906510fec")
         self.assertEqual(hashlib.sha256((ROOT / "data/work-routes.json").read_bytes()).hexdigest(),
                          self.release["work_routes_sha256"])
         validate_editorial_release(self.work, self.release, self.canonical)
         counts = editorial_counts(self.work)
         self.assertEqual(counts["records"], 136)
-        self.assertEqual(counts["work_routes"], 73)
-        self.assertEqual(counts["named_listings"], 52)
-        self.assertEqual(counts["past_other_records"], 30)
-        self.assertEqual(counts["other_company_jobs"], 10)
+        self.assertEqual(counts["work_routes"], 69)
+        self.assertEqual(counts["named_listings"], 48)
+        self.assertEqual(counts["past_other_records"], 37)
+        self.assertEqual(counts["career_pages"], 22)
+        self.assertEqual(counts["other_company_jobs"], 8)
+
+    def test_december_missing_roles_require_both_board_and_exact_posting_evidence(self):
+        for slug in ("business-operations-generalist", "corporate-counsel", "quality-control-lead", "research-program-manager"):
+            route = self.routes["afterquery.work." + slug]
+            review = route["editorial_review"]
+            before = prior_values(route, "source-review-2026-12-19")
+            self.assertEqual((before["status"], route["status"]), ("listed", "historical"))
+            self.assertFalse(route["listed_on_current_company_board"])
+            self.assertEqual([a["url"] for a in review["actions"]], [AFTERQUERY_CAREERS])
+            receipts = {r["url"]: r for r in review["receipts"] if r["checked_on"] == "2026-12-19"}
+            for url in (route["url"], route["url"].removesuffix("/application")):
+                self.assertEqual(receipts[url]["http_status"], 404)
+            for url in (AFTERQUERY_BOARD, AFTERQUERY_CAREERS):
+                self.assertEqual(receipts[url]["reviewed_fields"], ["destination"])
+                self.assertIn(route["url"].split("/")[-2], " ".join(receipts[url]["evidence"]))
+
+    def test_december_pay_changes_keep_target_cash_distinct_and_recommendations_out_of_hourly_sort(self):
+        engineer = self.routes["afterquery.work.software-engineer-marketplace"]
+        manager = self.routes["afterquery.work.research-technical-program-manager"]
+        self.assertEqual(engineer["pay_label"], "$250,000–$350,000 annual salary")
+        self.assertEqual(manager["pay_label"], "$140,000–$220,000 annual target cash")
+        self.assertIn("$250,000–$450,000", manager["pay_context"])
+        self.assertEqual(manager["pay_terms"]["unit"], "conflicting")
+        for slug in ("study-participant", "expert-network"):
+            terms = self.routes["prolific.work." + slug]["pay_terms"]
+            self.assertFalse(terms["hourly_comparable"])
+        self.assertIn("every two weeks", self.routes["invisible.work.meridial-network"]["pay_context"])
 
     def test_security_and_people_keep_exact_retrievals_and_prior_forms_separate(self):
         exact_roles = {
@@ -150,7 +178,7 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         description = "https://terac.com/opportunities/TKd76RUIQxw3wy-x"
         start = "https://terac.com/apply/start/58b90b6b-a97d-478e-817c-6666a230e213"
         self.assertEqual((shopping["status"], shopping["url"], shopping["pay_label"], shopping["hours"]),
-                         ("listed", description, "$30 / hour", "20+ hours/week"))
+                         ("closed", description, "$30 / hour", "20+ hours/week"))
         self.assertEqual(shopping["arrangements"], ["remote"])
         self.assertEqual(shopping["engagement_type"], "contract")
         self.assertEqual(shopping["pay_terms"], {"unit": "hour", "hourly_comparable": True, "basis": "hour", "currency": "USD"})
@@ -162,6 +190,11 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         self.assertEqual((pay_receipt["url"], pay_receipt["checked_on"], pay_receipt["approved"]),
                          (description, "2026-11-22", True))
         self.assertIn("pay", pay_receipt["reviewed_fields"])
+        self.assertEqual(review["status_review"]["state"], "listing_closed")
+        self.assertEqual(shopping["last_route_check"]["review_signals"], ["explicitly_closed"])
+        self.assertEqual(shopping["last_route_check"]["date"], "2026-12-19")
+        self.assertEqual([a["purpose"] for a in review["actions"]], ["archived_listing", "career_board"])
+        self.assertEqual(prior_values(shopping, "source-review-2026-12-19")["status"], "listed")
         check = shopping["last_route_check"]["application_check"]
         self.assertEqual((check["url"], check["http_status"], check["retrieval_reason"]),
                          (start, 200, "application_start_requires_linkedin"))
@@ -256,8 +289,11 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
                 row = self.routes[rid]
                 self.assertIn(currency, row["source_quote"])
                 self.assertEqual(row["pay_terms"]["currency"], currency)
-                self.assertEqual(row["field_reviews"]["pay"]["basis"], "stored_evidence")
-                self.assertEqual(row["field_reviews"]["pay"]["reviewed_on"], "2026-10-28")
+                previous = prior_values(row, "source-review-2026-12-19")["field_reviews"]["pay"]
+                self.assertEqual(previous["basis"], "stored_evidence")
+                self.assertEqual(previous["reviewed_on"], "2026-10-28")
+                self.assertEqual(row["field_reviews"]["pay"]["basis"], "direct_source")
+                self.assertEqual(row["field_reviews"]["pay"]["reviewed_on"], "2026-12-19")
                 self.assertEqual(row["terms_checked_on"], "2026-10-28")
                 self.assertTrue(all(r["checked_on"] != "2026-11-18"
                                     for r in row["editorial_review"]["receipts"]))
@@ -277,6 +313,15 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         row = self.routes["ooak.work.data-quality-specialist"]
         employer_url = "https://ooakdata.com/careers?job_id=114405#job"
         original_url = "https://www.ycombinator.com/companies/ooak-data/jobs/Gr7Gc1x-data-quality-specialist"
+        self.assertEqual(row["status"], "historical")
+        self.assertFalse(row["listed_on_current_company_board"])
+        self.assertEqual(row["last_route_check"]["result"], "official_role_not_found")
+        self.assertEqual(row["last_route_check"]["date"], "2026-12-19")
+        self.assertEqual([a["url"] for a in row["editorial_review"]["actions"]], ["https://ooakdata.com/careers"])
+        self.assertIn("None of the ten roles", row["availability_note"])
+        # The recorded November listing and all three application checks survive the archive change.
+        prior = prior_values(row, "source-review-2026-12-19")
+        row = {**row, **prior, "editorial_review": {**row["editorial_review"], "actions": prior["actions"]}}
         self.assertEqual(row["status"], "listed")
         self.assertEqual(row["route_kind"], "named_listing")
         self.assertTrue(row["listed_on_current_company_board"])
@@ -371,6 +416,8 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
                 field_review = row["field_reviews"][field]
                 if rid == "mercor.work.expert-network":
                     field_review = prior_values(row, "w1-correction-2026-11-22")["field_reviews"][field]
+                if rid == "aixi.work.machine-learning-research-scientist":
+                    field_review = prior_values(row, "source-review-2026-12-19")["field_reviews"][field]
                 self.assertEqual(field_review["reviewed_on"], "2026-11-18")
                 self.assertEqual(field_review["source_ids"], [receipt["source_id"]])
                 self.assertEqual(row["last_link_check"]["date"], "2026-10-28")
@@ -424,7 +471,7 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         self.assertIn("does not establish that Polaris closed", rws["availability_note"])
         invisible = self.routes["invisible.work.full-stack-trainer"]
         self.assertIn("were not tested", invisible["availability_note"])
-        self.assertEqual(invisible["field_reviews"]["pay"]["reviewed_on"], "2026-10-28")
+        self.assertEqual(invisible["field_reviews"]["pay"]["reviewed_on"], "2026-12-19")
         old = prior_values(invisible, "correction-2026-11-18")
         self.assertIn("could not be loaded", old["availability_note"])
 

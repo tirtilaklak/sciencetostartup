@@ -434,28 +434,47 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-19",
         "rows": [
           {
             "label": "Benchmark announced",
             "value": "DAYJOB: Law · 18 Nov 2026",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-18"
           },
           {
             "label": "Benchmark scope",
             "value": "71 legal assignments · 2,638 synthetic files",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-18"
           },
           {
             "label": "Evidence basis",
             "value": "Company-published benchmark",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-18"
+          },
+          {
+            "label": "GLM 5.3 training study",
+            "value": "2,209 expert-built software engineering tasks · Surge AI report dated 7 Dec 2026",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Score on Surge AI’s sudo L7 benchmark",
+            "value": "14.4% before training and 30.3% after training · company-reported",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
           }
         ],
         "sources": [
@@ -466,6 +485,15 @@
             "observed_on": "2026-11-18",
             "response_sha256": "da70d5e74fe6dfa19d5fd6e6f4090538d42b77247d3e738bc06066ff505fb931",
             "locator": "Article date; Introducing DAYJOB: Law; Complex environments. Messy evidence.; text.txt lines 19–23,42,57",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://surgehq.ai/blog/teaching-engineering-judgment-glm-5-3",
+            "title": "Passing the Tests Isn't the Job: Training GLM 5.3 for Engineering Judgment",
+            "published_on": "2026-12-07",
+            "observed_on": "2026-12-19",
+            "response_sha256": "cac65418473faa20e5e77711cf9f31c9264cceea24d1e8316b71403d6622bb13",
+            "locator": "Visible publication date and article metadata. Summary and training data sections. Scores refer to Surge’s own sudo L7 benchmark.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -624,7 +652,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-29",
+        "reviewed_on": "2026-12-19",
         "rows": [
           {
             "label": "Funding announced",
@@ -657,6 +685,22 @@
               0
             ],
             "reviewed_on": "2026-11-29"
+          },
+          {
+            "label": "Project pauses reported on 17 Dec 2026",
+            "value": "Temporary pause on a small subset of projects during a security review, according to Mercor",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Project status",
+            "value": "No individual projects or confirmed restart dates in the announcement",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
           }
         ],
         "sources": [
@@ -668,6 +712,15 @@
             "response_sha256": "1eec86e12d8b0dceb958df1b00c313453f61b73abfacef466405422dc17c36d9",
             "locator": "Article date; Investing in our next chapter, first paragraph; retained text.txt lines 9 and 34",
             "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.mercor.com/blog/update-from-mercor-december-17/",
+            "title": "Update from Mercor - December 17",
+            "published_on": "2026-12-17",
+            "observed_on": "2026-12-19",
+            "response_sha256": "8cabe366cb307b072c9926627a848200d3272f04c23b8eba43ce3af97794d57c",
+            "locator": "CEO statement on customer projects during the security review. The direct request returned HTTP 403. The indexed company statement was reviewed.",
+            "content_kind": "web_tool_text_excerpt"
           }
         ]
       }
@@ -837,28 +890,55 @@
         }
       ],
       "current_facts": {
-        "reviewed_on": "2026-11-19",
+        "reviewed_on": "2026-12-19",
         "rows": [
           {
             "label": "Company update",
             "value": "18 Nov 2026 · flow qc",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-19"
           },
           {
             "label": "Stated screening scope",
             "value": "Benchmark contamination and duplicate tasks",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-19"
           },
           {
             "label": "Evidence basis",
             "value": "Company-described capability",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-19"
+          },
+          {
+            "label": "Data licensing policy published",
+            "value": "5 Dec 2026 · micro1’s stated policy for company data partnerships",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Partner review",
+            "value": "Consent and licensing rights, including when partners provide assurances",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Excluded material",
+            "value": "Attorney-client privileged material from law firms",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
           }
         ],
         "sources": [
@@ -869,6 +949,15 @@
             "observed_on": "2026-11-19",
             "response_sha256": "e96d9c6f0c14b30ec222f6c02afd8a29e883e519147dd2780e68d64d858615ee",
             "locator": "Article date; TL;DR; How it works; Flag. Retained text.txt lines 26–43, 52–72.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.micro1.ai/blog/company-data-partnership-principles",
+            "title": "micro1 company data partnership principles",
+            "published_on": "2026-12-05",
+            "observed_on": "2026-12-19",
+            "response_sha256": "839311006ce121663970056399e8329715e805ee911be8243ba29799ff3fddd7",
+            "locator": "Consent review and exclusion of attorney-client privileged data under the company’s partnership principles.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -1196,28 +1285,47 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-19",
         "rows": [
           {
             "label": "Open Benchmarks Grants commitment",
             "value": "$30 million · announced 7 Oct 2026 · company-stated plan",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
           },
           {
             "label": "Commitment scope",
             "value": "Cash-only amount, spending and disbursement unverified",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
           },
           {
             "label": "Currency",
             "value": "Source uses $ without an explicit currency code",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
+          },
+          {
+            "label": "Open Benchmarks Grants project",
+            "value": "KORA Bench v3 · child safety benchmark published by KORA on 14 Dec 2026",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Snorkel AI’s reported contribution",
+            "value": "Expert time for human validation and research on how to grade responses",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-19"
           }
         ],
         "sources": [
@@ -1229,6 +1337,15 @@
             "response_sha256": "4729e67fe3816aa4c914b82858c5a4a05251c25f2f380a3633c83091497f04ea",
             "content_kind": "raw_http_body",
             "locator": "Opening announcement of a $30M commitment; 7 October 2026 publication date. Support types and application details."
+          },
+          {
+            "url": "https://snorkel.ai/blog/kora-bench-v3-ai-child-safety-benchmark/",
+            "title": "KORA Bench v3: AI Child Safety Benchmark Results | Snorkel AI",
+            "published_on": "2026-12-18",
+            "observed_on": "2026-12-19",
+            "response_sha256": "cf939aee8ddbd74e338c63be5b266be0919f91b5231e9f94c031a9cad875ef5a",
+            "locator": "Opening release date and KORA authorship. Snorkel AI support statement on expert validation and rubric alignment.",
+            "content_kind": "raw_http_body"
           }
         ]
       }
@@ -5201,7 +5318,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-19",
         "rows": [
           {
             "label": "Reporting scope",
@@ -5212,7 +5329,31 @@
             "reviewed_on": "2026-11-25"
           },
           {
-            "label": "Expected FY2026 group revenue",
+            "label": "FY2026 group revenue",
+            "value": "£701.1 million · up 2% year over year · year ended 30 Sep 2026",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "FY2026 Generate segment revenue",
+            "value": "£173.7 million · up 24% year over year · includes TrainAI and content technology",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "FY2026 group loss before tax",
+            "value": "£31.1 million · reported loss",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "October forecast for FY2026 group revenue",
             "value": "About £700 million · unaudited expectation",
             "source_indexes": [
               0
@@ -5264,6 +5405,15 @@
             "response_sha256": "4134e0210776a33cbc4b783a273cbd3ba59a1bc0af74b487deb5b76629b1a591",
             "content_kind": "raw_http_body",
             "locator": "text.txt lines125–128: Acolad confirms completed acquisition of its parent Acogroup on 2 November 2026"
+          },
+          {
+            "url": "https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf",
+            "title": "RWS Holdings plc, results for the year ended 30 September 2026",
+            "published_on": "2026-12-15",
+            "observed_on": "2026-12-19",
+            "response_sha256": "4a9e25625c8929b18ab49aa3dbfa9259ae309f8a9e431f95e592fb8f7cef6cf1",
+            "locator": "Financial overview on page 1. Generate segment on page 9. Reported growth and organic constant currency growth on page 17. Segment revenue on page 32.",
+            "content_kind": "raw_http_body"
           }
         ]
       }

@@ -206,7 +206,10 @@ def operating_status_notice(context):
     target_iso = target.isoformat()
     target_label = _label(status.next_edition_date) + " at 9:00 a.m. Pacific"
     state = "the scheduled edition was delayed" if status.state == "held" else "the next edition was in preparation"
-    reasons = " ".join(REASONS[code] for code in status.reason_codes)
+    if status.reason_codes == ("research_review", "source_checks"):
+        reasons = "The research review and source checks were incomplete."
+    else:
+        reasons = " ".join(REASONS[code] for code in status.reason_codes)
     observed_iso = status.observed_on.isoformat().replace("+00:00", "Z")
     observed_day = _label(status.observed_on.date())
     observed_label = observed_day + " at " + status.observed_on.strftime("%H:%M:%S") + " UTC"
@@ -214,6 +217,8 @@ def operating_status_notice(context):
             f'<summary>As of <time datetime="{observed_iso}">{observed_day}</time>, {state}.</summary>'
             f'<p>The target was <time datetime="{target_iso}">{target_label}</time>.</p>'
             + (f'<p>{reasons}</p>' if reasons else '')
-            + f'<p>Latest published edition {_label(status.current_edition_date)} '
+            + f'<p>The latest published edition was dated {_label(status.current_edition_date)} '
             f'({escape(status.current_release_id)}).</p>'
-            f'<p class="r-meta">Status observed <time datetime="{observed_iso}">{observed_label}</time>.</p></details>')
+            + ('<p>For individual papers and company news, see the <a href="/daily/">Daily scan</a>.</p>'
+               if status.state == "held" else '')
+            + f'<p class="r-meta">Status observed <time datetime="{observed_iso}">{observed_label}</time>.</p></details>')

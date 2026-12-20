@@ -3,7 +3,7 @@ title: "State of AI Data Labs and Human Feedback"
 description: "Research on AI training data and human feedback. Find the sources behind supplier claims and learn how to evaluate a paid pilot."
 canonical: "https://sciencetostartup.com/research/state-of-ai-data-labs/"
 url: "https://sciencetostartup.com/research/state-of-ai-data-labs/"
-last-updated: "2026-11-16"
+last-updated: "2026-12-19"
 ---
 
 # State of AI Data Labs and Human Feedback
@@ -28,15 +28,17 @@ AI-assisted research with Separate AI review. Each approved assertion carries ex
 
 [Archived HTML report](https://sciencetostartup.com/publication/report.html) · [Archived report PDF](https://sciencetostartup.com/publication/report.pdf) · 15 Nov 2026 snapshot. Prepared before DOI registration.
 
-**As of November 16, 2026, the scheduled edition was delayed.**
+**As of December 19, 2026, the scheduled edition was delayed.**
 
 The target was November 16, 2026 at 9:00 a.m. Pacific.
 
-Research review was still in progress. Source checks were still in progress.
+The research review and source checks were incomplete.
 
-Latest published edition November 12, 2026 (research-2026-11-12.1).
+The latest published edition was dated November 12, 2026 (research-2026-11-12.1).
 
-Status observed November 16, 2026 at 18:14:58 UTC.
+For individual papers and company news, see the [Daily scan](https://sciencetostartup.com/daily/).
+
+Status observed December 19, 2026 at 20:06:42 UTC.
 
 **In this report 12 chapters**
 

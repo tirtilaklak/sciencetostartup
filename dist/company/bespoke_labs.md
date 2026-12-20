@@ -73,32 +73,32 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Fulfillment Operations Associate** Availability unconfirmedPay: $35K–$55K / year. Where: LATAM, remote. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Staff employmentFull-timeExperience running scaled expert/contractor fulfillment, onboarding, matching, satisfaction, and retention.
+- **Fulfillment Operations Associate** Availability unconfirmedPay: $35K–$55K / year. Where: LATAM, remote. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-timeExperience running scaled expert/contractor fulfillment, onboarding, matching, satisfaction, and retention.
 
   **Terms & sources**
 
   Manage expert fulfillment, onboarding, matching and retention.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and duration)Not researched (commitment and assessment)
+  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. Official description specifies this annual base salary plus 25% performance-based bonus and equity; bonus is conditional. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and duration)Not researched (commitment and assessment)
 
   Terms recorded · date not stated
 
-  - [Fulfillment Operations Associate](https://jobs.ashbyhq.com/bespokelabs/300df43d-3ec2-4652-a2ac-de17b739d373)Bespoke Labs · Recorded 14 Oct 2026Official listing checked 28 October 2026 · bespoke_labs · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements, duration
+  - [Fulfillment Operations Associate](https://jobs.ashbyhq.com/bespokelabs/300df43d-3ec2-4652-a2ac-de17b739d373)Bespoke Labs · Recorded 14 Oct 2026Official listing checked 28 October 2026 · bespoke_labs · Recorded 28 Oct 2026 · Source for application destination, location, requirements, duration · Earlier source for pay[Fulfillment Operations Associate · pay terms](https://api.ashbyhq.com/posting-api/job-board/bespokelabs?includeCompensation=true)Bespoke Labs · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $35,000 – $55,000 USD / year
 
   [View role](https://jobs.ashbyhq.com/bespokelabs/300df43d-3ec2-4652-a2ac-de17b739d373)
-- **MTS, Post-Training**Pay: $300K–350K base. Where: On-site preferred · remote considered. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Specific listing · Staff employment
+- **MTS, Post-Training**Pay: $300K–350K base. Where: On-site preferred · remote considered. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employment
 
   **Terms & sources**
 
   Enterprise post-training research and engineering.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
+  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. Official description specifies this annual base salary plus 25% performance-based bonus and equity; bonus is conditional. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [MTS, Post-Training (Enterprise)](https://jobs.ashbyhq.com/bespokelabs/68f40af2-e6a4-4b25-9263-3463d4e87cd4)Bespoke Labs · Recorded 12 Oct 2026Official listing checked 28 October 2026 · bespoke_labs · Recorded 28 Oct 2026 · Source for application destination, pay, location
+  - [MTS, Post-Training (Enterprise)](https://jobs.ashbyhq.com/bespokelabs/68f40af2-e6a4-4b25-9263-3463d4e87cd4)Bespoke Labs · Recorded 12 Oct 2026Official listing checked 28 October 2026 · bespoke_labs · Recorded 28 Oct 2026 · Source for application destination, location · Earlier source for pay[MTS, Post-Training · pay terms](https://api.ashbyhq.com/posting-api/job-board/bespokelabs?includeCompensation=true)Bespoke Labs · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $300,000 – $350,000 USD / year
 

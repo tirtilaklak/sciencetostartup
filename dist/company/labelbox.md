@@ -119,23 +119,23 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Alignerr mechanical engineer**Pay: $35–60 / hour. Where: Remote · country eligibility requires confirmation. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 22 Nov 2026)Hourly or accepted tasks; rejected tasks may be unpaidSpecific listing · Contract work10–40 hours/week advertisedMaster’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
+- **Alignerr mechanical engineer**Pay: $35–60 / hour. Where: Remote · country eligibility requires confirmation. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Hourly or accepted tasks; rejected tasks may be unpaidSpecific listing · Contract work10–40 hours/week advertisedMaster’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
 
   **Terms & sources**
 
   Apply mechanical-engineering expertise to freelance AI projects.
 
-  Assignments can pay hourly or per accepted task; rejected tasks can be unpaid.
+  This listing specifies an hourly contract. Alignerr’s general payment FAQ also covers work paid per accepted task.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and commitment)Not researched (duration and assessment)
+  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. The mechanical engineering posting specifies an hourly contract at $35–$60 an hour. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and commitment)Not researched (duration and assessment)
 
   Terms recorded · date not stated
 
-  - [Mechanical engineering listing](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)www.alignerr.com · Recorded 12 Oct 2026Official listing checked 28 October 2026 · labelbox · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  - [Mechanical engineering listing](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)www.alignerr.com · Recorded 12 Oct 2026Official listing checked 28 October 2026 · labelbox · Recorded 28 Oct 2026 · Source for application destination, location, requirements, commitment · Earlier source for payPublic source retrieval for editorial calibration · labelbox · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Alignerr mechanical engineer · pay terms · Alignerr · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
     > $35-60/hr
 
-    Public source retrieval for editorial calibration · labelbox · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.[Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)intercom.help · Published 16 Apr 2026 · Recorded 23 Oct 2026
+    [Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)intercom.help · Published 16 Apr 2026 · Recorded 23 Oct 2026
 
   [View role](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)
 

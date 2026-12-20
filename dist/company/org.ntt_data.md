@@ -12,7 +12,7 @@ Current company profile
 
 
 
-[Official website](https://www.nttdata.com/)
+[Official website](https://www.nttdata.com/global/en/)
 
 Current directory addition · Offering sources checked 19 Nov 2026
 
@@ -47,6 +47,13 @@ From [NTT Data on Wikipedia](https://en.wikipedia.org/wiki/NTT_Data) by [Wikiped
    Observed 19 Nov 2026
 
    `SHA-256 9c4b6175a9064713a1f8c1653cea5a62f6c8bfc13554f5768536c9d664d7be3a`
+4. [Home | NTT DATA Group](https://www.nttdata.com/global/en/)
+
+   Global English homepage and corporate profile link.
+
+   Observed 19 Dec 2026
+
+   `SHA-256 786952868056b27960bae8deb860838fbacc5cd31eca8307fd7b298f8fe26200`
 
 Wikipedia revision 2026-09-11T12:48:48Z · Observed 19 Nov 2026
 

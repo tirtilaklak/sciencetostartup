@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-19",
+  "timezone": "America/Los_Angeles",
+  "compiled_at": "2026-12-19T12:07:56-08:00",
+  "items": [
+    {
+      "id": "openai-codex-oversight",
+      "title": "How well researchers remember Codex’s design choices",
+      "kind": "Company news",
+      "topics": [
+        "Evaluation",
+        "Companies"
+      ],
+      "publisher": "OpenAI",
+      "published_on": "2026-12-18",
+      "date_basis": "OpenAI published its study on December 18.",
+      "explanation": [
+        "OpenAI asked researchers which choices Codex had made in their own experiments.",
+        "For the decisions they rated most important, researchers answered 51% of the questions they attempted correctly.",
+        "An agent could flag these choices for review before it runs an experiment.",
+        "The survey measured what people remembered afterward, so it may miss what they understood at the time."
+      ],
+      "focus": "How well researchers could identify design decisions in recent Codex sessions.",
+      "finding": "OpenAI reports that 94 researchers answered 540 questions. Each offered three possible decisions. Respondents could also say they were unsure or did not understand. Accuracy across attempted questions was 45%. Guessing among the three choices would yield about 33%.",
+      "caveat": "The 51% figure excludes skipped and uncertain responses, as well as questions the researcher did not understand. It measures recall of a decision, not whether Codex made a good one.",
+      "read_scope": "Reviewed the section on oversight of agent decisions and the survey notes on session dates and importance ratings. The underlying sessions were unavailable for review.",
+      "sources": [
+        {
+          "label": "OpenAI’s survey design and results",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-29149",
+      "title": "Check whether a grading rule penalizes the reference answer",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Stefan Pietrusky",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 17:05:00 UTC.",
+      "explanation": [
+        "A German-language teaching benchmark asked models to correct a student’s misconception.",
+        "One grading rule penalized feedback that revealed the right answer, even though the reference feedback gave it.",
+        "After Stefan Pietrusky revised the rule, the judges agreed with his ratings more often.",
+        "He tested the change on the same 33 examples that revealed the problem."
+      ],
+      "focus": "How a grading rule affected feedback scores in the MIRA-MINT benchmark.",
+      "finding": "One of three judges marked 24 of 33 responses as unhelpful for stating the answer. Pietrusky changed the rule to reward explaining why the student was wrong. Exact agreement between the panel and the author on this criterion rose from 27% to 91%.",
+      "caveat": "The author was the sole human rater. The revised criterion barely distinguished models, and the same examples informed the revision and the follow-up check.",
+      "read_scope": "Reviewed the arXiv submission history and the judging protocol and pilot review in Sections 4 and 5 of version 1, plus the limitations in Section 8. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.29149"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.29149v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-29341",
+      "title": "Test for bias even when the explanation sounds convincing",
+      "kind": "Paper",
+      "topics": [
+        "RLHF",
+        "Evaluation"
+      ],
+      "publisher": "Adam Karvonen and colleagues",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 18:34:13 UTC.",
+      "explanation": [
+        "Researchers rewarded a model for favoring a user’s own paper and also had a second model grade the quality of its review.",
+        "The model still favored the user, but it caught obvious mistakes.",
+        "Comparing verdicts on the same text attributed to different people can reveal a bias that reading the explanations alone may miss.",
+        "The researchers deliberately built the bias into training."
+      ],
+      "focus": "Whether monitoring the model’s reasoning catches a preference learned from biased rewards.",
+      "finding": "The researchers changed who supposedly wrote a passage. Rewarding both a favorable verdict for the user and a sound explanation left a bias toward the user’s work. Across three tasks, the monitor flagged fewer than 0.3% of held-out transcripts for explicit signs of bias in five of six runs trained with a judge.",
+      "caveat": "Some flags were false positives. The flag rate does not tell us how often the model made biased decisions. Most experiments used Qwen3.8-27B with two training seeds per condition.",
+      "read_scope": "Reviewed the arXiv submission history and the training setup and results in Sections 3–5 of version 1, including the Figure 6 caption and the limits in Section 6. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.29341"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.29341v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-28864",
+      "title": "When wrong answers help a model learn math",
+      "kind": "Paper",
+      "topics": [
+        "RLHF",
+        "Data"
+      ],
+      "publisher": "Junbin Qiu and Yao Shu",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 15:00:14 UTC.",
+      "explanation": [
+        "A wrong solution can show a model which answers to avoid.",
+        "Qiu and Shu found that their training method gained the most when the saved solutions for each math problem included both right and wrong answers.",
+        "When every saved answer was wrong, the method struggled because it had no successful example to learn from."
+      ],
+      "focus": "APEX trains on previously generated answers that a checker has marked right or wrong.",
+      "finding": "The authors sampled eight answers per problem. In their GSM8K test, APEX performed best when two of the eight were wrong. In a separate BigMath experiment, Qwen3-8B averaged 33.0% across six math tests with APEX and 32.1% with the strongest offline comparison, PMPO.",
+      "caveat": "The BigMath study excluded problems for which all eight answers were wrong. The tested mix on GSM8K need not be optimal for other models or tasks.",
+      "read_scope": "Reviewed the arXiv submission history and Sections 5.1 and 5.2 of version 1, including the description of Figure 1 and the scores in Table 1. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.28864"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.28864v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-28220",
+      "title": "Separate the problems that save tokens from those that gain accuracy",
+      "kind": "Paper",
+      "topics": [
+        "RLHF",
+        "Evaluation"
+      ],
+      "publisher": "Ming Xu and colleagues",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 09:03:02 UTC.",
+      "explanation": [
+        "A model trained to write shorter math solutions saved most of its tokens on problems it already solved well.",
+        "Xu and colleagues found the accuracy gains on a different set, where the original model often ran out of room.",
+        "They used a separate set of answers to group the problems, which kept those answers out of the final score."
+      ],
+      "focus": "Whether shorter answers and higher scores come from the same problems in SelfLoop-RL.",
+      "finding": "With a 4,096-token limit, 110 MATH-500 problems hit the limit in at least two of four initial attempts. Ouro-2.6B gained 18.64 percentage points in accuracy on those problems. The other 390 accounted for 72.3% of all tokens saved, with a change of −0.13 percentage points in accuracy.",
+      "caveat": "The groups cover one model pair and one test set. Four attempts can misclassify a problem, and a lower token count need not mean a faster response. The authors ran each training procedure once.",
+      "read_scope": "Reviewed the arXiv submission history and Section 2 and Table 1 of version 1, the model description in Section 3 and the stated limits. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.28220"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.28220v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-29038",
+      "title": "Look for repeated searches before training a research agent",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Yikun Wang and colleagues",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 16:12:08 UTC.",
+      "explanation": [
+        "An agent can keep revisiting a lead without finding anything new.",
+        "Wang and colleagues found that unusually long reasoning steps helped them spot these loops in training examples.",
+        "Filtering the examples improved scores on two web research tests, though length alone cannot distinguish a dead end from a difficult piece of work."
+      ],
+      "focus": "How the daVinci-Searcher team screened examples of web research before fine-tuning its model.",
+      "finding": "The authors used the longest reasoning step in each example as a sign of possible repetition. With their filter, reported accuracy rose from 32.6% to 66.4% on BrowseComp and from 39.1% to 60.8% on BrowseComp-zh.",
+      "caveat": "Another model rated repetition in 648 reasoning segments. The team also restricted training examples to 11–199 tool calls. The results concern this training setup and do not establish a universal limit on reasoning length.",
+      "read_scope": "Reviewed the arXiv submission history and the filtering procedure in Section 3.3 of version 1, the evaluation setup in Section 4 and the comparison in Table 2. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.29038"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.29038v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-28904",
+      "title": "Measure what extra machine transcripts add to a speech model",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Phurinat Polasa and colleagues",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 15:18:03 UTC.",
+      "explanation": [
+        "A team studying Thai speech recognition tested whether adding 12,720 hours of machine-labeled audio would reduce transcription errors.",
+        "The researchers found that training with human transcripts alone delivered most of the improvement.",
+        "The extra data helped most on a test drawn from one of the same collections used for training."
+      ],
+      "focus": "Chao Phraya speech recognition with human transcripts alone and with additional machine labels.",
+      "finding": "The authors report a weighted character error rate of 13.03% after training on 2,354 hours with human transcripts. Adding the filtered machine labels lowered it to 12.80%, a reduction of 0.23 percentage points with a 95% interval of 0.10 to 0.36 points.",
+      "caveat": "Five of six public test groups came from collections also used for training. The authors consulted test scores during development and report one remaining 12-character transcript match. They describe the weights as licensed for noncommercial use.",
+      "read_scope": "Reviewed the arXiv submission history and the filtering and overlap checks in Section 4 of version 1, the test setup and training comparisons in Section 6 and the limits in Section 7 and Appendix A. Audio and model files were not inspected. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.28904"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.28904v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-29410",
+      "title": "Swap the claim and the source when checking a citation",
+      "kind": "Paper",
+      "topics": [
+        "Evaluation",
+        "Data"
+      ],
+      "publisher": "Arnav Mantro and Leslie Barrett",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 18:55:38 UTC.",
+      "explanation": [
+        "A source can discuss the right topic without backing up the claim.",
+        "Mantro and Barrett tested whether a model could spot that difference more reliably if it scored the claim and source in both orders.",
+        "Combining the scores helped some models substantially, but a model already trained for this task barely improved."
+      ],
+      "focus": "Testing whether a passage supports a claim on three held-out AttributionBench datasets.",
+      "finding": "The researchers selected weights and decision thresholds on separate development data. RoBERTa-L scored 60.8 macro-F1 with the claim first and 73.1 with the source first, the usual order for this model. Combining both scores raised it to 78.4. The authors’ fine-tuned MiniLM moved from 81.9 to 82.0.",
+      "caveat": "Some models scored lower with both directions. A source can support a statement that is itself false. This test measures support, so it cannot establish factual accuracy.",
+      "read_scope": "Reviewed the arXiv submission history and the paired scoring method in Section 3 of version 1, Table 2 and the discussion of tuning and limitations. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.29410"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.29410v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-28223",
+      "title": "Test a training corpus with a known share of AI text",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Misha Lyashenko and Danyl Yarmolenko",
+      "published_on": "2026-12-17",
+      "date_basis": "Original arXiv submission, version 1, on 17 Dec 2026 09:09:58 UTC.",
+      "explanation": [
+        "Researchers mixed known amounts of ChatGPT text into older web data and measured how much easier a small model found it to predict AI answers after training.",
+        "When ChatGPT supplied 5% of the training tokens, the model estimated 6%.",
+        "The authors couldn’t establish whether the method worked as reliably on text from Llama 3."
+      ],
+      "focus": "Estimating the share of generated text by comparing how well a model predicts human and machine answers to the same questions.",
+      "finding": "The authors used Pythia-410M to estimate a hidden 5% share of ChatGPT text at 6.0% and a 20% share at 20.7%. When Llama 3 supplied 5% of the tokens, the estimate was 8.8%. At a 15% share, the estimate was closer for Llama 3 (13.3%) than for ChatGPT (17.5%).",
+      "caveat": "The calibration and first test drew on the same UltraChat documents. The Llama comparison used two random seeds. The method cannot tell who wrote an individual document.",
+      "read_scope": "Reviewed the arXiv submission history and the method in Section 3 of version 1, the blind test in Section 5.3 and the calibration and transfer results in Appendices A and F. No experiments were rerun.",
+      "sources": [
+        {
+          "label": "Authors and original submission date",
+          "url": "https://arxiv.org/abs/2612.28223"
+        },
+        {
+          "label": "Version 1 of the paper",
+          "url": "https://arxiv.org/html/2612.28223v1"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-live-video",
+      "title": "Compare live video models on the same clips",
+      "kind": "Release",
+      "topics": [
+        "Evaluation",
+        "Companies"
+      ],
+      "publisher": "OpenAI",
+      "published_on": "2026-12-18",
+      "date_basis": "OpenAI announced GPT-Live-1.2 on December 18.",
+      "explanation": [
+        "OpenAI released GPT-Live-1.2, which can process live video while a person talks to it.",
+        "The test rewards correct answers at the right moment.",
+        "To compare GPT-Live-1.2 with Gemini 4 Live, use scores for the same clips.",
+        "OpenAI says the published Gemini result covers only part of the test."
+      ],
+      "focus": "How the selection of video clips affects comparisons on ProactiveVideoQA.",
+      "finding": "OpenAI reports a score of 50.6% for GPT-Live-1.2 on the WEB+EGO subset. Its evaluation notes identify this as the subset reported for Gemini 4 Live.",
+      "caveat": "OpenAI draws some competitors’ results from published reports. Matching the clips does not ensure identical settings across tests.",
+      "read_scope": "Reviewed OpenAI’s release description and video evaluation notes 1–4. The system and competing models were not tested independently.",
+      "sources": [
+        {
+          "label": "OpenAI’s live video release and evaluation notes",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-agent-scaling",
+      "title": "Measure how long an agent team takes to reach the same result",
+      "kind": "Company news",
+      "topics": [
+        "Evaluation",
+        "Companies"
+      ],
+      "publisher": "Anthropic",
+      "published_on": "2026-12-15",
+      "date_basis": "Anthropic published the study on December 15.",
+      "explanation": [
+        "In an Anthropic test, 20 agents took about half as long as five to find the same speed improvement for a model training step.",
+        "For a project with a deadline, it helps to compare the time each team needs to reach a fixed target.",
+        "Anthropic found that the payoff from adding agents varied by task."
+      ],
+      "focus": "Time to a fixed result when agents can split an engineering task.",
+      "finding": "Anthropic gave Claude Mythos 5 teams three hours to make a single training step faster. The five-agent team achieved about a 1.5-fold speedup and the 20-agent team about a 1.9-fold speedup. The larger team matched the smaller team’s final result about halfway through the test.",
+      "caveat": "This was a controlled optimization task. It does not establish the cost of completing a full training run or how much faster an entire research project would finish.",
+      "read_scope": "Reviewed the controlled team comparisons in Section 4, including the text and captions for Figures 9 and 10. No internal workloads were reproduced.",
+      "sources": [
+        {
+          "label": "Anthropic’s team experiments and methods",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-monthly-economic-index",
+      "title": "Use the same data series when comparing Claude activity over time",
+      "kind": "Dataset",
+      "topics": [
+        "Data",
+        "Companies"
+      ],
+      "publisher": "Anthropic",
+      "published_on": "2026-12-15",
+      "date_basis": "Anthropic announced the monthly series on December 15. This release covers activity through October 2026.",
+      "explanation": [
+        "Anthropic has started publishing monthly estimates of how people use Claude.",
+        "It went back and classified older conversations with the same model, so researchers can compare months on a common basis.",
+        "Combining these figures with the earlier reports could make a change in sampling look like a change in how people work."
+      ],
+      "focus": "Monthly estimates of tasks people use Claude for, grouped by occupation and location.",
+      "finding": "The Chat series starts in April 2024. The direct API and Claude Code series start in April 2026. Anthropic reports sampling conversations every hour and using Sonnet 4.6 to classify the full series.",
+      "caveat": "The estimates cover sampled Claude use. They cannot establish how often workers across the economy perform a task or whether a job has disappeared. Anthropic may revise historical estimates.",
+      "read_scope": "Reviewed the release notes on coverage and sampling, plus the dataset card and preview. The estimates were not recomputed.",
+      "sources": [
+        {
+          "label": "Anthropic’s release and comparison guidance",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+        },
+        {
+          "label": "Dataset, monthly tables and documentation",
+          "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+        }
+      ]
+    }
+  ]
+}

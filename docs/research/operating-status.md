@@ -54,6 +54,11 @@ Known coarse reasons map to fixed public wording:
 | `source_checks` | Source checks were still in progress. |
 | `technical_checks` | Final file and website checks were still in progress. |
 
+When the only reasons are `research_review` and `source_checks`, the notice
+reads “The research review and source checks were incomplete.” This wording
+does not imply that work continued after the check. A held notice also points
+to the separate Daily scan for individual papers and company news.
+
 Use only reasons actually known at the observation. Unknown or unresolved results
 do not establish a failed review. Do not insert scores, private review text,
 candidate findings, contacts, paths, service credentials, or account/outreach

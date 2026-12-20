@@ -45,7 +45,7 @@ class EditorialWorkTests(unittest.TestCase):
                     self.assertEqual(field["basis"], "not_reviewed")
         active = self.routes["afterquery.work.product-manager"]
         self.assertEqual(active["field_reviews"]["location"]["basis"], "direct_source")
-        self.assertEqual(active["field_reviews"]["pay"]["reviewed_on"], "2026-11-22")
+        self.assertEqual(active["field_reviews"]["pay"]["reviewed_on"], "2026-12-19")
         self.assertIsNone(active["field_reviews"]["assessment"]["reviewed_on"])
         historical = self.routes["afterquery.work.research-engineer"]
         self.assertIsNone(historical["field_reviews"]["location"]["reviewed_on"])
@@ -113,7 +113,7 @@ class EditorialWorkTests(unittest.TestCase):
             self.assertEqual(row["field_reviews"][field]["reviewed_on"], receipt["checked_on"])
         self.assertEqual(row["eligibility"], "Worldwide wording")
         self.assertEqual(row["pay_label"], "£2K–£3,500 / month")
-        self.assertEqual(row["field_reviews"]["pay"]["reviewed_on"], "2026-10-28")
+        self.assertEqual(row["field_reviews"]["pay"]["reviewed_on"], "2026-12-19")
         self.assertNotIn("approved_terms_receipt_id", row["editorial_review"])
 
     def test_task_equivalents_and_mixed_pay_are_not_actual_hourly_payment(self):

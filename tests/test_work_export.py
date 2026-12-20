@@ -134,7 +134,7 @@ process.stdout.write(S2SWork.csvFor(rows, {}));
                     self.assertEqual(urls["legacy_url_purpose"], "career_board")
                     self.assertEqual(urls["current_action_purpose"], "career_board")
                     self.assertIsNone(urls["application_url"])
-        self.assertEqual(len(career_rows), 24)
+        self.assertEqual(len(career_rows), 23)
 
     def test_archived_ashby_listings_are_recoverable_apart_from_generic_boards(self):
         earlier_urls = {
@@ -205,8 +205,15 @@ process.stdout.write(S2SWork.csvFor(rows, {}));
                 exact = "https://jobs.ashbyhq.com/AfterQuery/" + job_id
                 application = exact + "/application"
                 urls = json.loads(row["original_url_details"])
-                check = json.loads(row["review_evidence"])["application_check"]
                 self.assertEqual(row["route_id"], "afterquery.work." + slug)
+                if slug == "business-operations-generalist":
+                    self.assertEqual(row["current_action_url"], "https://www.afterquery.com/careers")
+                    self.assertEqual(urls["current_action_purpose"], "career_board")
+                    self.assertEqual(row["advertised_pay"], amount)
+                    self.assertIn(application, row["source_urls"])
+                    self.assertEqual(routes[slug]["last_route_check"]["http_status"], 404)
+                    continue
+                check = json.loads(row["review_evidence"])["application_check"]
                 self.assertEqual((row["advertised_pay"], row["pay_unit"], row["currency"]), (amount, unit, "USD"))
                 self.assertEqual((row["current_action_url"], row["current_action_label"]), (exact, "Read role details"))
                 self.assertEqual(urls["current_action_purpose"], "description")
@@ -245,7 +252,7 @@ process.stdout.write(S2SWork.csvFor(rows, {}));
         rows = {r["route_id"]: r for r in self.csv_rows([r for r in self.routes if r["id"] in (shopping_id, closed_id)])}
         shopping = rows[shopping_id]
         self.assertEqual((shopping["availability"], shopping["advertised_pay"], shopping["pay_unit"]),
-                         ("Application start available", "$30 / hour", "hour"))
+                         ("Closed", "$30 / hour", "hour"))
         self.assertEqual(shopping["current_action_url"], "https://terac.com/opportunities/TKd76RUIQxw3wy-x")
         self.assertEqual(shopping["original_application_url"], "")
         urls = json.loads(shopping["original_url_details"])
@@ -303,7 +310,7 @@ process.stdout.write(S2SWork.csvFor(rows, {}));
             "terac.work.rl-environment-creation": ("archived_listing", "archived_listing", None, None),
             "quesma.work.route-review": ("source", "source", None, None),
             "apto.work.harbest-experts": ("network", "registration", None, None),
-            "ooak.work.data-quality-specialist": (None, "description", None, None),
+            "ooak.work.data-quality-specialist": (None, "career_board", None, None),
         }
         rows = {row["route_id"]: row for row in self.csv_rows([route for route in self.routes if route["id"] in expected])}
         self.assertEqual(rows.keys(), expected.keys())
