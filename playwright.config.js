@@ -9,6 +9,7 @@ module.exports = defineConfig({
   fullyParallel: true,
   workers: 2,
   retries: process.env.CI ? 1 : 0,
+  failOnFlakyTests: !!process.env.CI,
   reporter: [['list'], ['json', { outputFile: 'output/browser-qa/receipt.json' }], ['html', { outputFolder: 'output/browser-qa/report', open: 'never' }]],
   use: {
     baseURL: external || 'http://127.0.0.1:18766',
