@@ -388,14 +388,66 @@ class ScheduleTests(unittest.TestCase):
                     with state_lock(temporary):
                         pass
 
-    def test_stale_lock_is_recovered_only_for_dead_local_pid(self):
+    def _assert_existing_lock_is_preserved(self, raw):
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / "scheduler.lock"
-            path.write_text(json.dumps({"host": socket.gethostname(), "pid": 123456789, "token": "old"}))
-            with patch("research_schedule.os.kill", side_effect=ProcessLookupError):
-                with state_lock(temporary):
-                    self.assertEqual(json.loads(path.read_text())["pid"], os.getpid())
+            path.write_bytes(raw)
+            before = path.stat()
+            with patch("research_schedule.os.kill", side_effect=ProcessLookupError) as probe:
+                with self.assertRaisesRegex(RuntimeError, "explicit recovery is required"):
+                    with state_lock(temporary):
+                        self.fail("An existing lock must prevent entry.")
+                probe.assert_not_called()
+            self.assertEqual(path.read_bytes(), raw)
+            self.assertEqual((path.stat().st_dev, path.stat().st_ino), (before.st_dev, before.st_ino))
+
+    def test_dead_same_host_lock_is_preserved(self):
+        self._assert_existing_lock_is_preserved(json.dumps({
+            "host": socket.gethostname(), "pid": 123456789, "token": "retained-fixture"
+        }).encode())
+
+    def test_other_host_lock_is_preserved(self):
+        self._assert_existing_lock_is_preserved(json.dumps({
+            "host": "other-fixture-host", "pid": 123456789, "token": "retained-fixture"
+        }).encode())
+
+    def test_malformed_lock_is_preserved(self):
+        for raw in (b"", b"not-json\n", b"\xff\x00", b'{"host": "fixture-only"}'):
+            with self.subTest(raw=raw):
+                self._assert_existing_lock_is_preserved(raw)
+
+    def test_owned_lock_is_released_after_normal_exit(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "scheduler.lock"
+            with state_lock(temporary):
+                owned = json.loads(path.read_text())
+                self.assertEqual(owned["host"], socket.gethostname())
+                self.assertEqual(owned["pid"], os.getpid())
+                self.assertTrue(owned["token"])
+                self.assertEqual(path.stat().st_mode & 0o777, 0o600)
             self.assertFalse(path.exists())
+
+    def test_owned_lock_is_released_after_body_error(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "scheduler.lock"
+            with self.assertRaisesRegex(ValueError, "fixture body error"):
+                with state_lock(temporary):
+                    raise ValueError("fixture body error")
+            self.assertFalse(path.exists())
+
+    def test_preparation_preserves_retained_lock_without_writing_state(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "scheduler.lock"
+            raw = json.dumps({"host": socket.gethostname(), "pid": 123456789,
+                              "token": "retained-fixture"}).encode()
+            path.write_bytes(raw)
+            before = path.stat()
+            with patch("research_schedule.os.kill", side_effect=ProcessLookupError):
+                with self.assertRaisesRegex(RuntimeError, "explicit recovery is required"):
+                    prepare_candidate(context(), temporary, "2026-11-09", "2026-11-08T20:00:00Z")
+            self.assertEqual(path.read_bytes(), raw)
+            self.assertEqual((path.stat().st_dev, path.stat().st_ino), (before.st_dev, before.st_ino))
+            self.assertEqual(list(Path(temporary).iterdir()), [path])
 
     def test_journal_tamper_and_partial_tail_fail_closed(self):
         with tempfile.TemporaryDirectory() as temporary:

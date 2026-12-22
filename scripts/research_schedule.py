@@ -93,38 +93,21 @@ def _atomic_json(path, value):
 
 @contextlib.contextmanager
 def state_lock(directory):
+    """Acquire a new lock without reclaiming another operation's retained lock."""
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
     path = directory / "scheduler.lock"
     token = uuid.uuid4().hex
-    for attempt in range(2):
-        try:
-            descriptor = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
-            with os.fdopen(descriptor, "w") as stream:
-                json.dump({"pid": os.getpid(), "host": socket.gethostname(), "token": token}, stream)
-                stream.flush()
-                os.fsync(stream.fileno())
-            break
-        except FileExistsError:
-            try:
-                stat = path.stat()
-                previous = json.loads(path.read_text())
-                if previous.get("host") != socket.gethostname():
-                    raise RuntimeError("Scheduler lock belongs to another host; inspect it before recovery.")
-                pid = previous["pid"]
-                if not isinstance(pid, int) or pid < 1:
-                    raise RuntimeError("Malformed scheduler lock; inspect it before recovery.")
-                try:
-                    os.kill(pid, 0)
-                except ProcessLookupError:
-                    if path.stat().st_ino == stat.st_ino:
-                        path.unlink()
-                    continue
-                raise RuntimeError("Another scheduler process holds the state lock.")
-            except (KeyError, ValueError):
-                raise RuntimeError("Malformed scheduler lock; inspect it before recovery.") from None
-    else:
-        raise RuntimeError("Could not acquire scheduler lock after recovery.")
+    try:
+        descriptor = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    except FileExistsError:
+        # Publishers share this path and may retain it after an unknown remote
+        # outcome. A dead PID cannot establish that their operation is settled.
+        raise RuntimeError("Scheduler lock already exists; explicit recovery is required.") from None
+    with os.fdopen(descriptor, "w") as stream:
+        json.dump({"pid": os.getpid(), "host": socket.gethostname(), "token": token}, stream)
+        stream.flush()
+        os.fsync(stream.fileno())
     try:
         yield
     finally:
