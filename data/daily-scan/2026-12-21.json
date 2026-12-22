@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-21",
+  "timezone": "America/Los_Angeles",
+  "compiled_at": "2026-12-21T08:43:44-08:00",
+  "items": [
+    {
+      "id": "arxiv-2612-30352",
+      "title": "LCPO checks a change in reward scores that pairwise rankings can miss",
+      "kind": "Paper",
+      "topics": [
+        "RLHF",
+        "Evaluation"
+      ],
+      "publisher": "Chen Yang et al.",
+      "published_on": "2026-12-18",
+      "date_basis": "Original arXiv v1 submitted December 18, 2026 at 09:14:52 UTC.",
+      "explanation": [
+        "Preference training usually asks whether a model favors the chosen answer over the rejected one.",
+        "LCPO adds a penalty when the two reward scores fall too far relative to the gap between them.",
+        "It improved judged performance in the authors’ experiments, but the penalty introduces an assumption about reward levels that preference labels alone cannot establish."
+      ],
+      "focus": "A constraint on joint implicit-reward drift.",
+      "finding": "The primary three-seed Qwen2.5-7B setup reports AlpacaEval length-controlled win rates of 41.9±0.3% for LCPO, 34.5±0.4% for DPO and 38.9±0.5% for DPOP.",
+      "caveat": "Results use model judges and separately tuned hyperparameters. The study does not report a replication with human preference judgments.",
+      "read_scope": "Reviewed v1 method, main results, Table 8, training and cross-judge checks, and calibration interpretation.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.30352"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.30352v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-30260",
+      "title": "KKT-DPO varies the reference penalty by prompt",
+      "kind": "Paper",
+      "topics": [
+        "RLHF",
+        "Evaluation"
+      ],
+      "publisher": "Minming Ye et al.",
+      "published_on": "2026-12-18",
+      "date_basis": "Original arXiv v1 submitted December 18, 2026 at 08:03:15 UTC.",
+      "explanation": [
+        "KKT-DPO estimates a separate regularization setting for each prompt instead of applying one setting everywhere.",
+        "The authors report higher preference benchmark scores, but they first generate a pool of reference answers to estimate those settings.",
+        "That preparation cost was larger than the training run in their measured setup, so training time alone understates the work involved."
+      ],
+      "focus": "Prompt-specific regularization estimated using reference-model samples.",
+      "finding": "On Mistral-7B-Instruct-v0.2, length-controlled AlpacaEval win rate was 34.17% versus 25.48% for DPO. Measured training used 47.056 versus 39.672 GPU-hours, plus 160 GPU-hours for reference generation.",
+      "caveat": "Reference generation can be reused in principle; the measured setup generated it afresh. Coefficients rely on approximate assumptions and a tuned DPO anchor.",
+      "read_scope": "Reviewed v1 Sections 3–5, Table 1 and Appendices E–H, including cost.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.30260"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.30260v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-21055",
+      "title": "JEPO learns which supplied answer to rank first",
+      "kind": "Paper",
+      "topics": [
+        "RLHF",
+        "Evaluation"
+      ],
+      "publisher": "Bao Duong et al.",
+      "published_on": "2026-12-13",
+      "date_basis": "Original arXiv v1 submitted December 13, 2026 at 18:39:42 UTC.",
+      "explanation": [
+        "JEPO applies preference training to a model that compares answer embeddings instead of writing an answer.",
+        "Average ordering accuracy rose from 58.5% to 66.6% across the authors’ three evaluation sources.",
+        "That result supports ranking supplied candidates in this setup. It does not show that the system can generate better text or preserve every visual grounding behavior."
+      ],
+      "focus": "Preference optimization for a reduced-scale joint embedding model.",
+      "finding": "The predictor uses fixed candidate-text embeddings and a contrastive anchor. Five preference-training seeds share one supervised reference model.",
+      "caveat": "The original checkpoint and mixtures were unavailable, so the authors built their own smaller reproduction. A separate supervised replicate collapsed.",
+      "read_scope": "Reviewed v1 Sections 2–3, Table 1, Section 5 and Appendix A.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.21055"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.21055v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-30147",
+      "title": "Teacher support helps on math problems a small model never initially solved",
+      "kind": "Paper",
+      "topics": [
+        "RLHF",
+        "Evaluation"
+      ],
+      "publisher": "Guangming Lu et al.",
+      "published_on": "2026-12-18",
+      "date_basis": "Original arXiv v1 submitted December 18, 2026 at 06:38:15 UTC.",
+      "explanation": [
+        "Credit-Guided Scaffolding gives a small model teacher guidance on difficult math problems, then trains it with reinforcement learning.",
+        "It reached 15.37% accuracy on a set where the base model had failed every initial attempt.",
+        "Teacher training followed by ordinary reinforcement learning reached 14.21%. The study did not establish that the small remaining advantage came from scaffolding itself."
+      ],
+      "focus": "Teacher guidance and credit assignment in a zero-success initial problem set.",
+      "finding": "The evaluation uses 1,386 MATH problems selected by zero successes in 16 base-model attempts. Outcome-only GRPO scored 3.17%; the stronger teacher SFT-plus-GRPO baseline scored 14.21%. McNemar p=0.051 for the 15.37% comparison.",
+      "caveat": "One benchmark and student–teacher pair; no general gain across seeds or model families is established.",
+      "read_scope": "Reviewed v1 method, experimental setup, Tables 1–2 and limitations.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.30147"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.30147v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-30774",
+      "title": "A labeler can change accuracy when more texts go into each request",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Maxim Filimonov et al.",
+      "published_on": "2026-12-18",
+      "date_basis": "Original arXiv v1 submitted December 18, 2026 at 13:41:40 UTC.",
+      "explanation": [
+        "AnnotateLLM tests how language models label batches of text.",
+        "On one question classification dataset, GPT-OSS-20B fell from 77% accuracy at ten texts per request to 6% at a thousand. Another tested model stayed near the same accuracy.",
+        "Batch size therefore needs checking for the chosen model and task; this experiment does not establish one safe limit for every labeler."
+      ],
+      "focus": "Model-specific batching behavior in a text annotation tool.",
+      "finding": "Each of six public datasets supplied 1,000 random texts. GPT-6 Luna scored 85%, 88% and 86% at batches 10, 100 and 1,000 on TREC-QC.",
+      "caveat": "The comparison lacks repeated-run uncertainty. Local browser storage does not prevent input texts being sent to external inference services.",
+      "read_scope": "Reviewed v1 history, batching method and Table 4.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.30774"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.30774v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-30587",
+      "title": "More retrieved context did not consistently help text classifiers",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Yong Guo",
+      "published_on": "2026-12-18",
+      "date_basis": "Original arXiv v1 submitted December 18, 2026 at 12:03:10 UTC.",
+      "explanation": [
+        "Yong Guo tested whether retrieved examples help models classify new text when the examples’ labels are hidden.",
+        "Most measured differences were negative, although one small model benefited on some tasks.",
+        "This gives teams a reason to test added context before adopting it. The results do not establish that model size caused the differences or that models recovered hidden labels."
+      ],
+      "focus": "Effects of retrieved unlabeled examples under the original prompt.",
+      "finding": "Of 81 correlated metric comparisons, 31 differences were positive and 50 negative. Twenty-one bootstrap intervals were wholly positive, all for the small model.",
+      "caveat": "Comparisons share datasets and metrics. Models differ in more than size; the proposed implicit-label interpretation is correlational.",
+      "read_scope": "Reviewed v1 history, original-prompt experiment, retrieval setup, uncertainty and interpretation.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.30587"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.30587v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-30344",
+      "title": "Paired agent traces test whether a judge notices a changed fault",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Mehmet Murat Huyut",
+      "published_on": "2026-12-18",
+      "date_basis": "Original arXiv v1 submitted December 18, 2026 at 09:10:41 UTC.",
+      "explanation": [
+        "This benchmark pairs traces from the same user question but changes where the fault is injected.",
+        "A pair counts as correct only if the judge locates both injected faults, but the reported pair scores do not establish reasoning across the conversation.",
+        "Thinking-enabled Gemma did better on the reported pairs, but it also received a much larger output budget. The study does not separate those two changes."
+      ],
+      "focus": "Matched evaluation pairs and injected-fault classification.",
+      "finding": "The 339 pairs reuse 469 traces from 155 queries. Direct Gemma scored 73.8% individually and 56.6% on both traces; the thinking setup scored 78.5% and 66.1%.",
+      "caveat": "Pairs are selected rather than a representative error sample. Labels identify injected faults and do not establish the first natural failure in a session.",
+      "read_scope": "Reviewed v1 Sections 3–7, Tables 1–4, data construction and output budgets.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.30344"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.30344v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-2612-31191",
+      "title": "Paper2ALE turns research methods into tasks that experts still audit",
+      "kind": "Paper",
+      "topics": [
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Ruihua Luo et al.",
+      "published_on": "2026-12-18",
+      "date_basis": "Original arXiv v1 submitted December 18, 2026 at 17:23:03 UTC.",
+      "explanation": [
+        "Paper2ALE builds executable evaluation tasks from numerical optimization papers and checks the outputs against source evidence.",
+        "Experts accepted 18 of 24 tasks directly, compared with 13 from an independent best-of-three approach.",
+        "Four more tasks passed after small repairs. Most of the extra direct passes came from one paper, so the result leaves open how well the approach transfers to other fields."
+      ],
+      "focus": "Source-grounded task construction followed by expert audit.",
+      "finding": "The final 22 tasks came from nine papers. The best evaluated agent passed 10 of 22 tasks in one rollout per task.",
+      "caveat": "Task packages first appeared before the December 18 preprint. Experiments used Chinese prompts; English translations were not separately evaluated. Harnesses differ, and archive contents were not inspected.",
+      "read_scope": "Reviewed v1 Sections 5–6, the expert audit and original repository release metadata.",
+      "sources": [
+        {
+          "label": "Authors and version history",
+          "url": "https://arxiv.org/abs/2612.31191"
+        },
+        {
+          "label": "Version 1",
+          "url": "https://arxiv.org/html/2612.31191v1"
+        }
+      ]
+    },
+    {
+      "id": "manifest-harbor-hub-launch",
+      "title": "Manifest launches a shared home for Harbor evaluations",
+      "kind": "Company news",
+      "topics": [
+        "Companies",
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Manifest and Laude Ventures",
+      "published_on": "2026-12-15",
+      "date_basis": "Laude’s dated launch article and Manifest’s announcement establish December 15.",
+      "explanation": [
+        "Manifest announced $60 million in seed funding and made Harbor Hub generally available.",
+        "The product brings evaluation tasks and experiment records into one place, with a server for running agent trials.",
+        "The announcements describe what the service offers. They do not establish how much it will improve another team’s results, and spending routed through the Harbor framework is not Manifest revenue."
+      ],
+      "focus": "A commercial service around Harbor evaluation workflows.",
+      "finding": "Company and investor describe a rollout server, task and dataset registry, and shared experiment records.",
+      "caveat": "No signed-in run was tested. Adoption and performance figures remain attributed claims.",
+      "read_scope": "Reviewed the company announcement, dated lead-investor release and public product description.",
+      "sources": [
+        {
+          "label": "Manifest announcement",
+          "url": "https://www.manifest.sh/"
+        },
+        {
+          "label": "Dated lead-investor launch article",
+          "url": "https://laude.vc/news/manifest-the-company-for-eval-driven-development"
+        }
+      ]
+    },
+    {
+      "id": "delightful-scientific-expert-network",
+      "title": "Delightful AI launches a scientific expert network after a seed round",
+      "kind": "Company news",
+      "topics": [
+        "Companies",
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Delightful AI",
+      "published_on": "2026-12-11",
+      "date_basis": "The company dated the announcement December 11.",
+      "explanation": [
+        "Delightful AI announced $12.5 million in seed funding and a paid network of scientists and clinicians.",
+        "It says it turns unpublished records into simulated research tasks, with experts helping write graders and evaluate model decisions.",
+        "The announcement describes a source of specialist training work, but it does not provide benchmark evidence that the approach improves model performance."
+      ],
+      "focus": "Specialist data and evaluation services for science and medicine.",
+      "finding": "The company reports partnerships with more than 50 scientific and healthcare organizations.",
+      "caveat": "Partnership counts and customer relationships are company claims. No personal eligibility or available paid assignment was verified.",
+      "read_scope": "Reviewed the dated launch and service description.",
+      "sources": [
+        {
+          "label": "Funding and expert-network announcement",
+          "url": "https://delightfullabs.ai/blog/delightful-ai-emerges"
+        }
+      ]
+    },
+    {
+      "id": "thunder-sandbox-sdk-v1",
+      "title": "Thunder adds a way to hold CPU type fixed during evaluations",
+      "kind": "Release",
+      "topics": [
+        "Companies",
+        "Data",
+        "Evaluation"
+      ],
+      "publisher": "Thunder Compute",
+      "published_on": "2026-12-11",
+      "date_basis": "The official blog index dates SDK v1 December 11; the article itself has no visible date.",
+      "explanation": [
+        "Thunder’s Sandbox SDK v1 lets users request a fixed CPU type alongside their GPUs.",
+        "That can address a source of timing variation when evaluating code or kernel performance. The release also adds snapshots of checkpoint files.",
+        "Access remains a private beta, and the announcement does not establish an independent speed or reliability improvement."
+      ],
+      "focus": "Hardware control and recovery features for agent evaluation environments.",
+      "finding": "Thunder says a customer used CPU pinning to reduce benchmark timing noise. Snapshots preserve files for restart; the release does not promise a live process snapshot.",
+      "caveat": "Customer evidence is attributed. The SDK and sandbox service were not run.",
+      "read_scope": "Reviewed the dated official index and release sections on timing, recovery and access.",
+      "sources": [
+        {
+          "label": "Dated official index",
+          "url": "https://www.thundercompute.com/blog"
+        },
+        {
+          "label": "SDK v1 release",
+          "url": "https://www.thundercompute.com/blog/thunder-sandbox-sdk-v1"
+        }
+      ]
+    },
+    {
+      "id": "kora-v3-child-safety-evaluation",
+      "title": "KORA v3 tests simulated child conversations and checks its judges",
+      "kind": "Release",
+      "topics": [
+        "Companies",
+        "Evaluation"
+      ],
+      "publisher": "KORA Bench",
+      "published_on": "2026-12-14",
+      "date_basis": "KORA’s changelog records the December 14 launch and a December 15 model addition.",
+      "explanation": [
+        "KORA v3 tests how models respond to simulated conversations with children.",
+        "It launched with 45 models and added one the next day. Experts also checked a sample of the automated judges’ decisions.",
+        "Short, English-language API conversations do not establish how safe a deployed product is for real children."
+      ],
+      "focus": "Simulation-based child-safety evaluation with expert calibration.",
+      "finding": "The launch cohort had 175,495 conversations; the December 15 cohort had 46 models and 179,394 conversations. The methodology reports 78% binary judge–expert agreement versus 79% expert–expert agreement.",
+      "caveat": "The scenarios use a US context and do not measure observed child harm. Cohorts and judged scores must remain dated.",
+      "read_scope": "Reviewed release changelog, validation and scope limitations; the captured insights HTML was bounded and not a complete full-page capture.",
+      "sources": [
+        {
+          "label": "Release and cohort changelog",
+          "url": "https://korabench.ai/insights"
+        },
+        {
+          "label": "Judging method and limits",
+          "url": "https://korabench.ai/methodology"
+        }
+      ]
+    }
+  ]
+}
