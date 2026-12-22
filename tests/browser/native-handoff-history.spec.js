@@ -17,7 +17,8 @@ async function activate(link) {
   const position = await link.evaluate(anchor => {
     anchor.scrollIntoView({ block: 'center', behavior: 'instant' });
     anchor.focus({ preventScroll: true });
-    return { scroll: scrollY, top: anchor.getBoundingClientRect().top };
+    const scroll = scrollY, top = anchor.getBoundingClientRect().top;
+    return { scroll, top, documentTop: scroll + top };
   });
   await link.press('Enter');
   return position;
@@ -101,7 +102,16 @@ test.describe('About late cold return restoration', () => {
         addEventListener('unload', () => {});
         let signal;
         let ready;
-        const viewport = link => ({ scroll: scrollY, top: link.getBoundingClientRect().top, focused: document.activeElement === link });
+        const viewport = link => {
+          const scroll = scrollY, top = link.getBoundingClientRect().top;
+          return { scroll, top, documentTop: scroll + top, focused: document.activeElement === link };
+        };
+        // A cold document can use the declared fallback before its webfont arrives.
+        if (action === 'Home') document.addEventListener('DOMContentLoaded', () => {
+          if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') {
+            document.documentElement.style.setProperty('--print-display', 'Georgia, serif');
+          }
+        }, { once: true });
         const coldSource = () => {
           const link = document.activeElement;
           return link?.matches('#coverage-notes a[data-disclosure-return]') &&
@@ -156,6 +166,8 @@ test.describe('About late cold return restoration', () => {
       await routePublishedPages(page, baseURL);
       const origin = 'https://sciencetostartup.com/method/#about';
       await page.goto(origin);
+      await page.evaluate(() => document.fonts.ready);
+      expect(await page.evaluate(() => document.fonts.check('16px "Instrument Serif"'))).toBe(true);
       const coverage = page.locator('#coverage-notes');
       await coverage.locator('summary').press('Enter');
       const source = coverage.getByRole('link', { name: 'current company directory' });
@@ -164,7 +176,10 @@ test.describe('About late cold return restoration', () => {
       await page.goBack({ waitUntil: 'commit' });
       const first = await page.evaluate(() => window.aboutReturnGuardReady);
       expect(first.focused).toBe(true);
-      expect(Math.abs(first.scroll - position.scroll)).toBeLessThan(3);
+      const layoutShift = first.documentTop - position.documentTop;
+      if (action === 'Home') expect(Math.abs(layoutShift)).toBeGreaterThan(3);
+      // Preserve the reader's viewport position across a changed font layout.
+      expect(Math.abs(first.scroll - position.scroll - layoutShift)).toBeLessThan(3);
       expect(Math.abs(first.top - position.top)).toBeLessThan(3);
       await expect(page).toHaveURL(origin);
       await expect(coverage).toHaveAttribute('open', '');

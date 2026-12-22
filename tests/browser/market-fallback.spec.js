@@ -196,31 +196,87 @@ for (const [asset, path] of [
   });
 }
 
-test('Market preserves the reading position on ordinary reload and Back', async ({ page }) => {
+test('Market preserves the reading position on ordinary reload and Back', async ({ page, browserName, isMobile }) => {
   const bookmark = '/explore/#business-health';
   const heading = page.locator('#business-health-heading');
-  await page.goto(bookmark);
-  await expect(heading).toBeInViewport();
-  const readingPosition = await page.evaluate(() => {
-    window.scrollBy({ top: 680, behavior: 'instant' });
-    return window.scrollY;
-  });
-  await expect(heading).not.toBeInViewport();
-  await expect.poll(() => page.evaluate(() => {
-    const entry = window.navigation ? window.navigation.currentEntry.getState() : history.state;
-    return entry?.scrollY;
-  })).toBe(readingPosition);
+  const lateNativeFragment = browserName === 'firefox' && !isMobile;
+  let unblockImage;
+  let held;
+  const holdReload = () => { held = new Promise(resolve => { unblockImage = resolve; }); };
+  holdReload();
+  if (lateNativeFragment) {
+    await page.addInitScript(() => {
+      if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return;
+      window.marketReadingNativeFrame = new Promise(resolve => {
+        addEventListener('pageshow', () => requestAnimationFrame(() => resolve(scrollY)), { once: true });
+      });
+      const observer = new MutationObserver(() => {
+        if (!document.body) return;
+        observer.disconnect();
+        const image = document.createElement('img');
+        image.hidden = true;
+        image.alt = '';
+        image.src = '/assets/favicon-48.png?market-reading-load-order=1';
+        document.body.append(image);
+      });
+      observer.observe(document, { childList: true, subtree: true });
+    });
+    await page.route('**/favicon-48.png?market-reading-load-order=1', async route => {
+      await held;
+      await route.continue();
+    });
+  }
+  try {
+    await page.goto(bookmark);
+    await expect(heading).toBeInViewport();
+    const readingPosition = await page.evaluate(() => {
+      window.scrollBy({ top: 680, behavior: 'instant' });
+      return window.scrollY;
+    });
+    await expect(heading).not.toBeInViewport();
+    await expect.poll(() => page.evaluate(() => {
+      const entry = window.navigation ? window.navigation.currentEntry.getState() : history.state;
+      return entry?.scrollY;
+    })).toBe(readingPosition);
 
-  const expectReadingPosition = async () => {
+    const expectReadingPosition = async () => {
+      await expect(page.locator('html')).toHaveAttribute('data-view-state', 'ready');
+      await page.waitForLoadState('load');
+      await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(readingPosition);
+    };
+    await page.reload({ waitUntil: lateNativeFragment ? 'domcontentloaded' : 'load' });
+    if (lateNativeFragment) {
+      await expect(page.locator('html')).toHaveAttribute('data-view-state', 'ready');
+      expect(await page.evaluate(() => document.readyState)).toBe('interactive');
+      await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(readingPosition);
+      unblockImage();
+    }
+    await expectReadingPosition();
+    await page.goto('/companies/');
+    await page.goBack();
+    await expectReadingPosition();
+
+    if (!lateNativeFragment) return;
+    // Reader input during the next reload supersedes the saved reading position.
+    holdReload();
+    await page.reload({ waitUntil: 'domcontentloaded' });
     await expect(page.locator('html')).toHaveAttribute('data-view-state', 'ready');
-    await page.waitForLoadState('load');
     await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(readingPosition);
-  };
-  await page.reload();
-  await expectReadingPosition();
-  await page.goto('/companies/');
-  await page.goBack();
-  await expectReadingPosition();
+    const download = page.locator('#business-health').getByRole('link', { name: /^Download data/ });
+    await page.keyboard.press('Tab');
+    await expect(download).toBeFocused();
+    unblockImage();
+    await page.waitForLoadState('load');
+    const nativePosition = await page.evaluate(() => window.marketReadingNativeFrame);
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    await expect(download).toBeFocused();
+    expect(await page.evaluate(() => scrollY)).toBe(nativePosition);
+    await page.waitForTimeout(300);
+    await expect(download).toBeFocused();
+    expect(await page.evaluate(() => scrollY)).toBe(nativePosition);
+  } finally {
+    unblockImage();
+  }
 });
 
 for (const readerTabbed of [false, true]) {

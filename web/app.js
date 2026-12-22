@@ -785,7 +785,12 @@ function viewAnchorId(hash=location.hash){const id=String(routeParts(hash)[0]||'
 function keepInitialMarketFocus(focusTarget){
  if(document.readyState==='complete')return;
  const bookmark=location.href;
- let intended=focusTarget;
+ let intended=focusTarget,readingPosition=routeRestoredScroll;
+ const input=new AbortController();
+ for(const type of ['keydown','pointerdown','touchstart','wheel'])window.addEventListener(type,event=>{
+  if(event.isTrusted)readingPosition=null;
+ },{capture:true,passive:true,signal:input.signal});
+ window.addEventListener('pagehide',()=>input.abort(),{once:true,signal:input.signal});
  function remember(event){
   if(event.target!==document.body&&event.target!==document.documentElement)intended=event.target;
  }
@@ -793,10 +798,14 @@ function keepInitialMarketFocus(focusTarget){
  window.addEventListener('pageshow',()=>{
   requestAnimationFrame(()=>{
    document.removeEventListener('focusin',remember,true);
-   if(location.href!==bookmark||!intended.isConnected||intended.closest('[hidden],[inert]'))return;
+   const cancelled=input.signal.aborted;
+   input.abort();
+   if(cancelled||location.href!==bookmark||!intended.isConnected||intended.closest('[hidden],[inert]'))return;
    if(document.activeElement===document.body||document.activeElement===document.documentElement){
-    intended.focus();
+    intended.focus({preventScroll:true});
    }
+   // Firefox's late native fragment scroll must not replace an untouched saved position.
+   if(Number.isFinite(readingPosition))window.scrollTo({left:0,top:readingPosition,behavior:'instant'});
   });
  },{once:true});
 }
