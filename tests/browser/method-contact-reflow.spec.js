@@ -1,13 +1,14 @@
 const { test, expect, firefox } = require('@playwright/test');
+const { nativeTabKey } = require('./native-keyboard');
 
-test('Company correction email has a full touch target on narrow screens', async ({ page }) => {
+test('Company correction email has a full touch target on narrow screens', async ({ page, browserName }) => {
   for (const width of [320, 390]) {
     await page.setViewportSize({ width, height: 720 });
     await page.goto('/company/org.dataforce/');
     await page.getByText('Company and review scope', { exact: true }).press('Enter');
     const correction = page.locator('.r-record-correction');
     await correction.getByText('Request a correction', { exact: true }).press('Enter');
-    await page.keyboard.press('Tab');
+    await page.keyboard.press(nativeTabKey(browserName));
     const email = correction.getByRole('link', { name: 'Continue to private email', exact: true });
     await expect(email).toBeFocused();
     expect((await email.boundingBox()).height).toBeGreaterThanOrEqual(44);

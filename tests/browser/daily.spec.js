@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const { nativeTabKey } = require('./native-keyboard');
 const AxeBuilder = require('@axe-core/playwright').default;
 const { readFileSync, readdirSync } = require('node:fs');
 const { createHash } = require('node:crypto');
@@ -446,7 +447,7 @@ test('Daily cold Back restores the open mobile menu and the chosen link', async 
   await expect(menu.getByRole('link', { name: 'Companies', exact: true })).toBeFocused();
 });
 
-test('Daily deep links reveal filtered items and native disclosures support keyboard and history', async ({ page }) => {
+test('Daily deep links reveal filtered items and native disclosures support keyboard and history', async ({ page, browserName }) => {
   async function restoredReading(link, saved) {
     await expect.poll(() => page.locator('.scan-item').evaluateAll(rows => rows
       .filter(row => row.querySelector('details').open).map(row => row.id))).toEqual(saved.open);
@@ -465,7 +466,7 @@ test('Daily deep links reveal filtered items and native disclosures support keyb
   await expect(target.locator('details')).toHaveAttribute('open', '');
   await assertSelections(page, latest.items);
   expect(new URL(page.url()).searchParams.has('q')).toBe(false);
-  await page.keyboard.press('Tab');
+  await page.keyboard.press(nativeTabKey(browserName));
   await expect(target.locator('h2 a')).toBeFocused();
   const summary = target.locator('summary');
   await summary.focus();
@@ -512,7 +513,7 @@ async function traversePermalinkHistory(page, direction, destination) {
   await expect(page).toHaveURL(destination);
 }
 
-async function phoneFragmentHighlight(page, scripting) {
+async function phoneFragmentHighlight(page, scripting, browserName) {
   const audited = latest.items.find(item => item.id === 'dominobench');
   const { item, query } = audited ? { item: audited, query: audited.id } : distinctiveSearch();
   const row = page.locator(`.scan-item[id="${item.id}"]`);
@@ -564,7 +565,7 @@ async function phoneFragmentHighlight(page, scripting) {
   expect(forward.document).not.toBe(arrival.document);
   expect(Math.abs(forward.y - arrival.y)).toBeLessThanOrEqual(2);
   expect(Math.abs(forward.top - arrival.top)).toBeLessThanOrEqual(2);
-  await page.keyboard.press('Tab');
+  await page.keyboard.press(nativeTabKey(browserName));
   await expect(headline).toBeFocused();
 }
 
@@ -572,7 +573,7 @@ test('Daily phone WebKit keeps the story highlight on cold Forward', async ({ pa
   test.skip(browserName !== 'webkit' || !isMobile, 'Exercise the iPhone WebKit history return');
   await verifiedResponse(request, '/daily-scan.js', 'daily-scan.js');
   await verifiedResponse(request, '/daily-scan.css', 'daily-scan.css');
-  await phoneFragmentHighlight(page, true);
+  await phoneFragmentHighlight(page, true, browserName);
 });
 
 test('Daily story highlight follows the visible fragment as filters and history change', async ({ page }) => {
@@ -1067,7 +1068,7 @@ test.describe('Daily without JavaScript', () => {
   test('phone WebKit keeps the native story highlight on cold Forward', async ({ page, request, browserName, isMobile }) => {
     test.skip(browserName !== 'webkit' || !isMobile, 'Exercise the iPhone WebKit history return');
     await verifiedResponse(request, '/daily-scan.css', 'daily-scan.css');
-    await phoneFragmentHighlight(page, false);
+    await phoneFragmentHighlight(page, false, browserName);
   });
 
   test('complete explanations, native sources, archive navigation and JSON remain readable', async ({ page, request }) => {

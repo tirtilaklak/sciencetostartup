@@ -14,7 +14,7 @@ test.use({
 test('one End key reaches the ledger footer without JavaScript', async ({ page, browserName }) => {
   for (const [path, key] of [
     ['/research/data/sources/f/', 'End'],
-    ['/research/data/assertions/f/', browserName === 'webkit' ? 'End' : 'Control+End'],
+    ['/research/data/assertions/f/', process.platform === 'darwin' || browserName === 'webkit' ? 'End' : 'Control+End'],
     ['/research/editions/2026-11-12/data/sources/f/', 'End'],
   ]) {
     await page.goto(path);

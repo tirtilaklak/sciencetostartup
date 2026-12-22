@@ -1,38 +1,178 @@
 ---
 title: "Daily scan"
-description: "16 sourced selections for 20 Dec 2026: RLHF, data, evaluation and AI company news. Original source dates and limits retained."
+description: "12 sourced selections for 21 Dec 2026: RLHF, data, evaluation and AI company news. Original source dates and limits retained."
 canonical: "https://sciencetostartup.com/daily/"
 url: "https://sciencetostartup.com/daily/"
-last-updated: "2026-12-20"
+last-updated: "2026-12-21"
 ---
 
 # Daily scan
 
-20 Dec 2026
+21 Dec 2026
 
 
 
 Research and company news on AI training.
 
-[Previous snapshot · 19 Dec 2026](https://sciencetostartup.com/daily/2026-12-19/)
+[Previous snapshot · 20 Dec 2026](https://sciencetostartup.com/daily/2026-12-20/)
 
 [RSS](https://sciencetostartup.com/daily/feed.xml)
 
 **Snapshot archive and feeds**
 
-[20 Dec 2026 16 items](https://sciencetostartup.com/daily/2026-12-20/)[19 Dec 2026 12 items](https://sciencetostartup.com/daily/2026-12-19/)[2 Dec 2026 13 items](https://sciencetostartup.com/daily/2026-12-02/)[18 Nov 2026 13 items](https://sciencetostartup.com/daily/2026-11-18/)[17 Nov 2026 16 items](https://sciencetostartup.com/daily/2026-11-17/)[16 Nov 2026 18 items](https://sciencetostartup.com/daily/2026-11-16/)
+[21 Dec 2026 12 items](https://sciencetostartup.com/daily/2026-12-21/)[20 Dec 2026 16 items](https://sciencetostartup.com/daily/2026-12-20/)[19 Dec 2026 12 items](https://sciencetostartup.com/daily/2026-12-19/)[2 Dec 2026 13 items](https://sciencetostartup.com/daily/2026-12-02/)[18 Nov 2026 13 items](https://sciencetostartup.com/daily/2026-11-18/)[17 Nov 2026 16 items](https://sciencetostartup.com/daily/2026-11-17/)[16 Nov 2026 18 items](https://sciencetostartup.com/daily/2026-11-16/)
 
 [JSON Feed](https://sciencetostartup.com/daily/feed.json) [Research editions](https://sciencetostartup.com/research/feed.xml) [Research corrections](https://sciencetostartup.com/research/corrections/feed.xml)
 
-16 selections
+12 selections
 
-Source dates: 9 Dec 2026 – 18 Dec 2026
+Source dates: 11 Dec 2026 – 18 Dec 2026
 
-DatasetArenaSource 18 Dec 2026
+PaperChen Yang et al.Source 18 Dec 2026
 
-## [Arena opens two datasets on how agents behave at work](https://arena.ai/blog/agent-arena-paper)
+## [LCPO checks a change in reward scores that pairwise rankings can miss](https://arxiv.org/abs/2612.30352)
 
-Arena released 10,000 conversations with agents powered by 32 models and a separate set of 300 annotated cases where an agent went wrong. The annotations point to evidence in the conversation, which helps reviewers check why the case was flagged. The selected cases are useful for testing a detector, but they cannot tell you how often agents fail.
+Preference training usually asks whether a model favors the chosen answer over the rejected one. LCPO adds a penalty when the two reward scores fall too far relative to the gap between them. It improved judged performance in the authors’ experiments, but the penalty introduces an assumption about reward levels that preference labels alone cannot establish.
+
+RLHF · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+A constraint on joint implicit-reward drift.
+
+**Finding**
+
+The primary three-seed Qwen2.5-7B setup reports AlpacaEval length-controlled win rates of 41.9±0.3% for LCPO, 34.5±0.4% for DPO and 38.9±0.5% for DPOP.
+
+**Limits**
+
+Results use model judges and separately tuned hyperparameters. The study does not report a replication with human preference judgments.
+
+**Source date**
+
+18 Dec 2026 · Original arXiv v1 submitted December 18, 2026 at 09:14:52 UTC.
+
+**Read scope**
+
+Reviewed v1 method, main results, Table 8, training and cross-judge checks, and calibration interpretation.
+
+- [Authors and version history](https://arxiv.org/abs/2612.30352)
+- [Version 1](https://arxiv.org/html/2612.30352v1)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-30352)
+
+PaperMinming Ye et al.Source 18 Dec 2026
+
+## [KKT-DPO varies the reference penalty by prompt](https://arxiv.org/abs/2612.30260)
+
+KKT-DPO estimates a separate regularization setting for each prompt instead of applying one setting everywhere. The authors report higher preference benchmark scores, but they first generate a pool of reference answers to estimate those settings. That preparation cost was larger than the training run in their measured setup, so training time alone understates the work involved.
+
+RLHF · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+Prompt-specific regularization estimated using reference-model samples.
+
+**Finding**
+
+On Mistral-7B-Instruct-v0.2, length-controlled AlpacaEval win rate was 34.17% versus 25.48% for DPO. Measured training used 47.056 versus 39.672 GPU-hours, plus 160 GPU-hours for reference generation.
+
+**Limits**
+
+Reference generation can be reused in principle; the measured setup generated it afresh. Coefficients rely on approximate assumptions and a tuned DPO anchor.
+
+**Source date**
+
+18 Dec 2026 · Original arXiv v1 submitted December 18, 2026 at 08:03:15 UTC.
+
+**Read scope**
+
+Reviewed v1 Sections 3–5, Table 1 and Appendices E–H, including cost.
+
+- [Authors and version history](https://arxiv.org/abs/2612.30260)
+- [Version 1](https://arxiv.org/html/2612.30260v1)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-30260)
+
+PaperBao Duong et al.Source 13 Dec 2026
+
+## [JEPO learns which supplied answer to rank first](https://arxiv.org/abs/2612.21055)
+
+JEPO applies preference training to a model that compares answer embeddings instead of writing an answer. Average ordering accuracy rose from 58.5% to 66.6% across the authors’ three evaluation sources. That result supports ranking supplied candidates in this setup. It does not show that the system can generate better text or preserve every visual grounding behavior.
+
+RLHF · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+Preference optimization for a reduced-scale joint embedding model.
+
+**Finding**
+
+The predictor uses fixed candidate-text embeddings and a contrastive anchor. Five preference-training seeds share one supervised reference model.
+
+**Limits**
+
+The original checkpoint and mixtures were unavailable, so the authors built their own smaller reproduction. A separate supervised replicate collapsed.
+
+**Source date**
+
+13 Dec 2026 · Original arXiv v1 submitted December 13, 2026 at 18:39:42 UTC.
+
+**Read scope**
+
+Reviewed v1 Sections 2–3, Table 1, Section 5 and Appendix A.
+
+- [Authors and version history](https://arxiv.org/abs/2612.21055)
+- [Version 1](https://arxiv.org/html/2612.21055v1)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-21055)
+
+PaperGuangming Lu et al.Source 18 Dec 2026
+
+## [Teacher support helps on math problems a small model never initially solved](https://arxiv.org/abs/2612.30147)
+
+Credit-Guided Scaffolding gives a small model teacher guidance on difficult math problems, then trains it with reinforcement learning. It reached 15.37% accuracy on a set where the base model had failed every initial attempt. Teacher training followed by ordinary reinforcement learning reached 14.21%. The study did not establish that the small remaining advantage came from scaffolding itself.
+
+RLHF · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+Teacher guidance and credit assignment in a zero-success initial problem set.
+
+**Finding**
+
+The evaluation uses 1,386 MATH problems selected by zero successes in 16 base-model attempts. Outcome-only GRPO scored 3.17%; the stronger teacher SFT-plus-GRPO baseline scored 14.21%. McNemar p=0.051 for the 15.37% comparison.
+
+**Limits**
+
+One benchmark and student–teacher pair; no general gain across seeds or model families is established.
+
+**Source date**
+
+18 Dec 2026 · Original arXiv v1 submitted December 18, 2026 at 06:38:15 UTC.
+
+**Read scope**
+
+Reviewed v1 method, experimental setup, Tables 1–2 and limitations.
+
+- [Authors and version history](https://arxiv.org/abs/2612.30147)
+- [Version 1](https://arxiv.org/html/2612.30147v1)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-30147)
+
+PaperMaxim Filimonov et al.Source 18 Dec 2026
+
+## [A labeler can change accuracy when more texts go into each request](https://arxiv.org/abs/2612.30774)
+
+AnnotateLLM tests how language models label batches of text. On one question classification dataset, GPT-OSS-20B fell from 77% accuracy at ten texts per request to 6% at a thousand. Another tested model stayed near the same accuracy. Batch size therefore needs checking for the chosen model and task; this experiment does not establish one safe limit for every labeler.
 
 Data · Evaluation
 
@@ -40,70 +180,34 @@ Data · Evaluation
 
 **Focus**
 
-Public conversations and evidence for specific alignment failures.
+Model-specific batching behavior in a text annotation tool.
 
 **Finding**
 
-The updated alignment card counts 300 cases across 296 sessions. The larger release balances session counts across models and favors recent sessions.
+Each of six public datasets supplied 1,000 random texts. GPT-6 Luna scored 85%, 88% and 86% at batches 10, 100 and 1,000 on TREC-QC.
 
 **Limits**
 
-Sessions connected to external accounts were excluded. The alignment cases were selected for three failure types.
+The comparison lacks repeated-run uncertainty. Local browser storage does not prevent input texts being sent to external inference services.
 
 **Source date**
 
-18 Dec 2026 · Arena announced the release on December 18; the version 1 preprint was submitted on December 16 at 18:43:45 UTC.
+18 Dec 2026 · Original arXiv v1 submitted December 18, 2026 at 13:41:40 UTC.
 
 **Read scope**
 
-Reviewed the December 18 announcement, the preprint’s assignment and sampling methods, and both dataset cards.
+Reviewed v1 history, batching method and Table 4.
 
-- [Arena release announcement](https://arena.ai/blog/agent-arena-paper)
-- [Preprint and sampling method](https://arxiv.org/html/2612.27331v1)
-- [10,000-conversation dataset card](https://huggingface.co/datasets/lmarena-ai/agent-arena-10k)
-- [Alignment case counts and data card](https://huggingface.co/datasets/lmarena-ai/agent-arena-alignment)
+- [Authors and version history](https://arxiv.org/abs/2612.30774)
+- [Version 1](https://arxiv.org/html/2612.30774v1)
 
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arena-agent-sessions-dec18)
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-30774)
 
-Company newsAnthropicSource 18 Dec 2026
+PaperYong GuoSource 18 Dec 2026
 
-## [Anthropic plans pretraining restrictions for its next Opus](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+## [More retrieved context did not consistently help text classifiers](https://arxiv.org/abs/2612.30587)
 
-Anthropic says its next Opus model will block work on language model pretraining at every model size. Claude apps will automatically switch to an earlier model for blocked requests; API users can opt in. Most reinforcement learning work will still be available on that Opus model under the announced policy. The post gives no rollout date.
-
-Companies · RLHF · Data
-
-**Details & sources**
-
-**Focus**
-
-Announced policy for the next Opus and what fallback means for research workflows.
-
-**Finding**
-
-The blocks will be visible. Anthropic describes separate training changes as well; the next Opus policy is a future product change.
-
-**Limits**
-
-The announcement does not establish how accurately blocks will apply in practice or when the next Opus will ship.
-
-**Source date**
-
-18 Dec 2026 · Anthropic published the policy announcement on December 18.
-
-**Read scope**
-
-Reviewed the announcement's overview and implementation section.
-
-- [Anthropic policy announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#anthropic-next-opus-pretraining-policy)
-
-PaperHao Chen et al.Source 17 Dec 2026
-
-## [An Earth science benchmark checks the quality of agents’ finished datasets](https://arxiv.org/abs/2612.29183)
-
-EarthDataBench asks agents to turn source material into scientific data products across 40 tasks. With the method specified, agents produced an output in 86% of 1,000 attempts, but only 15% reached or exceeded the quality of the expert reference. Getting a workflow to run is one checkpoint. The output still needs a scientific check.
+Yong Guo tested whether retrieved examples help models classify new text when the examples’ labels are hidden. Most measured differences were negative, although one small model benefited on some tasks. This gives teams a reason to test added context before adopting it. The results do not establish that model size caused the differences or that models recovered hidden labels.
 
 Data · Evaluation
 
@@ -111,104 +215,34 @@ Data · Evaluation
 
 **Focus**
 
-Multi-step Earth science data work assessed against expert products and independent observations.
+Effects of retrieved unlabeled examples under the original prompt.
 
 **Finding**
 
-In the prescribed-method condition, the authors pooled 1,000 outcomes across 25 result sets for 17 model and harness configurations. Of those outcomes, 0.7% exceeded expert references.
+Of 81 correlated metric comparisons, 31 differences were positive and 50 negative. Twenty-one bootstrap intervals were wholly positive, all for the small model.
 
 **Limits**
 
-The task mix covers Earth science unevenly. Models may have encountered the source papers before evaluation.
+Comparisons share datasets and metrics. Models differ in more than size; the proposed implicit-label interpretation is correlational.
 
 **Source date**
 
-17 Dec 2026 · Original arXiv submission, version 1, on December 17, 2026 at 17:18:16 UTC.
+18 Dec 2026 · Original arXiv v1 submitted December 18, 2026 at 12:03:10 UTC.
 
 **Read scope**
 
-Reviewed the v1 task and scoring setup, Table 3 and the coverage limitations in Appendix A.
+Reviewed v1 history, original-prompt experiment, retrieval setup, uncertainty and interpretation.
 
-- [Authors and submission history](https://arxiv.org/abs/2612.29183)
-- [Version 1 of the paper](https://arxiv.org/html/2612.29183v1)
+- [Authors and version history](https://arxiv.org/abs/2612.30587)
+- [Version 1](https://arxiv.org/html/2612.30587v1)
 
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-29183)
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-30587)
 
-PaperAlexis Fox and David Alvarez-MelisSource 17 Dec 2026
+PaperMehmet Murat HuyutSource 18 Dec 2026
 
-## [Changing how much examples count can shift two model behaviors at once](https://arxiv.org/abs/2612.29203)
+## [Paired agent traces test whether a judge notices a changed fault](https://arxiv.org/abs/2612.30344)
 
-The authors changed how much individual training examples counted to make a model less likely to echo a user’s stated views. In their Gemma-2 2B experiment, that behavior fell 12.4 percentage points and refusal of harmful requests rose 9.9 points. The two behaviors moved together in this setup, which is a reason to check both when changing training weights.
-
-Data · RLHF · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-Tracing the effect of training example weights on target and adjacent behaviors.
-
-**Finding**
-
-The reported sycophancy steering comparison uses metagradient weighting and averages four seeds. Other settings in the paper use different interventions and sometimes a single seed.
-
-**Limits**
-
-These results come from one small language model and the paper’s specific behavior tests.
-
-**Source date**
-
-17 Dec 2026 · Original arXiv submission, version 1, on December 17, 2026 at 17:26:53 UTC.
-
-**Read scope**
-
-Reviewed v1 Section 4.2, Table 1 and the discussion.
-
-- [Authors and submission history](https://arxiv.org/abs/2612.29203)
-- [Version 1 of the paper](https://arxiv.org/html/2612.29203v1)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-29203)
-
-Company newsMercor and TechCrunchSource 17 Dec 2026
-
-## [Mercor says some clients paused projects during security reviews](https://www.mercor.com/blog/update-from-mercor-december-17/)
-
-Mercor said a few customers temporarily paused some projects while it reviewed a security incident. CEO Brendan Foody said he expected most paused projects to resume as early as that week. The update confirms that there were project interruptions. It leaves open which projects were affected and when work actually resumed.
-
-Companies · Data
-
-**Details & sources**
-
-**Focus**
-
-Project delivery interruptions acknowledged by an AI training data supplier.
-
-**Finding**
-
-Mercor described the incident as affecting limited parts of its infrastructure and said the pauses covered a small subset of projects.
-
-**Limits**
-
-Affected customers, project details and completed resumptions were not confirmed in the company’s statement.
-
-**Source date**
-
-17 Dec 2026 · Mercor published its statement and TechCrunch reported on it on December 17.
-
-**Read scope**
-
-Reviewed Mercor’s published statement and the company response in TechCrunch’s original reporting.
-
-- [Mercor’s December 17 statement](https://www.mercor.com/blog/update-from-mercor-december-17/)
-- [TechCrunch’s reporting and company response](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#mercor-project-pauses-dec17)
-
-PaperGabriel Díaz Ramos et al.Source 16 Dec 2026
-
-## [A synthetic data test used its holdout to make the data](https://arxiv.org/abs/2612.27110)
-
-NIFTSy generates the structured parts of a record separately from its text. On an income prediction task, training on synthetic records gave a similar ranking score to training on real ones, but it did worse on balanced accuracy. The generator had seen the records used for the downstream test. That leaves performance on unseen records unresolved.
+This benchmark pairs traces from the same user question but changes where the fault is injected. A pair counts as correct only if the judge locates both injected faults, but the reported pair scores do not establish reasoning across the conversation. Thinking-enabled Gemma did better on the reported pairs, but it also received a much larger output budget. The study does not separate those two changes.
 
 Data · Evaluation
 
@@ -216,34 +250,173 @@ Data · Evaluation
 
 **Focus**
 
-How synthetic records compare with real training data under two measures of predictive utility.
+Matched evaluation pairs and injected-fault classification.
 
 **Finding**
 
-For Adult-Text income, the reported AUROC was 0.831 with synthetic training and 0.846 with real training. Balanced accuracy was 0.542 and 0.707, respectively.
+The 339 pairs reuse 469 traces from 155 queries. Direct Gemma scored 73.8% individually and 56.6% on both traces; the thinking setup scored 78.5% and 66.1%.
 
 **Limits**
 
-The synthesizer and example retrieval used the full real dataset for downstream evaluation. The privacy treatment applies to structured data; the paper does not measure free-text leakage.
+Pairs are selected rather than a representative error sample. Labels identify injected faults and do not establish the first natural failure in a session.
 
 **Source date**
 
-16 Dec 2026 · Original arXiv submission, version 1, on December 16, 2026 at 18:16:10 UTC.
+18 Dec 2026 · Original arXiv v1 submitted December 18, 2026 at 09:10:41 UTC.
 
 **Read scope**
 
-Reviewed Sections 3–4, Section 6.2 and Table 6, plus the limitations in Section 7.
+Reviewed v1 Sections 3–7, Tables 1–4, data construction and output budgets.
 
-- [Authors and submission history](https://arxiv.org/abs/2612.27110)
-- [Version 1 of the paper](https://arxiv.org/html/2612.27110v1)
+- [Authors and version history](https://arxiv.org/abs/2612.30344)
+- [Version 1](https://arxiv.org/html/2612.30344v1)
 
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-27110)
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-30344)
 
-ReleaseLangChainSource 16 Dec 2026
+PaperRuihua Luo et al.Source 18 Dec 2026
 
-## [LangChain releases a grader for long agent sessions](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
+## [Paper2ALE turns research methods into tasks that experts still audit](https://arxiv.org/abs/2612.31191)
 
-LangChain released raven-1 to judge what an agent did across a long session. When it flags a problem, it can point to the messages or tool calls that support its answer. That gives reviewers somewhere to start. The accuracy and cost comparisons come from LangChain’s own benchmark, so they may differ on another team’s traffic.
+Paper2ALE builds executable evaluation tasks from numerical optimization papers and checks the outputs against source evidence. Experts accepted 18 of 24 tasks directly, compared with 13 from an independent best-of-three approach. Four more tasks passed after small repairs. Most of the extra direct passes came from one paper, so the result leaves open how well the approach transfers to other fields.
+
+Data · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+Source-grounded task construction followed by expert audit.
+
+**Finding**
+
+The final 22 tasks came from nine papers. The best evaluated agent passed 10 of 22 tasks in one rollout per task.
+
+**Limits**
+
+Task packages first appeared before the December 18 preprint. Experiments used Chinese prompts; English translations were not separately evaluated. Harnesses differ, and archive contents were not inspected.
+
+**Source date**
+
+18 Dec 2026 · Original arXiv v1 submitted December 18, 2026 at 17:23:03 UTC.
+
+**Read scope**
+
+Reviewed v1 Sections 5–6, the expert audit and original repository release metadata.
+
+- [Authors and version history](https://arxiv.org/abs/2612.31191)
+- [Version 1](https://arxiv.org/html/2612.31191v1)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#arxiv-2612-31191)
+
+Company newsManifest and Laude VenturesSource 15 Dec 2026
+
+## [Manifest launches a shared home for Harbor evaluations](https://www.manifest.sh/)
+
+Manifest announced $60 million in seed funding and made Harbor Hub generally available. The product brings evaluation tasks and experiment records into one place, with a server for running agent trials. The announcements describe what the service offers. They do not establish how much it will improve another team’s results, and spending routed through the Harbor framework is not Manifest revenue.
+
+Companies · Data · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+A commercial service around Harbor evaluation workflows.
+
+**Finding**
+
+Company and investor describe a rollout server, task and dataset registry, and shared experiment records.
+
+**Limits**
+
+No signed-in run was tested. Adoption and performance figures remain attributed claims.
+
+**Source date**
+
+15 Dec 2026 · Laude’s dated launch article and Manifest’s announcement establish December 15.
+
+**Read scope**
+
+Reviewed the company announcement, dated lead-investor release and public product description.
+
+- [Manifest announcement](https://www.manifest.sh/)
+- [Dated lead-investor launch article](https://laude.vc/news/manifest-the-company-for-eval-driven-development)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#manifest-harbor-hub-launch)
+
+Company newsDelightful AISource 11 Dec 2026
+
+## [Delightful AI launches a scientific expert network after a seed round](https://delightfullabs.ai/blog/delightful-ai-emerges)
+
+Delightful AI announced $12.5 million in seed funding and a paid network of scientists and clinicians. It says it turns unpublished records into simulated research tasks, with experts helping write graders and evaluate model decisions. The announcement describes a source of specialist training work, but it does not provide benchmark evidence that the approach improves model performance.
+
+Companies · Data · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+Specialist data and evaluation services for science and medicine.
+
+**Finding**
+
+The company reports partnerships with more than 50 scientific and healthcare organizations.
+
+**Limits**
+
+Partnership counts and customer relationships are company claims. No personal eligibility or available paid assignment was verified.
+
+**Source date**
+
+11 Dec 2026 · The company dated the announcement December 11.
+
+**Read scope**
+
+Reviewed the dated launch and service description.
+
+- [Funding and expert-network announcement](https://delightfullabs.ai/blog/delightful-ai-emerges)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#delightful-scientific-expert-network)
+
+ReleaseThunder ComputeSource 11 Dec 2026
+
+## [Thunder adds a way to hold CPU type fixed during evaluations](https://www.thundercompute.com/blog)
+
+Thunder’s Sandbox SDK v1 lets users request a fixed CPU type alongside their GPUs. That can address a source of timing variation when evaluating code or kernel performance. The release also adds snapshots of checkpoint files. Access remains a private beta, and the announcement does not establish an independent speed or reliability improvement.
+
+Companies · Data · Evaluation
+
+**Details & sources**
+
+**Focus**
+
+Hardware control and recovery features for agent evaluation environments.
+
+**Finding**
+
+Thunder says a customer used CPU pinning to reduce benchmark timing noise. Snapshots preserve files for restart; the release does not promise a live process snapshot.
+
+**Limits**
+
+Customer evidence is attributed. The SDK and sandbox service were not run.
+
+**Source date**
+
+11 Dec 2026 · The official blog index dates SDK v1 December 11; the article itself has no visible date.
+
+**Read scope**
+
+Reviewed the dated official index and release sections on timing, recovery and access.
+
+- [Dated official index](https://www.thundercompute.com/blog)
+- [SDK v1 release](https://www.thundercompute.com/blog/thunder-sandbox-sdk-v1)
+
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#thunder-sandbox-sdk-v1)
+
+ReleaseKORA BenchSource 14 Dec 2026
+
+## [KORA v3 tests simulated child conversations and checks its judges](https://korabench.ai/insights)
+
+KORA v3 tests how models respond to simulated conversations with children. It launched with 45 models and added one the next day. Experts also checked a sample of the automated judges’ decisions. Short, English-language API conversations do not establish how safe a deployed product is for real children.
 
 Companies · Evaluation
 
@@ -251,344 +424,28 @@ Companies · Evaluation
 
 **Focus**
 
-Finding evidence for evaluation questions within long agent traces.
+Simulation-based child-safety evaluation with expert calibration.
 
 **Finding**
 
-The launch benchmark reports 90% of Claude Opus 5.5’s evaluation score at about 1/450 of its modeled cost. LangChain announced free use in LangSmith Online Evaluators through December 31.
+The launch cohort had 175,495 conversations; the December 15 cohort had 46 models and 179,394 conversations. The methodology reports 78% binary judge–expert agreement versus 79% expert–expert agreement.
 
 **Limits**
 
-The benchmark is internal. In LangSmith, an organization admin must enable the model and accept the data processing terms. LangChain says inference runs in the United States.
+The scenarios use a US context and do not measure observed child harm. Cohorts and judged scores must remain dated.
 
 **Source date**
 
-16 Dec 2026 · LangChain published the launch and technical write-up on December 16.
+14 Dec 2026 · KORA’s changelog records the December 14 launch and a December 15 model addition.
 
 **Read scope**
 
-Reviewed the release, benchmark setup in the technical write-up and LangSmith settings for evaluation data.
+Reviewed release changelog, validation and scope limitations; the captured insights HTML was bounded and not a complete full-page capture.
 
-- [LangChain release and access terms](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)
-- [Benchmark setup](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)
-- [LangSmith data handling and settings](https://docs.langchain.com/langsmith/online-evaluations-trajectory-model-security)
+- [Release and cohort changelog](https://korabench.ai/insights)
+- [Judging method and limits](https://korabench.ai/methodology)
 
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#langchain-raven-1-launch)
-
-Company newsPersim LabsSource 16 Dec 2026
-
-## [Persim Labs raises $12 million to train robots from human video](https://persimlabs.ai/blog/announcement/)
-
-Persim Labs announced a $12 million seed round and showed how it turns video of people using tools into tasks a robot can practice in simulation. Real robot trials help the team recalibrate the simulation. The preview shows the approach on selected tasks, but the company opened a waitlist and said its first model and dataset were still to come.
-
-Companies · Data · RLHF
-
-**Details & sources**
-
-**Focus**
-
-Using human examples and simulated practice to train physical dexterity.
-
-**Finding**
-
-Persim said it raised the seed funding from Spark Capital, with participation from Abstract, Sunflower and Ardent. The training workflow combines imitation and reinforcement learning in simulation.
-
-**Limits**
-
-The demonstrations are selected by the company. General performance across unseen tasks has not been established.
-
-**Source date**
-
-16 Dec 2026 · Persim dated its funding announcement and research preview December 16.
-
-**Read scope**
-
-Reviewed the funding announcement, Human2Sim workflow, physical recalibration and research preview.
-
-- [Persim Labs funding and research preview](https://persimlabs.ai/blog/announcement/)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#persim-labs-seed-human2sim)
-
-PaperWoogyeol Jin et al.Source 15 Dec 2026
-
-## [A reward model scores early actions after seeing what happens next](https://arxiv.org/abs/2612.25436)
-
-An action can look pointless until a later step shows what it made possible. This paper trains a reward model to judge each move after seeing the completed sequence. In one household task simulation, training with its labels produced similar success rates to training with labels from Gemini 3.5 Flash. It took less time to generate each step’s labels in that setup.
-
-RLHF · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-Process feedback generated with access to later actions and outcomes.
-
-**Finding**
-
-In the Qwen3-1.7B ALFWorld run, average success over eight attempts per task was 75.28% on seen tasks and 68.93% on unseen ones with HPRM, versus 75.89% and 70.33% with online Gemini labels. Labeling took 2.92 versus 32.6 seconds per training step.
-
-**Limits**
-
-Gemini supplied the labels used to train the hindsight reward model. The timing excludes reward-model training, and the comparison is on a bounded benchmark.
-
-**Source date**
-
-15 Dec 2026 · Original arXiv submission, version 1, on December 15, 2026 at 20:12:57 UTC.
-
-**Read scope**
-
-Reviewed v1 Sections 3–5 and Appendix F, Table 14.
-
-- [Authors and submission history](https://arxiv.org/abs/2612.25436)
-- [Version 1 of the paper](https://arxiv.org/html/2612.25436v1)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-25436)
-
-PaperAugusto B. Corrêa et al.Source 15 Dec 2026
-
-## [Olmo plans better after post-training, with little direct planning data found](https://arxiv.org/abs/2612.25471)
-
-Researchers asked two sizes of Olmo to solve formal planning tasks and compared base models with versions trained to reason. At 32 billion parameters, the reasoning model solved 49.4% versus 0.6% for the base model. The authors did not find verbatim benchmark tasks in the corpora they checked. That leaves open which parts of training helped and whether related examples were present.
-
-RLHF · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-Formal planning on 977 tasks from the IPC 2023 Learning Track training collection.
-
-**Finding**
-
-Reported figures average three runs. The 7B model rose from about 0% to 21.9%. The authors found two non-benchmark prompts containing PDDL in Think preference data.
-
-**Limits**
-
-The exact-match audit examined pretraining at 7B only and cannot exclude paraphrased or equivalent tasks. It does not isolate a cause for the reported gains.
-
-**Source date**
-
-15 Dec 2026 · Original arXiv submission, version 1, on December 15, 2026 at 20:54:56 UTC.
-
-**Read scope**
-
-Reviewed v1 task protocol and results, corpus audit and Appendix B.
-
-- [Authors and submission history](https://arxiv.org/abs/2612.25471)
-- [Version 1 of the paper](https://arxiv.org/html/2612.25471v1)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-25471)
-
-PaperYichuan Wang et al.Source 14 Dec 2026
-
-## [ArtRL rewrites tasks when training stops getting useful feedback](https://arxiv.org/abs/2612.21970)
-
-When every attempt at a training task succeeds or every attempt fails, the model gets little signal about which answer was better. ArtRL asks another model to write a related task at a different difficulty. On one terminal benchmark, the authors report 40.2% average success with rewrites versus 31.0% with a fixed task set. Creating the rewrites adds cost.
-
-RLHF · Data · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-Adapting task difficulty online using results from recent rollouts.
-
-**Finding**
-
-With Qwen3.5-9B and 1,235 screened seed tasks, the authors report 22.2% base, 31.0% fixed-task RL and 40.2% ArtRL on Terminal-Bench 2.1, averaging five attempts per task. The strongest variant used Claude Opus 5.5 as task author.
-
-**Limits**
-
-Rewrites ran alongside training. The authors estimate that rewriting and verification added about 5% to GPU and sandbox costs for the 9B run.
-
-**Source date**
-
-14 Dec 2026 · Original arXiv submission, version 1, on December 14, 2026 at 10:56:54 UTC.
-
-**Read scope**
-
-Reviewed v1 Sections 4–6, Figure 4 and Appendix M.
-
-- [Authors and submission history](https://arxiv.org/abs/2612.21970)
-- [Version 1 of the paper](https://arxiv.org/html/2612.21970v1)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-21970)
-
-ReleaseHandshake and Artificial AnalysisSource 14 Dec 2026
-
-## [A banking benchmark separates partial credit from usable work](https://joinhandshake.com/research/ai/atlas-finance-v2/)
-
-Handshake revised the grading for a benchmark that asks agents to build financial models in simulated firms. On the version run by Artificial Analysis, the highest scoring model earned 73.6% of the weighted credit but passed only 29.3% of attempts. Passing requires meeting every critical check and avoiding penalties, so a high average can still hide an error a banker would need to fix.
-
-Companies · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-The difference between weighted rubric score and passing a simulated assignment.
-
-**Finding**
-
-Artificial Analysis ran 17 models on 100 tasks with three attempts per model on each task. Half the tasks were from the public v2 set and half were held out.
-
-**Limits**
-
-The tasks are simulations. Top scores are close within reported uncertainty, and the Handshake and Artificial Analysis harnesses differ.
-
-**Source date**
-
-14 Dec 2026 · Handshake and Artificial Analysis both dated their launch articles December 14.
-
-**Read scope**
-
-Reviewed Handshake’s release and the Artificial Analysis launch results and methodology.
-
-- [Handshake v2 release](https://joinhandshake.com/research/ai/atlas-finance-v2/)
-- [Artificial Analysis results and examples](https://artificialanalysis.ai/articles/atlas-finance-aa)
-- [Evaluation design](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#atlas-finance-v2-aa)
-
-PaperHua Qu et al.Source 13 Dec 2026
-
-## [A preference learner reversed a useful ranking on short answers](https://arxiv.org/abs/2612.23080)
-
-The researchers deliberately flipped some labels in a summarization dataset and tested which labels a learner gave more weight. On pairs labeled as preferring the shorter answer, the model’s initial signal tended to rank intact labels above flipped ones. Its learned weights tended to do the reverse. That is a reason to audit what a weighting rule learns, even when its inputs look useful.
-
-RLHF · Data · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-Ranking deliberately flipped versus intact labels within observed short-preference pairs in a DPO experiment.
-
-**Finding**
-
-In the paper’s two-network variant, the intact-over-flipped ranking scored 0.739 AUC using the input margin and 0.261 using the learned weight in the same subgroup.
-
-**Limits**
-
-AUC here measures label ranking, not summary quality. The study used one summarization setup and injected label noise.
-
-**Source date**
-
-13 Dec 2026 · Original arXiv submission, version 1, on December 13, 2026 at 12:19:25 UTC.
-
-**Read scope**
-
-Reviewed v1 Sections 4–7 and Table 2.
-
-- [Authors and submission history](https://arxiv.org/abs/2612.23080)
-- [Version 1 of the paper](https://arxiv.org/html/2612.23080v1)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-23080)
-
-PaperYufa Zhou and Yu LiSource 10 Dec 2026
-
-## [Averaging two shorter training runs beat one longer run in a math study](https://arxiv.org/abs/2612.17722)
-
-The authors compared one long reinforcement learning run with two runs of half the length, then averaged the two shorter runs’ model weights. Using the same total number of training steps, the averaged version came out ahead in 24 of 28 comparisons. The runs shared a Qwen3 base and training setup, so the result is a reason to test checkpoint averaging in similar conditions.
-
-RLHF · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-Comparison of checkpoint averaging and continued training at the same total RL budget.
-
-**Finding**
-
-The paired checkpoints were taken at step 2,064 and compared with single-run checkpoints at step 4,128. Comparisons span sizes, lineages and two math evaluations.
-
-**Limits**
-
-The 28 comparisons are not independent training runs. The study does not establish similar gains across model families or broad tasks.
-
-**Source date**
-
-10 Dec 2026 · Original arXiv submission, version 1, on December 10, 2026 at 22:00:30 UTC.
-
-**Read scope**
-
-Reviewed v1 Sections 3 and 6.3, Table 7 and the limitations.
-
-- [Authors and submission history](https://arxiv.org/abs/2612.17722)
-- [Version 1 of the paper](https://arxiv.org/html/2612.17722v1)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#arxiv-2612-17722)
-
-DatasetLlamaIndexSource 10 Dec 2026
-
-## [ExtractBench fixes expected answers without changing the documents](https://huggingface.co/datasets/llamaindex/ExtractBench/raw/v1.2/README.md)
-
-LlamaIndex corrected expected extraction values in 153 of ExtractBench’s 370 documents and broadened the list of accepted answers. The underlying documents and schemas stayed the same, so teams can rescore saved results using the new labels. A score computed against the revised answers needs its version attached when compared with earlier runs.
-
-Data · Evaluation
-
-**Details & sources**
-
-**Focus**
-
-Annotation correction in an existing document extraction benchmark.
-
-**Finding**
-
-The v1.2 card reports 9,134 fields with accepted alternatives, up from 839. All 370 documents now have bounding-box annotations.
-
-**Limits**
-
-The revised scores use different answer labels. The original paper and dataset release predate this update.
-
-**Source date**
-
-10 Dec 2026 · The changelog dates v1.2 to December 9; the public export commit is December 10 at 10:02:14 UTC.
-
-**Read scope**
-
-Reviewed the versioned dataset card, changelog and public export commit.
-
-- [Version 1.2 card and annotation changes](https://huggingface.co/datasets/llamaindex/ExtractBench/raw/v1.2/README.md)
-- [December 10 public export commit](https://huggingface.co/datasets/llamaindex/ExtractBench/commit/1a4a8f34cfd9f352d76682be32836e1769163300)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#extractbench-v12-corrected-annotations)
-
-ReleaseShutterstockSource 9 Dec 2026
-
-## [Shutterstock opens a catalog for sampling AI training data](https://www.shutterstock.com/press/Shutterstock-Builds-on-Leadership-i4BBd)
-
-Shutterstock says its new platform lets AI teams browse and sample part of its existing licensing catalog. The initial selection includes first-person video and conversational audio. Shutterstock publishes a 30-day sample evaluation license that bars model training. Sample downloads and commercial pricing remain unverified.
-
-Companies · Data
-
-**Details & sources**
-
-**Focus**
-
-A discovery and sampling portal for some of Shutterstock’s training data catalog.
-
-**Finding**
-
-Shutterstock says Google Cloud provides the platform infrastructure. The launch selection covers a subset of the broader catalog.
-
-**Limits**
-
-The published sample agreement covers limited evaluation use for 30 days. It does not include training rights or establish commercial terms for a specific dataset.
-
-**Source date**
-
-9 Dec 2026 · Shutterstock dated its launch release December 9.
-
-**Read scope**
-
-Reviewed the launch release and Sections 1 and 2 of the sample agreement. No sample download or license purchase was tested.
-
-- [Shutterstock’s launch announcement](https://www.shutterstock.com/press/Shutterstock-Builds-on-Leadership-i4BBd)
-- [Sample data evaluation agreement](https://data.shutterstock.com/data-licensing-terms)
-
-[Link to this item](https://sciencetostartup.com/daily/2026-12-20/#shutterstock-ai-data-platform)
+[Link to this item](https://sciencetostartup.com/daily/2026-12-21/#kora-v3-child-safety-evaluation)
 
 **Dates, sources & background**
 
@@ -622,6 +479,6 @@ Story summaries paraphrase the sources. Wikipedia excerpts below are verbatim.
 
 [Wikipedia revision & download records](https://sciencetostartup.com/daily/wikipedia-context.json)
 
-Site search covers 6 published snapshots.
+Site search covers 7 published snapshots.
 
-[Download this snapshot · JSON](https://sciencetostartup.com/daily/2026-12-20/snapshot.json)
+[Download this snapshot · JSON](https://sciencetostartup.com/daily/2026-12-21/snapshot.json)

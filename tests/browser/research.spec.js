@@ -2,6 +2,7 @@ const { test, expect } = require('@playwright/test');
 const { createHash } = require('node:crypto');
 const AxeBuilder = require('@axe-core/playwright').default;
 const { evidenceURL } = require('./research-ledger');
+const { nativeTabKey } = require('./native-keyboard');
 
 // Serializing the complete evidence DOM for each trace step exceeds the test
 // timeout independently of page behavior. Retain screenshots, network and code.
@@ -165,7 +166,7 @@ test.describe('research without JavaScript', () => {
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Methods');
   });
 
-  test('dated reading names the current report link and keeps chapter navigation in the edition', async ({ page }) => {
+  test('dated reading names the current report link and keeps chapter navigation in the edition', async ({ page, browserName }) => {
     test.setTimeout(45_000);
     await page.setViewportSize({ width: 320, height: 844 });
     const chapter = datedReportPath + 'chapters/technical-landscape/';
@@ -181,7 +182,7 @@ test.describe('research without JavaScript', () => {
       await expect(current).toHaveText('Current report');
       await expect(current).toHaveAttribute('href', reportPath);
       for (let step = 0; step < 24; step++) {
-        await page.keyboard.press('Tab');
+        await page.keyboard.press(nativeTabKey(browserName));
         if (await current.evaluate(link => link === document.activeElement)) break;
       }
       await expect(current).toBeFocused();
@@ -525,8 +526,7 @@ for (const surface of ['home', 'site']) {
 }
 
 test('public pages retain keyboard skip navigation into the main content', async ({ page, browserName }) => {
-  // Safari's default keyboard setting visits links with Option-Tab.
-  const nextLink = browserName === 'webkit' && process.platform === 'darwin' ? 'Alt+Tab' : 'Tab';
+  const nextLink = nativeTabKey(browserName);
   for (const path of publicPages) {
     await page.goto(path);
     await page.keyboard.press(nextLink);
