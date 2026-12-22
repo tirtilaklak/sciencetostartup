@@ -275,9 +275,13 @@ Do not overwrite an already active edition's identity.
 ## Lock and journal recovery
 
 The state directory has an exclusive local lock containing hostname, PID and a
-random ownership token. Live locks are never stolen. A stale lock is recovered
-only when its local owner PID no longer exists. A malformed lock or a lock from
-another host requires inspection; age alone does not establish safe recovery.
+random ownership token. Every existing lock blocks scheduler entry and remains
+unchanged. A dead local PID, a different host or malformed contents do not permit
+automatic recovery. Publishers share this lock path and may retain it after a
+remote request with an unknown outcome, even after the local process has ended.
+Recovery requires the separately reviewed explicit publisher procedure under the
+current shared private publishing guard. Preserve the lock until that procedure
+permits its release. Ordinary scheduler actions cannot remove or replace it.
 
 `journal.jsonl` is append-only, fsynced, sequenced and hash chained. It is the
 authoritative history for frozen-core inventories, prepared, approved, held and locally activated states.
