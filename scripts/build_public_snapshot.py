@@ -50,7 +50,7 @@ def main():
     data = json.loads((ROOT / "data/canonical.json").read_text())
     if args.verify:
         with tempfile.TemporaryDirectory(prefix="sciencetostartup-public-") as temporary:
-            destination = Path(temporary)
+            destination = Path(temporary).resolve(strict=True)
             build(data, destination)
             verify(destination)
     else:

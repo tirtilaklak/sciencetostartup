@@ -37,7 +37,7 @@ def verify_artifact(destination, source_paths=()):
         expected = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
         assert manifest["source_sha256"].get(name) == expected, "Build source provenance differs: " + name
     with tempfile.TemporaryDirectory(prefix="verify-frontend-") as temporary:
-        fresh = Path(temporary)
+        fresh = Path(temporary).resolve(strict=True)
         build(json.loads((ROOT / "data/canonical.json").read_text()), fresh)
         expected = json.loads((fresh / "manifest.json").read_text())
         assert manifest == expected, "Built manifest differs from a fresh deterministic build"

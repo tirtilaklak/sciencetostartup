@@ -38,7 +38,7 @@ def main():
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     with tempfile.TemporaryDirectory(prefix="sciencetostartup-browser-") as temporary:
-        target = Path(os.environ["QA_DIST"]).resolve() if os.environ.get("QA_DIST") else Path(temporary)
+        target = Path(os.environ["QA_DIST"]).resolve() if os.environ.get("QA_DIST") else Path(temporary).resolve(strict=True)
         if not os.environ.get("QA_DIST"):
             build(json.loads((root / "data/canonical.json").read_text()), target)
         handler = functools.partial(ArtifactHandler, directory=str(target))
