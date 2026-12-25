@@ -62,7 +62,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://www.mercor.com/experts/",
       "requirements": [
-        "Undergraduate-level expertise is typically required; some projects require professional experience or advanced degrees."
+        "Undergraduate-level expertise is typically required. Many projects require years of professional experience or an advanced degree."
       ],
       "claim_ids": [
         "mercor.claim.worker_opportunities"
@@ -231,7 +231,7 @@
         }
       ],
       "route_kind": "network_program",
-      "engagement_type": "varies",
+      "engagement_type": "contract",
       "arrangements": [
         "remote"
       ],
@@ -406,7 +406,8 @@
               "requirements: Minimum qualifications typically require undergraduate-level expertise. Many projects require years of professional work experience or an advanced degree in the relevant domain.",
               "assessment: Complete skill assessments and an AI interview to strengthen your profile",
               "duration: The range is weeks to months. Projects can be extended, shortened, or concluded early depending on needs and performance.",
-              "destination: Apply once and receive offers that match your qualifications."
+              "destination: Apply once and receive offers that match your qualifications.",
+              "commitment: Get matched to high-paying contract opportunities"
             ],
             "response_sha256": "b7d91a53a2dfd8238b60747a6253e8d4664aae25dd08676efa93d3788db1100a",
             "url": "https://www.mercor.com/experts/",
@@ -494,6 +495,10 @@
             "reviewer": "Claude Code source review",
             "previous_values": {
               "pay_indicator": "Company-reported average contracted rate of $94/hour on 22 Nov 2026. Individual role rates vary.",
+              "engagement_type": "varies",
+              "requirements": [
+                "Undergraduate-level expertise is typically required; some projects require professional experience or advanced degrees."
+              ],
               "pay_context": "Mercor reported a $94/hour average contracted rate on 22 November 2026. Each listing has its own rate.",
               "last_route_check": {
                 "url": "https://www.mercor.com/experts/",
@@ -608,7 +613,7 @@
           "source_ids": [
             "mercor.work.expert-network.experts-page-2026-12-25"
           ],
-          "note": "Remote. Mercor does not say which countries each project accepts."
+          "note": "Remote. The page does not say which countries each project accepts."
         },
         "requirements": {
           "state": "sourced",
@@ -1029,7 +1034,7 @@
       "requirements": [
         "US applicants need work authorization that Handshake can support. F-1 students eligible for CPT or OPT may qualify.",
         "STEM OPT (a US work extension for certain international graduates) is not supported.",
-        "No AI experience needed."
+        "No AI experience needed. Each role lists the degrees it accepts. Five of the seven on the page start at a bachelor’s degree."
       ],
       "claim_ids": [
         "handshake_ai.claim.worker_opportunities",
@@ -1104,7 +1109,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "Each role sets its own rate. Joining does not guarantee work.",
+      "availability_note": "Each role sets its own rate. Handshake matches you to a project after it verifies your identity.",
       "entry_point_reviewed_on": "2026-10-14",
       "entry_point_research": {
         "company_id": "handshake-ai",
@@ -1191,7 +1196,10 @@
               "requirements: no AI experience required",
               "commitment: Remote, part-time work you can do anytime.",
               "assessment: Apply and verify your identity",
-              "assessment: Take the training and learn"
+              "assessment: Take the training and learn",
+              "destination: Get matched to a project",
+              "requirements: Certified Public Accountant (CPA) Up to $125/hr Bachelor's · Master's · Ph.Ds · Postdocs",
+              "requirements: Philosophy Expert Up to $120/hr Ph.Ds · Postdocs"
             ],
             "response_sha256": "a2c166255a095cd4830cc93947e63dd6a579df43808655574851f33160208127",
             "url": "https://joinhandshake.com/ai/",
@@ -1310,7 +1318,7 @@
           "source_ids": [
             "handshake_ai.work.ai-program.page-2026-12-25"
           ],
-          "note": "Paid hourly. Maximum rates run from $17 to $125 an hour by role."
+          "note": "Paid hourly. The seven roles on the page show maximum rates from $17 to $125 an hour."
         },
         "location": {
           "state": "sourced",
@@ -1319,7 +1327,7 @@
           "source_ids": [
             "handshake_ai.work.ai-program.page-2026-12-25"
           ],
-          "note": "Remote. The page names the countries where the fellowship is open."
+          "note": "Remote. The page names the countries where the program is open."
         },
         "requirements": {
           "state": "sourced",
@@ -1358,8 +1366,8 @@
           "note": "An identity check, then training before project work."
         }
       },
-      "pay_indicator": "Handshake advertises maximum rates from $17 to $125 an hour, by role, on 25 Dec 2026.",
-      "pay_context": "On 25 December 2026 Handshake advertised maximum hourly rates of $17 for an AI Evaluation Specialist, $80 for an Energy Professional and an FP&A Analyst, $120 for a Philosophy Expert, and $125 for a CPA, a Game Developer and a PCB Tool Specialist.",
+      "pay_indicator": "On 25 Dec 2026, the seven roles on Handshake’s page advertised maximum rates from $17 to $125 an hour.",
+      "pay_context": "Maximum hourly rates on Handshake’s page on 25 December 2026: AI Evaluation Specialist, $17; Energy Professional, $80; FP&A Analyst, $80; Philosophy Expert, $120; CPA, $125; Game Developer, $125; PCB Tool Specialist, $125.",
       "hours": "Part-time, at any time",
       "assessment": "Identity check, then training before project work.",
       "availability_checked_on": "2026-12-25"
@@ -1381,7 +1389,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://www.micro1.ai/experts",
       "requirements": [
-        "Early-career professionals to PhDs and industry leaders."
+        "Open to early-career professionals, PhDs and industry leaders."
       ],
       "claim_ids": [
         "micro1.claim.worker_opportunities"
@@ -1474,7 +1482,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "listing_content_reviewed",
-        "note": "micro1 certifies experts and then considers them for matching projects."
+        "note": "You can apply to open roles directly. You can also certify skills and be considered for matching projects."
       },
       "last_link_check": {
         "date": "2026-10-28",
@@ -1528,7 +1536,8 @@
               "requirements: Opportunities include early-career professionals to PhDs and industry leaders.",
               "commitment: Most opportunities are fully flexible",
               "assessment: Take the AI interview",
-              "assessment: it does not guarantee immediate placement on a project"
+              "assessment: it does not guarantee immediate placement on a project",
+              "assessment: You can validate specific skills directly through our platform or apply to open opportunities on our job portal"
             ],
             "response_sha256": "a27a8b91d6a2cdec176856daa357048d344ee9102ce453b0d030db3f97ac32d4",
             "url": "https://www.micro1.ai/experts",
@@ -1684,11 +1693,11 @@
           "source_ids": [
             "micro1.work.expert-projects.page-2026-12-25"
           ],
-          "note": "An AI interview and skills certification. Neither guarantees a placement."
+          "note": "An AI interview when you apply for a role. You can also certify skills, which does not guarantee immediate placement."
         }
       },
       "hours": "Most opportunities have flexible hours",
-      "assessment": "AI interview and skills certification, which do not guarantee a placement.",
+      "assessment": "AI interview when you apply for a role. You can also certify skills, which does not guarantee immediate placement.",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -1704,7 +1713,7 @@
       "as_of": "undated",
       "reviewed_on": "2026-10-12",
       "status": "unverified",
-      "geography": "At home · open worldwide",
+      "geography": "At home · worldwide except 21 countries and regions",
       "eligibility": "Check project / unverified",
       "url": "https://www.micro1.ai/experts/everyday-tasks",
       "requirements": [
@@ -1774,6 +1783,14 @@
           "retrieval_status": "content_reviewed"
         },
         {
+          "id": "micro1.work.everyday-tasks.faq-2026-12-25",
+          "url": "https://www.micro1.ai/experts",
+          "title": "Expert work",
+          "publisher": "micro1",
+          "accessed_on": "2026-12-25",
+          "retrieval_status": "content_reviewed"
+        },
+        {
           "id": "micro1.work.everyday-tasks.us-example-2026-12-25",
           "url": "https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149",
           "title": "US Data-Video Generalist · separate example",
@@ -1782,7 +1799,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "Each role sets its own terms. The US role is open in 39 states and needs a compatible phone and a head strap.",
+      "availability_note": "Each role sets its own terms. One US role is open in 39 states to people who can work in the US. It needs a compatible phone and a head strap.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -1900,6 +1917,28 @@
               "commitment",
               "duration",
               "assessment"
+            ]
+          },
+          {
+            "id": "micro1.work.everyday-tasks.faq-2026-12-25.review",
+            "source_id": "micro1.work.everyday-tasks.faq-2026-12-25",
+            "scope": "field_review",
+            "result": "readable",
+            "checked_on": "2026-12-25",
+            "checked_at": "2026-12-25T10:15:00Z",
+            "approved": true,
+            "evidence": [
+              "location: we are unable to hire individuals who reside in the following countries and regions"
+            ],
+            "response_sha256": "a27a8b91d6a2cdec176856daa357048d344ee9102ce453b0d030db3f97ac32d4",
+            "url": "https://www.micro1.ai/experts",
+            "http_status": 200,
+            "final_url": "https://www.micro1.ai/experts",
+            "retrieved_at": "2026-12-25T09:41:21Z",
+            "approval_basis": "source_content_review",
+            "reviewer": "Claude Code source review",
+            "reviewed_fields": [
+              "location"
             ]
           },
           {
@@ -2086,9 +2125,10 @@
           "basis": "direct_source",
           "reviewed_on": "2026-12-25",
           "source_ids": [
-            "micro1.work.everyday-tasks.page-2026-12-25"
+            "micro1.work.everyday-tasks.page-2026-12-25",
+            "micro1.work.everyday-tasks.faq-2026-12-25"
           ],
-          "note": "At home, open worldwide."
+          "note": "The page says it is open to everyone worldwide. micro1’s FAQ says it can’t hire residents of 21 countries and regions."
         },
         "requirements": {
           "state": "sourced",
@@ -2140,7 +2180,7 @@
         "result": "listing_content_reviewed",
         "note": "The page lists recording roles and says contributors are paid for approved work."
       },
-      "pay_indicator": "One US role shows $13–$15 per hour of recorded video, seen 25 Dec 2026.",
+      "pay_indicator": "On 25 Dec 2026, one US role advertised $13–$15 per hour of recorded video.",
       "assessment": "An AI interview comes first.",
       "availability_checked_on": "2026-12-25"
     },
@@ -2981,7 +3021,7 @@
         }
       ],
       "hours": "10–40 hours/week advertised",
-      "availability_note": "This posting returned 404, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour.",
+      "availability_note": "This posting’s page is gone, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour.",
       "last_route_check": {
         "response_sha256": "3cf226c6fb774303be7ecda49880889548dd1ad0cf76fcdf549c37de560c9243",
         "url": "https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a",
@@ -2992,7 +3032,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "not_found",
-        "note": "This posting returned 404, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour.",
+        "note": "This posting’s page is gone, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour.",
         "retrieval_reason": "http_not_found"
       },
       "last_link_check": {
@@ -3197,7 +3237,7 @@
             "labelbox.work.mechanical-engineering.posting-2026-12-25",
             "labelbox.work.mechanical-engineering.open-roles-2026-12-25"
           ],
-          "note": "This posting returned 404, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour."
+          "note": "This posting’s page is gone, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour."
         }
       },
       "field_reviews": {
@@ -3208,7 +3248,7 @@
           "source_ids": [
             "labelbox.work.mechanical-engineering.open-roles-2026-12-25"
           ],
-          "note": "This posting returned 404, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour."
+          "note": "This posting’s page is gone, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour."
         },
         "pay": {
           "state": "sourced",
@@ -4938,11 +4978,11 @@
       "as_of": "2026-10-12",
       "reviewed_on": "2026-10-12",
       "status": "listed",
-      "geography": "Remote · San Francisco",
+      "geography": "Remote · San Francisco, US",
       "eligibility": "Check project / unverified",
       "url": "https://jobs.ashbyhq.com/polymath/44812b4a-b41c-4288-8232-e0131da6eefe",
       "requirements": [
-        "Strong engineering fundamentals; enjoys open-ended problems and builds from first principles."
+        "Strong engineering fundamentals. You should enjoy open-ended problems."
       ],
       "claim_ids": [
         "polymath_ai_labs.claim.worker_opportunities-0"
@@ -5042,6 +5082,7 @@
               "commitment: Employment Type Contract",
               "location: Location San Francisco",
               "location: Location Type Remote",
+              "location: \"applicantLocationRequirements\":{\"@type\":\"Country\",\"name\":\"United States\"}",
               "requirements: Have strong engineering fundamentals",
               "requirements: Enjoy building from first principles and solving open-ended technical problems",
               "requirements: Have a high quality bar and care about building robust systems"
@@ -5163,7 +5204,7 @@
           "source_ids": [
             "polymath_ai_labs.work.software-engineer.listing-2026-12-25"
           ],
-          "note": "The listing says remote and names San Francisco."
+          "note": "The listing says remote and names San Francisco. Its job data gives the United States as the applicant location."
         },
         "requirements": {
           "state": "sourced",
@@ -5711,7 +5752,7 @@
           "source_ids": [
             "proximal.work.frontierswe-fellowship.page-2026-12-25"
           ],
-          "note": "A project proposal and a call. Some projects need a short technical interview."
+          "note": "A project proposal and a call. A short technical interview may follow, depending on the project."
         }
       },
       "availability_checked_on": "2026-12-25"
@@ -5895,7 +5936,7 @@
       "url": "https://www.trajectorylabs.com/careers/ai-red-teamer",
       "requirements": [
         "Remote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving.",
-        "Paid work test and an interview with the founders."
+        "You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow."
       ],
       "claim_ids": [
         "trajectory_labs_pbc.claim.worker_opportunities-0"
@@ -6115,6 +6156,7 @@
               "requirements: Self-directed: you work independently with minimal guidance",
               "requirements: Creative problem-solving and lateral thinking",
               "assessment: Paid work test: you choose the platform or cyber track",
+              "assessment: Sign a confidentiality agreement Complete Terminal, The Game",
               "assessment: Interview with the founders"
             ],
             "response_sha256": "b1092caef7c54416a821f1c9a240aad5f23d009b021d25c299564a95a95141e4",
@@ -6309,7 +6351,7 @@
         ],
         "approved_terms_receipt_id": "trajectory_labs_pbc.work.ai-red-teamer.role-2026-12-25.review"
       },
-      "assessment": "Paid work test and an interview with the founders.",
+      "assessment": "You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow.",
       "field_reviews": {
         "destination": {
           "state": "sourced",
@@ -6327,7 +6369,7 @@
           "source_ids": [
             "trajectory_labs_pbc.work.ai-red-teamer.role-2026-12-25"
           ],
-          "note": "The page gives no pay."
+          "note": "The page gives no pay rate."
         },
         "location": {
           "state": "sourced",
@@ -6373,7 +6415,7 @@
           "source_ids": [
             "trajectory_labs_pbc.work.ai-red-teamer.role-2026-12-25"
           ],
-          "note": "A paid work test and an interview with the founders."
+          "note": "You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow."
         }
       },
       "availability_label": "Applications paused",
@@ -6404,7 +6446,7 @@
       "url": "https://www.trajectorylabs.com/careers/ai-cyber-red-teamer",
       "requirements": [
         "Remote; demonstrated model jailbreaks and security mindset; offensive security experience valued.",
-        "Paid work test and an interview with the founders."
+        "You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow."
       ],
       "claim_ids": [
         "trajectory_labs_pbc.claim.worker_opportunities-0"
@@ -6624,6 +6666,7 @@
               "requirements: Self-directed: you work independently with minimal guidance",
               "requirements: Security mindset",
               "assessment: Paid work test: you choose the platform or cyber track",
+              "assessment: Sign a confidentiality agreement Complete Terminal, The Game",
               "assessment: Interview with the founders"
             ],
             "response_sha256": "00fd84a1d1f04a5bff0fc3abaea3ab9ecfb2779f357ea2f9a59a62c6b17e1043",
@@ -6818,7 +6861,7 @@
         ],
         "approved_terms_receipt_id": "trajectory_labs_pbc.work.cyber-red-teamer.role-2026-12-25.review"
       },
-      "assessment": "Paid work test and an interview with the founders.",
+      "assessment": "You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow.",
       "field_reviews": {
         "destination": {
           "state": "sourced",
@@ -6836,7 +6879,7 @@
           "source_ids": [
             "trajectory_labs_pbc.work.cyber-red-teamer.role-2026-12-25"
           ],
-          "note": "The page gives no pay."
+          "note": "The page gives no pay rate."
         },
         "location": {
           "state": "sourced",
@@ -6882,7 +6925,7 @@
           "source_ids": [
             "trajectory_labs_pbc.work.cyber-red-teamer.role-2026-12-25"
           ],
-          "note": "A paid work test and an interview with the founders."
+          "note": "You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow."
         }
       },
       "availability_label": "Applications paused",
@@ -7436,8 +7479,8 @@
     {
       "id": "surge_ai.work.research-fellowship",
       "company_id": "surge_ai",
-      "role": "STEM Research Fellow",
-      "primaryRole": "STEM Research Fellow",
+      "role": "Research Fellow",
+      "primaryRole": "Research Fellow",
       "group": "Research fellowship",
       "summary": "Apply specialist STEM research expertise to AI work.",
       "pay_label": "Hourly; rate not published",
@@ -7568,6 +7611,7 @@
             "checked_at": "2026-12-25T10:15:00Z",
             "approved": true,
             "evidence": [
+              "destination: Surge AI Research Fellowship",
               "destination: with a CV or any relevant work samples",
               "pay: with compensation provided on an hourly basis",
               "requirements: PhD-level experts across disciplines",
@@ -7637,6 +7681,8 @@
             "basis": "source_content_review",
             "reviewer": "Claude Code source review",
             "previous_values": {
+              "role": "STEM Research Fellow",
+              "primaryRole": "STEM Research Fellow",
               "requirements": [
                 "PhD-level STEM expertise."
               ],
@@ -8178,7 +8224,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "Shipd posts the rate for each project. It invites top contributors to some projects.",
+      "availability_note": "Shipd posts its rates on the platform or sends them to you. For each project, it invites top contributors to join.",
       "research_record": {
         "company_id": "datacurve",
         "route": {
@@ -8213,7 +8259,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "listing_content_reviewed",
-        "note": "Shipd’s sign-up is open, and it pays for approved submissions."
+        "note": "Sign-up is open. Shipd pays for approved submissions."
       },
       "source_publication_date": "undated",
       "historical_pay_context": {
@@ -8407,7 +8453,7 @@
             "datacurve.work.shipd-bounties.terms-2026-12-25",
             "datacurve.work.shipd-bounties.sign-up-2026-12-25"
           ],
-          "note": "Shipd pays for each approved submission at the rate it posts."
+          "note": "Shipd pays for each approved submission at the rate it posts or sends you."
         },
         "location": {
           "state": "sourced",
@@ -9680,7 +9726,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "pay_context": "Company overview advertises $75–$200/hour; FAQ gives $50–$200+ depending on experience, skill, location and project. General network ranges, not a role rate; checked 25 December 2026.",
+      "pay_context": "The talent page advertises $75–$200/hour in one section; its FAQ gives $50–$200+ depending on experience, skill, location and project. General network ranges, not a role rate; checked 25 December 2026.",
       "availability_note": "Roster admission does not guarantee work.",
       "research_record": {
         "company_id": "g2i",
@@ -9724,7 +9770,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "listing_content_reviewed",
-        "note": "The page gives hourly ranges for the network and says each rate is set by project."
+        "note": "The page gives hourly ranges for the network. G2i confirms your exact rate before you start."
       },
       "source_publication_date": "undated",
       "hours": "Flexible; specific commitment varies by role",
@@ -9737,7 +9783,7 @@
         "scope": "FAQ typical range; hero separately advertises $75–$200/hr",
         "guaranteed": false
       },
-      "pay_indicator": "Talent page FAQ: $50–$200+/hour across projects; hero advertises $75–200/hour.",
+      "pay_indicator": "Talent page FAQ: $50–$200+/hour across projects; another section advertises $75–200/hour.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -9790,6 +9836,8 @@
               "requirements: You should be an experienced software developer. No prior AI, machine learning, or annotation experience is required.",
               "commitment: Remote · Full-time",
               "commitment: flexible AI projects",
+              "pay: Your exact rate is confirmed before you start.",
+              "location: you can work with us as long as Deel is available in your country",
               "assessment: Strong matches go through a short vetting process, which may include a take-home task."
             ],
             "response_sha256": "1a1c5a253f618eb1cb78ee7e457c7545d51a74acccbeb4dbee7214d130419fd5",
@@ -9819,6 +9867,7 @@
             "basis": "source_content_review",
             "reviewer": "Claude Code source review",
             "previous_values": {
+              "pay_indicator": "Talent page FAQ: $50–$200+/hour across projects; hero advertises $75–200/hour.",
               "pay_context": "Company overview advertises $75–$200/hour; FAQ gives $50–$200+ depending on experience, skill, location and project. General network ranges, not a role rate; checked 28 October 2026.",
               "last_route_check": {
                 "date": "2026-10-28",
@@ -9906,7 +9955,7 @@
           "source_ids": [
             "g2i.work.talent-network.page-2026-12-25"
           ],
-          "note": "The FAQ gives $50–$200+ an hour. The headline gives $75–$200."
+          "note": "The FAQ gives $50–$200+ an hour. Another section gives $75–$200."
         },
         "location": {
           "state": "sourced",
@@ -9915,7 +9964,7 @@
           "source_ids": [
             "g2i.work.talent-network.page-2026-12-25"
           ],
-          "note": "Remote, where Deel can hire."
+          "note": "Remote, in countries where Deel is available. G2i hires through Deel."
         },
         "requirements": {
           "state": "sourced",
@@ -9969,7 +10018,7 @@
       "as_of": "2026-10-12",
       "reviewed_on": "2026-10-14",
       "status": "program",
-      "geography": "Remote",
+      "geography": "Remote · some projects limit location",
       "eligibility": "Check project / unverified",
       "url": "https://www.a.team/join",
       "requirements": [
@@ -10105,7 +10154,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "listing_content_reviewed",
-        "note": "The page gives the rates US builders booked over the last two years. They are not an offer for a role."
+        "note": "The page gives the rates US members booked over the last two years. They are not an offer for a role."
       },
       "source_publication_date": "undated",
       "hours": "Part-time to full-time; overlap agreed by mission",
@@ -10206,7 +10255,8 @@
             "checked_at": "2026-12-25T10:15:00Z",
             "approved": true,
             "evidence": [
-              "assessment: A 30- to 45-minute session on your AI background"
+              "assessment: A 30- to 45-minute session on your AI background",
+              "assessment: plus a coding challenge or case study depending on your role"
             ],
             "response_sha256": "6eb6367656423834e5dc41ab49ae8cc95966d1db6171352f447e69242ea89f99",
             "url": "https://www.a.team/ai-jobs",
@@ -10229,6 +10279,7 @@
             "basis": "source_content_review",
             "reviewer": "Claude Code source review",
             "previous_values": {
+              "geography": "Remote",
               "duration": null,
               "pay_context": "Company-reported US builder median over the last two years: $115/hour, middle half $90–$130. Full-time engineering retainers typically $15,500–$19,000/month. Historical network context, not a role rate; checked 28 October 2026.",
               "last_route_check": {
@@ -10317,7 +10368,7 @@
           "source_ids": [
             "a-team.work.expert-network.page-2026-12-25"
           ],
-          "note": "US builders booked a median of $115 an hour. You set your rate inside the client’s range."
+          "note": "A.Team says its US members booked a median of $115 an hour over the last two years. You set your rate inside the client’s range."
         },
         "location": {
           "state": "sourced",
@@ -10326,7 +10377,7 @@
           "source_ids": [
             "a-team.work.expert-network.page-2026-12-25"
           ],
-          "note": "Almost always remote. Some missions limit location."
+          "note": "Almost always remote. Some projects limit location."
         },
         "requirements": {
           "state": "sourced",
@@ -10353,7 +10404,7 @@
           "source_ids": [
             "a-team.work.expert-network.page-2026-12-25"
           ],
-          "note": "Most missions run 12 to 18 months."
+          "note": "Most projects run 12 to 18 months."
         },
         "assessment": {
           "state": "sourced",
@@ -10363,10 +10414,10 @@
             "a-team.work.expert-network.page-2026-12-25",
             "a-team.work.expert-network.ai-jobs-2026-12-25"
           ],
-          "note": "A call, and a 30- to 45-minute evaluation for AI roles."
+          "note": "A call. AI roles add a 30- to 45-minute evaluation that can include a coding challenge or case study."
         }
       },
-      "duration": "Most missions run 12 to 18 months",
+      "duration": "Most projects run 12 to 18 months",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -11181,7 +11232,7 @@
           "basis": "not_reviewed"
         }
       },
-      "availability_label": "Past program · site offline",
+      "availability_label": "Program site offline",
       "check_history": [
         {
           "date": "2026-10-14",
@@ -13023,7 +13074,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://terac.com/experts/finance",
       "requirements": [
-        "Finance expertise; no AI experience or active CFA or CPA needed."
+        "Finance expertise. You don’t need AI experience or an active CFA or CPA."
       ],
       "claim_ids": [
         "terac.claim.worker_opportunities-2"
@@ -13069,7 +13120,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "Terac pays when it approves a deliverable. It promises no minimum or retainer.",
+      "availability_note": "Terac pays when a deliverable is approved, with no minimums or retainer.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -13242,7 +13293,7 @@
           "source_ids": [
             "terac.work.finance-experts.page-2026-12-25"
           ],
-          "note": "Terac advertises $60–$160 an hour and pays when it approves a deliverable."
+          "note": "Terac advertises $60–$160 an hour and pays when a deliverable is approved."
         },
         "location": {
           "state": "sourced",
@@ -13287,7 +13338,7 @@
           "source_ids": [
             "terac.work.finance-experts.page-2026-12-25"
           ],
-          "note": "The page describes matching and no test."
+          "note": "The page says applicants are matched to projects. It mentions no test."
         }
       },
       "hours": "A few hours a week, on your schedule",
@@ -14414,7 +14465,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://mindrift.ai/project/code",
       "requirements": [
-        "Strong software engineering judgment; most projects need Python. No AI experience needed."
+        "For working professionals with strong software engineering judgment. Most projects need Python; the senior Python profile asks for 5+ years. No AI experience needed."
       ],
       "claim_ids": [
         "toloka.claim.worker_opportunities-0",
@@ -14609,7 +14660,11 @@
               "requirements: You do not need AI or machine learning experience – what matters is strong software engineering judgement",
               "commitment: most experts contribute 5–20 hours per week",
               "assessment: Submit your CV",
-              "assessment: Complete a technical assessment to demonstrate your coding skills"
+              "assessment: Complete a technical assessment to demonstrate your coding skills",
+              "assessment: you go through onboarding: identity verification",
+              "pay: Each coding project has a fixed rate per task, and the rate is visible before you begin. When converted to hourly terms, contributors typically earn between $32 and $90+ per hour.",
+              "requirements: built for working professionals who can evaluate code the way a senior engineer reviews a pull request",
+              "requirements: 5+ years of professional Python development experience"
             ],
             "response_sha256": "d4e3f7ac74ed7ca627119c7093a4a864c9efdc08112dc6b6a495239965211e91",
             "url": "https://mindrift.ai/project/code",
@@ -14770,7 +14825,7 @@
         ],
         "approved_terms_receipt_id": "toloka.work.mindrift-code.page-2026-12-25.review"
       },
-      "assessment": "CV and technical assessment.",
+      "assessment": "CV and technical assessment, then an identity check.",
       "field_reviews": {
         "destination": {
           "state": "sourced",
@@ -14779,7 +14834,7 @@
           "source_ids": [
             "toloka.work.mindrift-code.page-2026-12-25"
           ],
-          "note": "Mindrift has no coding projects open now. You can register and qualify for the next one."
+          "note": "Mindrift says its coding work is “quiet for now.” You can register and qualify for the next project."
         },
         "pay": {
           "state": "sourced",
@@ -14788,7 +14843,7 @@
           "source_ids": [
             "toloka.work.mindrift-code.page-2026-12-25"
           ],
-          "note": "Mindrift advertises $32–$90+ an hour and pays for completed tasks."
+          "note": "Mindrift sets a fixed rate for each task and pays for completed tasks. It says contributors typically earn the equivalent of $32–$90+ an hour."
         },
         "location": {
           "state": "sourced",
@@ -14806,7 +14861,7 @@
           "source_ids": [
             "toloka.work.mindrift-code.page-2026-12-25"
           ],
-          "note": "Strong software engineering judgment. Most projects need Python."
+          "note": "For working professionals with strong software engineering judgment. Most projects need Python."
         },
         "commitment": {
           "state": "sourced",
@@ -14833,7 +14888,7 @@
           "source_ids": [
             "toloka.work.mindrift-code.page-2026-12-25"
           ],
-          "note": "A CV and a technical assessment."
+          "note": "A CV and a technical assessment, then an identity check."
         }
       },
       "availability_label": "Coding domain quiet for now",
@@ -16551,7 +16606,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills.",
+      "availability_note": "CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills. The listed expert roles are blocked in Kenya, Myanmar, Nigeria, Tanzania and Venezuela.",
       "entry_point_reviewed_on": "2026-10-14",
       "entry_point_research": {
         "company_id": "appen",
@@ -16662,6 +16717,8 @@
               "location: you can begin working and earning remotely",
               "requirements: Most of our projects don’t require technical skills, just domain expertise.",
               "commitment: Choose projects, set your pace.",
+              "assessment: Apply & get verified",
+              "location: var BLOCK=['KE','VE','MM','TZ','NG']",
               "assessment: Most of our projects have a qualification process."
             ],
             "response_sha256": "487504f34ed002820b370cdd68375ebb63567e2a527ff8bac1264de68beb055e",
@@ -16867,7 +16924,7 @@
           "source_ids": [
             "appen.work.crowdgen.page-2026-12-25"
           ],
-          "note": "Remote. Appen says pay depends on location."
+          "note": "Remote. Appen says pay depends on location. Its site blocks the listed expert roles in Kenya, Myanmar, Nigeria, Tanzania and Venezuela."
         },
         "requirements": {
           "state": "sourced",
@@ -16903,7 +16960,7 @@
           "source_ids": [
             "appen.work.crowdgen.page-2026-12-25"
           ],
-          "note": "Most projects have a qualification process."
+          "note": "Appen verifies applicants first. Most projects also have a qualification process."
         }
       },
       "availability_label": "Program · project intake varies",
@@ -16914,9 +16971,9 @@
           "note": "Official entry point linked or opened. Specific role availability, pay and application acceptance were not assessed in this check."
         }
       ],
-      "pay_indicator": "Appen advertises maximum rates from $90 to $450 an hour, by field, on 25 Dec 2026.",
+      "pay_indicator": "On 25 Dec 2026, Appen advertised maximum rates from $90 to $450 an hour, depending on the field.",
       "hours": "You choose projects and set your pace",
-      "assessment": "Most projects have a qualification process.",
+      "assessment": "Appen verifies applicants first. Most projects also have a qualification process.",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -17976,7 +18033,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "The Japanese sign-up form was open on 25 December 2026. The page gives no pay rate or country rule.",
+      "availability_note": "The Japanese sign-up form was open on 25 December 2026. The page gives no pay rate and names no eligible countries.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -18296,7 +18353,7 @@
           "source_ids": [
             "apto.work.harbest-experts.page-2026-12-25"
           ],
-          "note": "The page says you can work anywhere. It gives no country rule."
+          "note": "The page says you can work anywhere. It names no eligible countries."
         },
         "requirements": {
           "state": "sourced",
@@ -18472,7 +18529,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "listing_content_reviewed",
-        "note": "The page takes sign-ups and pays for each completed task."
+        "note": "The page takes sign-ups. RWS pays for each completed task."
       },
       "source_publication_date": "undated",
       "hours": "Remote, part-time and flexible; assignments depend on fit",
@@ -18653,7 +18710,7 @@
           "source_ids": [
             "rws_trainai.work.community.page-2026-12-25"
           ],
-          "note": "At least 18. No experience or fee needed."
+          "note": "At least 18. You need no experience, and joining is free."
         },
         "commitment": {
           "state": "sourced",
@@ -20814,6 +20871,14 @@
           "publisher": "Polymath via Y Combinator",
           "accessed_on": "2026-12-25",
           "retrieval_status": "content_reviewed"
+        },
+        {
+          "id": "polymath_ai_labs.work.member-of-technical-staff-engineering.job-board-2026-12-25",
+          "url": "https://jobs.ashbyhq.com/polymath",
+          "title": "Polymath job board",
+          "publisher": "Polymath",
+          "accessed_on": "2026-12-25",
+          "retrieval_status": "content_reviewed"
         }
       ],
       "research_record": {
@@ -20866,7 +20931,9 @@
       "source_quote": "$150K - $300K",
       "route_kind": "named_listing",
       "engagement_type": "employment",
-      "arrangements": [],
+      "arrangements": [
+        "onsite"
+      ],
       "pay_terms": {
         "unit": "year",
         "hourly_comparable": false,
@@ -20915,6 +20982,30 @@
               "duration",
               "assessment"
             ]
+          },
+          {
+            "id": "polymath_ai_labs.work.member-of-technical-staff-engineering.job-board-2026-12-25.review",
+            "source_id": "polymath_ai_labs.work.member-of-technical-staff-engineering.job-board-2026-12-25",
+            "scope": "field_review",
+            "result": "readable",
+            "checked_on": "2026-12-25",
+            "checked_at": "2026-12-25T10:15:00Z",
+            "approved": true,
+            "evidence": [
+              "location: Member of Technical Staff - Engineering Research & Engineering • San Francisco • Full time • On-site"
+            ],
+            "response_sha256": "a7d8d5684a2cf02e1b616e85b06b778f65ed14be28412b736c2e361f6fe23608",
+            "url": "https://jobs.ashbyhq.com/polymath",
+            "http_status": 200,
+            "final_url": "https://jobs.ashbyhq.com/polymath",
+            "retrieved_at": "2026-12-25T09:41:20Z",
+            "approval_basis": "source_content_review",
+            "reviewer": "Claude Code source review",
+            "reviewed_fields": [
+              "location"
+            ],
+            "rendered_checked_at": "2026-12-25T09:41:45Z",
+            "rendered_snapshot_sha256": "8937c61e19ee97e7bea07d7fbc0edbf69ae3718dc84468b1a66cc180caf2e5aa"
           }
         ],
         "approved_terms_receipt_id": "polymath_ai_labs.work.member-of-technical-staff-engineering.listing-2026-12-25.review",
@@ -20926,6 +21017,7 @@
             "basis": "source_content_review",
             "reviewer": "Claude Code source review",
             "previous_values": {
+              "arrangements": [],
               "last_route_check": {
                 "date": "2026-10-28",
                 "result": "listing_content_reviewed",
@@ -21016,9 +21108,10 @@
           "basis": "direct_source",
           "reviewed_on": "2026-12-25",
           "source_ids": [
-            "polymath_ai_labs.work.member-of-technical-staff-engineering.listing-2026-12-25"
+            "polymath_ai_labs.work.member-of-technical-staff-engineering.listing-2026-12-25",
+            "polymath_ai_labs.work.member-of-technical-staff-engineering.job-board-2026-12-25"
           ],
-          "note": "San Francisco."
+          "note": "On-site in San Francisco, according to Polymath’s own job board."
         },
         "requirements": {
           "state": "sourced",
@@ -21027,7 +21120,7 @@
           "source_ids": [
             "polymath_ai_labs.work.member-of-technical-staff-engineering.listing-2026-12-25"
           ],
-          "note": "US citizen or visa only. New graduates may apply."
+          "note": "US citizens and visa holders only. New graduates may apply."
         },
         "commitment": {
           "state": "sourced",
@@ -21106,6 +21199,14 @@
           "publisher": "Polymath via Y Combinator",
           "accessed_on": "2026-12-25",
           "retrieval_status": "content_reviewed"
+        },
+        {
+          "id": "polymath_ai_labs.work.member-of-technical-staff-research.job-board-2026-12-25",
+          "url": "https://jobs.ashbyhq.com/polymath",
+          "title": "Polymath job board",
+          "publisher": "Polymath",
+          "accessed_on": "2026-12-25",
+          "retrieval_status": "content_reviewed"
         }
       ],
       "research_record": {
@@ -21158,7 +21259,9 @@
       "source_quote": "$150K - $300K",
       "route_kind": "named_listing",
       "engagement_type": "employment",
-      "arrangements": [],
+      "arrangements": [
+        "onsite"
+      ],
       "pay_terms": {
         "unit": "year",
         "hourly_comparable": false,
@@ -21207,6 +21310,30 @@
               "duration",
               "assessment"
             ]
+          },
+          {
+            "id": "polymath_ai_labs.work.member-of-technical-staff-research.job-board-2026-12-25.review",
+            "source_id": "polymath_ai_labs.work.member-of-technical-staff-research.job-board-2026-12-25",
+            "scope": "field_review",
+            "result": "readable",
+            "checked_on": "2026-12-25",
+            "checked_at": "2026-12-25T10:15:00Z",
+            "approved": true,
+            "evidence": [
+              "location: Member of Technical Staff - Research Research & Engineering • San Francisco • Full time • On-site"
+            ],
+            "response_sha256": "a7d8d5684a2cf02e1b616e85b06b778f65ed14be28412b736c2e361f6fe23608",
+            "url": "https://jobs.ashbyhq.com/polymath",
+            "http_status": 200,
+            "final_url": "https://jobs.ashbyhq.com/polymath",
+            "retrieved_at": "2026-12-25T09:41:20Z",
+            "approval_basis": "source_content_review",
+            "reviewer": "Claude Code source review",
+            "reviewed_fields": [
+              "location"
+            ],
+            "rendered_checked_at": "2026-12-25T09:41:45Z",
+            "rendered_snapshot_sha256": "8937c61e19ee97e7bea07d7fbc0edbf69ae3718dc84468b1a66cc180caf2e5aa"
           }
         ],
         "approved_terms_receipt_id": "polymath_ai_labs.work.member-of-technical-staff-research.listing-2026-12-25.review",
@@ -21218,6 +21345,7 @@
             "basis": "source_content_review",
             "reviewer": "Claude Code source review",
             "previous_values": {
+              "arrangements": [],
               "last_route_check": {
                 "date": "2026-10-28",
                 "result": "listing_content_reviewed",
@@ -21308,9 +21436,10 @@
           "basis": "direct_source",
           "reviewed_on": "2026-12-25",
           "source_ids": [
-            "polymath_ai_labs.work.member-of-technical-staff-research.listing-2026-12-25"
+            "polymath_ai_labs.work.member-of-technical-staff-research.listing-2026-12-25",
+            "polymath_ai_labs.work.member-of-technical-staff-research.job-board-2026-12-25"
           ],
-          "note": "San Francisco."
+          "note": "On-site in San Francisco, according to Polymath’s own job board."
         },
         "requirements": {
           "state": "sourced",
@@ -21319,7 +21448,7 @@
           "source_ids": [
             "polymath_ai_labs.work.member-of-technical-staff-research.listing-2026-12-25"
           ],
-          "note": "US citizen or visa only. New graduates may apply."
+          "note": "US citizens and visa holders only. New graduates may apply."
         },
         "commitment": {
           "state": "sourced",
@@ -21576,7 +21705,7 @@
           "source_ids": [
             "refresh.work.research-engineer-benchmarking.page-2026-12-25"
           ],
-          "note": "Refresh gives no pay."
+          "note": "The page gives no pay rate."
         },
         "location": {
           "state": "sourced",
@@ -23918,7 +24047,7 @@
           "source_ids": [
             "toloka.work.toloka-work-now-on-mindrift.page-2026-12-25"
           ],
-          "note": "Remote. Mindrift says people can join from any country and also publishes restrictions."
+          "note": "Remote. Mindrift says people can join from any country. It also publishes geographic restrictions."
         },
         "requirements": {
           "state": "sourced",
@@ -23957,7 +24086,7 @@
           "note": "Short qualification tasks for specialist projects."
         }
       },
-      "pay_indicator": "Mindrift advertises $15 to $100+ an hour, by project, on 25 Dec 2026.",
+      "pay_indicator": "On 25 Dec 2026, Mindrift advertised $15 to $100+ an hour, depending on the project and your expertise.",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -24615,7 +24744,7 @@
       "primaryRole": "Expert contract network",
       "group": "Expert & contractor projects",
       "summary": "Explore the official expert-work program and its requirements.",
-      "pay_label": "Not published",
+      "pay_label": "Set by role",
       "pay_basis": "undisclosed",
       "numeric_pay": false,
       "as_of": "undated",
@@ -24710,9 +24839,9 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "listing_content_reviewed",
-        "note": "The role directory showed 299 roles. Each one gives its own location and type."
+        "note": "The role directory showed 299 roles. The 12 on its first page each give a location and say contract or full-time."
       },
-      "availability_note": "Turing’s role directory showed 299 roles on 25 December 2026. Each one gives its own location and type.",
+      "availability_note": "Turing’s role directory showed 299 roles on 25 December 2026. The 12 on its first page each give a location and say contract or full-time.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -24800,6 +24929,7 @@
             "approved": true,
             "evidence": [
               "destination: 299 roles",
+              "pay: Senior Software Engineer - AI Evaluation / Coding Agents ($100-150/hr)",
               "location: Contract · Remote, United States",
               "commitment: Full-time · On-site, United States, North America"
             ],
@@ -24870,6 +25000,8 @@
             "basis": "source_content_review",
             "reviewer": "Claude Code source review",
             "previous_values": {
+              "pay_label": "Not published",
+              "pay_indicator": null,
               "availability_note": "Turing provides a general role directory. The latest check did not confirm a role count or individual project availability.",
               "last_route_check": {
                 "url": "https://developers.turing.com/",
@@ -24986,13 +25118,13 @@
           "note": "The role directory showed 299 roles."
         },
         "pay": {
-          "state": "source_not_stated",
+          "state": "sourced",
           "basis": "direct_source",
           "reviewed_on": "2026-12-25",
           "source_ids": [
             "turing.work.expert-network.roles-2026-12-25"
           ],
-          "note": "The directory gives no rate for the network."
+          "note": "The directory gives no rate for the network. One senior software engineer role shows $100–$150 an hour."
         },
         "location": {
           "state": "sourced",
@@ -25001,7 +25133,7 @@
           "source_ids": [
             "turing.work.expert-network.roles-2026-12-25"
           ],
-          "note": "Each role gives its own location."
+          "note": "The 12 roles on the first page each give a location."
         },
         "requirements": {
           "state": "source_not_stated",
@@ -25048,6 +25180,7 @@
           "note": "Official entry point linked or opened. Specific role availability, pay and application acceptance were not assessed in this check."
         }
       ],
+      "pay_indicator": "On 25 Dec 2026, one senior software engineer role advertised $100–$150 an hour.",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -25625,13 +25758,13 @@
           "source_ids": [
             "labelbox.work.expert-network.page-2026-12-25"
           ],
-          "note": "An identity check. Some jobs add an AI interview or a skills assessment."
+          "note": "An identity check. Some jobs may also need an interview or a skills assessment."
         }
       },
-      "pay_indicator": "Alignerr advertises $40 to $250 an hour across 44 open roles, seen 25 Dec 2026.",
+      "pay_indicator": "On 25 Dec 2026, Alignerr’s 44 open roles advertised $40 to $250 an hour.",
       "pay_context": "Alignerr’s 44 open roles on 25 December 2026 showed hourly ranges from $40–$80 for clinical researchers to $75–$250 for an OCaml quantitative developer.",
       "hours": "Flexible project work",
-      "assessment": "Identity check; some jobs add an AI interview or a skills assessment.",
+      "assessment": "Identity check. Some jobs may also need an interview or a skills assessment.",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -26298,7 +26431,7 @@
       "primaryRole": "iMerit Scholars expert route",
       "group": "Expert & contractor projects",
       "summary": "Explore the official expert-work program and its requirements.",
-      "pay_label": "Hourly; rate not published",
+      "pay_label": "Hourly",
       "pay_basis": "hour_undisclosed",
       "numeric_pay": false,
       "as_of": "undated",
@@ -26420,7 +26553,7 @@
         "result": "listing_content_reviewed",
         "note": "The page takes sign-ups and lists 25 roles by country."
       },
-      "availability_note": "The former address now leads to iMerit Scholars. Joining does not guarantee work.",
+      "availability_note": "iMerit’s old join-scholars.imerit.net address now leads to iMerit Scholars. Joining does not guarantee work.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -26443,7 +26576,7 @@
       ],
       "source_quote": "Becoming a Scholar, however, does not provide a guarantee that you will be contacted or accepted to work on tasks.",
       "route_kind": "network_program",
-      "engagement_type": "varies",
+      "engagement_type": "contract",
       "arrangements": [
         "remote"
       ],
@@ -26514,6 +26647,9 @@
               "location: Showing 1–9 of 25 roles",
               "requirements: Signing up will be free and open to all individuals of legal age.",
               "commitment: if you accept a task requiring a certain number of hours per week, you will be expected to be able to work that amount of hours",
+              "pay: Earn $40/h+ working on intellectually stimulating tasks.",
+              "commitment: Scholars is a program for AI-related freelance work",
+              "assessment: After you sign up, pending approval on our part, you'll be part of our team of Scholars.",
               "assessment: Once you become a Scholar, you will be assessed for your skills."
             ],
             "response_sha256": "5e0ff56456376db57ba18eef24eb83b1efd672eaaa865284249b0158ee7fe3cf",
@@ -26606,6 +26742,8 @@
             "reviewer": "Claude Code source review",
             "previous_values": {
               "pay_label": "Not published",
+              "pay_indicator": null,
+              "engagement_type": "varies",
               "pay_basis": "undisclosed",
               "pay_terms": {
                 "unit": "undisclosed",
@@ -26719,7 +26857,7 @@
           "source_ids": [
             "imerit.work.expert-network.page-2026-12-25"
           ],
-          "note": "Tasks pay by the hour. The page gives no rate."
+          "note": "Tasks pay by the hour. The visible page gives no rate. Its description for search engines says $40 or more an hour."
         },
         "location": {
           "state": "sourced",
@@ -26764,12 +26902,13 @@
           "source_ids": [
             "imerit.work.expert-network.page-2026-12-25"
           ],
-          "note": "A skills assessment after sign-up."
+          "note": "iMerit must approve your sign-up. It then assesses your skills."
         }
       },
       "availability_label": "Program · project intake varies",
+      "pay_indicator": "iMerit’s description for search engines says $40 or more an hour. The page shows no rate.",
       "hours": "Some tasks need a set number of hours a week",
-      "assessment": "Skills assessment after sign-up.",
+      "assessment": "iMerit must approve your sign-up. It then assesses your skills.",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -28437,7 +28576,7 @@
       "url": "https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application",
       "requirements": [
         "2–7 years building software or security systems; Python, Go or TypeScript; cloud experience with IAM, networking and containers.",
-        "Has built internal security tools or systems."
+        "Experience building internal security tools and monitoring systems. Able to find vulnerabilities in code and system design."
       ],
       "claim_ids": [
         "afterquery.claim.round2-career-board-3",
@@ -28592,7 +28731,7 @@
           "purpose": "terms"
         }
       ],
-      "availability_note": "AfterQuery published this role again on 9 November 2026. Both original pages had returned HTTP 404 the day before. The application form was open on 25 December.",
+      "availability_note": "AfterQuery published this role again on 9 November 2026. The application form was open on 25 December.",
       "listed_on_current_company_board": true,
       "application_submitted": false,
       "availability_checked_on": "2026-12-25",
@@ -29103,7 +29242,7 @@
           "source_ids": [
             "afterquery.work.senior-software-engineer-security-infrastructure.job-board-2026-12-25"
           ],
-          "note": "The listing gives required qualifications."
+          "note": "The listing asks for 2–7 years building software or security systems."
         },
         "commitment": {
           "state": "sourced",
@@ -36703,7 +36842,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting.",
+      "availability_note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting.",
       "listed_on_current_company_board": false,
       "form_available": false,
       "application_submitted": false,
@@ -36718,7 +36857,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "not_found",
-        "note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting.",
+        "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting.",
         "retrieval_reason": "http_not_found"
       },
       "pay_context": "The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.",
@@ -37121,7 +37260,7 @@
             "afterquery.work.data-acquisition-lead.employer-board-2026-12-25",
             "afterquery.work.data-acquisition-lead.careers-2026-12-25"
           ],
-          "note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting."
+          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting."
         }
       },
       "field_reviews": {
@@ -37133,7 +37272,7 @@
             "afterquery.work.data-acquisition-lead.employer-board-2026-12-25",
             "afterquery.work.data-acquisition-lead.careers-2026-12-25"
           ],
-          "note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting."
+          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting."
         },
         "pay": {
           "state": "sourced",

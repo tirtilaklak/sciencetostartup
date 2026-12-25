@@ -37,7 +37,7 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         self.assertEqual(self.release["as_of"], "2026-12-25")
         self.assertEqual(self.release["publication_as_of"], "2026-12-25T10:20:00Z")
         self.assertEqual(self.release["work_routes_sha256"],
-                         "8a20faf2cc09642956896e2ef7e6195e002a80e9e4c476661fdd74d7530b1c2c")
+                         "7cb228fc30a273c2a2e30e5f5c8494bc2e5de6fafff7e27e67614991fbe40b94")
         self.assertEqual(hashlib.sha256((ROOT / "data/work-routes.json").read_bytes()).hexdigest(),
                          self.release["work_routes_sha256"])
         validate_editorial_release(self.work, self.release, self.canonical)

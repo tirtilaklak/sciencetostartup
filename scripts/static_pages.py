@@ -1476,6 +1476,8 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
         grouped.setdefault(url, [])
     lines = []
     compact_profile = not detailed and not directory
+    # When one source now supports every field, the directory does not list what each older source once supported.
+    reread = directory and any(len(names) == len(WORK_FIELD_LABELS) for names in fields.values())
     for url, sources in grouped.items():
         first = sources[0] if sources else {}
         label = secondary.get(url) or clean(first.get("title") or first.get("publisher")) or ("Application checked" if url in applications else "Source")
@@ -1498,8 +1500,11 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
             if not displayed:
                 status = LINK_STATES[link_check["status"]].removeprefix("page ").capitalize()
                 observations.append(f'<small>{escape(status)} {escape(format_date(checked))}</small>')
+        # A later full reading of the same page replaces its older checks in the directory. The company's own record keeps them all.
+        full_reading = max((source.get("accessed_on") or "" for source in sources if reread and len(fields.get(source.get("id"), ())) == len(WORK_FIELD_LABELS)), default="")
         for index, source in enumerate(sources):
             sid = source.get("id")
+            if source.get("accessed_on") and source["accessed_on"] < full_reading: continue
             published = next((source[k] for k in ("published_on", "source_publication_date", "published_at") if source.get(k) and source[k] != "undated"), None)
             published = published or (research.sources.get(sid) or {}).get("published_on")
             title = clean(source.get("title"))
@@ -1528,22 +1533,22 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 if not detailed and index and check_title: verb = "Listing checked"
                 details.append(verb + " " + recorded)
             # One source for every field needs no list here. The company's own record names each field.
-            covers_all = directory and len(fields.get(sid, ())) == len(WORK_FIELD_LABELS)
+            covers_all = reread and len(fields.get(sid, ())) == len(WORK_FIELD_LABELS)
             if covers_all: details.append("Source for all terms")
             elif sid in fields: details.append(("Terms fields reviewed: " if terms_review else "Source for ") + ", ".join(fields[sid]))
-            if sid in earlier_fields: details.append("Earlier source for " + ", ".join(dict.fromkeys(earlier_fields[sid])))
+            if sid in earlier_fields: details.append("Earlier source" if reread else "Earlier source for " + ", ".join(dict.fromkeys(earlier_fields[sid])))
             for check in entry_receipts:
                 reviewed = check.get("checked_on")
                 scope = check.get("scope")
                 # The source date and exact fields already describe this same terms review.
-                # In the directory, an approved review's own fields and date say what was read.
+                # For a listing re-read in full, the directory gives the fields and date of each approved review once.
                 repeated_scope = reviewed == source.get("accessed_on") and (
                     terms_review and scope == "field_review"
-                    or directory and check.get("approved") and (sid in fields or sid in earlier_fields))
+                    or reread and check.get("approved") and (sid in fields or sid in earlier_fields))
                 code, result = check_outcome(check, directory)
                 summary = ["" if repeated_scope else WORK_SOURCE_PURPOSES.get(scope) or readable(scope),
                            format_date(reviewed) if reviewed and reviewed != source.get("accessed_on") else "",
-                           "" if directory and repeated_scope else code, result if check.get("result") != "readable" else "",
+                           "" if reread and repeated_scope else code, result if check.get("result") != "readable" else "",
                            check_note(check.get("note") or check.get("limits"), directory) if detailed else ""]
                 details.extend(p for p in summary if p and not any(d.startswith(p) for d in details if d))
             if details:
