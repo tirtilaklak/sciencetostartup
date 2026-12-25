@@ -51,3 +51,46 @@ for (const [company, sourceIndex] of [['org.dataforce', 1], ['org.nexdata', 0]])
     await expect(links.nth(sourceIndex + 1)).toBeFocused();
   });
 }
+
+for (const [profile, links] of [
+  ['/company/org.dataforce/', '#company-sources a[href^="https://"]'],
+  ['/company/mercor/', 'details:has(> summary[data-native-sources]) a.ext'],
+]) {
+  test(`Back holds an outside source in place on ${profile} when the browser scrolls late`, async ({ page, hasTouch }) => {
+    await page.addInitScript(path => {
+      if (location.pathname !== path) return;
+      addEventListener('unload', () => {});
+      // WebKit can move the page to the top just after the link is back in place.
+      addEventListener('pageshow', () => {
+        if (performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') return;
+        requestAnimationFrame(() => setTimeout(() => {
+          scrollTo({ top: 0, behavior: 'instant' });
+          window.scrolledLate = true;
+        }));
+      });
+    }, profile);
+
+    await page.goto(profile);
+    const source = page.locator(links).nth(1);
+    const sources = source.locator('xpath=ancestor::details[1]');
+    await sources.locator('summary').first().press('Enter');
+    const href = await source.getAttribute('href');
+    expect(new URL(href).origin).not.toBe(new URL(page.url()).origin);
+    await page.route(href, route => route.fulfill({ contentType: 'text/html; charset=utf-8', body: '<h1>Source</h1>' }));
+    const top = await source.evaluate(link => {
+      link.scrollIntoView({ block: 'center', behavior: 'instant' });
+      link.focus({ preventScroll: true });
+      return link.getBoundingClientRect().top;
+    });
+
+    if (hasTouch) await source.tap();
+    else await source.press('Enter');
+    await expect(page.getByRole('heading', { name: 'Source', exact: true })).toBeVisible();
+    await page.goBack({ waitUntil: 'commit' });
+    await expect.poll(() => page.evaluate(() => window.scrolledLate)).toBe(true);
+    await expect(sources).toHaveJSProperty('open', true);
+    await expect(source).toBeFocused();
+    await expect.poll(() => source.evaluate((link, before) =>
+      Math.abs(link.getBoundingClientRect().top - before), top)).toBeLessThan(3);
+  });
+}
