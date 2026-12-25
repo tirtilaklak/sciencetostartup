@@ -95,3 +95,5 @@ The editable packet includes a fixed-fee statement of work, a qualifications she
 Which workflow are you evaluating, and what decision will the results help you make?
 
 [musa@sciencetostartup.com](mailto:musa@sciencetostartup.com?subject=ScienceToStartup%20project%20inquiry)
+
+You’ll get a reply within two business days.

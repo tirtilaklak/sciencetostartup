@@ -23,6 +23,7 @@ async function expectProjectContact(page) {
   const email = contact.locator('a[href^="mailto:"]');
   await expect(email).toBeVisible();
   await expect(email).toHaveAttribute('href', consultingEmail);
+  await expect(contact.getByText('You’ll get a reply within two business days.')).toBeVisible();
 }
 
 test('the RLHF inquiry prepares an email on the page', async ({ page }) => {

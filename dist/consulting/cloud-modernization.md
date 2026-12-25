@@ -52,6 +52,6 @@ We test how to restore the old service. The migration plan names who makes that 
 
 ## Discuss a project
 
-Email Musa a short description of the work and where your team gets stuck. Please leave out confidential details.
+Email Musa a short description of the work and where your team gets stuck. Please leave out confidential details. You’ll get a reply within two business days.
 
 [musa@sciencetostartup.com](mailto:musa@sciencetostartup.com?subject=ScienceToStartup%20project%20inquiry)

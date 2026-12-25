@@ -170,6 +170,6 @@ The prototype covers one workflow. The five days start once you provide approved
 
 ## Discuss a project
 
-Email Musa a short description of the work and where your team gets stuck. Please leave out confidential details.
+Email Musa a short description of the work and where your team gets stuck. Please leave out confidential details. You’ll get a reply within two business days.
 
 [musa@sciencetostartup.com](mailto:musa@sciencetostartup.com?subject=ScienceToStartup%20project%20inquiry)

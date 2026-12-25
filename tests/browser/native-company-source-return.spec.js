@@ -94,3 +94,97 @@ for (const [profile, links] of [
       Math.abs(link.getBoundingClientRect().top - before), top)).toBeLessThan(3);
   });
 }
+
+const outsideSources = 'details:has(> summary[data-native-sources]) a.ext';
+
+// Runs in the page. The reader moves it by 60 pixels, and the page learns of it at once.
+// WebKit can move a page by itself a little later, so the test looks before that can happen.
+const moveAsReader = `window.moveAsReader = () => {
+  const start = scrollY;
+  scrollBy({ top: 60, behavior: 'instant' });
+  const moved = scrollY - start;
+  dispatchEvent(new Event('scroll'));
+  return { moved, kept: scrollY - start };
+};`;
+
+async function openSecondSource(page) {
+  const source = page.locator(outsideSources).nth(1);
+  await source.locator('xpath=ancestor::details[1]').locator('summary').first().press('Enter');
+  const href = await source.getAttribute('href');
+  await page.route(href, route => route.fulfill({ contentType: 'text/html; charset=utf-8', body: '<h1>Source</h1>' }));
+  await source.scrollIntoViewIfNeeded();
+  await source.press('Enter');
+  await expect(page.getByRole('heading', { name: 'Source', exact: true })).toBeVisible();
+}
+
+// A browser can drop input until it has drawn the page.
+async function repeatUntilPageNotices(page, input) {
+  await expect(async () => {
+    if (await page.evaluate(() => window.readerMoved)) return;
+    await input();
+    await expect.poll(() => page.evaluate(() => window.readerMoved), { timeout: 1000 }).toBe(true);
+  }).toPass();
+}
+
+test('Back returns to an outside source although the reader scrolls as the page appears', async ({ page, hasTouch }) => {
+  const profile = '/company/mercor/';
+  await page.addInitScript(moveAsReader);
+  await page.addInitScript(([path, links]) => {
+    if (location.pathname !== path) return;
+    addEventListener('unload', () => {});
+    addEventListener('pageshow', () => {
+      if (performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') return;
+      const link = document.querySelectorAll(links)[1];
+      // Hold the first frame until the reader has scrolled or touched the page.
+      const frame = requestAnimationFrame.bind(window);
+      window.requestAnimationFrame = callback => frame(function wait(time) {
+        if (!window.readerMoved) { frame(wait); return; }
+        callback(time);
+        if (window.linkIsBack || !link.closest('details').open) return;
+        const { top, bottom } = link.getBoundingClientRect();
+        window.linkIsBack = { inView: top >= 0 && bottom <= innerHeight, focused: document.activeElement === link, ...window.moveAsReader() };
+      });
+      window.pageIsBack = true;
+    });
+    for (const type of ['wheel', 'touchstart']) {
+      addEventListener(type, () => { window.readerMoved = true; }, { passive: true });
+    }
+  }, [profile, outsideSources]);
+
+  await page.goto(profile);
+  await openSecondSource(page);
+  await page.goBack({ waitUntil: 'commit' });
+  await expect.poll(() => page.evaluate(() => window.pageIsBack)).toBe(true);
+  if (!hasTouch) await page.mouse.move(200, 400);
+  await repeatUntilPageNotices(page, () => hasTouch ? page.touchscreen.tap(3, 400) : page.mouse.wheel(0, 10));
+  await expect.poll(() => page.evaluate(() => Boolean(window.linkIsBack)), { message: 'The Sources box opens again' }).toBe(true);
+  const { inView, focused, moved, kept } = await page.evaluate(() => window.linkIsBack);
+  expect({ inView, focused }).toEqual({ inView: true, focused: true });
+  expect(moved).toBeGreaterThan(50);
+  expect(kept).toBe(moved);
+});
+
+test('Back leaves the page to a reader who was already moving it', async ({ page }) => {
+  const profile = '/company/mercor/';
+  await page.addInitScript(moveAsReader);
+  await page.addInitScript(([path, links]) => {
+    if (location.pathname !== path) return;
+    addEventListener('unload', () => {});
+    addEventListener('pageshow', () => {
+      if (performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') return;
+      // The first frame puts the link back. In the next one the reader goes on dragging the scrollbar, which sends only a scroll event.
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        const { open } = document.querySelectorAll(links)[1].closest('details');
+        window.readerMove = { open, ...window.moveAsReader() };
+      }));
+    });
+  }, [profile, outsideSources]);
+
+  await page.goto(profile);
+  await openSecondSource(page);
+  await page.goBack({ waitUntil: 'commit' });
+  await expect.poll(() => page.evaluate(() => window.readerMove?.open)).toBe(true);
+  const { moved, kept } = await page.evaluate(() => window.readerMove);
+  expect(moved).toBeGreaterThan(50);
+  expect(kept).toBe(moved);
+});
