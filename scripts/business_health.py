@@ -81,6 +81,26 @@ def _mercor_current_finance(fact, profile_content, require):
             'Series D display differs from approved profile evidence')
 
 
+def _terac_current_finance(fact, profile_content, require):
+    """Bind the displayed total to the dated reading of Terac's undated About page."""
+    entry = next((entry for entry in profile_content['entries'] if entry['company_id'] == 'terac'), {})
+    current = entry.get('current_facts', {})
+    sources = current.get('sources', [])
+    require(sources, 'the reported total requires the reviewed current profile source')
+    source = sources[0]
+    rows = {row['label']: row for row in current.get('rows', []) if 0 in row['source_indexes']}
+    total = re.fullmatch(r'\$(\d+) million · company-reported', rows.get('Total raised', {}).get('value', ''))
+    require(total and source.get('published_on') is None
+            and fact.get('source_id') == 'profile-content.json/terac/current_facts/sources/0'
+            and fact.get('source_url') == source['url'] and fact.get('source_title') == source['title']
+            and fact.get('source_published_on') is None
+            and fact.get('source_accessed_on') == fact.get('raw_date') == source['observed_on']
+            and fact.get('receipt_sha256') == source['response_sha256']
+            and (fact.get('amount'), fact.get('currency'), fact.get('qualifier')) == (int(total[1]) * 10**6, 'USD', 'exact')
+            and fact.get('date_role') == 'source_check',
+            'the reported total differs from the approved profile evidence')
+
+
 def _validate_profile_finance(finances, data, claims, metrics, sources, observations, profile_content):
     if not isinstance(finances, dict):
         raise ValueError('business-health: profile finance must be keyed by company')
@@ -123,6 +143,8 @@ def _validate_profile_finance(finances, data, claims, metrics, sources, observat
             require(role in FINANCE_DATE_ROLES, 'invalid evidence date role')
             if company == 'mercor' and record_id == 'mercor-series-d':
                 _mercor_current_finance(fact, profile_content, require)
+            elif company == 'terac' and record_id == 'terac-total-raised-2026-12-25':
+                _terac_current_finance(fact, profile_content, require)
             else:
                 record = records.get(record_id, {})
                 claim = claims.get(record.get('claim_id'), {})
@@ -142,6 +164,9 @@ def _validate_profile_finance(finances, data, claims, metrics, sources, observat
                         'source link, original review date or original source status differs from the cited source')
                 if fact.get('source_published_on') != source.get('published_on') or fact.get('source_checked_on'):
                     _finance_source_receipt(fact, source, require)
+            # A reviewed source may lead the figure's citations only when the claim already cites it.
+            require('leads_citation' not in fact or fact['leads_citation'] is True and record_id in metrics,
+                    'only a cited metric may name its leading source')
             expected_date = fact['raw_date']
             if role == 'source_publication':
                 expected_date = fact.get('source_published_on')

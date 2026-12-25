@@ -56,14 +56,16 @@ process.stdout.write(vm.runInContext("JSON.stringify(Object.fromEntries(rows.map
 
     def test_current_scoped_pay_uses_its_source_date_without_renewing_full_terms(self):
         for rid, day in (("aixi.work.machine-learning-research-scientist", "19 Dec 2026"),
-                         ("proximal.work.frontierswe-fellowship", "18 Nov 2026")):
+                         ("scale_ai.work.outlier-statistics", "19 Dec 2026")):
             row = self.routes[rid]
             self.assertEqual(sp.work_freshness(row), f"Pay terms reviewed {day}")
             self.assertEqual(sp.work_terms_age(row, self.release["publication_as_of"])["state"], "not_reviewed")
-        for rid in ("mercor.work.expert-network", "appen.work.sage-media"):
+        for rid, day, stored in (("mercor.work.expert-network", "25 Dec 2026", "2026-12-25"),
+                                 ("proximal.work.frontierswe-fellowship", "25 Dec 2026", "2026-12-25"),
+                                 ("appen.work.sage-media", "8 Nov 2026", "2026-11-08")):
             row = self.routes[rid]
-            self.assertEqual(sp.work_freshness(row), "Terms checked 8 Nov 2026")
-            self.assertEqual(sp.work_terms_review_date(row), "2026-11-08")
+            self.assertEqual(sp.work_freshness(row), "Terms checked " + day)
+            self.assertEqual(sp.work_terms_review_date(row), stored)
         self.assertEqual(self.routes["aixi.work.machine-learning-research-scientist"]["terms_checked_on"], "2026-10-28")
 
     def test_failure_label_uses_actual_newest_status_and_never_publication_date(self):

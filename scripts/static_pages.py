@@ -1193,7 +1193,7 @@ def figure_row(research, metric, context=None):
     citations = source_html(research, metric, evidence=context.get("citation_evidence"), checks=context.get("source_checks"))
     fact = context.get("finance_fact")
     original, _ = latest_source(research, metric)
-    if fact and fact.get("source_id") != (original or {}).get("id"):
+    if fact and not fact.get("leads_citation") and fact.get("source_id") != (original or {}).get("id"):
         origin = external_link(fact["source_url"], fact["source_title"])
         citations += f'<span class="sub">{escape(fact["claimant"])} · {origin}</span>'
     supplemental = context.get("supplemental_source")
@@ -1276,6 +1276,11 @@ def figures_html(research, company, figures, pending, others, profile_entry, fin
         if rid in figure_ids:
             contexts[rid] = {**(contexts.get(rid) or {}), "date": fact["display_date"], "scope": fact["scope"],
                              "display_label": fact["label"], "finance_fact": fact}
+            if fact.get("leads_citation"):
+                # The page that states the amount comes first. The claim's other sources stay listed after it.
+                cited = research.claims[fact["claim_ids"][0]]["source_ids"]
+                contexts[rid].update(citation_evidence=[research.sources[sid] for sid in sorted(cited, key=lambda sid: sid != fact["source_id"])],
+                                     note=fact.get("note"))
     sources = {source["id"]: source for source in (health or {}).get("sources", [])}
     observations = {row["id"]: row for row in (health or {}).get("observations", [])}
     checks = {row["source_id"]: row for row in (health or {}).get("source_checks", {}).get("entries", [])}
@@ -1482,16 +1487,22 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 verb = "URL checked" if any(r.get("scope") == "retrieval" for r in entry_receipts) else "Recorded"
                 if not detailed and index and check_title: verb = "Listing checked"
                 details.append(verb + " " + recorded)
-            if sid in fields: details.append(("Terms fields reviewed: " if terms_review else "Source for ") + ", ".join(fields[sid]))
+            # One source for every field needs no list here. The company's own record names each field.
+            covers_all = directory and len(fields.get(sid, ())) == len(WORK_FIELD_LABELS)
+            if covers_all: details.append("Source for all terms")
+            elif sid in fields: details.append(("Terms fields reviewed: " if terms_review else "Source for ") + ", ".join(fields[sid]))
             if sid in earlier_fields: details.append("Earlier source for " + ", ".join(dict.fromkeys(earlier_fields[sid])))
             for check in entry_receipts:
                 reviewed = check.get("checked_on")
                 scope = check.get("scope")
                 # The source date and exact fields already describe this same terms review.
-                repeated_scope = terms_review and scope == "field_review" and reviewed == source.get("accessed_on")
+                # In the directory, an approved review's own fields and date say what was read.
+                repeated_scope = reviewed == source.get("accessed_on") and (
+                    terms_review and scope == "field_review"
+                    or directory and check.get("approved") and (sid in fields or sid in earlier_fields))
                 summary = ["" if repeated_scope else WORK_SOURCE_PURPOSES.get(scope) or readable(scope),
                            format_date(reviewed) if reviewed and reviewed != source.get("accessed_on") else "",
-                           f'HTTP {check["http_status"]}' if check.get("http_status") else "",
+                           f'HTTP {check["http_status"]}' if check.get("http_status") and not (directory and repeated_scope) else "",
                            readable(check.get("result")) if check.get("result") != "readable" else "",
                            clean(check.get("note") or check.get("limits")) if detailed else ""]
                 details.extend(p for p in summary if p and not any(d.startswith(p) for d in details if d))
@@ -1568,14 +1579,18 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
         text = WORK_FIELD_STATES[state]
         if reviewed_on:
             date_label = "Reviewed " + format_date(reviewed_on)
-            text = date_label if not detailed and state == "sourced" else date_label + " · " + text
+            if not detailed and state == "sourced": text = date_label
+            # The directory card already gives the date of a full terms check.
+            elif not (directory and reviewed_on == (work_approved_terms_receipt(route) or {}).get("checked_on")): text = date_label + " · " + text
         note = clean(review.get("note"))
         if detailed and note and note not in (availability_note, pay_note) and state != "conflicting":
             text += ". " + note
         reviews.setdefault(text, []).append(label.lower())
     if reviews:
         parts.append('<ul>' + "".join(f'<li>{escape(f"{text} ({join_words(labels)})")}' for text, labels in reviews.items()) + '</ul>')
-    if route.get("as_of") and (detailed or route["as_of"] != "undated"):
+    # A later full check replaces the first recording date in the directory. The company record keeps both.
+    rechecked = directory and str((work_approved_terms_receipt(route) or {}).get("checked_on") or "") > str(route.get("as_of"))
+    if route.get("as_of") and (detailed or route["as_of"] != "undated") and not rechecked:
         parts.append('<p>Terms recorded · ' + escape(format_date(route["as_of"]) if route["as_of"] != "undated" else "date not stated"))
     parts.append(work_source_lines(research, route, employer, detailed, primary_action_url, directory=directory))
     disposition = (route.get("editorial_review") or {}).get("disposition") or {}
@@ -1864,12 +1879,15 @@ def company_headline_facts(research, company, figures, profile_entry, business_h
     headline = next((metric for metric in figures if metric.get("kind") in REVENUE_KINDS and not research.historical_year(metric)), None)
     if not cards and not supplement and headline:
         cards.append(company_metric_fact(research, headline, contexts.get(headline["id"])))
+    def revenue_gap():
+        label = "Research organization" if company.get("entity_type") == "adjacent_research" else "No recent revenue figure" if supplement else "No confirmed revenue figure"
+        return f'<div class="company-key-fact company-unreported"><span class="company-fact-label">Revenue</span><strong>{label}</strong><span class="company-fact-meta">' + ("Commercial revenue does not apply." if company.get("entity_type") == "adjacent_research" else "In the reviewed public sources.") + '</span></div>'
     if finance:
+        # A corrected funding total says nothing about revenue, so the profile still says that revenue is unknown.
+        if not cards and finance.get("states_revenue_gap"): cards.append(revenue_gap())
         if fact: cards.append(finance_fact_html(fact, headline=True))
         else: cards.append('<div class="company-key-fact company-unreported"><strong>Cumulative funding unverified</strong><a href="#financial-record">Read the seed and recruiting evidence</a></div>')
-    if not cards:
-        label = "Research organization" if company.get("entity_type") == "adjacent_research" else "No recent revenue figure" if supplement else "No confirmed revenue figure"
-        cards.append(f'<div class="company-key-fact company-unreported"><span class="company-fact-label">Revenue</span><strong>{label}</strong><span class="company-fact-meta">' + ("Commercial revenue does not apply." if company.get("entity_type") == "adjacent_research" else "In the reviewed public sources.") + '</span></div>')
+    if not cards: cards.append(revenue_gap())
     secondary = next((metric for kind in ("valuation", "funding_total_reported", "funding_total_calculated") for metric in figures if metric.get("kind") == kind and not research.historical_year(metric)), None)
     if secondary and not finance: cards.append(company_metric_fact(research, secondary, contexts.get(secondary["id"])))
     return '<section class="company-key-facts" aria-label="Reported facts">' + "".join(cards[:2]) + '</section>'

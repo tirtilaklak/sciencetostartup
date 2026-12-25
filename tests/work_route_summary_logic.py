@@ -76,7 +76,8 @@ assert.ok(checkNotes>=17,'Fixture lost the route check notes');
 const network=plain(run(`workRouteRows().find(route=>route.id==='snorkel_ai.work.expert-community')`));
 const terms=run(`w4Details(${JSON.stringify(network)})`);
 assert.equal((terms.match(/href="https:\/\/snorkel\.ai\/expert-community\/"/g)||[]).length,1,'Repeated observations share one outward source link');
-assert.match(terms,/review-2026-10-28">[^<]+28 Oct 2026 · Supports [^<]*\bpay\b/);
+assert.match(terms,/page-2026-12-25">[^<]+25 Dec 2026 · Supports [^<]*\bpay\b/);
+assert.match(terms,/review-2026-10-28">[^<]+Checked 28 Oct 2026 · [^<]*Earlier source for [^<]*\bpay\b/);
 assert.match(terms,/retrieval-2026-11-08">[^<]+8 Nov 2026 · Retrieval observation/);
 
 const historical={

@@ -7391,6 +7391,85 @@
       ],
       "native_detail_records": [],
       "compare_projection": "native_evidence_link_only"
+    },
+    "prime_intellect": {
+      "headline": {
+        "record_id": "prime_intellect.claim.funding_rounds-2-valuation_usd.metric-0",
+        "claim_ids": [
+          "prime_intellect.claim.funding_rounds-2-valuation_usd"
+        ],
+        "source_id": "prime_intellect.source.p4",
+        "source_url": "https://www.cooley.com/news/coverage/2026/2026-07-08-prime-intellect-raises-$130-million-series-a",
+        "source_title": "Transaction counsel confirmation",
+        "source_status": "checked",
+        "source_published_on": "2026-07-08",
+        "source_accessed_on": "2026-10-12",
+        "raw_date": "2026-07-08",
+        "date_role": "announcement",
+        "label": "Valuation",
+        "claimant": "Cooley, counsel to Prime Intellect",
+        "display_date": "Announced 8 Jul 2026",
+        "scope": "Whole company",
+        "note": "Prime Intellect’s own post gives no valuation.",
+        "amount": 1000000000,
+        "currency": "USD",
+        "qualifier": "exact",
+        "date_label": "Series A announcement",
+        "evidence_date": "2026-07-08",
+        "leads_citation": true
+      },
+      "archived_record": null,
+      "archived_record_context": "",
+      "preserved_metric_rows": [
+        "prime_intellect.claim.funding_rounds-2-valuation_usd.metric-0",
+        "prime_intellect.claim.total_funding.metric-0",
+        "prime_intellect.claim.valuation.metric-0",
+        "prime_intellect.metric.audit-pi-run-rate",
+        "prime_intellect.metric.audit-pi-customers",
+        "prime_intellect.metric.audit-pi-announced-total",
+        "prime_intellect.metric.oct14-2-environment-catalog"
+      ],
+      "native_detail_records": [],
+      "compare_projection": "native_evidence_link_only"
+    },
+    "terac": {
+      "headline": {
+        "record_id": "terac-total-raised-2026-12-25",
+        "source_id": "profile-content.json/terac/current_facts/sources/0",
+        "source_url": "https://terac.com/about",
+        "source_title": "About Terac",
+        "source_status": "checked",
+        "source_published_on": null,
+        "source_accessed_on": "2026-12-25",
+        "receipt_sha256": "e68794dbca192384107a7beeb078ee0a4f68a42b00deca1860305ac853e30131",
+        "raw_date": "2026-12-25",
+        "date_role": "source_check",
+        "label": "Total funding reported",
+        "claimant": "Company-reported",
+        "display_date": "Source checked 25 Dec 2026",
+        "scope": "Whole company",
+        "note": "The page gives no date for the total.",
+        "amount": 16000000,
+        "currency": "USD",
+        "qualifier": "exact",
+        "date_label": "Source checked",
+        "evidence_date": null
+      },
+      "archived_record": "terac.claim.total_funding.metric-0",
+      "archived_record_context": "Terac’s earlier total, checked on 12 Oct 2026. The same post and its About page now say $16M.",
+      "preserved_metric_rows": [
+        "terac.claim.total_funding.metric-0",
+        "terac.claim.growth_metrics-0.metric-0",
+        "terac.claim.growth_metrics-1.metric-0",
+        "terac.metric.audit-terac-size",
+        "terac.metric.audit-terac-payout",
+        "terac.metric.oct14-0-registered-expert-pool",
+        "terac.metric.oct14-1-worker-payout",
+        "terac.metric.oct14-2-work-volume"
+      ],
+      "native_detail_records": [],
+      "compare_projection": "native_evidence_link_only",
+      "states_revenue_gap": true
     }
   }
 }

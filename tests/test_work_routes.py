@@ -89,6 +89,10 @@ class WorkRouteValidationTests(unittest.TestCase):
                 earlier = route["last_link_check"]
                 self.assertEqual((earlier["date"], earlier["final_url"]), ("2026-10-28", route["url"]))
                 latest = route["last_route_check"]
+                if route_id == "afterquery.work.senior-software-engineer-security-infrastructure":
+                    current = latest["application_check"]
+                    self.assertEqual((current["date"], current["url"], current["http_status"]), ("2026-12-25", url, 200))
+                    latest = route["editorial_review"]["correction_history"][-1]["previous_values"]["last_route_check"]
                 exact = latest.get("application_check", latest)
                 self.assertEqual((exact["date"], exact["url"], exact["http_status"]), ("2026-11-22", url, status))
 

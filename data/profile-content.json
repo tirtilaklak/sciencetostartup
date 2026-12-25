@@ -5553,7 +5553,47 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [],
+      "current_facts": {
+        "reviewed_on": "2026-12-25",
+        "rows": [
+          {
+            "label": "Total raised",
+            "value": "$16 million · company-reported",
+            "source_indexes": [
+              0,
+              1
+            ]
+          },
+          {
+            "label": "Investors named",
+            "value": "Emergence, SignalFire, Audacious and Z Fellows",
+            "source_indexes": [
+              1
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://terac.com/about",
+            "title": "About Terac",
+            "published_on": null,
+            "observed_on": "2026-12-25",
+            "response_sha256": "e68794dbca192384107a7beeb078ee0a4f68a42b00deca1860305ac853e30131",
+            "locator": "Section “Backed by world-class investors”",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://terac.com/blog/terac-x-berkeley-ai-hackathon",
+            "title": "Terac x Berkeley AI: Our Hackathon Challenge",
+            "published_on": "2026-06-18",
+            "observed_on": "2026-12-25",
+            "response_sha256": "1a248e643b997c72fab0eee2db58919ffcd38252de1b818d815abf7fdda8a3aa",
+            "locator": "Company paragraph that begins “We power frontier research”",
+            "content_kind": "raw_http_body"
+          }
+        ]
+      }
     },
     {
       "company_id": "toloka",
