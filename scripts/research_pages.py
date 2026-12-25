@@ -2022,11 +2022,17 @@ def _finding_statement(assertion):
     return value['value'] if value.get('type') == 'text' else _scoped_statement(assertion)
 
 
+# A name that leaves the finding fewer characters than this gives way to it.
+FINDING_ROOM = 80
+
+
 def _record_description(context, entity):
     """The record's name with its first approved finding; a record without one says so.
 
     The first finding with a statement wins, because a bare relation such as
-    "A documents B." says little in a search result.
+    "A documents B." says little in a search result. When a long name would
+    leave little of the finding, the finding stands alone. The page title
+    already gives the name.
     """
     kind = entity['kind'].removesuffix('_work').removesuffix('_family').replace('_', ' ')
     approved = _assertions(context, entity)
@@ -2046,7 +2052,14 @@ def _record_description(context, entity):
         return statement if re.match(re.escape(name) + r'(?!\w)', statement, re.I) else f'{name}: {statement}'
 
     full = line(name)
-    return _search_line(full if len(full) <= sp.DESCRIPTION_LIMIT else line(_short_name(name)))
+    if len(full) <= sp.DESCRIPTION_LIMIT:
+        return _search_line(full)
+    named = line(_short_name(name))
+    text = _search_line(named)
+    if statement and text.endswith('…') and len(text) - 1 - len(named.removesuffix(statement)) < FINDING_ROOM:
+        version = entity['kind'].endswith(('_version', '_release'))
+        text = _search_line(('This version: ' if version else '') + statement)
+    return text
 
 
 def _company_highlight(context, entity, approved, sources):

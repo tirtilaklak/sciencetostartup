@@ -949,12 +949,22 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
             starts = [0] + [mark.end() for mark in re.finditer(': ', said)]
             lead = next((start for start in starts if said[start:] in shown), len(said))
             self.assertLessEqual(lead, len(name) + 2, text)
-            self.assertTrue(text.casefold().startswith(title.casefold()), text)
+            if text.casefold().startswith(title.casefold()):
+                # The name never crowds the finding out.
+                self.assertTrue(not text.endswith('…') or len(said) - lead >= rp.FINDING_ROOM or not lead, text)
+            else:
+                self.assertIn(said[:lead], ('This version: ' if row['kind'].endswith(('_version', '_release')) else '',), text)
+                self.assertGreater(len(name), 40)
         for rid, text in {
             # The finding already opens with the name.
             'dataset.openmathinstruct': 'OpenMathInstruct-1 problems come from the GSM8K and MATH training subsets.',
             # A bare relation is the only finding.
             'cohort4.workflow.g2i-multiswe-typescript': 'G2i Multi-SWE-bench TypeScript verification workflow: G2i annotated for this workflow.',
+            # The title is too long to stand before the finding.
+            'paper.arxiv.2106.10328': 'The study was limited to U.S. English and selected prompt formats, and the authors warn that '
+                                      'underrepresented cultural contexts and other downstream…',
+            'dataset-release.openthoughts.bd093c3994fd': 'This version: The 114k card metadata lists 113,957 training examples in both '
+                                                         'default and metadata configurations.',
         }.items():
             self.assertEqual(described[rid], text)
 
