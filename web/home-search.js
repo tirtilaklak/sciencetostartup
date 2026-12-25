@@ -67,7 +67,7 @@
         && /^\/(?!\/)[^\s\\]*$/u.test(row.href) && optionalStrings(row.aliases) && optionalStrings(row.identifiers);
       if (!Array.isArray(data.entries) || !data.entries.every(validRow) || !optionalStrings(data.workTitles)) throw new Error('Invalid search index');
       entries = data.entries.map(search.compile);
-      ordered = [...entries].sort((a, b) => search.compare(a.row, b.row));
+      ordered = [...entries].sort((a, b) => search.compare(a.row, b.row, a.name, b.name));
       exactIdentifiers = entries.some(entry => entry.identifiers.length);
       workTitles = new Set((data.workTitles || []).map(search.normalize));
       return entries;

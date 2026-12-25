@@ -170,11 +170,13 @@
     const matches = entries.filter(entry => ranks.has(entry)).map(entry => ({ entry, rank: ranks.get(entry) })).sort((a, b) => a.rank - b.rank);
     return { matches, company: names.find(({ entry }) => entry === matches[0].entry) || null };
   }
-  function compare(a, b) {
-    const left = normalize(a.name), right = normalize(b.name);
+  // A compiled entry can pass the name it has already normalized.
+  function compare(a, b, left = normalize(a.name), right = normalize(b.name)) {
     // Equally relevant navigation hubs precede individual source versions.
     const priority = row => /^\/company\//u.test(row.href || '') ? 0 : ['report', 'research', 'data', 'review', 'daily'].includes(row.group) || /^\/daily\//u.test(row.href || '') ? 1 : 2;
-    return priority(a) - priority(b) || (left < right ? -1 : left > right ? 1 : 0) || String(a.href || a.id || '').localeCompare(String(b.href || b.id || ''), 'en');
+    // Plain string order for addresses too: the first localeCompare call loads language data for about 20 ms.
+    const order = (x, y) => x < y ? -1 : x > y ? 1 : 0, address = row => String(row.href || row.id || '');
+    return priority(a) - priority(b) || order(left, right) || order(address(a), address(b));
   }
   function matchedAlias(entry, query) {
     const key = normalize(query);
