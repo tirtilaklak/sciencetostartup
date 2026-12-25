@@ -161,35 +161,28 @@ test('Back returns to an outside source although the reader scrolls as the page 
   expect(move.later).toBeLessThan(15);
 });
 
-test('Back leaves the page to a finger that came down before it finished loading', async ({ page, hasTouch }) => {
-  test.skip(!hasTouch, 'Needs a touchscreen');
+test('Back leaves the page to a reader who was already moving it', async ({ page }) => {
   const profile = '/company/mercor/';
-  let finishLoading;
-  const held = new Promise(resolve => { finishLoading = resolve; });
-  await page.route('**/held.png', async route => { await held; await route.fulfill({ status: 404 }); });
-  await page.addInitScript(watchNextMove);
   await page.addInitScript(path => {
     if (location.pathname !== path) return;
     addEventListener('unload', () => {});
-    addEventListener('DOMContentLoaded', () => {
+    addEventListener('pageshow', () => {
       if (performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') return;
-      document.body.append(Object.assign(new Image(), { src: '/held.png' }));
-      addEventListener('pageshow', () => requestAnimationFrame(() => window.watchNextMove(requestAnimationFrame.bind(window))));
-      window.pageIsReadable = true;
+      // A scrollbar moves the page without another event, and so does a finger that came down before the script ran.
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        const start = scrollY;
+        scrollBy({ top: 60, behavior: 'instant' });
+        const moved = scrollY - start;
+        setTimeout(() => { window.readerMove = { moved, pulledBack: Math.abs(scrollY - start) < 30 }; }, 300);
+      }));
     });
-    addEventListener('touchstart', () => { window.readerMoved = true; }, { passive: true });
   }, profile);
 
   await page.goto(profile);
   const { source, sources } = await openSecondSource(page);
   await page.goBack({ waitUntil: 'commit' });
-  await expect.poll(() => page.evaluate(() => window.pageIsReadable)).toBe(true);
-  await repeatUntilPageNotices(page, () => page.touchscreen.tap(3, 400));
-  expect(await page.evaluate(() => window.nextMove)).toBeUndefined();
-  finishLoading();
+  await expect.poll(() => page.evaluate(() => window.readerMove?.moved ?? 0)).toBeGreaterThan(50);
+  expect(await page.evaluate(() => window.readerMove.pulledBack)).toBe(false);
   await expect(sources).toHaveJSProperty('open', true);
-  await expect(source).toBeInViewport();
-  const move = await page.evaluate(() => window.nextMove);
-  expect(move.by).toBeGreaterThan(50);
-  expect(move.later).toBeLessThan(15);
+  await expect(source).toBeFocused();
 });
