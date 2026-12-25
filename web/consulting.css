@@ -1,4 +1,31 @@
+/* Installed serifs scaled to Instrument Serif, so a heading keeps its lines when the web font arrives. */
+@font-face {
+  font-family: "Instrument Georgia";
+  src: local("Georgia");
+  size-adjust: 76%;
+  ascent-override: 130.26%;
+  descent-override: 40.79%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Noto";
+  src: local("Noto Serif"), local("Noto Serif Regular"), local("NotoSerif"), local("NotoSerif-Regular");
+  size-adjust: 70.5%;
+  ascent-override: 140.43%;
+  descent-override: 43.97%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Times";
+  src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("LiberationSerif");
+  size-adjust: 83%;
+  ascent-override: 119.28%;
+  descent-override: 37.35%;
+  line-gap-override: 0%;
+}
+
 .consulting {
+  --print-display: "Instrument Serif", "Instrument Georgia", "Instrument Noto", "Instrument Times", Georgia, serif;
   --consult-forest: #183d35;
   --consult-paper: #fbf8ef;
   --consult-rule: #b8b6a6;
@@ -38,7 +65,7 @@
 }
 
 .static-page main .consulting h1 {
-  max-width: 15ch;
+  max-width: 6.9em;
   margin: 0 0 18px;
   font: 400 clamp(3.15rem, 6.15vw, 5.65rem)/.98 var(--print-display);
   letter-spacing: -.03em;

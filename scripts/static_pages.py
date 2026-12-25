@@ -48,8 +48,8 @@ PRODUCT_LIMIT = 6
 SITE_REVISED = "2026-12-25"
 # The policy text sets this date, so a change elsewhere on the site doesn't make it look revised.
 PRIVACY_REVISED = "2026-12-04"
-CONSULTING_REVISED = "2026-12-15"
-CONSULTING_HUB_REVISED = "2026-12-17"
+CONSULTING_REVISED = "2026-12-25"
+CONSULTING_HUB_REVISED = "2026-12-25"
 CONSULTING_PAGES = {
     "consulting": (
         "AI implementation and workflow automation",
@@ -104,6 +104,8 @@ NUMBER_WORDS = ("No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Ei
 
 SHARE_IMAGE = f"{ORIGIN}/assets/share/sciencetostartup-1200x630.png"
 SHARE_ALT = "ScienceToStartup, the AI data field guide: the businesses behind AI data. Company profiles and paid work listings, with every figure linked to its source."
+CONSULTING_SHARE_IMAGE = f"{ORIGIN}/assets/share/consulting-1200x630.png"
+CONSULTING_SHARE_ALT = "ScienceToStartup consulting: AI implementation and workflow automation."
 # The icon set web/index.html links: an SVG, a 48 px PNG and an opaque 180 px Apple touch icon. /favicon.ico sits at the root.
 ICON_LINKS = '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">\n<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">\n'
 PUBLISHER = publisher_node(PUBLIC_IDENTITY)
@@ -1151,7 +1153,7 @@ def page_node(page_type, title, description, canonical, modified, crumbs, **extr
     return node
 
 
-def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None, *, stylesheet=None):
+def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None, *, stylesheet=None, fonts=(), share_image=SHARE_IMAGE, share_alt=SHARE_ALT):
     """One static page: its head tags, the site header, the body and the footer."""
     head = ['<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="color-scheme" content="light">\n',
             f"<title>{escape(title)}</title>\n<meta name=\"description\" content=\"{escape(description)}\">\n"]
@@ -1168,8 +1170,10 @@ def document(research, title, description, canonical, body, structured=None, cur
     head.append(ICON_LINKS)
     if canonical:
         head.append(f'<meta property="og:type" content="website">\n<meta property="og:title" content="{escape(title)}">\n<meta property="og:description" content="{escape(description)}">\n<meta property="og:url" content="{escape(canonical)}">\n<meta property="og:site_name" content="{SITE_NAME}">\n<meta property="og:locale" content="en_US">\n'
-                    f'<meta property="og:image" content="{SHARE_IMAGE}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{escape(SHARE_ALT)}">\n'
-                    f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{escape(title)}">\n<meta name="twitter:description" content="{escape(description)}">\n<meta name="twitter:image:alt" content="{escape(SHARE_ALT)}">\n')
+                    f'<meta property="og:image" content="{escape(share_image)}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{escape(share_alt)}">\n'
+                    f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{escape(title)}">\n<meta name="twitter:description" content="{escape(description)}">\n<meta name="twitter:image:alt" content="{escape(share_alt)}">\n')
+    for font in fonts:
+        head.append(f'<link rel="preload" href="/assets/fonts/{font}" as="font" type="font/woff2" crossorigin>\n')
     head.append('<link rel="stylesheet" href="/static-pages.css">\n<link rel="stylesheet" href="/field-guide.css">\n<link rel="stylesheet" href="/page-layout.css">\n')
     if stylesheet:
         head.append(f'<link rel="stylesheet" href="{escape(stylesheet)}">\n')
@@ -2496,8 +2500,10 @@ def render_consulting(research, root, name):
         template = template.replace("{{SERVICE_CONTACT}}", contact_template)
     body = template.replace("{{PROJECT_CONTACT}}", escape(contact)).replace("{{PROJECT_EMAIL}}", escape(CORRECTION_EMAIL))
     stylesheet = "/consulting-services.css"
+    fonts = ("instrument-serif-regular.woff2", "instrument-serif-italic.woff2")
     if name == "consulting/rlhf":
         stylesheet = "/consulting.css"
+        fonts = fonts[:1]  # this page sets no italic headline
         body = '<div class="consulting wide">' + body + "</div>"
     else:
         body += '<script src="/consulting-services.js" defer></script>\n'
@@ -2509,7 +2515,8 @@ def render_consulting(research, root, name):
     node = page_node("WebPage", title, description, canonical, modified, crumbs)
     document_title = title + SUFFIX if len(title + SUFFIX) <= TITLE_LIMIT else title
     return document(research, document_title, description, canonical, body, [node],
-                    current="consulting", state="page" if is_hub else "location", stylesheet=stylesheet)
+                    current="consulting", state="page" if is_hub else "location", stylesheet=stylesheet,
+                    fonts=fonts, share_image=CONSULTING_SHARE_IMAGE, share_alt=CONSULTING_SHARE_ALT)
 
 
 def postal_contacts():

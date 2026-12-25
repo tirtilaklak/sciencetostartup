@@ -385,6 +385,47 @@ class StaticPageTests(unittest.TestCase):
                 self.assertIn(js, [script.get('src') for script in facts.scripts])
                 self.assertTrue((self.dist / css.lstrip('/')).is_file())
                 self.assertTrue((self.dist / js.lstrip('/')).is_file())
+                fonts = ['/assets/fonts/instrument-serif-regular.woff2']
+                if not legacy: fonts.append('/assets/fonts/instrument-serif-italic.woff2')
+                preloads = [link for link in facts.links if link.get('rel') == 'preload']
+                self.assertEqual([link['href'] for link in preloads], fonts)
+                for link in preloads:
+                    self.assertEqual((link['as'], link['type']), ('font', 'font/woff2'))
+                    self.assertIn('crossorigin', link)
+                    self.assertTrue((self.dist / link['href'].lstrip('/')).is_file())
+
+    def test_consulting_pages_share_their_own_picture(self):
+        alt = 'ScienceToStartup consulting: AI implementation and workflow automation.'
+        for route in CONSULTING_PAGES:
+            with self.subTest(route=route):
+                meta = PageFacts((self.dist / route.strip('/') / 'index.html').read_text()).meta
+                self.assertEqual(meta['og:image'], ORIGIN + '/assets/share/consulting-1200x630.png')
+                self.assertEqual((meta['og:image:type'], meta['og:image:width'], meta['og:image:height']), ('image/png', '1200', '630'))
+                self.assertEqual(meta['twitter:card'], 'summary_large_image')
+                self.assertEqual((meta['og:image:alt'], meta['twitter:image:alt']), (alt, alt))
+
+    def test_consulting_fallback_faces_are_scaled_to_the_headline_font(self):
+        """A fallback face takes the ascent (990) and descent (310) of Instrument Serif's 1,000-unit em, so its lines are as tall."""
+        faces = {}
+        for name in ('consulting.css', 'consulting-services.css'):
+            css = (ROOT / 'web' / name).read_text()
+            self.assertIn('--print-display: "Instrument Serif", "Instrument Georgia", "Instrument Noto", "Instrument Times", Georgia, serif;', css)
+            faces[name] = {}
+            for block in re.findall(r'@font-face \{(.*?)\}', css, re.S):
+                rules = dict(re.findall(r'([a-z-]+): ([^;]+);', block))
+                if 'local(' not in rules['src']: continue
+                face = (rules['font-family'].strip('"'), rules.get('font-style', 'normal'))
+                scale, ascent, descent = (float(rules[key].rstrip('%')) for key in ('size-adjust', 'ascent-override', 'descent-override'))
+                self.assertAlmostEqual(scale * ascent / 100, 99, delta=.05, msg=(name, face))
+                self.assertAlmostEqual(scale * descent / 100, 31, delta=.05, msg=(name, face))
+                self.assertEqual(rules['line-gap-override'], '0%', (name, face))
+                faces[name][face] = (rules['src'], scale)
+        families = ('Instrument Georgia', 'Instrument Noto', 'Instrument Times')
+        self.assertEqual(set(faces['consulting-services.css']), {(family, style) for family in families for style in ('normal', 'italic')} | {('Instrument Georgia Wide', 'italic')})
+        self.assertEqual(faces['consulting.css'], {face: value for face, value in faces['consulting-services.css'].items() if face[1] == 'normal'})
+        sources = ' '.join(source for source, _ in faces['consulting-services.css'].values())
+        for font in ('Georgia', 'Georgia Italic', 'Noto Serif', 'Noto Serif Italic', 'Times New Roman', 'Times New Roman Italic', 'Liberation Serif', 'Liberation Serif Italic'):
+            self.assertIn(f'local("{font}")', sources)
 
     def test_rlhf_page_keeps_the_original_downloads(self):
         page = self.dist / CONSULTING_RLHF.lstrip('/') / 'index.html'
@@ -544,10 +585,11 @@ class StaticPageTests(unittest.TestCase):
             self.assertEqual(meta["og:image:alt"], sp.SHARE_ALT, label)
 
     def test_share_image_and_icons_are_the_right_files(self):
-        image = (self.dist / sp.SHARE_IMAGE.replace(ORIGIN + "/", "")).read_bytes()
-        self.assertEqual(image[:8], b"\x89PNG\r\n\x1a\n")
-        self.assertEqual(png_size(image), (1200, 630))
-        self.assertLess(len(image), 100_000)
+        for url in (sp.SHARE_IMAGE, sp.CONSULTING_SHARE_IMAGE):
+            image = (self.dist / url.replace(ORIGIN + "/", "")).read_bytes()
+            self.assertEqual(image[:8], b"\x89PNG\r\n\x1a\n", url)
+            self.assertEqual(png_size(image), (1200, 630), url)
+            self.assertLess(len(image), 100_000, url)
         self.assertFalse((self.dist / "assets/og").exists(), "the older share card with a typed company count is gone")
         self.assertFalse((self.dist / "assets/icon-192.png").exists())
         self.assertTrue((self.dist / "assets/favicon.svg").read_text().lstrip().startswith("<svg"))
@@ -609,7 +651,7 @@ class StaticPageTests(unittest.TestCase):
 
     def test_manifest_covers_the_static_pages(self):
         manifest = json.loads((self.dist / "manifest.json").read_text())["sha256"]
-        for name in ("sitemap.xml", "companies/index.html", "company/mercor/index.html", "work/index.html", "method/index.html", "404.html", "favicon.ico", "assets/favicon.svg", "assets/favicon-48.png", "assets/apple-touch-icon.png", "assets/share/sciencetostartup-1200x630.png"): self.assertIn(name, manifest)
+        for name in ("sitemap.xml", "companies/index.html", "company/mercor/index.html", "work/index.html", "method/index.html", "404.html", "favicon.ico", "assets/favicon.svg", "assets/favicon-48.png", "assets/apple-touch-icon.png", "assets/share/sciencetostartup-1200x630.png", "assets/share/consulting-1200x630.png"): self.assertIn(name, manifest)
         company_pages = {path.relative_to(self.dist).as_posix()
                          for path in (self.dist / "company").rglob("index.html")}
         self.assertIn("company/afterquery/work-sources/index.html", company_pages)

@@ -4,6 +4,68 @@
   font-style: italic;
   font-display: swap;
 }
+/* Installed serifs scaled to Instrument Serif, so a heading keeps its lines when the web font arrives. */
+@font-face {
+  font-family: "Instrument Georgia";
+  src: local("Georgia");
+  size-adjust: 76%;
+  ascent-override: 130.26%;
+  descent-override: 40.79%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Noto";
+  src: local("Noto Serif"), local("Noto Serif Regular"), local("NotoSerif"), local("NotoSerif-Regular");
+  size-adjust: 70.5%;
+  ascent-override: 140.43%;
+  descent-override: 43.97%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Times";
+  src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("LiberationSerif");
+  size-adjust: 83%;
+  ascent-override: 119.28%;
+  descent-override: 37.35%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Georgia";
+  src: local("Georgia Italic"), local("Georgia-Italic");
+  font-style: italic;
+  size-adjust: 80%;
+  ascent-override: 123.75%;
+  descent-override: 38.75%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Noto";
+  src: local("Noto Serif Italic"), local("NotoSerif-Italic");
+  font-style: italic;
+  size-adjust: 78.5%;
+  ascent-override: 126.11%;
+  descent-override: 39.49%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Times";
+  src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT"), local("Liberation Serif Italic"), local("LiberationSerif-Italic");
+  font-style: italic;
+  size-adjust: 93%;
+  ascent-override: 106.45%;
+  descent-override: 33.33%;
+  line-gap-override: 0%;
+}
+/* The words “continuous improvement” need a wider Georgia than the other headings do. */
+@font-face {
+  font-family: "Instrument Georgia Wide";
+  src: local("Georgia Italic"), local("Georgia-Italic");
+  font-style: italic;
+  size-adjust: 81.6%;
+  ascent-override: 121.32%;
+  descent-override: 37.99%;
+  line-gap-override: 0%;
+}
 
 body.static-page:has(.studio) {
   --content: 1216px;
@@ -27,7 +89,11 @@ body.static-page:has(.studio) {
 }
 .static-page:has(.studio) .site-search-open { border-radius: 5px }
 .static-page:has(.studio) main { padding-block: 0 }
-.studio { color: var(--ink); padding-bottom: 12px }
+.studio {
+  --print-display: "Instrument Serif", "Instrument Georgia", "Instrument Noto", "Instrument Times", Georgia, serif;
+  color: var(--ink);
+  padding-bottom: 12px;
+}
 .studio :is(h2,h3,p,figure,dl,dd) { margin: 0; padding: 0; border: 0 }
 .studio h2, .static-page main .studio h1 {
   font: 400 clamp(2.3rem, 4vw, 3.45rem)/1.04 var(--print-display);
@@ -163,7 +229,7 @@ body.static-page:has(.studio) {
   border-radius: 8px;
 }
 .studio .proof { margin-top: 54px; background: #e3eee6 }
-.studio .proof h2 { max-width: 20ch }
+.studio .proof h2 { max-width: 9.2em }
 .studio h2 + p, .studio .contract p + p { margin-top: 16px }
 .studio .proof .more { margin-top: 12px }
 .studio .comparison p { max-width: 34ch; font-weight: 550; margin-bottom: 16px }
@@ -183,7 +249,7 @@ body.static-page:has(.studio) {
   padding-block: clamp(40px, 5vw, 68px);
   border-bottom: 1px solid var(--border);
 }
-.studio .acceptance h2 { max-width: 20ch }
+.studio .acceptance h2 { max-width: 9.2em }
 .studio .acceptance h2 + p { max-width: 48ch; text-wrap: pretty }
 .studio .acceptance h3 + p { margin-top: 8px }
 .studio .acceptance p + h3 { margin-top: 24px }
@@ -432,6 +498,7 @@ body.static-page:has(.studio) {
   background: #227184;
 }
 .cloud .legend span:last-child::before { background: #f29863 }
+.managed h1 em { font-family: "Instrument Serif", "Instrument Georgia Wide", var(--print-display) }
 .managed .sample { border: 1px solid var(--border); background: var(--paper); border-top: 5px solid var(--green) }
 .managed .sample h2 { margin-bottom: 18px }
 .managed .event {
@@ -497,7 +564,7 @@ body.static-page:has(.studio) {
 /* Engagement details */
 .studio section.scope { padding: 54px 0; border-top: 1px solid var(--border) }
 .studio .scope .split { display: grid; grid-template-columns: 1fr 1.16fr; gap: 36px 9% }
-.studio .scope .split h2 { max-width: 19ch; text-wrap: pretty }
+.studio .scope .split h2 { max-width: 8.74em; text-wrap: pretty }
 .studio .related { display: flex; flex-wrap: wrap; gap: 4px 36px; margin-top: 28px }
 .studio .steps { counter-reset: step }
 .studio .steps article { counter-increment: step; position: relative; padding-left: 54px }
@@ -536,7 +603,7 @@ body.static-page:has(.studio) {
   .studio:not(.overview) .intro { grid-template-columns: minmax(0,1fr); gap: 32px; padding-block: 32px 42px }
   .studio .intro .sample { width: 100%; max-width: 640px }
   .studio .scope .split { grid-template-columns: minmax(0,1fr); gap: 26px }
-  .studio .scope .split h2 { max-width: 26ch }
+  .studio .scope .split h2 { max-width: 11.96em }
   .studio .scope .columns { grid-template-columns: 1fr }
   .studio section.scope { padding-block: 36px }
   .static-page main .studio:not(.overview) h1 { font-size: clamp(2.7rem,8.6vw,3.85rem) }
