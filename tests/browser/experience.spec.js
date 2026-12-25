@@ -67,7 +67,12 @@ test('opened company source context and metadata reflow at 320 pixels', async ({
     await card.locator('.company-current-context > summary').click();
     await card.locator('.company-current-source-receipts > summary').click();
     await expect(card.locator('.company-wikipedia-description')).toHaveText(entry.wikipedia.description);
-    for (const source of entry.sources) await expect(card.locator('.company-current-source-receipts')).toContainText(source.locator);
+    const sources = card.locator('.company-current-source-receipts li');
+    await expect(sources).toHaveCount(entry.sources.length);
+    for (const [index, source] of entry.sources.entries()) {
+      await expect(sources.nth(index)).toContainText(source.title);
+      await expect(sources.nth(index)).toContainText(/ · (Published|Checked) \d{1,2} [A-Z][a-z]{2} \d{4}/);
+    }
     if (entry.current_facts) {
       const updates = card.locator('.company-current-update-facts');
       await updates.locator(':scope > summary').click();

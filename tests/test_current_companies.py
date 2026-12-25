@@ -1,7 +1,7 @@
 """Current directory additions preserve entity scope and frozen research bytes."""
 import copy
 import hashlib
-from html import unescape
+from html import escape, unescape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -10,6 +10,7 @@ import sys
 import tempfile
 from types import SimpleNamespace
 import unittest
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -42,6 +43,17 @@ def context():
 def current_identity(scope="current_only"):
     return {"scope": scope, "name": "Example", "aliases": ["Example Incorporated"],
             "website": "https://example.org/", "source_indexes": [1]}
+
+
+def parent_example():
+    """DataForce is the one entry whose Wikipedia article describes its parent."""
+    value, graph = example(), context()
+    e, entity = value["entries"][0], graph["graph"]["entities"][0]
+    e.update(entity_id="org.dataforce", name="TransPerfect / DataForce", parent_company={"name": "TransPerfect", "source_indexes": [0]})
+    entity.update(id="org.dataforce", name="DataForce by TransPerfect")
+    graph["graph"]["assertions"][0]["subject_id"] = "org.dataforce"
+    e["wikipedia"].update(article_scope="parent_company", title="TransPerfect", article_url="https://en.wikipedia.org/wiki/TransPerfect", revision_url="https://en.wikipedia.org/w/index.php?title=TransPerfect&oldid=123", history_url="https://en.wikipedia.org/w/index.php?title=TransPerfect&action=history")
+    return value, graph
 
 
 def current_facts():
@@ -166,19 +178,70 @@ class CurrentCompanyValidationTests(unittest.TestCase):
 
     def test_parent_article_requires_explicit_narrow_binding(self):
         self.reject(lambda e: e["wikipedia"].update(article_scope="parent_company"), "DataForce")
-        value, graph = example(), context()
-        e, entity = value["entries"][0], graph["graph"]["entities"][0]
-        e.update(entity_id="org.dataforce", name="TransPerfect / DataForce", parent_company={"name": "TransPerfect", "source_indexes": [0]})
-        entity.update(id="org.dataforce", name="DataForce by TransPerfect")
-        graph["graph"]["assertions"][0]["subject_id"] = "org.dataforce"
-        e["wikipedia"].update(article_scope="parent_company", title="TransPerfect", article_url="https://en.wikipedia.org/wiki/TransPerfect", revision_url="https://en.wikipedia.org/w/index.php?title=TransPerfect&oldid=123", history_url="https://en.wikipedia.org/w/index.php?title=TransPerfect&action=history")
+        value, graph = parent_example()
         cc.validate_current_companies(value, {"companies": []}, graph)
-        rendered = Page(cc.current_company_html(e, value["reviewed_on"]))
+        rendered = Page(cc.current_company_html(value["entries"][0], value["reviewed_on"]))
         self.assertIn("Parent company: TransPerfect", " ".join(rendered.text))
         self.assertIn("DataForce by TransPerfect", rendered.text)
 
+    def test_source_outside_the_company_site_needs_a_mapped_publisher(self):
+        entry = example()["entries"][0]
+        for url, name in (("https://example.org/a", "Example"), ("https://docs.example.org/a", "Example"),
+                          ("https://www.sec.gov/Archives/edgar/data/1/a.htm", "U.S. Securities and Exchange Commission"),
+                          ("https://raw.githubusercontent.com/huggingface/lighteval/main/LICENSE", "Hugging Face")):
+            with self.subTest(url=url):
+                self.assertEqual(cc.source_publisher(entry, {"url": url}), name)
+        # Unknown hosts, lookalikes and other folders on a shared file host have no name.
+        for url in ("https://unknown.example/a", "https://notexample.org/a", "https://example.org.evil.example/a",
+                    "https://sec.gov.evil.example/a", "https://data.sec.gov/a",
+                    "https://raw.githubusercontent.com/other/repository/LICENSE", "https://s201.q4cdn.com/1/files/report.pdf",
+                    "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/01/29/1/report.htm"):
+            with self.subTest(url=url):
+                self.reject(lambda e: e["sources"].append({**e["sources"][0], "url": url}), "needs a publisher name")
+                with self.assertRaisesRegex(cc.CurrentCompaniesValidationError, "needs a publisher name"):
+                    cc.current_company_html({**entry, "sources": [{**entry["sources"][0], "url": url}]}, "2026-11-16")
+
 
 class CurrentCompanyRenderingTests(unittest.TestCase):
+    def test_sources_print_title_publisher_and_one_date_without_review_notes(self):
+        entry = example()["entries"][0]
+        entry["sources"][0].update(published_on="2026-11-14", locator="example/text.txt:L20-L31, physical PDF page 7 (printed 5): services. Raw HTTP returned 403; SHA identifies the excerpt.")
+        for compact in (True, False):
+            markup = cc.current_company_html(entry, "2026-11-16", compact=compact, native_sources=not compact)
+            sources = markup.split('<details class="company-current-facts company-current-source-receipts">', 1)[1]
+            self.assertIn('Official sources</summary><ol>'
+                          '<li><a class="ext" href="https://example.org/services" rel="noopener noreferrer" target="_blank">Official services</a><p>Example · Published 14 Nov 2026 · PDF page 7</p></li>'
+                          '<li><a class="ext" href="https://example.org/about" rel="noopener noreferrer" target="_blank">Official identity</a><p>Example · Checked 16 Nov 2026</p></li></ol>', sources)
+            self.assertNotRegex(markup, r"SHA|[0-9a-f]{64}|text\.txt|L20|Raw|HTTP |403|Observed|receipts</summary>|Company name and website")
+            self.assertEqual('id="sources" data-native-sources' in markup, not compact)
+            # The licence needs the attribution and its revision link.
+            for part in (entry["wikipedia"]["revision_url"].replace("&", "&amp;"), "Revision 123", "Wikipedia contributors", "CC BY-SA 4.0", cc.CHANGE_NOTE):
+                self.assertIn(part, markup)
+        self.assertIn("<p>Wikipedia revision of 15 Nov 2026 · Checked 16 Nov 2026</p>", markup)
+        self.assertIn('<a href="/current-companies.json">Supplemental company records (JSON)</a>', markup)
+
+    def test_parent_article_profile_is_described_by_its_own_highlighted_finding(self):
+        registry, _ = parent_example()
+        entry, canonical, shared = registry["entries"][0], sp.ORIGIN + "/company/org.dataforce/", "Approved public research evidence and its qualifications."
+        finding = "DataForce reports annotating prompts for a customer’s “guardrail” & safety dataset."
+        for highlight, expected in (('<div class="company-review-highlight"><p class="company-review-finding">' + escape(finding)
+                                     + '<span class="company-review-context">Original source</span></p></div>', finding), ("", shared)):
+            page = sp.document(SimpleNamespace(as_of=None, data={}), "DataForce", shared, canonical,
+                               '<article><header>' + highlight + '</header><div class="company-record"></div></article>',
+                               sp.page_node("WebPage", "DataForce", shared, canonical, "2026-10-28", []))
+            with self.subTest(expected=expected), tempfile.TemporaryDirectory() as folder:
+                target = Path(folder) / "company/org.dataforce/index.html"
+                target.parent.mkdir(parents=True)
+                target.write_text(page)
+                cc.write_current_company_supplements(folder, registry)
+                text = target.read_text()
+            self.assertEqual([Page(text).meta[key] for key in ("description", "og:description", "twitter:description")], [expected] * 3)
+            node = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1])
+            self.assertEqual(node["description"], expected)
+            self.assertNotIn(entry["wikipedia"]["description"], [*Page(text).meta.values(), node["description"]])
+        with self.assertRaisesRegex(cc.CurrentCompaniesValidationError, "unexpected markup"):
+            cc.highlighted_finding('<div class="company-review-highlight"><p>Moved</p></div>')
+
     def test_current_fact_cards_and_profiles_keep_receipt_dates_separate(self):
         registry = example()
         registry["reviewed_on"] = "2026-11-19"
@@ -208,7 +271,7 @@ class CurrentCompanyRenderingTests(unittest.TestCase):
             self.assertEqual(markup.count('class="company-current-facts company-current-update-facts"'), 1)
             self.assertEqual(markup.count('class="company-current-facts company-current-source-receipts"'), 1)
         self.assertIn('"dateModified":"2026-11-18"', profile)
-        self.assertIn("Wikipedia revision 2026-11-11T12:00:00Z · Observed 12 Nov 2026", profile)
+        self.assertIn("Wikipedia revision of 11 Nov 2026 · Checked 12 Nov 2026", profile)
         self.assertEqual(entry, before)
 
     def test_directory_cards_and_provenance_are_available_without_javascript(self):
@@ -433,6 +496,56 @@ class CurrentOnlyCompanyTests(unittest.TestCase):
                 cc.write_current_company_supplements(root, registry)
 
 
+class ActualCurrentCompanySourceTests(unittest.TestCase):
+    entries = json.loads((ROOT / "data/current-companies.json").read_text())["entries"]
+
+    def test_publisher_table_covers_the_registry_without_unused_rows(self):
+        outside, used = {}, set()
+        for entry in self.entries:
+            for source in entry["sources"]:
+                name, host, site = cc.source_publisher(entry, source), cc._host(source["url"]), cc._host(entry["website"])
+                if host == site or host.endswith("." + site):
+                    self.assertEqual(name, entry["name"])
+                    continue
+                used.update(row for row in cc.SOURCE_PUBLISHERS if (host + urlsplit(source["url"]).path).startswith(row))
+                outside.setdefault(entry["entity_id"], []).append(name)
+        self.assertEqual(used, set(cc.SOURCE_PUBLISHERS))
+        self.assertEqual(outside, {
+            "org.hive": ["Deploy / Hive"], "org.v7": ["V7 / Darwin"], "org.upwork": ["Lifted, an Upwork Company"] * 4,
+            "org.concentrix": ["U.S. Securities and Exchange Commission"], "org.cognizant": ["U.S. Securities and Exchange Commission"],
+            "org.zensar_technologies": ["National Stock Exchange of India"], "org.tech_mahindra": ["Tech Mahindra"],
+            "org.wns": ["Capgemini", "Government of Jersey"], "org.iqvia": ["IQVIA"], "org.sopra_steria": ["Amazon Web Services"] * 2,
+            "org.luxoft": ["DXC Technology"], "org.amazon": ["Amazon Web Services", "Amazon Web Services", "U.S. Securities and Exchange Commission"],
+            "org.mphasis": ["Amazon Web Services"], "org.fujitsu": ["Fujitsu"], "org.hitachi": ["Hitachi"] * 2,
+            "org.databricks": ["U.S. Securities and Exchange Commission"], "org.google": ["Google"] * 4, "org.tencent": ["Tencent Cloud"] * 2,
+            "org.servicenow": ["ServiceNow"], "org.hugging_face": ["Hugging Face", "NVIDIA"],
+        })
+
+    def test_places_come_from_the_recorded_locators(self):
+        places = {(entry["entity_id"], index): cc.source_place(source) for entry in self.entries
+                  for index, source in enumerate(entry["sources"]) if cc.source_place(source)}
+        self.assertEqual(places, {
+            ("org.hive", 0): "Schedule A, Schedule of Services", ("org.teleperformance", 4): "PDF page 325", ("org.tech_mahindra", 4): "PDF page 451",
+            ("org.hcltech", 5): "PDF page 2", ("org.capgemini", 1): "PDF page 3", ("org.capgemini", 3): "PDF page 1", ("org.iqvia", 3): "PDF page 1",
+            ("org.sopra_steria", 4): "PDF page 1", ("org.accenture", 2): "Note 12, Segment Reporting; Item 2, Overview", ("org.persistent_systems", 2): "PDF page 12",
+            ("org.nvidia", 2): "Sections 14.1 and 15", ("org.amazon", 3): "Part I, Item 1, Business", ("org.coforge", 3): "PDF page 7", ("org.ibm", 2): "PDF page 8",
+            ("org.hitachi", 0): "PDF page 1", ("org.oracle", 1): "PDF page 2", ("org.tencent", 3): "General information note",
+            ("org.servicenow", 1): "Cover page and Business section", ("org.palantir", 2): "PDF page 1", ("org.palantir", 3): "Cover page and Business section",
+        })
+        locators = {source["url"]: source["locator"] for entry in self.entries for source in entry["sources"]}
+        phrases = {"Sections 14.1 and 15": ("section 14.1", "section 15"), "Cover page and Business section": ("cover text", "Business text")}
+        for url, part in cc.SOURCE_PARTS.items():
+            for phrase in phrases.get(part, (part,)):
+                self.assertIn(phrase, locators[url])
+
+    def test_no_company_prints_review_notes(self):
+        notes = r"SHA|[0-9a-f]{40}|text\.txt|\bL ?[0-9]{1,5}\b|\blines? ?[0-9]|\btext [0-9]|HTTP [0-9]{3}|web-tool|[Rr]etained|[Rr]aw (?:HTTP|HTML|request|response|page|filing)|Observed|receipts?</"
+        for entry in self.entries:
+            for compact in (True, False):
+                with self.subTest(company=entry["entity_id"], compact=compact):
+                    self.assertNotRegex(cc.current_company_html(entry, None, compact=compact, native_sources=True), notes)
+
+
 class ActualCurrentCompanyRegistryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -464,10 +577,18 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
             for source in entry["sources"]:
                 self.assertIn(source["url"], page.links)
                 self.assertIn(source["title"], page.text)
-                self.assertIn(source["locator"], page.text)
-                self.assertIn("Observed " + sp.format_date(source["observed_on"]), " ".join(page.text))
+                day = "Published " + sp.format_date(source["published_on"]) if source["published_on"] else "Checked " + sp.format_date(source["observed_on"])
+                place = cc.source_place(source)
+                self.assertIn(f'{cc.source_publisher(entry, source)} · {day}' + (f' · {place}' if place else ''), page.text)
             for key in ("article_url", "revision_url", "history_url", "license_url"):
                 self.assertIn(entry["wikipedia"][key], page.links)
+
+    def test_dataforce_profile_has_its_own_finding_for_a_description(self):
+        import research_pages
+        entity = next(row for row in self.context["graph"]["entities"] if row["id"] == "org.dataforce")
+        page = research_pages._detail(self.context, entity)
+        self.assertEqual(sp.truncate(cc.highlighted_finding(page)),
+                         "DataForce reports generating scenarios and annotating safe/unsafe prompts for IBM’s Granite Guardian 3.0 dataset work.")
 
 
 if __name__ == "__main__":

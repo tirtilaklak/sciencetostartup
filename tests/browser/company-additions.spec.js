@@ -83,7 +83,9 @@ for (const entry of registry.entries) {
     await expect(supplement).toContainText(entry.wikipedia.description);
     await expect(supplement).toContainText('Wikipedia contributors');
     await checkCurrentFacts(supplement, entry);
-    await expect(supplement.locator('.company-current-source-receipts')).toContainText('Observed ' + displayDate(entry.wikipedia.observed_on));
+    const sources = supplement.locator('.company-current-source-receipts');
+    await expect(sources).toContainText(new RegExp('Wikipedia revision of \\d{1,2} [A-Z][a-z]{2} \\d{4} · Checked ' + displayDate(entry.wikipedia.observed_on)));
+    await expect(sources).not.toContainText(/SHA-256|[0-9a-f]{64}/);
     if (entry.parent_company) {
       await expect(supplement).toContainText('Parent company: ' + entry.parent_company.name);
       await expect(supplement).toContainText('DataForce by TransPerfect');
