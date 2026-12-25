@@ -93,7 +93,9 @@
     const aliases = values(row.aliases).map(raw => ({ raw, key: normalize(aliasName(raw)) }));
     const name = normalize(row.name);
     const text = normalize([row.name, ...aliases.map(item => item.raw), ...values(row.summary), ...values(row.group), ...values(row.products), ...values(row.keywords), ...values(row.text)].join(' '));
-    return { row, name, aliases, text, identifiers: identifiers(row.identifiers), names: companyNames(row, aliases) };
+    let names;
+    // Only a typed query needs these, so a page that loads without one skips the work.
+    return { row, name, aliases, text, identifiers: identifiers(row.identifiers), get names() { return names ??= companyNames(row, aliases); } };
   }
   const rank = (entry, query) => rankKey(entry, normalize(query));
   function rankKey(entry, key) {

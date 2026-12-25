@@ -49,7 +49,13 @@
       ...route, card: cards.get(route.id)
     }));
     if (records.length !== cards.size) throw new Error('Work selection does not match the page');
-    const companies = legacy || !globalThis.S2SSearch ? [] : [...new Map(records.map(({ company_name: name, company_aliases: aliases }) => [name, S2SSearch.compile({ name, aliases })])).values()];
+    let companies;
+    // "snorkle" and "Mercor pay" match no listing; find the company they name.
+    const namedCompany = query => {
+      if (legacy || !globalThis.S2SSearch) return null;
+      companies ??= [...new Map(records.map(({ company_name: name, company_aliases: aliases }) => [name, S2SSearch.compile({ name, aliases })])).values()];
+      return S2SSearch.find(companies, query).company;
+    };
     const initialOpen = new Map([...groupElements.values()].filter(group => group.tagName === 'DETAILS').map(group => [group, group.open]));
     const compareArrivalKey = 's2s.workCompareArrival';
     let compareDeparture;
@@ -172,8 +178,7 @@
       const showCompare = !legacy && url.searchParams.get('view') === 'compare';
       const select = () => S2SWork.select(records, legacy ? { ...criteria, q: '' } : criteria, route => route.searchText);
       let matches = select();
-      // "snorkle" and "Mercor pay" match no listing; use the company they name.
-      const company = criteria.q && !matches.length && companies.length ? S2SSearch.find(companies, criteria.q).company : null;
+      const company = criteria.q && !matches.length ? namedCompany(criteria.q) : null;
       if (company) {
         criteria = { ...criteria, q: company.label };
         matches = select();
