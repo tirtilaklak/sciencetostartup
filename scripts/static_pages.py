@@ -1414,6 +1414,13 @@ WORK_SOURCE_PURPOSES = {
 # Recorded notes about fetching a page, as company profiles word them. The Work page and the data keep the originals.
 RETRIEVAL_TITLE = "Public source retrieval for editorial calibration"
 PROFILE_CHECK_NOTES = {"Retrieval receipt only; it does not refresh any fact review date.": ""}
+OWN_FAILURE = "environment_proxy_failure"
+RECHECK_NOTE = re.compile(r" destination recheck \d{4}-\d{2}-\d{2}$")
+
+
+def source_title(source, directory):
+    title = clean(source.get("title"))
+    return title if directory else RECHECK_NOTE.sub("", title)
 
 
 def check_note(note, directory):
@@ -1480,7 +1487,9 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
     reread = directory and any(len(names) == len(WORK_FIELD_LABELS) for names in fields.values())
     for url, sources in grouped.items():
         first = sources[0] if sources else {}
-        label = secondary.get(url) or clean(first.get("title") or first.get("publisher")) or ("Application checked" if url in applications else "Source")
+        # A profile names the page, not our own failed connection to it.
+        named = first if directory else next((source for source in sources if source.get("purpose") != OWN_FAILURE), first)
+        label = secondary.get(url) or source_title(named, directory) or clean(named.get("publisher")) or ("Application checked" if url in applications else "Source")
         if primary_action_url and first.get("purpose") == "terms" and url not in secondary and route.get("role"):
             # The surrounding card already identifies the role.
             label = label.removesuffix(" · " + clean(route["role"])) or label
@@ -1507,7 +1516,7 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
             if source.get("accessed_on") and source["accessed_on"] < full_reading: continue
             published = next((source[k] for k in ("published_on", "source_publication_date", "published_at") if source.get(k) and source[k] != "undated"), None)
             published = published or (research.sources.get(sid) or {}).get("published_on")
-            title = clean(source.get("title"))
+            title = source_title(source, directory)
             recorded = format_date(source.get("accessed_on"))
             short_title = re.sub(r"([A-Z][a-z]{2})[a-z]+(?= \d{4}$)", r"\1", title)
             check_title = bool(recorded) and short_title == "Official listing checked " + recorded
@@ -1551,6 +1560,9 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                            "" if reread and repeated_scope else code, result if check.get("result") != "readable" else "",
                            check_note(check.get("note") or check.get("limits"), directory) if detailed else ""]
                 details.extend(p for p in summary if p and not any(d.startswith(p) for d in details if d))
+            if not directory and purpose == OWN_FAILURE:
+                # The check says nothing about the page, so a profile gives no code or result.
+                details = ["Our connection failed " + recorded]
             if details:
                 # Compact cards keep the sources and dates. The detailed record
                 # also includes machine-readable IDs for each field review.

@@ -95,15 +95,19 @@ class CompanyProfileLayoutTests(unittest.TestCase):
         pages = {cid: unescape(text) for cid, text in self.pages.items()}
         for cid, text in pages.items():
             with self.subTest(company=cid):
-                for note in ("HTTP 200", "Retrieval receipt", "editorial calibration", "JavaScript shell", "Unreadable shell"):
+                for note in ("HTTP 200", "Retrieval receipt", "editorial calibration", "JavaScript shell", "Unreadable shell",
+                             "Environment proxy", "proxy check", "destination recheck"):
                     self.assertNotIn(note, text)
         self.assertIn('<small data-work-source="snorkel_ai.work.expert-community.retrieval-2026-11-08">URL checked 8 Nov 2026</small>', pages["snorkel_ai"])
         self.assertIn("· Snorkel AI · Recorded 28 Oct 2026", pages["snorkel_ai"])
         self.assertIn("Turing · Program page · URL checked 22 Nov 2026 · Page text did not load", pages["turing"])
         self.assertIn("Application check · 25 Dec 2026 · Unavailable · The registration address displayed an error page.", pages["pareto"])
+        # A failed connection on our side is not the page's result.
+        self.assertIn("Official role description</a><small>Our connection failed 22 Nov 2026</small>", pages["afterquery"])
         # A source that failed to open still says so, with its code.
         failed = {(route["company_id"], check["http_status"]) for route in self.work["routes"]
-                  for check in (route.get("editorial_review") or {}).get("receipts", []) if check.get("http_status", 200) != 200}
+                  for check in (route.get("editorial_review") or {}).get("receipts", []) if check.get("http_status", 200) != 200
+                  and check.get("retrieval_reason") != sp.OWN_FAILURE}
         self.assertGreater(len(failed), 10)
         for cid, code in sorted(failed):
             with self.subTest(company=cid, code=code):
