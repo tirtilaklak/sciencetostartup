@@ -1555,7 +1555,7 @@ def _ledger_parts(kind, ids, current=None):
 
 def _ledger_description(kind, part, names):
     """Tell the parts apart: records are spread by a hash of their IDs, so no range describes one."""
-    held = Counter(name for name in names if len(name) <= 20 and ',' not in name)
+    held = Counter(name for name in names if name and len(name) <= 20 and ',' not in name)
     leading = sorted(held, key=lambda name: (-held[name], name.casefold(), name))[:3]
     detail, link = (('source records with original links and dates', 'from') if kind == 'source'
                     else ('findings with their evidence', 'on'))
@@ -1591,7 +1591,7 @@ def _ledger_pages(context, ledger_path='/research/data/'):
             if ledger_path == '/research/data/':
                 description = _ledger_description(kind, index + 1, (
                     [sources[sid]['publisher'] for sid in selected if not sources[sid].get('_withheld')] if kind == 'source' else
-                    [entities[assertions[aid]['subject_id']]['name'] for aid in selected if aid in assertions]))
+                    [entities.get(assertions[aid]['subject_id'], {}).get('name') for aid in selected if aid in assertions]))
             body = ('<header class="r-page-head"><p class="r-kicker">' + _status(context) + '</p><h1>'
                     + title + '</h1><p class="r-lede">' + membership +
                     'Read source bindings and review scope, use find in page, or print this complete part.</p>'
