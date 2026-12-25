@@ -49,6 +49,7 @@
       ...route, card: cards.get(route.id)
     }));
     if (records.length !== cards.size) throw new Error('Work selection does not match the page');
+    const companies = legacy || !globalThis.S2SSearch ? [] : [...new Map(records.map(({ company_name: name, company_aliases: aliases }) => [name, S2SSearch.compile({ name, aliases })])).values()];
     const initialOpen = new Map([...groupElements.values()].filter(group => group.tagName === 'DETAILS').map(group => [group, group.open]));
     const compareArrivalKey = 's2s.workCompareArrival';
     let compareDeparture;
@@ -156,7 +157,7 @@
     }
 
     function render(updateURL = false) {
-      const criteria = currentCriteria();
+      let criteria = currentCriteria();
       const url = new URL(location.href);
       if (updateURL) {
         if (legacy) {
@@ -169,7 +170,14 @@
       }
       displayedSearch = location.search;
       const showCompare = !legacy && url.searchParams.get('view') === 'compare';
-      const matches = S2SWork.select(records, legacy ? { ...criteria, q: '' } : criteria, route => route.searchText);
+      const select = () => S2SWork.select(records, legacy ? { ...criteria, q: '' } : criteria, route => route.searchText);
+      let matches = select();
+      // "snorkle" and "Mercor pay" match no listing; use the company they name.
+      const company = criteria.q && !matches.length && companies.length ? S2SSearch.find(companies, criteria.q).company : null;
+      if (company) {
+        criteria = { ...criteria, q: company.label };
+        matches = select();
+      }
       const words = legacy && S2SWork.fold(criteria.q).trim().split(/\s+/).filter(Boolean);
       const groups = legacy ? Object.fromEntries(S2SWork.groups.map(key => [key, matches.filter(route =>
         S2SWork.bucket(route) === key && words.every(word => route.searchText.includes(word)))]))
@@ -209,7 +217,8 @@
       const matchKeys = S2SWork.keys.filter(key => key !== 'sort' && criteria[key]);
       const record = selection.length === 1 ? 'record' : 'records';
       const hourlyOnly = matchKeys.length === 1 && criteria.pay === 'hourly';
-      const countLabel = hourlyOnly ? `${selection.length} ${record} with published hourly pay`
+      const countLabel = company ? `${selection.length} ${record} from ${company.entry.row.name}`
+        : hourlyOnly ? `${selection.length} ${record} with published hourly pay`
         : matchKeys.length ? `${selection.length} matching ${record}` : initialCount;
       if (count.textContent !== countLabel) count.textContent = countLabel;
       if (sectionDisclosure) {
