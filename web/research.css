@@ -529,7 +529,7 @@
 .r-report-findings .r-finding h3 a:is(:hover,:focus-visible) { text-decoration: underline; }
 .r-report-findings .r-disclosure { border-bottom: 0; }
 .r-report-findings .r-disclosure > summary { padding-block: 10px; font-size: .875rem; }
-.r-report-findings .r-disclosure > summary > span { margin-left: 8px; }
+.r-report-findings .r-disclosure > summary > span { margin-left: 15px; }
 .r-report-findings .r-paragraph-citations { margin-top: 14px; font-size: .8125rem; }
 .r-editorial-reading .r-paragraph > p:first-of-type { max-width: 67ch; }
 .r-editorial-reading .r-paragraph-citations a { color: var(--r-accent); }
