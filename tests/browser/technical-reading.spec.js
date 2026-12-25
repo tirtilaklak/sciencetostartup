@@ -2,7 +2,7 @@ const { test, expect, firefox } = require('@playwright/test');
 
 const chapter = '/research/state-of-ai-data-labs/chapters/technical-landscape/';
 const datedChapter = '/research/editions/2026-11-12/chapters/technical-landscape/';
-const paragraphSelector = '.r-reader-chapter-content[aria-labelledby="technical-landscape"] > .r-paragraph';
+const paragraphSelector = '.r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph';
 const lastSentence = 'Difficulty selection changes what an absolute score represents.';
 const touchCitations = [
   {
@@ -403,7 +403,7 @@ test('technical paragraphs preserve readable spacing and fit a 320 pixel screen'
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto(chapter);
   const layout = await page.locator(paragraphSelector).evaluateAll(nodes => {
-    const first = nodes[0], second = nodes[1];
+    const first = nodes.find(node => nodes.includes(node.nextElementSibling)), second = first.nextElementSibling;
     return {width: document.documentElement.scrollWidth, viewport: innerWidth,
       paragraphGap: second.getBoundingClientRect().top - first.lastElementChild.getBoundingClientRect().bottom,
       declaredGap: parseFloat(getComputedStyle(first).marginBottom)};

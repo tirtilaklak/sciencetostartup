@@ -454,10 +454,16 @@ test('imported executive judgments retain complete content and approved evidence
       await expect(article.locator('dt', { hasText: new RegExp('^' + label + '$') })).toHaveCount(1);
       await expect(article).toContainText(normalize(text(finding[key])));
     }
+    // The evidence links open from the disclosure below the finding, and each names a source instead of a record key.
+    const evidence = article.locator('.r-paragraph-citations');
+    await expect(evidence.locator('a')).toHaveCount(finding.claim_ids.length);
+    await expect(evidence).toBeHidden();
+    await article.locator('summary').press('Enter');
+    await expect(evidence.getByRole('link')).toHaveCount(finding.claim_ids.length);
     for (const cid of finding.claim_ids) {
       expect(claims.get(cid)?.status, cid).toBe('approved');
-      await expect(article.locator('.r-paragraph-citations').getByRole('link', { name: cid, exact: true }))
-        .toHaveAttribute('href', evidenceURL('assertion', cid));
+      await expect(evidence.locator(`a[href=${JSON.stringify(evidenceURL('assertion', cid))}]`)).toBeVisible();
+      await expect(evidence.getByRole('link', { name: cid })).toHaveCount(0);
     }
   }
   const byPart = new Map();

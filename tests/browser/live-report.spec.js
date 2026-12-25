@@ -1,0 +1,47 @@
+const { test, expect } = require('@playwright/test');
+
+// DOM snapshots of a complete chapter are large. Keep screenshots, network and code.
+test.use({ viewport: { width: 390, height: 844 },
+  trace: { mode: 'retain-on-failure', snapshots: false, screenshots: true, sources: true } });
+
+const reportPath = '/research/state-of-ai-data-labs/';
+
+test('the first finding starts on the first phone screen and Back returns to its evidence', async ({ page }) => {
+  await page.goto(reportPath);
+  const finding = page.locator('.r-finding').first();
+  expect((await finding.boundingBox()).y).toBeLessThan(844);
+  const judgment = finding.locator('details');
+  const evidence = judgment.locator('.r-paragraph-citations a').first();
+  await expect(evidence).toBeHidden();
+  await judgment.locator('summary').press('Enter');
+  const record = new URL(await evidence.getAttribute('href'), page.url()).href;
+  await evidence.press('Enter');
+  await expect(page).toHaveURL(record);
+  await page.goBack();
+  await expect(judgment).toHaveAttribute('open', '');
+  await expect(evidence).toBeInViewport();
+});
+
+test('a numbered citation keeps the full name of its source for screen readers', async ({ page }) => {
+  await page.goto(reportPath + 'chapters/governance/');
+  const numbered = page.locator('.r-paragraph-citations a[data-cited]').first();
+  const source = await numbered.getAttribute('data-cited');
+  await expect(numbered).toHaveText(/^\[\d+\]$/);
+  await expect(numbered).toHaveAccessibleName(`${await numbered.textContent()} ${source}`);
+});
+
+for (const chapter of ['technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices']) {
+  test(`the ${chapter} contents open the entry a reader picks`, async ({ page }) => {
+    await page.goto(reportPath + 'chapters/' + chapter + '/');
+    await page.getByRole('link', { name: 'Section contents', exact: true }).press('Enter');
+    const group = page.getByRole('navigation', { name: 'Sections in this chapter' }).locator('details').last();
+    await group.locator('summary').press('Enter');
+    const entry = group.getByRole('link').last();
+    const name = await entry.textContent();
+    await entry.press('Enter');
+    const target = page.locator(':target');
+    await expect(target).toContainText(name);
+    await expect(target).toBeInViewport();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+  });
+}

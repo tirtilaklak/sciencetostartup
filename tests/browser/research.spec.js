@@ -19,7 +19,7 @@ const publicPages = ['/', '/daily/', '/daily/2026-11-16/', '/research/', ...read
 
 async function openRecordCorrection(page, report) {
   await page.goto(report);
-  const evidence = page.locator('.r-paragraph-citations a').first();
+  const evidence = page.locator('.r-paragraph .r-paragraph-citations a').first();
   const path = await evidence.getAttribute('href');
   const fragment = decodeURIComponent(path.split('#')[1]);
   const id = fragment.slice('assertion-'.length);
@@ -219,7 +219,7 @@ test.describe('research without JavaScript', () => {
 
   test('report evidence opens the assertion and its source ledger entry', async ({ page }) => {
     await page.goto(reportPath);
-    const evidence = page.locator('.r-paragraph-citations a').first();
+    const evidence = page.locator('.r-paragraph .r-paragraph-citations a').first();
     const assertionHref = await evidence.getAttribute('href');
     expect(assertionHref).toMatch(/^\/research\/data\/assertions\/[0-9a-f]\/#assertion-/);
     expect(assertionHref).toBe(evidenceURL('assertion', decodeURIComponent(assertionHref.split('#')[1]).slice('assertion-'.length)));
@@ -404,7 +404,7 @@ test('a fresh Method tab prepares the original edition and record in private ema
 test('Back restores private correction links on current assertion and source records', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto(reportPath);
-  let evidence = page.locator('.r-paragraph-citations a').first();
+  let evidence = page.locator('.r-paragraph .r-paragraph-citations a').first();
   for (const kind of ['assertion', 'source']) {
     const recordURL = new URL(await evidence.getAttribute('href'), page.url());
     const fragment = decodeURIComponent(recordURL.hash.slice(1));
