@@ -203,7 +203,7 @@
             }
             const moved = Math.abs(scrollY - restoredScroll) >= 1;
             if (active === link && !moved) return;
-            // WebKit's late move goes to the very top. Any other comes from the reader, by a scrollbar for example.
+            // WebKit's late jump goes to the very top. Any other move can come from the reader, by a scrollbar for example.
             if (moved && scrollY >= 1 && !aboutDisclosure) {
               input.abort();
               return;
