@@ -1,6 +1,6 @@
 ---
 title: "Weak-to-Strong Generalization Through the Data-Centric Lens (2412.03881v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Weak-to-Strong Generalization Through the Data-Centric Lens (2412.03881v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2412.03881v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2412.03881v2/"
 ---

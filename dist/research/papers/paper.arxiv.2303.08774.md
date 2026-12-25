@@ -1,6 +1,6 @@
 ---
 title: "GPT-4 Technical Report"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GPT-4 Technical Report: The report states that GPT-4 uses public and third-party licensed pretraining data but withholds dataset construction, model size…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2303.08774/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2303.08774/"
 last-updated: "2026-11-10"

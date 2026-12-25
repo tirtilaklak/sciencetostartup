@@ -3,14 +3,14 @@ title: "Labelbox"
 description: "Labelbox builds practice tasks and expert feedback for AI training. Its business software runs AI programs that carry out tasks."
 canonical: "https://sciencetostartup.com/company/labelbox/"
 url: "https://sciencetostartup.com/company/labelbox/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Labelbox
 
 Builds practice tasks and expert feedback for AI training.
 
-[Website](https://labelbox.com/)[Paid work 2](https://sciencetostartup.com/company/labelbox/#work)
+[Website](https://labelbox.com/)[Paid work 1](https://sciencetostartup.com/company/labelbox/#work)
 
 Revenue**No confirmed revenue figure**In the reviewed public sources.
 
@@ -109,7 +109,7 @@ Its business software runs AI programs that carry out tasks.
 
 [Open risks and disputes in Explore](https://sciencetostartup.com/explore/#company/labelbox/risks)
 
-**Paid work2 listings and networks**
+**Paid work1 listing or network**
 
 ## Paid work at Labelbox
 
@@ -117,31 +117,9 @@ Pay and availability may have changed. Check the current terms on the company’
 
 **Before you apply.** Never pay to get work. Use the employer’s official site or a form it links to. [How to spot a job scam](https://consumer.ftc.gov/articles/job-scams)
 
-### Named listings
-
-- **Alignerr mechanical engineer**Pay: $35–60 / hour. Where: Remote · country eligibility requires confirmation. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Hourly or accepted tasks; rejected tasks may be unpaidSpecific listing · Contract work10–40 hours/week advertisedMaster’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
-
-  **Terms & sources**
-
-  Apply mechanical-engineering expertise to freelance AI projects.
-
-  This listing specifies an hourly contract. Alignerr’s general payment FAQ also covers work paid per accepted task.
-
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. The mechanical engineering posting specifies an hourly contract at $35–$60 an hour. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and commitment)Not researched (duration and assessment)
-
-  Terms recorded · date not stated
-
-  - [Mechanical engineering listing](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)www.alignerr.com · Recorded 12 Oct 2026Official listing checked 28 October 2026 · labelbox · Recorded 28 Oct 2026 · Source for application destination, location, requirements, commitment · Earlier source for payPublic source retrieval for editorial calibration · labelbox · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Alignerr mechanical engineer · pay terms · Alignerr · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
-
-    > $35-60/hr
-
-    [Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)intercom.help · Published 16 Apr 2026 · Recorded 23 Oct 2026
-
-  [View role](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)
-
 ### Networks and programs
 
-- **Alignerr expert network**Pay not listed. Where: Location set per role. Page checked 14 Oct 2026Expert network or program · Engagement varies
+- **Alignerr expert network**Pay: Set by role. Where: Remote · some roles limit location. Terms checked 25 Dec 2026On 25 Dec 2026, Alignerr’s 44 open roles advertised $40 to $250 an hour.Expert network or program · Contract workFlexible project workSenior engineers, PhDs, researchers, and licensed professionals; clear written English. · Identity check. Some jobs may also need an interview or a skills assessment.
 
   **Terms & sources**
 
@@ -149,11 +127,11 @@ Pay and availability may have changed. Check the current terms on the company’
 
   This is an official route directory or program entry point. Specific openings, pay, hours and individual eligibility require checking the linked destination.
 
-  - Reviewed 14 Oct 2026 · Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. The recorded route determines location per project or role; no universal country rule is established. (location)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to an application and to open roles. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Open roles show rates from $40 to $250 an hour. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Every role is remote. Some limit location. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Senior engineers, PhDs, researchers, and licensed professionals. Clear written English. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Flexible project work. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. An identity check. Some jobs may also need an interview or a skills assessment. (assessment)
 
   Terms recorded · date not stated
 
-  - [Alignerr expert network](https://www.alignerr.com/)Labelbox · Recorded 14 Oct 2026 · Source for application destination, location
+  - [Alignerr expert network](https://www.alignerr.com/)Labelbox · Recorded 14 Oct 2026 · Earlier source for application destination, locationAlignerr expert network · Alignerr · Recorded 25 Dec 2026 · Source for all terms[Alignerr open roles](https://www.alignerr.com/jobs)Alignerr · Recorded 25 Dec 2026 · Source for pay, location · Specific fields reviewed · HTTP 200
 
   [View program](https://www.alignerr.com/)
 
@@ -174,6 +152,28 @@ Pay and availability may have changed. Check the current terms on the company’
   - [Company careers](https://labelbox.com/company/careers/)Labelbox · Recorded 14 Oct 2026 · Source for application destination, location
 
   [View career page](https://labelbox.com/company/careers/)
+
+### Past and other records
+
+- **Alignerr mechanical engineer** Past listing · page unavailableHistorical pay · $35–60 / hour. Where: Remote · country eligibility requires confirmation. Pay terms reviewed 19 Dec 2026Hourly or accepted tasks; rejected tasks may be unpaidSpecific listing · Contract work10–40 hours/week advertisedMaster’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
+
+  **Terms & sources**
+
+  Apply mechanical-engineering expertise to freelance AI projects.
+
+  This posting’s page is gone, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour.
+
+  - Reviewed 25 Dec 2026 · Source evidence recorded (application destination)Reviewed 19 Dec 2026 · Source evidence recorded. The mechanical engineering posting specifies an hourly contract at $35–$60 an hour. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and commitment)Not researched (duration and assessment)
+
+  Terms recorded · date not stated
+
+  - [Mechanical engineering listing](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)www.alignerr.com · Description · Recorded 12 Oct 2026Official listing checked 28 October 2026 · labelbox · Recorded 28 Oct 2026 · Source for location, requirements, commitment · Earlier source for application destination, payPublic source retrieval for editorial calibration · labelbox · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Alignerr mechanical engineer · pay terms · Alignerr · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
+
+    > $35-60/hr
+
+    Mechanical engineering listing · Alignerr · URL checked 25 Dec 2026 · HTTP 404 · Not found[Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)intercom.help · Published 16 Apr 2026 · Recorded 23 Oct 2026[Alignerr open roles](https://www.alignerr.com/jobs)Alignerr · Recorded 25 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200
+
+  [Browse current company careers](https://www.alignerr.com/jobs)
 
 **Sources & data32 sources**
 

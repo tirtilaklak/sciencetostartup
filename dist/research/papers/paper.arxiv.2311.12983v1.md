@@ -1,6 +1,6 @@
 ---
 title: "GAIA: A Benchmark for General AI Assistants (2311.12983v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GAIA (2311.12983v1): GAIA is designed for zero-shot concise factoid answers and grades final answers using type-dependent normalization followed…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.12983v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.12983v1/"
 last-updated: "2026-11-10"

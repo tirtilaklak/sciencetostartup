@@ -1,6 +1,6 @@
 ---
 title: "Cross-Benchmark Transfer from RL on Agentic Coding Tasks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Cross-Benchmark Transfer from RL on Agentic Coding Tasks: Headline DeepSWE and Terminal-Bench 2.1 baselines are public scores, whereas other baselines…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.00890/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.00890/"
 last-updated: "2026-11-11"

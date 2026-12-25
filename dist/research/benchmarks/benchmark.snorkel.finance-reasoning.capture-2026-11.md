@@ -1,6 +1,6 @@
 ---
 title: "Snorkel Finance Reasoning captured page"
-description: "Approved metadata. Evidence, source metadata, review status, and limitations."
+description: "Snorkel Finance Reasoning captured page: Snorkel says its Finance Reasoning benchmark contains 79 question-answer pairs co-created with financial experts."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.snorkel.finance-reasoning.capture-2026-11/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.snorkel.finance-reasoning.capture-2026-11/"
 last-updated: "2026-11-10"

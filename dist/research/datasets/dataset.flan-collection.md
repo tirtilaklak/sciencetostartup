@@ -1,6 +1,6 @@
 ---
 title: "The Flan Collection"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Flan Collection: The expanded Flan Collection combines prior instruction-task collections with prompt variants, input inversions and mixture…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.flan-collection/"
 url: "https://sciencetostartup.com/research/datasets/dataset.flan-collection/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.flan-collection.composite-family-identity](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.mandatory19.dataset.flan-collection.composite-family-identity)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Original Flan-2021, the expanded collection, task sources, templates and code are distinct levels. Strict independence from constituent families remains unresolved in the preserved baseline, so no additive family credit is claimed.
 
 Source records
@@ -67,7 +67,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.flan-collection.method-and-heldout-setup](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.dataset.flan-collection.method-and-heldout-setup)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The paper warns that task definitions/counts vary and task quality/diversity matters. Held-out removal within this mixture is not a general pretraining-contamination audit.
 
 Source records
@@ -97,7 +97,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.flan-collection.public-recipe-versus-paper](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.mandatory19.dataset.flan-collection.public-recipe-versus-paper)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The public scripts and paper training mixture are not asserted to be identical. The pinned code’s task filters and defaults are source-specific configuration, not a recounted released corpus.
 
 Source records
@@ -127,7 +127,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.flan-collection.source-and-license-boundary](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory19.dataset.flan-collection.source-and-license-boundary)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - It is not a newly collected uniform human-feedback corpus. Code licensing does not establish blanket rights to every constituent dataset or make constituent records independent.
 
 Source records

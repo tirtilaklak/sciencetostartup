@@ -1,6 +1,6 @@
 ---
 title: "Civil Comments / Jigsaw toxicity annotations documentation-bound manifestation @ 9ada602af8ce7c81"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: Civil Comments warns parent_text can leak information because splits ignored parent links and original annotators did not see parent text."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.civilcomments.docs-48bfb19bc362/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.civilcomments.docs-48bfb19bc362/"
 last-updated: "2026-11-10"

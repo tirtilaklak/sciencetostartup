@@ -1,6 +1,6 @@
 ---
 title: "HH-RLHF pinned preference and red-team artifacts"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HH-RLHF pinned preference and red-team artifacts: Preference modeling artifacts contain chosen/rejected response pairs; helpfulness includes base…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.hh_rlhf.09be8c5/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.hh_rlhf.09be8c5/"
 last-updated: "2026-11-10"

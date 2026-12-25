@@ -1,6 +1,6 @@
 ---
 title: "CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CharXiv: The v1 paper reports a four-stage chart selection process: SigLIP similarity filtering of figures extracted from January 2020–September 2023…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.18521/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.18521/"
 last-updated: "2026-11-12"

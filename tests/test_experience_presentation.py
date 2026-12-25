@@ -1,5 +1,6 @@
 """Presentation boundaries: current discovery, historical identity and source dates."""
 import hashlib
+from html import unescape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -44,8 +45,10 @@ class ExperiencePresentationTests(unittest.TestCase):
         template = (ROOT / "web/landing.html").read_text().replace("{{COMPANY_COUNT}}", str(len(self.canonical["companies"]))).replace("{{DATASET_VERSION}}", self.canonical["dataset_version"])
         sidecars = {"EDITORIAL": {"entries": []}, "WORK_ROUTES": {"routes": []}}
         summary = {"schemaVersion": "test", "buildId": "test", "editorialReleaseId": "test", "datasetVersion": "2.5.0", "homeSearch": {"href": "/test-index.json"}}
-        html = home.render_home(template, self.canonical, sidecars, {}, summary, current_companies=self.current)
-        count = len(self.canonical["companies"]) + len(self.current["entries"])
+        # A profile that is both a current addition and a research profile counts once.
+        library = [{"id": "org.library_one"}, {"id": "org.library_two"}, {"id": self.current["entries"][0]["entity_id"]}]
+        html = home.render_home(template, self.canonical, sidecars, {}, summary, current_companies=self.current, research_profiles=library)
+        count = len(self.canonical["companies"]) + len(self.current["entries"]) + 2
         self.assertIn(f'data-count="companies">{count}</strong>', html)
         website = next(node for node in structured_nodes(html) if node.get("@type") == "WebSite")
         dataset = next(node for node in structured_nodes(html) if node.get("@type") == "Dataset")
@@ -109,6 +112,81 @@ class ExperiencePresentationTests(unittest.TestCase):
         empty = sp.site_footer(SimpleNamespace(as_of="2026-11-18", data={}))
         self.assertNotIn('class="site-footer-meta"', empty)
         self.assertNotIn("2026-11-18", empty)
+
+    def test_every_live_footer_links_linkedin_and_the_daily_feed(self):
+        """Readers can follow the guide from any page. The published editions keep the footer they were released with."""
+        linkedin = next(row["url"] for row in sp.PUBLIC_IDENTITY["external_profiles"] if row["service"] == "LinkedIn")
+        rss = 'aria-label="RSS feed for the Daily scan">RSS</a></nav>'
+        research = sp.Research(self.canonical)
+        original = [sp.ORIGIN + path for path in (
+            "/method/#about", "/method/#downloads", "/research/data/", "/method/#corrections", "/method/#disclosures")]
+
+        def site_map(path):
+            page = sp.document(research, "Title", "Description.", sp.ORIGIN + path, "<h1>Title</h1>")
+            return re.search(r'<nav aria-label="Site map">.*?</nav>', page).group(0)
+
+        for path in ("/contact/", "/company/mercor/", "/research/", "/research/papers/", "/daily/2026-11-12/"):
+            with self.subTest(path=path):
+                nav = site_map(path)
+                self.assertEqual(re.findall(r'href="([^"]+)"', nav), [*original, linkedin, sp.ORIGIN + "/daily/feed.xml"])
+                self.assertIn(f'<a class="ext" href="{linkedin}">LinkedIn</a>', nav)
+                self.assertTrue(nav.endswith(rss), nav)
+        self.assertIn(site_map("/contact/"), sp.render_not_found(research))
+
+        edition = "/research/editions/2026-11-12/"
+        released = re.search(r'<nav aria-label="Site map">.*?</nav>', (ROOT / "dist" / edition.strip("/") / "index.html").read_text()).group(0)
+        # An edition points Research data at its own copy; everything else is the shared footer.
+        self.assertEqual(site_map(edition), released.replace(edition + "data/", "/research/data/"))
+        self.assertEqual(re.findall(r'href="([^"]+)"', site_map(edition)), original)
+
+        # The home page and the app keep their own footer markup.
+        shared = ["/method/#about", "/method/#downloads", "/method/#corrections", "/method/#disclosures"]
+        for filename, label, expected in (
+                ("web/landing.html", "Footer", [*shared, "/contact/", "/privacy/"]),
+                ("web/index.html", "Research and information", [*shared[:2], "/research/data/", *shared[2:]])):
+            with self.subTest(template=filename):
+                nav = re.search(rf'<nav\b[^>]*\baria-label="{label}">.*?</nav>', (ROOT / filename).read_text()).group(0)
+                self.assertEqual(re.findall(r'href="([^"]+)"', nav), [*expected, linkedin, "/daily/feed.xml"])
+                self.assertTrue(nav.endswith(rss), nav)
+
+    def test_about_prints_the_publisher_profile_word_for_word(self):
+        page = sp.render_method(sp.Research(self.canonical), {}, "2026-12-25")
+        profile = re.search(r'<section class="method-profile".*?</section>', page, re.S).group(0)
+        self.assertLess(page.index('<h1 id="about">'), page.index(profile))
+        self.assertLess(page.index(profile), page.index('id="investors"'))
+        self.assertIn('<h2 id="musa-ozdem">Musa Ozdem</h2>', profile)
+        self.assertEqual([unescape(text) for text in re.findall(r"<p>(.*?)</p>", profile)], [
+            "I build and evaluate AI systems. My current focus is agent reliability. My recent work includes coding-agent tasks, reproducible evaluation environments, and verifiers. I am interested in long-horizon reasoning, error recovery, and separating model failures from problems in the environment or grader.",
+            "I am also part of an AI Neolab: an independent effort to bring mathematical and engineering talent to the design of better training and evaluation environments.",
+            "My favorite frameworks to approach novel situations:",
+        ])
+        self.assertEqual(re.findall(r"<li>(.*?)</li>", profile), [
+            "Game theory", "Bayesian reasoning", "Capability approach", "Exploration and exploitation",
+            "Counterfactual analysis", "Cause prioritization", "Expected value"])
+        self.assertEqual(re.findall(r'<a href="([^"]+)">([^<]+)</a>', profile),
+                         [("/consulting/", "Consulting services and fees"), ("/contact/", "Contact")])
+
+    def test_contact_leads_with_the_project_address_and_keeps_the_correction_routes(self):
+        page = sp.reader_information(sp.Research(self.canonical), "2026-12-25")["contact"]
+        main = re.search(r'<main id="main">\n(.*?)</main>', page, re.S).group(1)
+        opening, _, corrections = main.partition("<h2>Send evidence or a correction</h2>")
+        mail = r'<a\b[^>]* href="mailto:musa@sciencetostartup\.com\?subject=ScienceToStartup%20{}">musa@sciencetostartup\.com</a>'
+        self.assertRegex(opening, "^<h1>Contact ScienceToStartup</h1><p>" + mail.format("project%20inquiry") + "</p>")
+        self.assertTrue(opening.endswith('<p>Email Musa Ozdem with questions about a project, or see <a href="/consulting/">Consulting</a> for services and fees.</p>'), opening)
+        self.assertRegex(corrections, "For a personal correction or removal request, email " + mail.format("correction") + r"\.</p>")
+        for text in ("<p>Musa Ozdem publishes this guide. To correct a figure, send the link to the page,",
+                     '<a href="https://github.com/tirtilaklak/sciencetostartup/issues/new/choose">public issue forms</a>',
+                     "<p>We review correction requests within seven days.", "100 N Howard St PMB 10894", "100 N Howard St Ste R"):
+            self.assertIn(text, corrections)
+        # Seven days covers corrections only; no reply time is recorded for projects.
+        self.assertNotRegex(opening, r"\bdays?\b|\bhours?\b")
+        description = re.search(r'<meta name="description" content="([^"]*)"', page).group(1)
+        self.assertEqual(description, "Email Musa Ozdem about a project, or send a source-backed correction, a review, or a request about a public record.")
+
+    def test_privacy_keeps_the_date_of_its_own_text(self):
+        pages = sp.reader_information(sp.Research(self.canonical), "2026-12-25")
+        self.assertIn('"dateModified":"2026-12-25"', pages["contact"])
+        self.assertIn('"dateModified":"2026-12-04"', pages["privacy"])
 
     def test_directory_heading_preserves_full_names_and_recorded_aliases(self):
         company = {**self.canonical["companies"][0], "name": "A deliberately long complete company name", "aliases": ["Recorded contributor brand"]}

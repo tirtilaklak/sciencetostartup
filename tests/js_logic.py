@@ -279,7 +279,10 @@ const button=dataset=>({dataset,hasAttribute:()=>false});
   if(route.status==='pay_conflict'||route.pay_basis==='conflicting_hourly')assert.ok(html.split('<details class="w4-details">')[0].includes('Rate conflict'),route.id+' missing conflict summary');
   checkSvgControls(html,route.id+' work card');
  }
- run(`state.workPay='numeric'`);assert.ok(run('filteredWork().every(r=>r.numeric_pay)'));assert.ok(run(`filteredWork().some(r=>r.company_id==='g2i')`));assert.ok(!run(`filteredWork().some(r=>r.company_id==='handshake_ai')`));
+ run(`state.workPay='numeric'`);assert.ok(run('filteredWork().every(r=>r.numeric_pay||r.pay_indicator)'));for(const id of ['g2i','handshake_ai'])assert.ok(run(`filteredWork().some(r=>r.company_id==='${id}')`),id);
+ // A record that shows an advertised rate is never listed as having no published pay.
+ run(`state.workPay='undisclosed'`);assert.ok(run('filteredWork().length'));assert.ok(run('filteredWork().every(r=>!r.numeric_pay&&!r.pay_indicator)'));
+ for(const id of ['handshake_ai.work.ai-program','labelbox.work.expert-network'])assert.ok(!run(`filteredWork().some(r=>r.id==='${id}')`),id);
  assert.ok(run(`workRouteRows().filter(r=>w4WhereMatches(r,'US listing evidence')).every(r=>r.eligibility==='US listing evidence')`));assert.ok(run(`workRouteRows().filter(r=>w4WhereMatches(r,'US listing evidence')).some(r=>r.company_id==='terac')`));
  run(`state.workPay='';state.workEligibility='';state.workGroup='Research fellowship'`);for(const id of ['surge_ai','proximal','aixi'])assert.ok(run(`filteredWork().some(r=>r.company_id==='${id}')`),id);
  node('work-reset').callbacks.click();assert.equal(run('filteredWork().length'),routes.length);

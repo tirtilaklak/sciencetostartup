@@ -1,6 +1,6 @@
 ---
 title: "Learning from Less: Measuring the Effectiveness of RLVR in Low Data and Compute Regimes (2604.18381v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Learning from Less (2604.18381v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.18381v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.18381v1/"
 ---

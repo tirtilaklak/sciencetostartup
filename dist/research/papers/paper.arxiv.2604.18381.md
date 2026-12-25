@@ -1,6 +1,6 @@
 ---
 title: "Learning from Less: Measuring the Effectiveness of RLVR in Low Data and Compute Regimes"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Learning from Less: The authors did not repeat training over multiple seeds, used one 4B model with LoRA and fixed low-compute budgets, and did not test…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.18381/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.18381/"
 last-updated: "2026-11-11"

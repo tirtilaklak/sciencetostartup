@@ -1,6 +1,6 @@
 ---
 title: "StarCoder: may the source be with you! (2305.06161v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: StarCoder: may the source be with you! (2305.06161v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.06161v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.06161v2/"
 ---

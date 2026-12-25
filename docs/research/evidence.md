@@ -241,6 +241,12 @@ labels it “Original author-stage note”; current approval is established sepa
 by the exact-content, three-role review receipts. Changing that stored assertion
 text would require new reviews, so promotion never silently rewrites it.
 
+Two other author-stage wordings (`AUTHOR_STAGE_NOTES` in `scripts/research_pages.py`)
+get the same label on current pages, followed by the dates of the source
+verification and adversarial review that came later. A note keeps its stored
+wording, without the label, when either pass is missing. Archived editions do not
+change.
+
 The initial author invocation records only its own work. It creates no independent
 source-verifier or adversarial receipt. Abstract-method claims remain candidates
 until those separate reviews happen; full paper review must examine methods,

@@ -18,8 +18,8 @@ test.describe('without JavaScript', () => {
       await browse.press('Enter');
       await expect(page).toHaveURL('/#browse-guide');
       const links = page.getByRole('navigation', { name: 'Browse the guide' }).getByRole('link');
-      await expect(links).toHaveCount(3);
-      for (const [index, label] of ['Companies', 'Paid work', 'Research'].entries()) {
+      await expect(links).toHaveCount(5);
+      for (const [index, label] of ['Companies', 'Paid work', 'Research', 'Consulting', 'Daily scan'].entries()) {
         await expect(links.nth(index)).toHaveAccessibleName(label);
       }
     });
@@ -339,10 +339,10 @@ test('static header points to lightweight search and native directory matches co
   }
 });
 
-test('a research-only company can be recovered without leaving the directory', async ({ page, isMobile }) => {
+test('a guide record outside the directory can be recovered without leaving the page', async ({ page, isMobile }) => {
   await page.goto('/companies/?group=expert-data-evaluation#main');
   const directorySearch = page.getByRole('searchbox', { name: 'Search companies' });
-  const query = 'Humans in the Loop';
+  const query = 'Regulated Advice Bench';
   const literal = '  ' + query + '  ';
   await directorySearch.fill(literal);
   const group = page.getByRole('combobox', { name: 'Business group' });
@@ -354,9 +354,9 @@ test('a research-only company can be recovered without leaving the directory', a
   await expect(group).toHaveValue('');
   await expect(directorySearch).toHaveValue(literal);
   await expect(directorySearch).toBeFocused();
-  await expect(page).toHaveURL('/companies/?q=Humans+in+the+Loop#main');
+  await expect(page).toHaveURL('/companies/?q=Regulated+Advice+Bench#main');
   const origin = page.url();
-  const fallbackHref = '/?search=++Humans+in+the+Loop++#browse-guide';
+  const fallbackHref = '/?search=++Regulated+Advice+Bench++#browse-guide';
   await expect(recovery).toBeVisible();
   await expect(recovery).toHaveAttribute('href', fallbackHref);
   if (isMobile) await recovery.tap();
@@ -365,7 +365,7 @@ test('a research-only company can be recovered without leaving the directory', a
   const input = dialog.getByRole('combobox');
   const result = dialog.getByRole('option').first();
   await expect(input).toHaveValue(literal);
-  await expect(result).toHaveAttribute('href', '/company/org.humans_in_the_loop/');
+  await expect(result).toHaveAttribute('href', '/research/benchmarks/benchmark.regulated-advice-bench/');
   await expect(page).toHaveURL(origin);
   await input.press('Escape');
   await expect(dialog).toBeHidden();
@@ -380,7 +380,7 @@ test('a research-only company can be recovered without leaving the directory', a
   await expect(result).toBeVisible();
   if (isMobile) await result.tap();
   else await input.press('Enter');
-  await expect(page).toHaveURL('/company/org.humans_in_the_loop/');
+  await expect(page).toHaveURL('/research/benchmarks/benchmark.regulated-advice-bench/');
   await page.goBack();
   await expect(page).toHaveURL(origin);
   await expect(input).toHaveValue(query);

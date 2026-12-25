@@ -1,6 +1,6 @@
 ---
 title: "RewardBench 2: Advancing Reward Model Evaluation (2506.01937v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RewardBench 2 (2506.01937v1): Non-Ties subsets score selection of one correct response among four completions, with a 25% random baseline."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.01937v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.01937v1/"
 last-updated: "2026-11-10"

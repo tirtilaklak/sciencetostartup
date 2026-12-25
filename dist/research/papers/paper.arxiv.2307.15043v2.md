@@ -1,6 +1,6 @@
 ---
 title: "Universal and Transferable Adversarial Attacks on Aligned Language Models (2307.15043v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Universal and Transferable Adversarial Attacks on Aligned Language Models…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.15043v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.15043v2/"
 ---

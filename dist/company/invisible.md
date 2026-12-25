@@ -3,7 +3,7 @@ title: "Invisible Technologies"
 description: "Invisible Technologies combines expert data and AI testing with software that helps businesses automate their work."
 canonical: "https://sciencetostartup.com/company/invisible/"
 url: "https://sciencetostartup.com/company/invisible/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # Invisible Technologies
@@ -94,7 +94,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Computer Vision Specialist / AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work
+- **Computer Vision Specialist / AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Contract work
 
   **Terms & sources**
 
@@ -113,7 +113,7 @@ Pay and availability may have changed. Check the current terms on the company’
     > We offer a pay range of $8 to $65 per hour
 
   [View role](https://job-boards.greenhouse.io/agency/jobs/4666572101)
-- **Full Stack Engineering AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work
+- **Full Stack Engineering AI Trainer**Pay: $8–65 / hour. Where: Remote US. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Contract work
 
   **Terms & sources**
 

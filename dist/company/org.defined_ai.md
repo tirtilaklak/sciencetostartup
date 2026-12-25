@@ -1,6 +1,6 @@
 ---
 title: "Defined.ai"
-description: "Approved public research evidence and its qualifications."
+description: "Defined.ai: The robotics case describes standardized calibration/collection documentation and weekly delivery reports as quality controls."
 canonical: "https://sciencetostartup.com/company/org.defined_ai/"
 url: "https://sciencetostartup.com/company/org.defined_ai/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ The robotics case describes standardized calibration/collection documentation an
 
 [Read finding](https://sciencetostartup.com/company/org.defined_ai/#assertion-candidate.cohort2.defined_ai.capture-qa)
 
-6 approved findings · 6 source records
+6 approved findings · 4 sources
 
 [Website](https://defined.ai/)
 
@@ -94,24 +94,15 @@ The robotics case describes standardized calibration/collection documentation an
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.defined_ai.capture-qa](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.defined_ai.capture-qa)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [Sensor Data Collection for Scalable Robotics | Defined.ai](https://sciencetostartup.com/research/data/sources/8/#source-cohort2.source.defined.delivery.a1a350cb13.123e0032) Locator: Captured extracted text lines 75-80; Monitoring / capture-quality controls
+- [Sensor Data Collection for Scalable Robotics | Defined.ai](https://defined.ai/case-study/sensor-data-collection-robotics) Defined.ai · Checked 9 Nov 2026
 
   > calibration procedures, data collection guidelines
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.defined_ai.capture-qa)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -123,25 +114,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.defined_ai.consent-commitment](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort2.defined_ai.consent-commitment)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - This is a provider policy commitment, not proof that every offered dataset has legally sufficient consent or a certification of individual projects.
 
-Source records
+Sources
 
-- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://sciencetostartup.com/research/data/sources/0/#source-cohort2.source.defined.ethics.cba7b9a9d8.2651a967) Locator: Captured extracted text lines 21-35; Consent First / Responsible AI
+- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://defined.ai/about-us/ethical-ai) Defined.ai · Checked 9 Nov 2026
 
   > explicit consent from contributors
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort2.defined_ai.consent-commitment)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -153,25 +135,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.defined_ai.crowd-agreements](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort2.defined_ai.crowd-agreements)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Linked agreements were not separately captured; exact pay, rejection, dispute and IP conditions remain unknown.
 
-Source records
+Sources
 
-- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.defined.ethics.ce5302fd19.339000f1) Locator: Captured extracted text lines 99-106; Our Crowd / job terms
+- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://defined.ai/about-us/ethical-ai) Defined.ai · Checked 9 Nov 2026
 
   > Each job has its own Statement of Work
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort2.defined_ai.crowd-agreements)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -183,24 +156,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.defined_ai.custom-collection](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort2.defined_ai.custom-collection)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [Data Collection Services for AI Training | Defined.ai](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.defined.collection.96fc6366cc.eee3bb5e) Locator: Captured extracted text lines 28-36; Data Collection / modalities
+- [Data Collection Services for AI Training | Defined.ai](https://defined.ai/solutions/data-collection) Defined.ai · Checked 9 Nov 2026
 
   > audio, image, video, text, and multimodal
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort2.defined_ai.custom-collection)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -212,25 +176,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.defined_ai.marketplace-separation](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.defined_ai.marketplace-separation)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Resale/licensing of a third-party dataset is not evidence that Defined.ai originally created its content.
 
-Source records
+Sources
 
-- [Supplier Program - General Terms & Conditions | Defined.ai](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.defined.suppliers.5193bf9282.cac528a6) Locator: Captured extracted text lines 9-13; Supplier Program / service catalogue
+- [Supplier Program - General Terms & Conditions | Defined.ai](https://defined.ai/supplier-program) Defined.ai · Checked 9 Nov 2026
 
   > third-parties (Data Suppliers) proprietary datasets
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.defined_ai.marketplace-separation)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -254,33 +209,22 @@ first-party public disclosure; execution not independently audited
 
 hours of synchronized sensor data
 
-Permanent record ID: [candidate.cohort2.defined_ai.robotics-delivery](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort2.defined_ai.robotics-delivery)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - This is a scoped pilot delivery, not a current throughput, worker count or public dataset release. The client remains unnamed.
 
-Source records
+Sources
 
-- [Sensor Data Collection for Scalable Robotics | Defined.ai](https://sciencetostartup.com/research/data/sources/3/#source-cohort2.source.defined.delivery.a1cf279c7d.e407a0bd) Locator: Captured extracted text lines 79-83; Results / synchronized sensor data
+- [Sensor Data Collection for Scalable Robotics | Defined.ai](https://defined.ai/case-study/sensor-data-collection-robotics) Defined.ai · Checked 9 Nov 2026
 
   > 225 hours of finished, synchronized sensor data
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort2.defined_ai.robotics-delivery)
 
 **Sources**
 
 ## Connected evidence
 
-- [Data Collection Services for AI Training | Defined.ai](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.defined.collection.96fc6366cc.eee3bb5e)
-- [Sensor Data Collection for Scalable Robotics | Defined.ai](https://sciencetostartup.com/research/data/sources/8/#source-cohort2.source.defined.delivery.a1a350cb13.123e0032)
-- [Sensor Data Collection for Scalable Robotics | Defined.ai](https://sciencetostartup.com/research/data/sources/3/#source-cohort2.source.defined.delivery.a1cf279c7d.e407a0bd)
-- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://sciencetostartup.com/research/data/sources/0/#source-cohort2.source.defined.ethics.cba7b9a9d8.2651a967)
-- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.defined.ethics.ce5302fd19.339000f1)
-- [Supplier Program - General Terms & Conditions | Defined.ai](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.defined.suppliers.5193bf9282.cac528a6)
+- [Data Collection Services for AI Training | Defined.ai](https://defined.ai/solutions/data-collection) Defined.ai · Checked 9 Nov 2026
+- [Sensor Data Collection for Scalable Robotics | Defined.ai](https://defined.ai/case-study/sensor-data-collection-robotics) Defined.ai · Checked 9 Nov 2026
+- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://defined.ai/about-us/ethical-ai) Defined.ai · Checked 9 Nov 2026
+- [Supplier Program - General Terms & Conditions | Defined.ai](https://defined.ai/supplier-program) Defined.ai · Checked 9 Nov 2026

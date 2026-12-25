@@ -1,6 +1,6 @@
 ---
 title: "REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization (2501.03262v9)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "REINFORCE++ (2501.03262v9): REINFORCE++ replaces prompt-local advantage normalization with global normalization and describes a single-response…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.03262v9/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.03262v9/"
 last-updated: "2026-11-10"

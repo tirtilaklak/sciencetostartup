@@ -1,6 +1,6 @@
 ---
 title: "OpenAssistant project collection-task guidelines at f1e6ed9526f5"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "OpenAssistant project collection-task guidelines at f1e6ed9526f5: The pinned OpenAssistant project-guidelines document distinguishes writing assistant…"
 canonical: "https://sciencetostartup.com/research/workflows/repair.qualification.v1.workflow.openassistant-guidelines-f1e6ed/"
 url: "https://sciencetostartup.com/research/workflows/repair.qualification.v1.workflow.openassistant-guidelines-f1e6ed/"
 last-updated: "2026-11-11"

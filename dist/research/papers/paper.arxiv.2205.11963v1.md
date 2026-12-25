@@ -1,6 +1,6 @@
 ---
 title: "The Data-Production Dispositif (2205.11963v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Data-Production Dispositif (2205.11963v1): Both authors analyze the instruction documents through structural, detailed-fragment and synoptic…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2205.11963v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2205.11963v1/"
 last-updated: "2026-11-10"

@@ -3,14 +3,14 @@ title: "Pareto AI"
 description: "Pareto AI uses specialists’ judgment to create AI training data and tests."
 canonical: "https://sciencetostartup.com/company/pareto/"
 url: "https://sciencetostartup.com/company/pareto/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Pareto AI
 
 Uses specialists’ judgment to create AI training data and tests.
 
-[Website](https://pareto.ai/)[Paid work 1](https://sciencetostartup.com/company/pareto/#work)
+[Website](https://pareto.ai/)[Paid work](https://sciencetostartup.com/company/pareto/#work)
 
 Revenue**No confirmed revenue figure**In the reviewed public sources.
 
@@ -57,31 +57,13 @@ Expert training data, Forte work platform
 
 [Open risks and disputes in Explore](https://sciencetostartup.com/explore/#company/pareto/risks)
 
-**Paid work1 listing or network**
+**Paid workNo confirmed listing**
 
 ## Paid work at Pareto AI
 
-Pay and availability may have changed. Check the current terms on the company’s website.
+No confirmed paid listing. Career pages and past records appear below.
 
 **Before you apply.** Never pay to get work. Use the employer’s official site or a form it links to. [How to spot a job scam](https://consumer.ftc.gov/articles/job-scams)
-
-### Networks and programs
-
-- **Join as an expert** Registration access unconfirmedPay: Set by project. Where: Location set per project. Pay terms reviewed 14 Oct 2026Expert network or program · Engagement variesShare a résumé that shows your domain expertise. Pareto reviews applications as they arrive and contacts applicants when it finds a project match.
-
-  **Terms & sources**
-
-  Expert matching across medicine, law, STEM, finance, software and humanities.
-
-  The expert program description is readable. Both linked Forte registration URLs displayed an error when rendered after HTTP 200.
-
-  - Reviewed 22 Nov 2026 · Source evidence recorded. The readable expert program page describes the network and links both registration forms. (application destination)Reviewed 14 Oct 2026 · Not stated in the reviewed source. No numeric rate was established in the recorded reviewed source. (pay)Source evidence recorded. The recorded route determines location per project or role; no universal country rule is established. (location)Reviewed 22 Nov 2026 · Source evidence recorded (requirements)Not researched (commitment, duration and assessment)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Join as an Expert](https://pareto.ai/experts)Pareto AI · Recorded 12 Oct 2026Pareto expert program · Pareto · Description · URL checked 22 Nov 2026 · Source for application destination, requirements · HTTP 200 · Specific fields reviewed · The public program description establishes the process described by Pareto. The registration-form observations remain separate.Create an account and share your resume.Applications are reviewed on a rolling basis. We’ll reach out when there’s a strong match for your background.[Former Forte registration](https://forte.pareto.ai/register)Pareto AI · Registration · Recorded 14 Oct 2026 · Source for pay, location · Earlier source for application destination, requirementsForte registration · standard · Pareto · Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell · HTTP 200 returned a JavaScript shell. Chromium displayed “Oops! This URL might not be the one you were looking for.”[Forte registration · guided](https://forte.pareto.ai/register?redirect-to=%2Fdocs)Pareto · Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell · HTTP 200 returned a JavaScript shell. Chromium displayed “Oops! This URL might not be the one you were looking for.”
-
-  [Read expert program details](https://pareto.ai/experts)
 
 ### Past and other records
 
@@ -100,6 +82,21 @@ Pay and availability may have changed. Check the current terms on the company’
   - [Investment Analyst / Associate: AI Trainer: Fully Remote](https://jobs.macventurecapital.com/companies/pareto/jobs/49736312-investment-analyst-associate-ai-trainer-fully-remote)Pareto via MaC Venture Capital · Recorded 12 Oct 2026 · Source for application destination, pay, location, commitment, duration
 
   [View source](https://jobs.macventurecapital.com/companies/pareto/jobs/49736312-investment-analyst-associate-ai-trainer-fully-remote)
+- **Join as an expert** Program site offlineHistorical pay · Set by project. Where: Location set per project. Pay terms reviewed 14 Oct 2026Expert network or program · Engagement variesShare a résumé that shows your domain expertise. Pareto reviews applications as they arrive and contacts applicants when it finds a project match.
+
+  **Terms & sources**
+
+  Expert matching across medicine, law, STEM, finance, software and humanities.
+
+  Pareto’s website did not load on 24 and 25 December 2026. Its registration address showed an error page.
+
+  - Source evidence recorded. The program page was last read on 22 November 2026. The site has since gone offline. (application destination)Reviewed 14 Oct 2026 · Not stated in the reviewed source. No numeric rate was established in the recorded reviewed source. (pay)Source evidence recorded. The recorded route determines location per project or role; no universal country rule is established. (location)Reviewed 22 Nov 2026 · Source evidence recorded (requirements)Not researched (commitment, duration and assessment)
+
+  Terms recorded · 12 Oct 2026
+
+  - [Join as an Expert](https://pareto.ai/experts)Pareto AI · Recorded 12 Oct 2026Pareto expert program · Pareto · Description · URL checked 22 Nov 2026 · Source for application destination, requirements · HTTP 200 · Specific fields reviewed · The public program description establishes the process described by Pareto. The registration-form observations remain separate.Create an account and share your resume.Applications are reviewed on a rolling basis. We’ll reach out when there’s a strong match for your background.[Join as an expert](https://forte.pareto.ai/register)Pareto AI · Registration · Recorded 14 Oct 2026 · Source for pay, location · Earlier source for application destination, requirementsForte registration · standard · Pareto · Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellJoin as an expert · Pareto AI · Registration · URL checked 25 Dec 2026 · HTTP 200 · UnavailableApplication check · 25 Dec 2026 · HTTP 200 · Unavailable · The registration address displayed an error page.[Forte registration · guided](https://forte.pareto.ai/register?redirect-to=%2Fdocs)Pareto · Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell
+
+  [Former Forte registration](https://forte.pareto.ai/register)
 
 **Sources & data19 sources**
 

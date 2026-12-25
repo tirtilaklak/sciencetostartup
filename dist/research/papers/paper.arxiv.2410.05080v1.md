@@ -1,6 +1,6 @@
 ---
 title: "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery (2410.05080v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ScienceAgentBench (2410.05080v1): Nine subject-matter experts validate the tasks before a separate annotator execution-verification round."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2410.05080v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2410.05080v1/"
 last-updated: "2026-11-10"

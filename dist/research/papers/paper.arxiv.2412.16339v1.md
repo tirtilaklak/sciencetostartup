@@ -1,6 +1,6 @@
 ---
 title: "Deliberative Alignment: Reasoning Enables Safer Language Models (2412.16339v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Deliberative Alignment (2412.16339v1): The StrongREJECT human review uses at least two reviewers per prompt/answer pair, with an expert third reviewer…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2412.16339v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2412.16339v1/"
 last-updated: "2026-11-10"

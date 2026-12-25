@@ -1,6 +1,6 @@
 ---
 title: "SelectTTRL: Representation-Guided Data Selection for Efficient Test-Time Reinforcement Learning"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SelectTTRL: Percentile selection is fixed before adaptation without target ground-truth answers, while all target questions remain in the evaluation set."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.16104/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.16104/"
 last-updated: "2026-11-10"

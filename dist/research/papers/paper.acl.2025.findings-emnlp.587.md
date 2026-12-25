@@ -1,6 +1,6 @@
 ---
 title: "How Reliable is Multilingual LLM-as-a-Judge?"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "How Reliable is Multilingual LLM-as-a-Judge?: Cross-language consistency is measured using Fleiss’ Kappa,treating each language-specific output…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2025.findings-emnlp.587/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2025.findings-emnlp.587/"
 last-updated: "2026-11-10"

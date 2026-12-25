@@ -1,6 +1,6 @@
 ---
 title: "PKU-SafeRLHF"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PKU-SafeRLHF: The card defines 19 harm categories and labels each question-answer pair with one or more categories."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.pku-saferlhf/"
 url: "https://sciencetostartup.com/research/datasets/dataset.pku-saferlhf/"
 last-updated: "2026-11-10"

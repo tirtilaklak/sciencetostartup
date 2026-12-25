@@ -1,6 +1,6 @@
 ---
 title: "SciCode: A Research Coding Benchmark Curated by Scientists"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SciCode: The v1 paper distinguishes numerical input/output tests from domain-specific tests, for which scientists check whether solutions reproduce…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.13168/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.13168/"
 last-updated: "2026-11-12"

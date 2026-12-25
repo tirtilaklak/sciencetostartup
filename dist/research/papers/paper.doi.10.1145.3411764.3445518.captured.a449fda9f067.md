@@ -1,6 +1,6 @@
 ---
 title: "“Everyone wants to do the model work, not the data work”: Data Cascades in High-Stakes AI (doi.10.1145.3411764.3445518)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: COVID-era video/phone interviews prevent workflow shadowing and contextual inquiry; the findings are self-reported practices in high-stakes…"
 canonical: "https://sciencetostartup.com/research/papers/paper.doi.10.1145.3411764.3445518.captured.a449fda9f067/"
 url: "https://sciencetostartup.com/research/papers/paper.doi.10.1145.3411764.3445518.captured.a449fda9f067/"
 last-updated: "2026-11-10"

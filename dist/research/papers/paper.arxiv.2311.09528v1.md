@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer: Multi-attribute Helpfulness Dataset for SteerLM (2311.09528v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer (2311.09528v1): In the final 37,120 annotated samples, Table 2 reports Pearson correlation with helpfulness of 0.8525 for correctness…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.09528v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.09528v1/"
 last-updated: "2026-11-10"

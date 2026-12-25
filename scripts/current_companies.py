@@ -9,7 +9,7 @@ entity, URL, date, attribution and evidence bindings before they can be rendered
 from __future__ import annotations
 
 from datetime import date, datetime
-from html import escape
+from html import escape, unescape
 import json
 from pathlib import Path
 import re
@@ -22,6 +22,40 @@ from company_updates import CompanyUpdatesValidationError, validate_profile_curr
 LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
 CHANGE_NOTE = "Sentence wording unchanged; links, formatting and citation markers omitted."
 KINDS = {"supplier", "organization", "institution"}
+# Publishers of sources outside the company's own site. A shared file host needs
+# the folder too, so another organization's file there cannot take the name.
+SOURCE_PUBLISHERS = {
+    "aws.amazon.com/": "Amazon Web Services",
+    "blog.google/": "Google",
+    "blogs.nvidia.com/": "NVIDIA",
+    "capgemini.com/": "Capgemini",
+    "d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/01/29/1373715/": "ServiceNow",
+    "deploy.com/": "Deploy / Hive",
+    "docs.cloud.google.com/": "Google",
+    "dxc.com/": "DXC Technology",
+    "en-documents.research.global.fujitsu.com/": "Fujitsu",
+    "go-lifted.com/": "Lifted, an Upwork Company",
+    "gov.je/": "Government of Jersey",
+    "hitachi.co.jp/": "Hitachi",
+    "nsearchives.nseindia.com/": "National Stock Exchange of India",
+    "policies.google.com/": "Google",
+    "populii.ai/": "Tech Mahindra",
+    "raw.githubusercontent.com/huggingface/": "Hugging Face",
+    "s201.q4cdn.com/580005511/": "IQVIA",
+    "sec.gov/": "U.S. Securities and Exchange Commission",
+    "tencentcloud.com/": "Tencent Cloud",
+    "v7darwin.com/": "V7 / Darwin",
+}
+# Named parts of long filings and terms, from each source's locator.
+SOURCE_PARTS = {
+    "https://deploy.com/terms-of-use": "Schedule A, Schedule of Services",
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000005/amzn-20171231x10k.htm": "Part I, Item 1, Business",
+    "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/acn-5-31-2026-10-q.pdf": "Note 12, Segment Reporting; Item 2, Overview",
+    "https://www.nvidia.com/en-eu/about-nvidia/terms-of-service/": "Sections 14.1 and 15",
+    "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf": "General information note",
+    "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/01/29/1373715/000137371526000007/document/now-20251231.htm": "Cover page and Business section",
+    "https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf": "Cover page and Business section",
+}
 
 
 class CurrentCompaniesValidationError(ValueError):
@@ -69,6 +103,23 @@ def _name(value):
 
 def _host(value):
     return (urlsplit(value).hostname or "").lower().removeprefix("www.")
+
+
+def source_publisher(entry, source):
+    """The organization that published a source; an unknown host stops the build."""
+    host, site = _host(source["url"]), _host(entry["website"])
+    if host == site or host.endswith("." + site):
+        return entry["name"]
+    address = host + urlsplit(source["url"]).path
+    names = [name for prefix, name in SOURCE_PUBLISHERS.items() if address.startswith(prefix)]
+    _require(len(names) == 1, entry["entity_id"] + " source needs a publisher name: " + source["url"])
+    return names[0]
+
+
+def source_place(source):
+    """A PDF page or a named part. The other locator notes stay in the JSON record."""
+    page = re.search(r"\b(?:PDF|physical) p(?:age ?)?([0-9]+)\b", source["locator"], re.I)
+    return "PDF page " + page[1] if page else SOURCE_PARTS.get(source["url"], "")
 
 
 def _source_refs(value, sources, where):
@@ -204,6 +255,8 @@ def validate_current_companies(registry, data, context):
             _require(label not in labels, eid + " repeats an offering label")
             labels.add(label)
             _source_refs(offering["source_indexes"], sources, eid + ".offering")
+        for source in sources:
+            source_publisher(entry, source)
         current_only = bool(identity and identity["scope"] == "current_only")
         selected_names = [name, *([identity["name"], *identity["aliases"]] if identity else [])]
         selected_names += [part.strip() for value in selected_names[:] for part in value.split(" / ")]
@@ -297,11 +350,12 @@ def current_company_html(entry, reviewed_on, compact=False, native_sources=False
                    + _link(wiki["revision_url"], "Revision " + str(wiki["revision_id"])) + ' · '
                    + _link(LICENSE, "CC BY-SA 4.0") + '. ' + escape(wiki["change_note"]) + '</p>')
     anchor = ' id="sources" data-native-sources' if native_sources else ''
-    evidence = (f'<details class="company-current-facts company-current-source-receipts"><summary{anchor}>' + ('Official sources' if compact else 'Current source receipts') + '</summary><ol>'
-        + ''.join('<li>' + _link(s["url"], s["title"]) + '<p>' + escape(s["locator"]) + '</p><p>Observed ' + escape(format_date(s["observed_on"])) + ((' · Published ' + escape(format_date(s["published_on"]))) if s["published_on"] else '') + '</p>' + ('' if compact else '<code>SHA-256 ' + escape(s["response_sha256"]) + '</code>') + '</li>' for s in sources)
-        + '</ol>' + ('' if compact else '<p>Wikipedia revision ' + escape(wiki["revision_timestamp"]) + ' · Observed '
-        + escape(format_date(wiki["observed_on"])) + '</p><code>SHA-256 ' + escape(wiki["response_sha256"])
-        + '</code><p><a href="/current-companies.json">Supplemental company records (JSON)</a></p>') + '</details>')
+    source_note = lambda s: " · ".join(filter(None, [source_publisher(entry, s),
+        "Published " + format_date(s["published_on"]) if s["published_on"] else "Checked " + format_date(s["observed_on"]), source_place(s)]))
+    evidence = (f'<details class="company-current-facts company-current-source-receipts"><summary{anchor}>Official sources</summary><ol>'
+        + ''.join('<li>' + _link(s["url"], s["title"]) + '<p>' + escape(source_note(s)) + '</p></li>' for s in sources)
+        + '</ol>' + ('' if compact else '<p>Wikipedia revision of ' + escape(format_date(wiki["revision_timestamp"][:10])) + ' · Checked '
+        + escape(format_date(wiki["observed_on"])) + '</p><p><a href="/current-companies.json">Supplemental company records (JSON)</a></p>') + '</details>')
     dates = offering_source_dates(entry)
     observed = format_date(dates[0]) + (" to " + format_date(dates[-1]) if len(dates) > 1 else "")
     stamp = '<p class="company-research-snapshot">Current directory addition · Offering sources checked ' + escape(observed) + '</p>'
@@ -315,6 +369,41 @@ def current_company_html(entry, reviewed_on, compact=False, native_sources=False
         context = stamp + context
     return ('<section class="company-current-addition" data-current-company="' + escape(entry["entity_id"]) + '"'
             + ('' if compact else ' id="current-company-description"') + '>' + context + '</section>')
+
+
+def highlighted_finding(markup):
+    """The approved finding at the top of a research profile, or "" where none is highlighted."""
+    if "company-review-highlight" not in markup:
+        return ""
+    finding = re.search(r'<p class="company-review-finding">([^<]+)<', markup)
+    _require(finding, "highlighted research finding has unexpected markup")
+    return unescape(finding[1]).strip()
+
+
+def research_profiles(context, registry):
+    """Research-library profiles that are neither dataset companies nor current additions, by name.
+
+    The test for a profile is the one that writes its page, so a new page lists itself."""
+    import research_pages as rp
+    from static_pages import locale_key
+    added = {entry["entity_id"] for entry in registry["entries"]}
+    sources = rp._ledger_records(context)[2]
+    rows = []
+    for entity in context["graph"]["entities"]:
+        if entity["id"] in added or not rp._new_company(context, entity):
+            continue
+        _require(rp.entity_url(entity, context) == "/company/" + entity["id"] + "/", "research profile has an unexpected address: " + entity["id"])
+        approved = rp._assertions(context, entity)
+        finding = highlighted_finding(rp._company_highlight(context, entity, approved, sources))
+        if not finding and (statement := next(filter(None, map(rp._finding_statement, approved)), "")):
+            # The profile highlights none of its findings, so the row gives the one its search description uses.
+            statement = statement.removeprefix(entity["name"] + " ")
+            finding = statement[0].upper() + statement[1:]
+        # A closing note such as "(service)" describes the record; it is not part of the name.
+        aliases = [re.sub(r"\s*\([^()]*\)$", "", alias) for alias in entity.get("aliases", [])]
+        rows.append({"id": entity["id"], "name": entity["name"], "aliases": [alias for alias in dict.fromkeys(aliases) if alias != entity["name"]],
+                     "approved": len(approved), "finding": finding})
+    return sorted(rows, key=lambda row: (locale_key(row["name"]), row["id"]))
 
 
 def write_current_company_supplements(output, registry):
@@ -352,8 +441,10 @@ def write_current_company_supplements(output, registry):
         _require('id="current-company-description"' not in original, "current supplement already written: " + path)
         modified = reviewed_on
         text = original.replace('<div class="company-record">', '<div class="company-record">' + current_company_html(entry, modified), 1)
-        description = entry["wikipedia"]["description"] if entry["wikipedia"].get("article_scope", "company") == "company" else None
-        if description is not None:
+        # A parent-company article does not describe this profile; its own highlighted finding does.
+        description = (entry["wikipedia"]["description"] if entry["wikipedia"].get("article_scope", "company") == "company"
+                       else sp.truncate(highlighted_finding(original)))
+        if description:
             text = re.sub(r'(<meta name="description" content=")[^"]*(">)', lambda m: m.group(1) + escape(description, quote=True) + m.group(2), text)
             text = re.sub(r'(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*(">)', lambda m: m.group(1) + escape(description, quote=True) + m.group(2), text)
         def metadata(match):
@@ -365,7 +456,7 @@ def write_current_company_supplements(output, registry):
                     if value.get("@id") == canonical and value.get("@type") in {"WebPage", "ProfilePage"}:
                         modified = max(modified, str(value.get("dateModified") or ""))
                         value["dateModified"] = modified
-                        if description is not None:
+                        if description:
                             value["description"] = description
                     for child in value.values():
                         update(child)

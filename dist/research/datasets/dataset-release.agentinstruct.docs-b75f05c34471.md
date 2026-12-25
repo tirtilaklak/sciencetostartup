@@ -1,6 +1,6 @@
 ---
 title: "AgentInstruct (AgentTuning) documentation-bound manifestation @ e33a45d7eab2b63c"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: AgentTuning selects six held-in tasks from AgentBench and warns current AgentBench can diverge from the old evaluation code used for paper…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.agentinstruct.docs-b75f05c34471/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.agentinstruct.docs-b75f05c34471/"
 last-updated: "2026-11-10"

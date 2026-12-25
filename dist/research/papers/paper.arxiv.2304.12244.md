@@ -1,6 +1,6 @@
 ---
 title: "WizardLM: Empowering Large Pre-Trained Language Models to Follow Complex Instructions"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WizardLM: Evol-Instruct separates instruction evolution, response generation and elimination of failed evolutions; in-depth prompts add difficulty…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.12244/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.12244/"
 last-updated: "2026-11-10"

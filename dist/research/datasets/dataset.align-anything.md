@@ -1,6 +1,6 @@
 ---
 title: "Align-Anything"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Align-Anything root card describes mixed text, image, video and audio inputs and outputs."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.align-anything/"
 url: "https://sciencetostartup.com/research/datasets/dataset.align-anything/"
 last-updated: "2026-11-10"

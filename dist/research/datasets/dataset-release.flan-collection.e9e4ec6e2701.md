@@ -1,6 +1,6 @@
 ---
 title: "The Flan Collection documentation snapshot google-research/FLAN @ e9e4ec6e2701"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: FLAN v2 compiles Flan 2021, P3, Super-NaturalInstructions and additional datasets into mixed zero-shot, few-shot and chain-of-thought…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.flan-collection.e9e4ec6e2701/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.flan-collection.e9e4ec6e2701/"
 last-updated: "2026-11-10"

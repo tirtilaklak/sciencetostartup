@@ -1,6 +1,6 @@
 ---
 title: "The Hierarchy of Agentic Capabilities: Evaluating Frontier Models on Realistic RL Environments (2601.09032v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: The Hierarchy of Agentic Capabilities (2601.09032v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.09032v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.09032v1/"
 ---

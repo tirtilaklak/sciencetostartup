@@ -1,6 +1,6 @@
 ---
 title: "Multi-SWE-RL"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Multi-SWE-RL: The Multi-SWE paper describes an initial Multi-SWE-RL release of 4,723 issue-resolving instances from 76 repositories across seven…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.multi-swe-rl/"
 url: "https://sciencetostartup.com/research/datasets/dataset.multi-swe-rl/"
 last-updated: "2026-11-12"

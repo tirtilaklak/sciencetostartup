@@ -24,47 +24,25 @@ From [Fujitsu on Wikipedia](https://en.wikipedia.org/wiki/Fujitsu) by [Wikipedia
 
 - Kozuchi LLM Vulnerability Scanner and Guardrails software [\[1\]](https://en-documents.research.global.fujitsu.com/llm-vulnerability-scanner-and-guardrails/) [\[2\]](https://global.fujitsu/en-global/offering/kozuchi-enterprise-ai-factory)
 
-**Current source receipts**
+**Official sources**
 
 1. [LLM Vulnerability Scanner and Guardrails](https://en-documents.research.global.fujitsu.com/llm-vulnerability-scanner-and-guardrails/)
 
-   LLM Vulnerability Scanner and Guardrails; Comprehensive investigation of LLM vulnerabilities; Features of the technology; Contact Us, demonstration or test invitation.
-
-   Observed 27 Nov 2026
-
-   `SHA-256 e885f6555af678792206a1e69fe39737df54ae4e85a3d65518b2eb4db22f1855`
+   Fujitsu · Checked 27 Nov 2026
 2. [Fujitsu Kozuchi Enterprise AI Factory | Fujitsu Global](https://global.fujitsu/en-global/offering/kozuchi-enterprise-ai-factory)
 
-   Fujitsu Kozuchi Enterprise AI Factory; feature table, Generative AI trust technologies; Recommended information, LLM Vulnerability Scanner & Guardrails; contact form. Official web-tool text retained; raw HTTP returned 429.
-
-   Observed 27 Nov 2026
-
-   `SHA-256 eac55615869eb10a05a3f0ceef0aaa923b0ca38302b11b566dfd83b85dd24fd9`
+   Fujitsu · Checked 27 Nov 2026
 3. [Fujitsu Facts | Fujitsu Global](https://global.fujitsu/en-global/about/corporate/facts)
 
-   Fujitsu Facts; Corporate Headquarters and Overview identify Fujitsu Limited in Kawasaki, Kanagawa, Japan. Official web-tool text retained; raw HTTP returned 429.
-
-   Observed 27 Nov 2026
-
-   `SHA-256 eae81595d726a5be8ef2a81b69783d39288eff6748d7a5a29abcae86113d3121`
+   Fujitsu · Checked 27 Nov 2026
 4. [Frequently Asked Questions | Fujitsu Global](https://global.fujitsu/en-global/ir/faq)
 
-   Frequently Asked Questions, Corporate Information: Fujitsu Limited name change in 1967; stock listing and Kanagawa headquarters; Fujitsu Group includes subsidiaries and affiliates. Official web-tool text retained; raw HTTP returned 429.
-
-   Observed 27 Nov 2026
-
-   `SHA-256 003834e25130c4cbf7fde71aac87b9e8906597aa5716c991559fe7d3fd575067`
+   Fujitsu · Checked 27 Nov 2026
 5. [Fujitsu's History (Chronology) (1961 - 1970) | Fujitsu Global](https://global.fujitsu/en-global/about/corporate/history2)
 
-   Fujitsu History (1961–1970), November 1962 and June 1967 entries: English name adopted in 1962; Japanese name changed in 1967. This distinction limits the selected Wikipedia historical sentence. Official web-tool text retained.
+   Fujitsu · Checked 27 Nov 2026
 
-   Observed 27 Nov 2026
-
-   `SHA-256 f4d243065e7af304ad13fd72eae8d340ae3ed003c6c88d9e255d266a421c32ba`
-
-Wikipedia revision 2026-11-25T22:32:10Z · Observed 27 Nov 2026
-
-`SHA-256 ebe0a290f495b45ddae01731c7ca2f5ebd8fd9d8e933e6bb4d7b8bb5f2807bcf`
+Wikipedia revision of 25 Nov 2026 · Checked 27 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

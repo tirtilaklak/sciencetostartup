@@ -1,6 +1,6 @@
 ---
 title: "WebGPT: Browser-assisted question-answering with human feedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WebGPT: Reference-answer comparisons have blinding, answer-intent and factual-checking limitations; citation-bearing answers can seem more authoritative…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2112.09332/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2112.09332/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2112.09332
 Permanent record ID: [mandatory1.claim.arxiv.2112.09332.limitation](https://sciencetostartup.com/research/data/assertions/3/#assertion-mandatory1.claim.arxiv.2112.09332.limitation)
 
 - Applies to the pinned primary version 2112.09332v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2112.09332
 Permanent record ID: [mandatory1.claim.arxiv.2112.09332.method](https://sciencetostartup.com/research/data/assertions/e/#assertion-mandatory1.claim.arxiv.2112.09332.method)
 
 - Applies to the pinned primary version 2112.09332v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2112.09332
 Permanent record ID: [mandatory1.claim.arxiv.2112.09332.provenance](https://sciencetostartup.com/research/data/assertions/0/#assertion-mandatory1.claim.arxiv.2112.09332.provenance)
 
 - Applies to the pinned primary version 2112.09332v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2112.09332
 Permanent record ID: [mandatory1.claim.arxiv.2112.09332.result](https://sciencetostartup.com/research/data/assertions/7/#assertion-mandatory1.claim.arxiv.2112.09332.result)
 
 - Applies to the pinned primary version 2112.09332v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

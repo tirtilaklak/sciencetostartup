@@ -3,7 +3,7 @@ title: "Terac"
 description: "Terac connects verified specialists with paid research and AI training work."
 canonical: "https://sciencetostartup.com/company/terac/"
 url: "https://sciencetostartup.com/company/terac/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # Terac
@@ -14,7 +14,17 @@ Connects verified specialists with paid research and AI training work.
 
 Revenue**No confirmed revenue figure**In the reviewed public sources.
 
-Total funding reported**$9M**18 Jun 2026 · Whole company[Terac](https://terac.com/blog/terac-x-berkeley-ai-hackathon) · Company-reported
+Total funding reported**$16M**Source checked 25 Dec 2026 · Whole company · The page gives no date for the total.Company-reported · [About Terac](https://terac.com/about)
+
+**Updates checked 25 Dec 2026**
+
+**Total funding reported**
+
+$16 million · company-reported [\[1\]](https://terac.com/about) [\[2\]](https://terac.com/blog/terac-x-berkeley-ai-hackathon)
+
+**Investors named**
+
+Emergence, SignalFire, Audacious, and Z Fellows [\[2\]](https://terac.com/blog/terac-x-berkeley-ai-hackathon)
 
 **Financial record4 recorded figures**
 
@@ -22,7 +32,7 @@ Total funding reported**$9M**18 Jun 2026 · Whole company[Terac](https://terac.c
 
 | Figure | Value | Date | Grade | Source |
 | --- | --- | --- | --- | --- |
-| Total funding reportedWhole company | $9M | 18 Jun 2026 | B | [Terac x Berkeley AI: Our Hackathon Challenge](https://terac.com/blog/terac-x-berkeley-ai-hackathon)Terac · Published 18 Jun 2026 · Checked 12 Oct 2026 **1 more source** - [Terac Valuation & Funding History](https://www.caplight.com/company/terac)Caplight · Checked 12 Oct 2026 |
+| Total funding reportedWhole companyOn 12 Oct 2026 the post cited here gave $9M. The same post and Terac’s About page now say $16M. | $9M | 18 Jun 2026 | B | [Terac x Berkeley AI: Our Hackathon Challenge](https://terac.com/blog/terac-x-berkeley-ai-hackathon)Terac · Published 18 Jun 2026 · Checked 12 Oct 2026 **1 more source** - [Terac Valuation & Funding History](https://www.caplight.com/company/terac)Caplight · Checked 12 Oct 2026 |
 | Registered expertsAI business | at least 160K | 12 Oct 2026 | B | [Get paid for your expertise](https://terac.com/)Terac · Checked 12 Oct 2026 |
 | EmployeesWhole company | 16 | Not stated | B | [Terac founders](https://terac.com/team)terac.com · Checked 14 Oct 2026 |
 | Cumulative expert payouts, above $2.5mAI business | at least $2.5M | Not stated | B | [About: Efficiently Allocating the World’s Labor](https://terac.com/about)Terac · Checked 12 Oct 2026 |
@@ -77,19 +87,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Finance expert intake**Pay: $60–160 / hour advertised. Where: Remote. Recorded 12 Oct 2026 · Terms not recheckedApproved deliverables · advertised rangeExpert network or program · Engagement varies
+- **Finance expert intake**Pay: $60–160 / hour advertised. Where: Remote. Terms checked 25 Dec 2026Approved deliverables · advertised rangeExpert network or program · Engagement variesA few hours a week, on your scheduleFinance expertise. You don’t need AI experience or an active CFA or CPA.
 
   **Terms & sources**
 
   Contribute finance expertise against approved deliverables.
 
-  Intake marketing range; no minimum commitment or retainer is promised.
+  Terac pays when a deliverable is approved, with no minimums or retainer.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page takes applications. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Terac advertises $60–$160 an hour and pays when a deliverable is approved. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Finance expertise. An active CFA or CPA is not required. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. A few hours a week, on your schedule. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page says applicants are matched to projects. It mentions no test. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Finance Experts: Get Paid $60–$160/hr to Evaluate AI](https://terac.com/experts/finance)Terac · Recorded 12 Oct 2026 · Source for application destination, pay, locationPublic source retrieval for editorial calibration · terac · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.
+  - [Finance Experts: Get Paid $60–$160/hr to Evaluate AI](https://terac.com/experts/finance)Terac · Recorded 12 Oct 2026 · Earlier source for application destination, pay, locationPublic source retrieval for editorial calibration · terac · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Finance Experts: Get Paid $60–$160/hr to Evaluate AI · Terac · Recorded 25 Dec 2026 · Source for all terms
 
   [View program](https://terac.com/experts/finance)
 

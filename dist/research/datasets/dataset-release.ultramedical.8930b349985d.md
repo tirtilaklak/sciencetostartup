@@ -1,6 +1,6 @@
 ---
 title: "UltraMedical documentation snapshot TsinghuaC3I/UltraMedical @ 8930b349985d"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: UltraMedical combines adapted public sources with customized synthetic MedQA-Evol, TextBookQA and WikiInstruct data."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.ultramedical.8930b349985d/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.ultramedical.8930b349985d/"
 last-updated: "2026-11-10"

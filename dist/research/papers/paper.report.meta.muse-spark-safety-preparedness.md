@@ -1,6 +1,6 @@
 ---
 title: "Muse Spark SafetyandPreparedness Report"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: Muse Spark SafetyandPreparedness Report"
 canonical: "https://sciencetostartup.com/research/papers/paper.report.meta.muse-spark-safety-preparedness/"
 url: "https://sciencetostartup.com/research/papers/paper.report.meta.muse-spark-safety-preparedness/"
 ---

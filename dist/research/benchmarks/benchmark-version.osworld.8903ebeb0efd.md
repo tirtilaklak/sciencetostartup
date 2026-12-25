@@ -1,6 +1,6 @@
 ---
 title: "OSWorld documentation snapshot xlang-ai/OSWorld @ 8903ebeb0efd"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: OSWorld evaluate() fetches result/expected state and invokes configured metric functions; multiple metrics use configured and/or combination."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.osworld.8903ebeb0efd/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.osworld.8903ebeb0efd/"
 last-updated: "2026-11-10"

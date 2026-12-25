@@ -1,6 +1,6 @@
 ---
 title: "Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Video-MME: Gemini 1.5 Pro scores 75.7% without subtitles and 81.6% with subtitles on the overall Video-MME evaluation."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.21075/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.21075/"
 last-updated: "2026-11-10"

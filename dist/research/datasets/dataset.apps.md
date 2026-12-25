@@ -1,6 +1,6 @@
 ---
 title: "APPS"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "APPS creator-linked card says authors manually curated problems from sites including Codewars, AtCoder, Kattis and Codeforces."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.apps/"
 url: "https://sciencetostartup.com/research/datasets/dataset.apps/"
 last-updated: "2026-11-10"

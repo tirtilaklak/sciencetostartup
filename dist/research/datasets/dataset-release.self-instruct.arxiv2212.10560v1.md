@@ -1,6 +1,6 @@
 ---
 title: "GPT-3 Self-Instruct corpus described in arXiv 2212.10560v1"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GPT-3 Self-Instruct corpus described in arXiv 2212.10560v1: The filtered GPT-3 davinci Self-Instruct corpus in this paper contains 52,445 instructions…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.self-instruct.arxiv2212.10560v1/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.self-instruct.arxiv2212.10560v1/"
 last-updated: "2026-11-10"

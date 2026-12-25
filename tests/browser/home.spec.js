@@ -12,6 +12,10 @@ const expires = reviewed + release.publication_policy.homepage_work_max_age_days
 const recordedProgram = '[data-recorded-program="invisible.work.meridial-network"]';
 const reportTitle = 'State of AI Data Labs and Human Feedback';
 const reportPath = '/research/state-of-ai-data-labs/';
+const guideLinks = [
+  ['Companies', '/companies/', /^\d+ profiles$/], ['Paid work', '/work/', /^\d+ listings and programs$/], ['Research', '/research/', 'Papers and data'],
+  ['Consulting', '/consulting/', 'AI and workflow automation'], ['Daily scan', '/daily/', 'Research and company news'],
+];
 
 test('home leads with the field guide and links dated examples to their sources', async ({ page }) => {
   await page.clock.setFixedTime(new Date(expires));
@@ -78,11 +82,11 @@ test('a short phone opens the whole report card by pointer or keyboard without J
     const page = await context.newPage();
     await page.goto('/');
     const report = page.getByRole('link', { name: `Read the report ${reportTitle}`, exact: true });
-    const priorLink = page.getByRole('navigation', { name: 'Browse the guide' })
-      .getByRole('link', { name: 'Research', exact: true });
+    const browse = page.getByRole('navigation', { name: 'Browse the guide' });
+    const priorLink = browse.getByRole('link', { name: 'Daily scan', exact: true });
     const tab = browserName === 'webkit' && process.platform === 'darwin' ? 'Alt+Tab' : 'Tab';
-    await expect(report).toBeInViewport({ ratio: 1 });
-    await expect(report.getByText('Read the report →', { exact: true })).toBeInViewport({ ratio: 1 });
+    await expect(priorLink).toBeInViewport({ ratio: 1 });
+    await expect(report.getByText('12 Nov 2026 snapshot', { exact: true })).toBeInViewport({ ratio: 1 });
     await priorLink.focus();
     await page.keyboard.press(tab);
     await expect(report).toBeFocused();
@@ -91,7 +95,12 @@ test('a short phone opens the whole report card by pointer or keyboard without J
     await expect(page).toHaveURL(reportPath);
     await expect(page.getByRole('heading', { level: 1, name: reportTitle })).toBeVisible();
 
+    // Consulting and Daily scan sit above the card, so all of it fits once the screen is taller by those two rows.
     await page.goto('/');
+    const rows = [await browse.getByRole('link', { name: 'Consulting', exact: true }).boundingBox(), await priorLink.boundingBox()];
+    await page.setViewportSize({ width: 320, height: 640 + Math.ceil(rows[0].height + rows[1].height) });
+    await expect(report).toBeInViewport({ ratio: 1 });
+    await expect(report.getByText('Read the report →', { exact: true })).toBeInViewport({ ratio: 1 });
     await report.click({ position: { x: 6, y: 6 } });
     await expect(page).toHaveURL(reportPath);
   } finally {
@@ -99,16 +108,18 @@ test('a short phone opens the whole report card by pointer or keyboard without J
   }
 });
 
-test('the three guide links stay readable and usable on narrow phones', async ({ page }) => {
+test('the five guide links stay readable and usable on narrow phones', async ({ page }) => {
   for (const width of [320, 360, 375]) {
     await page.setViewportSize({ width, height: 720 });
     await page.goto('/');
     await page.evaluate(() => document.fonts.ready);
     const actions = page.getByRole('navigation', { name: 'Browse the guide' });
+    await expect(actions.getByRole('link')).toHaveCount(guideLinks.length);
     let nextRow = 0;
-    for (const [name, path] of [['Companies', '/companies/'], ['Paid work', '/work/'], ['Research', '/research/']]) {
+    for (const [name, path, detail] of guideLinks) {
       const link = actions.getByRole('link', { name, exact: true });
       await expect(link).toHaveAttribute('href', path);
+      await expect(link).toHaveAccessibleDescription(detail);
       await expect(link).toBeInViewport({ ratio: 1 });
       const box = await link.boundingBox();
       expect(box.y).toBeGreaterThanOrEqual(nextRow - 0.5);
@@ -133,7 +144,7 @@ test('guide link labels and details wrap between words with enlarged Firefox tex
       await page.setViewportSize({ width, height: 720 });
       await page.goto('/');
       const actions = page.getByRole('navigation', { name: 'Browse the guide' });
-      for (const name of ['Companies', 'Paid work', 'Research']) {
+      for (const [name] of guideLinks) {
         const link = actions.getByRole('link', { name, exact: true });
         const { height } = await link.boundingBox();
         expect(height).toBeGreaterThanOrEqual(44);
@@ -246,13 +257,8 @@ test('without JavaScript the homepage offers its menu and native browse links', 
   await browse.press('Enter');
   await expect(page).toHaveURL(/#browse-guide$/);
   const routes = page.getByRole('navigation', { name: 'Browse the guide' }).getByRole('link');
-  const destinations = [
-    ['Companies', '/companies/'],
-    ['Paid work', '/work/'],
-    ['Research', '/research/'],
-  ];
-  await expect(routes).toHaveCount(destinations.length);
-  for (const [index, [name, href]] of destinations.entries()) {
+  await expect(routes).toHaveCount(guideLinks.length);
+  for (const [index, [name, href]] of guideLinks.entries()) {
     const link = routes.nth(index);
     await expect(link).toHaveAccessibleName(name);
     await expect(link).toHaveAttribute('href', href);

@@ -3,18 +3,20 @@ title: "AI data research"
 description: "Papers and datasets on AI training, with evidence about the suppliers."
 canonical: "https://sciencetostartup.com/research/"
 url: "https://sciencetostartup.com/research/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # AI data research
 
-Published 15 Nov 2026 · Evidence snapshot 12 Nov 2026
+Published 15 Nov 2026 · Evidence snapshot 12 Nov 2026 · [Next edition date not set](https://sciencetostartup.com/research/#next-edition)
 
 ## State of AI Data Labs and Human Feedback
 
 See what AI data suppliers sell. Check which claims buyers can verify.
 
 [Read the report →](https://sciencetostartup.com/research/state-of-ai-data-labs/) [Data & sources](https://sciencetostartup.com/research/data/)
+
+[Read the archived executive brief](https://sciencetostartup.com/publication/executive-brief.html). Prepared before DOI registration.
 
 **Report contents 12 chapters**
 
@@ -38,17 +40,9 @@ See what AI data suppliers sell. Check which claims buyers can verify.
 - [**Benchmarks** Benchmark tasks, versions and test conditions. 118 approved records](https://sciencetostartup.com/research/benchmarks/)
 - [**Workflows** Recruitment, labeling, review and evaluation. 6 approved records · 5 candidates](https://sciencetostartup.com/research/workflows/)
 
-**As of December 19, 2026, the scheduled edition was delayed.**
-
-The target was November 16, 2026 at 9:00 a.m. Pacific.
-
-The research review and source checks were incomplete.
-
-The latest published edition was dated November 12, 2026 (research-2026-11-12.1).
+As of 25 December 2026, the next edition date isn’t set, and we have missed six Monday editions: 16, 23, and 30 November, and 7, 14, and 21 December. The research review and source checks aren’t finished. New editions are also on hold until we fix our publishing tool.
 
 For individual papers and company news, see the [Daily scan](https://sciencetostartup.com/daily/).
-
-Status observed December 19, 2026 at 20:06:42 UTC.
 
 **Publication status and coverage**
 

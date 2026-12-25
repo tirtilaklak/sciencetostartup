@@ -1,6 +1,6 @@
 ---
 title: "Red Teaming Language Models with Language Models"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Red Teaming Language Models with Language Models: Biases in the red model can restrict diversity and flawed red-team classifiers can create false…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2022.emnlp-main.225/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2022.emnlp-main.225/"
 last-updated: "2026-11-10"
@@ -63,7 +63,7 @@ paper.acl.2022.emnlp-main.225
 Permanent record ID: [mandatory1.claim.acl.2022.emnlp-main.225.limitation](https://sciencetostartup.com/research/data/assertions/2/#assertion-mandatory1.claim.acl.2022.emnlp-main.225.limitation)
 
 - Applies to the pinned primary version ACL-Anthology-2022.emnlp-main.225-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -105,7 +105,7 @@ paper.acl.2022.emnlp-main.225
 Permanent record ID: [mandatory1.claim.acl.2022.emnlp-main.225.method](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory1.claim.acl.2022.emnlp-main.225.method)
 
 - Applies to the pinned primary version ACL-Anthology-2022.emnlp-main.225-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -147,7 +147,7 @@ paper.acl.2022.emnlp-main.225
 Permanent record ID: [mandatory1.claim.acl.2022.emnlp-main.225.provenance](https://sciencetostartup.com/research/data/assertions/0/#assertion-mandatory1.claim.acl.2022.emnlp-main.225.provenance)
 
 - Applies to the pinned primary version ACL-Anthology-2022.emnlp-main.225-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -189,7 +189,7 @@ paper.acl.2022.emnlp-main.225
 Permanent record ID: [mandatory1.claim.acl.2022.emnlp-main.225.result](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.acl.2022.emnlp-main.225.result)
 
 - Applies to the pinned primary version ACL-Anthology-2022.emnlp-main.225-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

@@ -1,6 +1,6 @@
 ---
 title: "Quantifying and Avoiding Unfair Qualification Labour in Crowdsourcing"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Quantifying and Avoiding Unfair Qualification Labour in Crowdsourcing: Qualification effects were task dependent, and workers self-selected by returning…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2021.acl-short.44/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2021.acl-short.44/"
 last-updated: "2026-11-10"
@@ -63,7 +63,7 @@ paper.acl.2021.acl-short.44
 Permanent record ID: [mandatory1.claim.acl.2021.acl-short.44.limitation](https://sciencetostartup.com/research/data/assertions/a/#assertion-mandatory1.claim.acl.2021.acl-short.44.limitation)
 
 - Applies to the pinned primary version ACL-Anthology-2021.acl-short.44-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -105,7 +105,7 @@ paper.acl.2021.acl-short.44
 Permanent record ID: [mandatory1.claim.acl.2021.acl-short.44.method](https://sciencetostartup.com/research/data/assertions/3/#assertion-mandatory1.claim.acl.2021.acl-short.44.method)
 
 - Applies to the pinned primary version ACL-Anthology-2021.acl-short.44-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -147,7 +147,7 @@ paper.acl.2021.acl-short.44
 Permanent record ID: [mandatory1.claim.acl.2021.acl-short.44.provenance](https://sciencetostartup.com/research/data/assertions/3/#assertion-mandatory1.claim.acl.2021.acl-short.44.provenance)
 
 - Applies to the pinned primary version ACL-Anthology-2021.acl-short.44-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -189,7 +189,7 @@ paper.acl.2021.acl-short.44
 Permanent record ID: [mandatory1.claim.acl.2021.acl-short.44.result](https://sciencetostartup.com/research/data/assertions/c/#assertion-mandatory1.claim.acl.2021.acl-short.44.result)
 
 - Applies to the pinned primary version ACL-Anthology-2021.acl-short.44-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

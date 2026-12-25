@@ -1,6 +1,6 @@
 ---
 title: "Training language models to follow instructions with human feedback (arXiv 2203.02155v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: Reward-model data collection presents human labelers with 4 to 9 model responses to rank for a prompt."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2203.02155v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2203.02155v1/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.instructgpt.human-ranking-sets](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.paperfull.instructgpt.human-ranking-sets)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Pairwise comparisons derived from a single ranked set are correlated; they are not independent human judgements for each pair.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.instructgpt.playground-prompts](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.paperfull.instructgpt.playground-prompts)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The authors explicitly exclude production API customer data; labeler-written prompts bootstrap collection. This is the paper-described 2022 workflow.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.instructgpt.single-contractor-comparisons](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.paperfull.instructgpt.single-contractor-comparisons)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The authors identify repeated labelling as a possible improvement for detecting disagreements; this statement does not apply to every evaluation or all future InstructGPT collection.
 
 Source records
@@ -112,7 +112,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.instructgpt.unlabelled-ppo-inputs](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.paperfull.instructgpt.unlabelled-ppo-inputs)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This concerns PPO input prompts. Human demonstrations and rankings are separate SFT and reward-model stages; the learned reward supplies PPO feedback.
 
 Source records

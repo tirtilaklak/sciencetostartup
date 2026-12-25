@@ -1,6 +1,6 @@
 ---
 title: "Light-R1 training data family"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Light-R1 training data family: Light claims exact- or N-gram-based decontamination and names AIME24/25, MATH-500 and GPQA Diamond as target reasoning…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.light-r1/"
 url: "https://sciencetostartup.com/research/datasets/dataset.light-r1/"
 last-updated: "2026-11-12"

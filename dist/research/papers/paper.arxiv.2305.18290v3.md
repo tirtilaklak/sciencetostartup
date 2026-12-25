@@ -1,6 +1,6 @@
 ---
 title: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model (arXiv 2305.18290v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Direct Preference Optimization (arXiv 2305.18290v3): DPO fits an implicit reward through a direct policy objective without fitting a separate reward…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.18290v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.18290v3/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.dpo.direct-policy-objective](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.paperfull.dpo.direct-policy-objective)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The equivalence uses the paper’s KL-constrained objective and preference-model assumptions. Preference-labelled pairs are still required.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.dpo.reused-human-summary-preferences](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.paperfull.dpo.reused-human-summary-preferences)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The tested SFT model differs from the one used to collect the preferences. This paper establishes reuse, not a newly commissioned annotation supplier contribution.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.dpo.synthetic-imdb-preferences](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.paperfull.dpo.synthetic-imdb-preferences)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - These labels are model-generated for a controlled experiment, rather than human preference annotations; the paper calls the classifier the ground-truth reward for this setup.
 
 Source records
@@ -112,7 +112,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.dpo.tested-model-scale-limit](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.paperfull.dpo.tested-model-scale-limit)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Larger-model scaling, broader distribution shift, reward over-optimization and automated judge prompting are left for further study; no universal PPO-superiority claim follows.
 
 Source records
@@ -136,7 +136,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.dpo.volunteer-human-validation](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.paperfull.dpo.volunteer-human-validation)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Raters are mainly Stanford STEM students/recent graduates/visitors; one late volunteer is excluded from final analysis. This small convenience sample validates selected summary matchups only.
 
 Source records

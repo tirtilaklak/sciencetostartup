@@ -1,6 +1,6 @@
 ---
 title: "MT-Bench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MT-Bench: The pinned FastChat repository LICENSE is Apache License 2.0."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.mtbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.mtbench/"
 last-updated: "2026-11-10"

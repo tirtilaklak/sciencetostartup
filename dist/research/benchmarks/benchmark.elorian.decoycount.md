@@ -1,6 +1,6 @@
 ---
 title: "elorian decoycount"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "elorian decoycount: The DecoyCount creator article describes a decoy taxonomy fixed before image collection, model-based difficulty screening…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.decoycount/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.decoycount/"
 last-updated: "2026-11-12"

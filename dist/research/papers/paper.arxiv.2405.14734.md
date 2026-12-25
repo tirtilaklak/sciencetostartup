@@ -1,6 +1,6 @@
 ---
 title: "SimPO: Simple Preference Optimization with a Reference-Free Reward"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SimPO: For Instruct setups, five responses per UltraFeedback prompt are generated from the starting model and PairRM selects the highest/lowest-scoring…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.14734/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.14734/"
 last-updated: "2026-11-10"

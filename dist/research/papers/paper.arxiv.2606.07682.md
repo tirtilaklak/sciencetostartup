@@ -1,6 +1,6 @@
 ---
 title: "paper.arxiv.2606.07682"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: arXiv 2606.07682"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.07682/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.07682/"
 ---

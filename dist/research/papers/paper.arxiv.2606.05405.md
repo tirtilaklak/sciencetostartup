@@ -1,6 +1,6 @@
 ---
 title: "Agents’ Last Exam"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Agents’ Last Exam: The release figure reports 150 public, 1017 private and 323 unverified instances out of 1490; later text describes a 152-task public…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.05405/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.05405/"
 last-updated: "2026-11-11"

@@ -1,6 +1,6 @@
 ---
 title: "Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image (2512.16899v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Multimodal RewardBench 2 (2512.16899v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2512.16899v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2512.16899v3/"
 ---

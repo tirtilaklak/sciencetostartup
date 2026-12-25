@@ -1,6 +1,6 @@
 ---
 title: "surge complexconstraints"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge complexconstraints: The ComplexConstraints README evaluates each prompt in a single completion without tools and grades criteria independently…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.complexconstraints/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.complexconstraints/"
 last-updated: "2026-11-12"

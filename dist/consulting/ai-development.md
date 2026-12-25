@@ -3,7 +3,7 @@ title: "AI development"
 description: "Build AI features around a real workflow. Define where the system should use a model and how to test its work before release."
 canonical: "https://sciencetostartup.com/consulting/ai-development/"
 url: "https://sciencetostartup.com/consulting/ai-development/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # AI *development*

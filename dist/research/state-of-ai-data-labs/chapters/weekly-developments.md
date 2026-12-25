@@ -39,6 +39,8 @@ Prepared 15 Nov 2026  Evidence snapshot 12 Nov 2026  Report research-2026-11-12.
 
 [Inspect coverage & evidence →](https://sciencetostartup.com/research/data/)
 
+This edition was published on 15 November 2026 (DOI [10.5281/zenodo.24249277](https://doi.org/10.5281/zenodo.24249277)). The paragraph below was written before publication. [The next edition date isn’t set](https://sciencetostartup.com/research/state-of-ai-data-labs/#next-edition).
+
 Method
 
 Edition status at this 12 November authoring receipt: prelaunch, bounded 416-identity eligible core frozen, archive not_published, DOI null and no published edition history. The proposed first edition is research-2026-11-12.1, edition date 12 November 2026, with the actual captured-source cutoff 2026-11-12T17:32:13.289438Z. A date and release identity do not establish publication. The first actual edition is intended as soon as all existing research, source, review, audit, privacy and technical gates pass under the authorized one-time launch calendar. Later comprehensive editions target Monday 09:00 America/Los_Angeles with the preceding Friday 17:00 captured-source cutoff. Daily preparation targets 16:00 Pacific. No capture, review or publication is backdated.
@@ -55,7 +57,7 @@ Source-backed finding
 
 The commercial event dates illustrate why review time must not become news time. Labelbox’s financing announcement is dated 14 October 2026; Proximal’s annualized-revenue announcement is dated 29 September 2026; Mercor’s 25 June investigation account describes a March 2026 LiteLLM incident. Their inclusion in this newly expanded preparation does not make them November events. The financing, annualization and incident qualifications remain part of the respective evidence records.
 
-Evidence: [candidate.cohort2.labelbox.financing](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort2.labelbox.financing), [repair.binding.v1.candidate.cohort4.proximal.annualized-revenue-disclosure](https://sciencetostartup.com/research/data/assertions/9/#assertion-repair.binding.v1.candidate.cohort4.proximal.annualized-revenue-disclosure), [candidate.supplier.mercor.incident](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.supplier.mercor.incident)
+Evidence: [Labelbox raises $100M+ Series E (14 Oct 2026)](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort2.labelbox.financing) · [Proximal: New Frontiers (checked 10 Nov 2026)](https://sciencetostartup.com/research/data/assertions/9/#assertion-repair.binding.v1.candidate.cohort4.proximal.annualized-revenue-disclosure) · [Mercor.io Corporation: Mercor Data Breach: Investigation Findings and Updates (25 Jun 2026)](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.supplier.mercor.incident)
 
 Method
 

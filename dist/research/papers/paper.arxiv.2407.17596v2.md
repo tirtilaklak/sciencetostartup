@@ -1,6 +1,6 @@
 ---
 title: "Quality Assured: Rethinking Annotation Strategies in Imaging AI (2407.17596v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Quality Assured (2407.17596v2): Three instruction conditions contain 168 words/seven slides, 446 words/ten slides and 961 words/16 slides with pictures."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.17596v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.17596v2/"
 last-updated: "2026-11-10"

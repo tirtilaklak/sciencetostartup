@@ -1,6 +1,6 @@
 ---
 title: "ToxicChat"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ToxicChat adds toxicity annotations to about 10K user prompts from the Vicuna demo through a human-AI collaborative annotation framework."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.toxicchat/"
 url: "https://sciencetostartup.com/research/datasets/dataset.toxicchat/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "nexdata product2236"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "nexdata product2236: Nexdata’s product 2236 page labels the collection as a paid dataset licensed for commercial use and offers sample/quote requests."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.nexdata.product2236/"
 url: "https://sciencetostartup.com/research/datasets/dataset.nexdata.product2236/"
 last-updated: "2026-11-12"

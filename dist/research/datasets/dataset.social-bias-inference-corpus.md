@@ -1,6 +1,6 @@
 ---
 title: "Social Bias Inference Corpus (SBIC)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Social Bias Inference Corpus (SBIC): SBIC reports 82.4% pairwise agreement and average Krippendorff alpha of 0.45."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.social-bias-inference-corpus/"
 url: "https://sciencetostartup.com/research/datasets/dataset.social-bias-inference-corpus/"
 last-updated: "2026-11-10"

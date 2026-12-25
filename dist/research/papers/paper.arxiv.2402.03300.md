@@ -1,6 +1,6 @@
 ---
 title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DeepSeekMath: Math-corpus decontamination removes segments matching benchmark 10-grams; shorter benchmark texts with at least three grams use exact…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.03300/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.03300/"
 last-updated: "2026-11-10"

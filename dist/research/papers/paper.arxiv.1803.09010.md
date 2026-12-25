@@ -1,6 +1,6 @@
 ---
 title: "Datasheets for Datasets"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Datasheets for Datasets: The questions and workflow were refined over roughly two years with multiple rounds of feedback."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1803.09010/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1803.09010/"
 last-updated: "2026-11-10"
@@ -44,7 +44,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.datasheets.development-process](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.paperfull.datasheets.development-process)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Subsequent paragraphs describe example datasheets, product teams, researcher/practitioner/policy comments and legal feedback; this is author-reported development, not a controlled effectiveness trial.
 
 Source records
@@ -68,7 +68,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.datasheets.documentation-mitigation-limit](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.paperfull.datasheets.documentation-mitigation-limit)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Creators cannot anticipate every use, demographic information may be unavailable, and documentation imposes time and organizational overhead.
 
 Source records
@@ -92,7 +92,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.datasheets.nonautomated-reflection](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.paperfull.datasheets.nonautomated-reflection)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This is a normative framework design objective, not evidence that all later datasheet tools or datasets follow it.
 
 Source records
@@ -116,7 +116,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.datasheets.updated-version-docs](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.paperfull.datasheets.updated-version-docs)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Dynamic datasets are identified as an implementation challenge. Dataset families and successive releases should retain separate documentation scope.
 
 Source records
@@ -140,7 +140,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.datasheets.worker-compensation-disclosure](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.paperfull.datasheets.worker-compensation-disclosure)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This is a recommended disclosure question. It does not establish participation, fair payment or a particular supplier contract for any dataset.
 
 Source records

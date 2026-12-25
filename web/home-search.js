@@ -5,7 +5,7 @@
   const $ = id => document.getElementById(id), dialog = $('home-search'), input = $('home-search-input'), results = $('home-search-results'), message = $('home-search-message');
   const config = JSON.parse($('home-config').textContent), search = globalThis.S2SSearch;
   const pageSize = 7, historyField = 's2sHomeSearchReturn';
-  let entries = null, pending = null, active = -1, shown = pageSize, generation = 0;
+  let entries = null, ordered = null, pending = null, active = -1, shown = pageSize, generation = 0;
   let exactIdentifiers = false, workTitles = new Set(), returnState = null;
   const content = dialog.querySelector('.site-search-content');
   const fallback = dialog.querySelector('.site-search-fallback');
@@ -67,6 +67,7 @@
         && /^\/(?!\/)[^\s\\]*$/u.test(row.href) && optionalStrings(row.aliases) && optionalStrings(row.identifiers);
       if (!Array.isArray(data.entries) || !data.entries.every(validRow) || !optionalStrings(data.workTitles)) throw new Error('Invalid search index');
       entries = data.entries.map(search.compile);
+      ordered = [...entries].sort((a, b) => search.compare(a.row, b.row, a.name, b.name));
       exactIdentifiers = entries.some(entry => entry.identifiers.length);
       workTitles = new Set((data.workTitles || []).map(search.normalize));
       return entries;
@@ -93,25 +94,30 @@
       dataset: 'Dataset', benchmark: 'Benchmark', report: 'Research report', workflow: 'Workflow',
       daily: 'Daily scan', data: 'Research data', review: 'Review log', market: 'Market',
       directory: 'Company directory', compare: 'Comparison', work: 'Work directory',
+      consulting: 'Consulting', site: 'This site',
     }[row.group] || 'Research';
   }
   function matchingEntries(raw, exact) {
-    if (exact) return entries.filter(entry => entry.identifiers.includes(exact));
-    return entries.map(entry => ({ ...entry, rank: search.rank(entry, raw) }))
-      .filter(entry => entry.rank >= 0)
-      .sort((a, b) => a.rank - b.rank || search.compare(a.row, b.row));
+    if (exact) return { matches: entries.filter(entry => entry.identifiers.includes(exact)), company: null };
+    const { matches, company } = search.find(ordered, raw), words = search.normalize(raw).split(' ');
+    // Pages about the publisher follow the guide's records unless the query is one of their names.
+    // Their words match from the start, so "Appen" does not find "happens".
+    const publisher = ({ entry, rank }) => rank && ['consulting', 'site'].includes(entry.row.group);
+    const found = matches.filter(match => !publisher(match) || words.every(word => (' ' + match.entry.text).includes(' ' + word)));
+    return { matches: [...found.filter(match => !publisher(match)), ...found.filter(publisher)].map(match => match.entry), company };
   }
-  function recordResult(entry, raw) {
-    const { row } = entry, alias = row.href.startsWith('/company/') ? search.matchedAlias(entry, raw) : '';
+  function recordResult(entry, raw, company) {
+    const { row } = entry, typed = entry === company?.entry ? company.label : raw;
+    const alias = row.href.startsWith('/company/') ? search.matchedAlias(entry, typed) : '';
     return { ...row, type: resultType(row), summary: alias ? 'Recorded alias: ' + alias + '. ' + row.summary : row.summary };
   }
   window.searchGuideRecords = async raw => {
     await load();
-    const matches = search.normalize(raw) ? matchingEntries(raw, exactIdentifiers ? search.identifier(raw) : '') : [];
+    const { matches, company } = search.normalize(raw) ? matchingEntries(raw, exactIdentifiers ? search.identifier(raw) : '') : { matches: [] };
     return {
       total: matches.length,
       results: matches.slice(0, pageSize).map(entry => {
-        const { name, type, summary, href } = recordResult(entry, raw);
+        const { name, type, summary, href } = recordResult(entry, raw, company);
         return { title: name, type, summary, url: new URL(href, location.origin).href };
       })
     };
@@ -232,7 +238,7 @@
     const raw = input.value, key = search.normalize(raw), hourly = search.hourlyWorkShortcut(raw);
     const exact = exactIdentifiers ? search.identifier(raw) : '';
     const selected = paging ? results.querySelector('[aria-selected=true]')?.getAttribute('href') : null;
-    const matches = exact || key ? matchingEntries(raw, exact) : entries.slice(0, pageSize);
+    const { matches, company } = exact || key ? matchingEntries(raw, exact) : { matches: entries.slice(0, pageSize) };
     const focused = document.activeElement;
     const focusedFallback = fallback?.contains(focused);
     const savedFallback = returnState?.focus === 'fallback' && canRestoreFocus()
@@ -243,12 +249,15 @@
       clearResults(); say('No matching research record for this identifier.'); return;
     }
     const visible = matches.slice(0, shown);
-    const rendered = visible.map(entry => recordResult(entry, raw));
+    const rendered = visible.map(entry => recordResult(entry, raw, company));
     const browseWork = key === 'paid work';
     if (!exact && !(browseWork && rendered.some(result => result.href === '/work/'))) {
-      const browse = !key || browseWork;
-      const work = hourly ? { ...hourly, type: 'Work search' } : { name: browse ? 'Browse paid work' : 'Find paid work matching “' + raw.trim() + '”', summary: 'Public listings, expert networks and requirements', type: 'Work search', href: search.workUrl(browse ? '' : raw) };
-      if (hourly || browseWork || search.isWorkQuery(raw, workTitles)) rendered.unshift(work);
+      // Paid work matches a company's own name, so "Mercor pay" carries only "Mercor". A recorded role title stays whole.
+      const named = workTitles.has(key) ? null : company;
+      const query = named ? (named.entry.row.paidWork ? named.label : '') : browseWork ? '' : raw;
+      const work = hourly ? { ...hourly, type: 'Work search' } : { name: query.trim() ? 'Find paid work matching “' + query.trim() + '”' : 'Browse paid work', summary: 'Public listings, expert networks and requirements', type: 'Work search', href: search.workUrl(query) };
+      if (named?.work) rendered.splice(1, 0, work);
+      else if (!named && (hourly || browseWork || search.isWorkQuery(raw, workTitles))) rendered.unshift(work);
       else rendered.push(work);
     }
     results.innerHTML = rendered.map(option).join('');
@@ -259,6 +268,7 @@
     if (exact) say(`Showing ${visible.length} of ${matches.length} matching research ${matches.length === 1 ? 'record' : 'records'}.`);
     else if (hourly) say('The first result opens Work with the Hourly filter selected.');
     else if (!key) say('Search research or companies and their products. Try a role or skill for paid work.');
+    else if (company?.close) say(`No exact match for “${raw.trim()}”. Showing close matches.`);
     else if (matches.length) say(`Showing ${visible.length} of ${matches.length} matching guide records. Paid work uses its own listing filters.`);
     else say('No recorded guide matches. You can search paid work or browse all companies.');
     if (focusedFallback) focused.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });

@@ -35,6 +35,30 @@ class NativeSearchTests(unittest.TestCase):
             self.assertNotIn('src="/search-core.js"', delivered)
         self.assertEqual(optional_script_source(ROOT, 'home-runtime.js'), (ROOT / 'web/home-runtime.js').read_text())
 
+    @unittest.skipUnless(shutil.which('node'), 'node is not installed')
+    def test_native_filters_choose_the_same_records_as_the_full_data(self):
+        work = json.loads((ROOT / 'data/work-routes.json').read_text())
+        script = (ROOT / 'web/search-core.js').read_text() + '\n' + (ROOT / 'web/work-core.js').read_text() + """
+const assert = require('node:assert/strict');
+const { full, native } = JSON.parse(require('node:fs').readFileSync(0));
+const choices = {
+  pay: ['hourly', 'task', 'yearly', 'monthly', 'numeric', 'undisclosed'],
+  kind: ['named', 'programs', 'boards', 'outside', 'closed'],
+  type: ['contract', 'employment', 'fellowship', 'bounty', 'study', 'varies', 'unknown'],
+  arrangement: ['remote', 'onsite', 'varies'],
+};
+const ids = (rows, criteria) => S2SWork.select(rows, S2SWork.normalizeCriteria(criteria), () => '').map(row => row.id);
+for (const [key, values] of Object.entries(choices)) for (const value of values) {
+  assert.deepEqual(ids(native, { [key]: value }), ids(full, { [key]: value }), key + ' ' + value);
+}
+const unlisted = ids(native, { pay: 'undisclosed' });
+assert.ok(unlisted.length);
+for (const id of ['handshake_ai.work.ai-program', 'labelbox.work.expert-network']) assert.ok(!unlisted.includes(id), id);
+"""
+        rows = {'full': work['routes'], 'native': work_native_selection(work, {})}
+        result = subprocess.run([shutil.which('node'), '-e', script], input=json.dumps(rows), text=True, capture_output=True, cwd=ROOT, timeout=30)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_native_metadata_keeps_aliases_and_previous_visible_record_selectors(self):
         data = json.loads((ROOT / 'data/canonical.json').read_text())
         editorial = json.loads((ROOT / 'data/editorial.json').read_text())

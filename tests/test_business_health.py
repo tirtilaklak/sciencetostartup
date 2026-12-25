@@ -183,6 +183,22 @@ class BusinessHealthTests(unittest.TestCase):
         bad = copy.deepcopy(self.health)
         bad["profile_finance"]["benchflow"]["headline"]["receipt_sha256"] = "invalid"
         mutations.append(("BenchFlow post date without review receipt", bad))
+        for company, field, value in (
+                ("prime_intellect", "source_id", "prime_intellect.source.p3"),
+                ("prime_intellect", "source_url", "https://www.primeintellect.ai/blog/series-a"),
+                ("prime_intellect", "amount", 130_000_000),
+                ("prime_intellect", "evidence_date", "2026-10-12"),
+                ("prime_intellect", "leads_citation", False),
+                ("terac", "amount", 9_000_000),
+                ("terac", "source_url", "https://terac.com/blog/terac-x-berkeley-ai-hackathon"),
+                ("terac", "source_accessed_on", "2026-10-12"),
+                ("terac", "evidence_date", "2026-12-25"),
+                ("terac", "source_published_on", "2026-06-18"),
+                ("terac", "receipt_sha256", "0" * 64),
+                ("terac", "leads_citation", True)):
+            bad = copy.deepcopy(self.health)
+            bad["profile_finance"][company]["headline"][field] = value
+            mutations.append((company + " financing changes " + field, bad))
         bad = copy.deepcopy(self.health)
         next(row for row in bad["observations"] if row["id"] == "rws_trainai.claim.growth_metrics-0.metric-0")["scope_label"] = "Whole company"
         mutations.append(("RWS observation omits the parent group", bad))
@@ -218,8 +234,8 @@ class BusinessHealthTests(unittest.TestCase):
 
     def test_profile_finance_dates_and_totals_keep_their_source_roles(self):
         finance = self.health["profile_finance"]
-        self.assertEqual(len(finance), 7)
-        self.assertEqual(sum(len(row["preserved_metric_rows"]) for row in finance.values()), 28)
+        self.assertEqual(len(finance), 9)
+        self.assertEqual(sum(len(row["preserved_metric_rows"]) for row in finance.values()), 43)
         self.assertEqual([company for company, row in finance.items() if row["compare_projection"] == "parent_scope"], ["rws_trainai"])
         polymath = finance["polymath_ai_labs"]
         self.assertIsNone(polymath["headline"])
@@ -239,6 +255,17 @@ class BusinessHealthTests(unittest.TestCase):
         self.assertEqual(benchflow["evidence_date"], "2025-02-11")
         self.assertEqual(benchflow["source_accessed_on"], "2026-10-12")
         self.assertEqual(benchflow["source_checked_on"], "2026-11-22")
+        prime = finance["prime_intellect"]["headline"]
+        self.assertEqual((prime["amount"], prime["source_id"], prime["evidence_date"]), (1_000_000_000, "prime_intellect.source.p4", "2026-07-08"))
+        self.assertIn("www.cooley.com", prime["source_url"])
+        self.assertTrue(prime["leads_citation"])
+        self.assertEqual([company for company, row in finance.items() if (row["headline"] or {}).get("leads_citation")], ["prime_intellect"])
+        terac = finance["terac"]
+        self.assertEqual((terac["headline"]["amount"], terac["headline"]["source_url"], terac["headline"]["source_accessed_on"]),
+                         (16_000_000, "https://terac.com/about", "2026-12-25"))
+        self.assertIsNone(terac["headline"]["evidence_date"], "The page gives no date for its total")
+        self.assertEqual(terac["archived_record"], "terac.claim.total_funding.metric-0")
+        self.assertEqual(self.metrics[terac["archived_record"]]["value"], 9_000_000)
         a_team = profile_finance_claim_context(finance["a-team"])["a-team.claim.total_funding"]
         self.assertEqual((a_team["record_id"], a_team["label"]), ("a-team.claim.total_funding.metric-0", "Funding claimed"))
         self.assertIsNone(a_team["evidence_date"])

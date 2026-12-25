@@ -1,6 +1,6 @@
 ---
 title: "ple"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PLE’s co-authored route starts from engineers’ structured seed briefs, uses Creator and Solver agents to construct and challenge environments…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.ple/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.ple/"
 last-updated: "2026-11-12"

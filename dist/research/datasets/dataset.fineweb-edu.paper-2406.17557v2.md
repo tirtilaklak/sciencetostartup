@@ -1,6 +1,6 @@
 ---
 title: "FineWeb-Edu as described in 2406.17557v2"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "FineWeb-Edu as described in 2406.17557v2: The FineWeb-Edu classifier is trained on 410,000 model-scored pages, with 50,000 held out for validation…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.fineweb-edu.paper-2406.17557v2/"
 url: "https://sciencetostartup.com/research/datasets/dataset.fineweb-edu.paper-2406.17557v2/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.synthetic-classifier-groundtruth](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.paperfull.fineweb.synthetic-classifier-groundtruth)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - A linear regressor uses frozen Snowflake-arctic-embed-m representations; score threshold 3 is selected. The reported F1 validates agreement with Llama annotations, not agreement with independent human educators.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.synthetic-educational-labels](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.paperfull.fineweb.synthetic-educational-labels)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - These are synthetic model annotations. The educational rubric emphasizes primary/grade-school content; no human labelling vendor is established by this step.
 
 Source records

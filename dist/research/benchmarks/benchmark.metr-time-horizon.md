@@ -1,6 +1,6 @@
 ---
 title: "METR software-task time-horizon evaluation protocol"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "METR software-task time-horizon evaluation protocol: The TH1.1 release reports a post-2023 time-horizon doubling estimate of 130.8 days versus 165.3 days…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.metr-time-horizon/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.metr-time-horizon/"
 last-updated: "2026-11-12"

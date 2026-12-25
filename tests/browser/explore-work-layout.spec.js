@@ -5,7 +5,7 @@ const firstHourlyRole = 'afterquery.work.world-models';
 
 test('Explore Work keeps the result count and controls readable at narrow widths', async ({ page }) => {
   const widths = [320, 360, 390, 480, 540, 600, 700, 844];
-  for (const [fragment, label] of [['work', /^\d+ records/], ['work?q=India', 'No recorded matches']]) {
+  for (const [fragment, label] of [['work', /^\d+ records/], ['work?q=Iceland', 'No recorded matches']]) {
     await page.goto('/explore/#' + fragment);
     await expect(page.locator('#work-count')).toHaveText(label);
     for (const width of widths) {

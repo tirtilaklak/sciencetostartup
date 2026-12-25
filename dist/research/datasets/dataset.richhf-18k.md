@@ -1,6 +1,6 @@
 ---
 title: "RichHF-18K"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RichHF-18K reports 17,760 TensorFlow Examples: 15,810 training, 995 development and 955 test."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.richhf-18k/"
 url: "https://sciencetostartup.com/research/datasets/dataset.richhf-18k/"
 last-updated: "2026-11-10"

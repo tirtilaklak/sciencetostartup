@@ -1,6 +1,6 @@
 ---
 title: "Enabling Large Language Models to Generate Text with Citations (2305.14627v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Enabling Large Language Models to Generate Text with Citations (2305.14627v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.14627v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.14627v2/"
 ---

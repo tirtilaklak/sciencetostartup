@@ -1,6 +1,6 @@
 ---
 title: "MathVista"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MathVista: The official MathVista pipeline generates responses, extracts short answers using an LLM such as GPT-4, then calculates scores."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.mathvista/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.mathvista/"
 last-updated: "2026-11-10"

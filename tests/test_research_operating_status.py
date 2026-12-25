@@ -14,12 +14,17 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from jsonschema import Draft202012Validator
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import research_edition_replay as replay
 import research_operating_status as operating
 
 NOW = datetime(2026, 11, 16, 18, tzinfo=timezone.utc)
+CHRISTMAS = datetime(2026, 12, 25, 10, tzinfo=timezone.utc)
+MISSED = ["2026-11-16", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-14", "2026-12-21"]
+SCHEMA = json.loads((ROOT / "schema/research-operating-status.schema.json").read_text())
 
 
 def synthetic_context(root):
@@ -43,6 +48,13 @@ def synthetic_status(**changes):
         "observed_on": "2026-11-16T17:10:00Z", "published_source_sha256": "a" * 64,
         "current_release_id": "SYNTHETIC-NEVER-PUBLISHED", "current_edition_date": "2026-11-12",
         "next_edition_date": "2026-11-16", "reason_codes": ["research_review"]}
+    return {**value, **changes}
+
+
+def unscheduled_status(**changes):
+    value = {**synthetic_status(), "schema_version": operating.UNSCHEDULED_VERSION, "state": "unscheduled",
+             "observed_on": "2026-12-25T09:00:00Z", "next_edition_date": None, "missed_edition_dates": MISSED,
+             "reason_codes": ["research_review", "source_checks", "publishing_paused"]}
     return {**value, **changes}
 
 
@@ -275,12 +287,126 @@ class OperatingStatusTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             operating.load_operating_status(self.root, self.context, now=NOW)
 
+    def test_open_notice_names_the_missed_mondays_and_every_reason(self):
+        status = self.validate(unscheduled_status(), now=CHRISTMAS)
+        html = operating.operating_status_notice({operating.CONTEXT_KEY: status})
+        parsed = VisibleText(html)
+        self.assertEqual("".join(parsed.text),
+            "As of 25 December 2026, the next edition date isn’t set, and we have missed six Monday editions: "
+            "16, 23, and 30 November, and 7, 14, and 21 December. "
+            "The research review and source checks aren’t finished. "
+            "New editions are also on hold until we fix our publishing tool."
+            "For individual papers and company news, see the Daily scan.")
+        self.assertNotIn("details", parsed.tags)
+        self.assertTrue(html.startswith('<section class="r-callout r-operating-status" id="next-edition" aria-label="Next edition">'))
+        self.assertIn('<time datetime="2026-12-25T09:00:00Z">25 December 2026</time>', html)
+        self.assertIn('<a href="/daily/">Daily scan</a>', html)
+        self.assertEqual(html, operating.operating_status_notice({
+            operating.CONTEXT_KEY: self.validate(unscheduled_status(), now=datetime(2027, 3, 1, tzinfo=timezone.utc))}))
+
+    def test_open_notice_wording_follows_the_recorded_dates_and_reasons(self):
+        def text(**changes):
+            status = self.validate(unscheduled_status(**changes), now=datetime(2027, 2, 1, tzinfo=timezone.utc))
+            return "".join(VisibleText(operating.operating_status_notice({operating.CONTEXT_KEY: status})).text)
+        one = text(observed_on="2026-11-16T17:00:00Z", missed_edition_dates=MISSED[:1], reason_codes=["publishing_paused"])
+        self.assertIn("As of 16 November 2026, the next edition date isn’t set, and we have missed one Monday edition: "
+                      "16 November. New editions are on hold until we fix our publishing tool.", one)
+        two = text(observed_on="2026-11-23T17:00:00Z", missed_edition_dates=MISSED[:2], reason_codes=["research_review"])
+        self.assertIn("missed two Monday editions: 16 and 23 November. The research review isn’t finished.For", two)
+        self.assertNotIn("on hold", two)
+        year = text(observed_on="2027-01-05T09:00:00Z", missed_edition_dates=[*MISSED, "2026-12-28", "2027-01-04"],
+                    reason_codes=["technical_checks", "source_checks", "publication_preparation"])
+        self.assertIn("missed eight Monday editions: 16, 23, and 30 November 2026; 7, 14, 21, and 28 December 2026; "
+                      "and 4 January 2027. The final publication preparation, source checks, and final file and website "
+                      "checks aren’t finished.", year)
+
+    def test_missed_dates_must_be_every_passed_monday_and_nothing_else(self):
+        for missed in ([], MISSED[:-1], MISSED[1:], [*MISSED, "2026-12-28"], [*MISSED, MISSED[-1]], MISSED[::-1],
+                       ["2026-11-17", *MISSED[1:]], [MISSED[0], *MISSED[2:]], tuple(MISSED), "2026-11-16", None, True,
+                       [*MISSED[:-1], 20261221], [*MISSED[:-1], "2026-12-21T09:00:00Z"]):
+            with self.subTest(missed=missed), self.assertRaises(ValueError):
+                self.validate(unscheduled_status(missed_edition_dates=missed), now=CHRISTMAS)
+        monday = [*MISSED, "2026-12-28"]
+        late = datetime(2027, 1, 1, tzinfo=timezone.utc)
+        self.assertEqual(len(self.validate(unscheduled_status(observed_on="2026-12-28T17:00:00Z",
+            missed_edition_dates=monday), now=late).missed_edition_dates), 7)
+        with self.assertRaises(ValueError):
+            self.validate(unscheduled_status(observed_on="2026-12-28T16:59:59Z", missed_edition_dates=monday), now=late)
+
+    def test_unscheduled_status_keeps_every_binding_reason_and_clock_check(self):
+        variants = [dict(next_edition_date="2026-12-28"), dict(next_edition_date=""), dict(state="held"),
+                    dict(state="preparing"), dict(reason_codes=[]), dict(reason_codes=["person@example.invalid"]),
+                    dict(reason_codes=["publishing_paused", "publishing_paused"]), dict(reason_codes=True),
+                    dict(note="Private contact"), dict(current_release_id="SYNTHETIC-NEW-EDITION"),
+                    dict(current_edition_date="2026-11-13"), dict(published_source_sha256="c" * 64),
+                    dict(observed_on="2026-12-25T10:00:01Z"), dict(observed_on="2026-12-25T09:00:00"),
+                    dict(observed_on="2026-11-16T16:59:59Z", missed_edition_dates=[]),
+                    dict(schema_version=operating.VERSION), dict(schema_version="research-operating-status-v3")]
+        for changes in variants:
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                self.validate(unscheduled_status(**changes), now=CHRISTMAS)
+        value = unscheduled_status()
+        del value["missed_edition_dates"]
+        with self.assertRaises(ValueError):
+            self.validate(value, now=CHRISTMAS)
+        for changes in (dict(reason_codes=["publishing_paused"]), dict(missed_edition_dates=MISSED[:1]),
+                        dict(next_edition_date=None), dict(state="unscheduled")):
+            with self.subTest(version_1=changes), self.assertRaises(ValueError):
+                self.validate(synthetic_status(**changes))
+        with self.assertRaises(ValueError):
+            operating.operating_status_notice({operating.CONTEXT_KEY: unscheduled_status()})
+
     def test_source_schema_has_same_exact_fields_and_reason_enums(self):
-        schema = json.loads((ROOT / "schema/research-operating-status.schema.json").read_text())
-        self.assertEqual(set(schema["required"]), operating.FIELDS)
-        self.assertEqual(set(schema["properties"]), operating.FIELDS)
-        self.assertFalse(schema["additionalProperties"])
-        self.assertEqual(set(schema["properties"]["reason_codes"]["items"]["enum"]), set(operating.REASONS))
+        self.assertEqual(SCHEMA["oneOf"], [{"$ref": "#/$defs/scheduled"}, {"$ref": "#/$defs/unscheduled"}])
+        for name, version in (("scheduled", operating.VERSION), ("unscheduled", operating.UNSCHEDULED_VERSION)):
+            schema, (fields, states, reasons) = SCHEMA["$defs"][name], operating.CONTRACTS[version]
+            with self.subTest(version=version):
+                self.assertEqual(schema["properties"]["schema_version"], {"const": version})
+                self.assertEqual(set(schema["required"]), fields)
+                self.assertEqual(set(schema["properties"]), fields)
+                self.assertFalse(schema["additionalProperties"])
+                state = schema["properties"]["state"]
+                self.assertEqual(set(state.get("enum", [state.get("const")])), states)
+                self.assertEqual(set(schema["properties"]["reason_codes"]["items"]["enum"]), reasons)
+                self.assertEqual(schema["properties"]["reason_codes"]["maxItems"], len(reasons))
+        self.assertEqual(operating.CONTRACTS[operating.VERSION],
+                         (operating.FIELDS, {"held", "preparing"}, set(operating.REASONS)))
+        self.assertEqual(operating.UNSCHEDULED_REASONS - set(operating.REASONS), {"publishing_paused"})
+
+    def test_schema_and_code_accept_and_refuse_the_same_shapes(self):
+        Draft202012Validator.check_schema(SCHEMA)
+        schema = Draft202012Validator(SCHEMA)
+        preparing = synthetic_status(state="preparing", observed_on="2026-11-15T17:00:00Z", reason_codes=[])
+        for value in (synthetic_status(), preparing, unscheduled_status()):
+            with self.subTest(accepted=value):
+                self.assertEqual(list(schema.iter_errors(value)), [])
+                self.validate(value, now=CHRISTMAS)
+        refused = [synthetic_status(reason_codes=[]), {**preparing, "reason_codes": ["source_checks"]},
+                   synthetic_status(reason_codes=["publishing_paused"]), synthetic_status(next_edition_date=None),
+                   synthetic_status(missed_edition_dates=MISSED[:1]), synthetic_status(state="unscheduled"),
+                   unscheduled_status(reason_codes=[]), unscheduled_status(reason_codes=["other"]),
+                   unscheduled_status(next_edition_date="2026-12-28"), unscheduled_status(missed_edition_dates=[]),
+                   unscheduled_status(missed_edition_dates=[MISSED[0], MISSED[0]]), unscheduled_status(state="held"),
+                   unscheduled_status(note="free text"), unscheduled_status(observed_on="2026-12-25")]
+        for value in refused:
+            with self.subTest(refused=value):
+                self.assertNotEqual(list(schema.iter_errors(value)), [])
+                with self.assertRaises(ValueError):
+                    self.validate(value, now=CHRISTMAS)
+
+    def test_source_file_satisfies_the_schema_and_every_date_and_reason_rule(self):
+        path = ROOT / operating.STATUS_PATH
+        if not path.exists():
+            return  # Absence is a valid state: no notice.
+        value = json.loads(path.read_text())
+        self.assertEqual(list(Draft202012Validator(SCHEMA).iter_errors(value)), [])
+        context = copy.deepcopy(self.context)
+        context["report"].update(release_id=value["current_release_id"], edition_date=value["current_edition_date"])
+        context[replay.MARKER]["release_id"] = context[replay.SOURCE_LEDGER][0]["release_id"] = value["current_release_id"]
+        context[replay.SOURCE_MARKER]["sha256"] = value["published_source_sha256"]
+        for receipt in (context["report"]["archive"], context[replay.MARKER]["archive_receipt"]):
+            receipt["release_id"] = value["current_release_id"]
+        self.validate(value, context=context, now=datetime.now(timezone.utc))
 
 
 if __name__ == "__main__":

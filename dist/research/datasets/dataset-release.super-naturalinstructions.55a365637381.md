@@ -1,6 +1,6 @@
 ---
 title: "Super-NaturalInstructions documentation snapshot allenai/natural-instructions @ 55a365637381"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: Natural Instructions documents a community effort to create tasks and natural-language definitions/instructions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.super-naturalinstructions.55a365637381/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.super-naturalinstructions.55a365637381/"
 last-updated: "2026-11-10"

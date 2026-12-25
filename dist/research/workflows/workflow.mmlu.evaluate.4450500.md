@@ -1,6 +1,6 @@
 ---
 title: "MMLU evaluate.py workflow at creator repository commit 4450500"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MMLU evaluate.py workflow at creator repository commit 4450500: At creator repository commit 4450500f923c49f1fb1dd3d99108a0bd9717b660, evaluate.py…"
 canonical: "https://sciencetostartup.com/research/workflows/workflow.mmlu.evaluate.4450500/"
 url: "https://sciencetostartup.com/research/workflows/workflow.mmlu.evaluate.4450500/"
 last-updated: "2026-11-10"

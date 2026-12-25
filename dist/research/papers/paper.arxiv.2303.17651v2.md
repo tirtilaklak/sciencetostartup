@@ -1,6 +1,6 @@
 ---
 title: "Self-Refine: Iterative Refinement with Self-Feedback (2303.17651v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Self-Refine (2303.17651v2): The reported blind human A/B evaluation is conducted by the paper authors; Table 6 describes 150 examples for each evaluated…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2303.17651v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2303.17651v2/"
 last-updated: "2026-11-10"

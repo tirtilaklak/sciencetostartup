@@ -1,6 +1,6 @@
 ---
 title: "SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE Atlas describes professional software engineers creating tasks and reference solutions, review by an independent quality-control team…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.08366/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.08366/"
 last-updated: "2026-11-12"

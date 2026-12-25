@@ -1,6 +1,6 @@
 ---
 title: "Inverse Scaling: When Bigger Isn't Better"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Inverse scaling can reverse into U-shaped scaling, and some tasks show inverted-U trends or multiple reversals through training; the authors cannot…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2306.09479/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2306.09479/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2306.09479
 Permanent record ID: [mandatory2.claim.arxiv.2306.09479.limitation](https://sciencetostartup.com/research/data/assertions/e/#assertion-mandatory2.claim.arxiv.2306.09479.limitation)
 
 - Applies to the pinned primary version 2306.09479v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2306.09479
 Permanent record ID: [mandatory2.claim.arxiv.2306.09479.method](https://sciencetostartup.com/research/data/assertions/2/#assertion-mandatory2.claim.arxiv.2306.09479.method)
 
 - Applies to the pinned primary version 2306.09479v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2306.09479
 Permanent record ID: [mandatory2.claim.arxiv.2306.09479.provenance](https://sciencetostartup.com/research/data/assertions/c/#assertion-mandatory2.claim.arxiv.2306.09479.provenance)
 
 - Applies to the pinned primary version 2306.09479v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2306.09479
 Permanent record ID: [mandatory2.claim.arxiv.2306.09479.result](https://sciencetostartup.com/research/data/assertions/1/#assertion-mandatory2.claim.arxiv.2306.09479.result)
 
 - Applies to the pinned primary version 2306.09479v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

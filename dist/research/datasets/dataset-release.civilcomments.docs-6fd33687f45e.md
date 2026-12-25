@@ -1,6 +1,6 @@
 ---
 title: "Civil Comments / Jigsaw toxicity annotations documentation-bound manifestation @ f2970eb3a5577745"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The Civil Comments HF basic-label card lists 1,804,874 train, 97,320 validation and 97,320 test examples."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.civilcomments.docs-6fd33687f45e/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.civilcomments.docs-6fd33687f45e/"
 last-updated: "2026-11-10"

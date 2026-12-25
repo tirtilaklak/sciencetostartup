@@ -1,6 +1,6 @@
 ---
 title: "ScienceWorld: Is your Agent Smarter than a 5th Grader? (2203.07540v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ScienceWorld (2203.07540v1): The study reports all agent results using easy-mode simplifications and provides gold trajectories from thirty hand-coded…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2203.07540v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2203.07540v1/"
 last-updated: "2026-11-10"

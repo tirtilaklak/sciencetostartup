@@ -1,6 +1,6 @@
 ---
 title: "Bespoke-Stratos"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Bespoke-Stratos: The Stratos-17k card declares Apache-2.0 for its dataset release."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.bespoke-stratos/"
 url: "https://sciencetostartup.com/research/datasets/dataset.bespoke-stratos/"
 last-updated: "2026-11-12"

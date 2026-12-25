@@ -1,6 +1,6 @@
 ---
 title: "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RE-Bench: The authors report o1-preview with AIDE matching the 36th percentile of human experts in their best-of-k comparison."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2411.15114/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2411.15114/"
 last-updated: "2026-11-10"

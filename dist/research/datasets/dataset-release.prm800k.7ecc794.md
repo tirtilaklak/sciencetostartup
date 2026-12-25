@@ -1,6 +1,6 @@
 ---
 title: "PRM800K creator documentation at 7ecc794"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PRM800K creator documentation at 7ecc794: The repository documents a nonstandard MATH split adding 4,500 original test problems to training…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.prm800k.7ecc794/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.prm800k.7ecc794/"
 last-updated: "2026-11-10"

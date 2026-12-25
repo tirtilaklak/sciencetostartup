@@ -1,6 +1,6 @@
 ---
 title: "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks (2103.14749v4)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The paper cautions that even unanimous five-worker corrections can be wrong. Its corrected-accuracy experiments remove unknown-label cases…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2103.14749v4/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2103.14749v4/"
 last-updated: "2026-11-10"

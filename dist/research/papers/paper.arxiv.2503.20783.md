@@ -1,6 +1,6 @@
 ---
 title: "Understanding R1-Zero-Like Training: A Critical Perspective"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Understanding R1-Zero-Like Training: Dr. GRPO replaces response-dependent loss normalization with a constant and uses a Monte Carlo return baseline…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.20783/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.20783/"
 last-updated: "2026-11-10"

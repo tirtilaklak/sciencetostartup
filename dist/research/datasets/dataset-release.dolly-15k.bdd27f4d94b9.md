@@ -1,6 +1,6 @@
 ---
 title: "Databricks Dolly 15k documentation snapshot databricks/databricks-dolly-15k @ bdd27f4d94b9"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The Dolly card describes more than 15,000 records across eight instruction categories."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.dolly-15k.bdd27f4d94b9/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.dolly-15k.bdd27f4d94b9/"
 last-updated: "2026-11-10"

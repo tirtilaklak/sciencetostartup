@@ -1,6 +1,6 @@
 ---
 title: "SUPERChem: A Multimodal Reasoning Benchmark in Chemistry"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SUPERChem: The SUPERChem acknowledgments name Center of Mass Educational Tech. Co. Ltd. among educational platforms that contributed original problems…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2512.01274/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2512.01274/"
 last-updated: "2026-11-12"

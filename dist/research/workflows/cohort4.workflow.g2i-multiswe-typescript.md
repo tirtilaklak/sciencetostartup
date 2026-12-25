@@ -1,6 +1,6 @@
 ---
 title: "G2i Multi-SWE-bench TypeScript verification workflow"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "G2i Multi-SWE-bench TypeScript verification workflow: G2i annotated for this workflow."
 canonical: "https://sciencetostartup.com/research/workflows/cohort4.workflow.g2i-multiswe-typescript/"
 url: "https://sciencetostartup.com/research/workflows/cohort4.workflow.g2i-multiswe-typescript/"
 last-updated: "2026-11-10"

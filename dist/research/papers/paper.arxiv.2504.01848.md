@@ -1,6 +1,6 @@
 ---
 title: "PaperBench: Evaluating AI's Ability to Replicate AI Research"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PaperBench: Claude 3.5 Sonnet with BasicAgent obtains a mean Replication Score of 21.0% ± 0.8 standard error."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.01848/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.01848/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "SWE-bench evaluation workflow at repository commit 02e7a74"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE-bench evaluation workflow at repository commit 02e7a74: The harness applies model patches in Docker, runs repository tests and separately records…"
 canonical: "https://sciencetostartup.com/research/workflows/workflow.swebench.harness.02e7a74/"
 url: "https://sciencetostartup.com/research/workflows/workflow.swebench.harness.02e7a74/"
 last-updated: "2026-11-10"

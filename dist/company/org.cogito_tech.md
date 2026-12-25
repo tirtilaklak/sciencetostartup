@@ -1,6 +1,6 @@
 ---
 title: "Cogito Tech"
-description: "Approved public research evidence and its qualifications."
+description: "Cogito Tech: Cogito offers customized annotation workflows with project-specific quality checks, labeling schemes and reviewer trees."
 canonical: "https://sciencetostartup.com/company/org.cogito_tech/"
 url: "https://sciencetostartup.com/company/org.cogito_tech/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Cogito offers customized annotation workflows with project-specific quality chec
 
 [Read finding](https://sciencetostartup.com/company/org.cogito_tech/#assertion-candidate.cohort6.cogito_tech.custom-review-workflows)
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://www.cogitotech.com/)
 
@@ -78,25 +78,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.cogito_tech.custom-review-workflows](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort6.cogito_tech.custom-review-workflows)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Evidence is the exact saved official web.run extracted-page snapshot; origin HTML and live HTTP status were not exposed.
 
-Source records
+Sources
 
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.cogito_tech.custom-review-workflows) Locator: text/cogito_tech-web-content.txt:L271-L273; complete support span; concise quotation UTF-8 character offsets \[18785,18799)
+- [Data Annotation and Labeling Services for Enterprise AI Models](https://www.cogitotech.com/data-labeling/) Cogito Tech · Checked 10 Nov 2026
 
   > reviewer trees
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort6.cogito_tech.custom-review-workflows)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -116,26 +107,17 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.cogito_tech.human-quality-roles](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort6.cogito_tech.human-quality-roles)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - No workforce size, pay, audit or project-level performance is inferred.
 - Evidence is the exact saved official web.run extracted-page snapshot; origin HTML and live HTTP status were not exposed.
 
-Source records
+Sources
 
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.cogito_tech.human-quality-roles) Locator: text/cogito_tech-web-content.txt:L195-L198; complete support span; concise quotation UTF-8 character offsets \[12754,12765)
+- [Data Annotation and Labeling Services for Enterprise AI Models](https://www.cogitotech.com/data-labeling/) Cogito Tech · Checked 10 Nov 2026
 
   > skilled QCs
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort6.cogito_tech.human-quality-roles)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -155,25 +137,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.cogito_tech.llm-response-feedback](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.cogito_tech.llm-response-feedback)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Evidence is the exact saved official web.run extracted-page snapshot; origin HTML and live HTTP status were not exposed.
 
-Source records
+Sources
 
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/8/#source-cohort6.source.cogito_tech.llm-response-feedback) Locator: text/cogito_tech-web-content.txt:L122-L123; complete support span; concise quotation UTF-8 character offsets \[6614,6629)
+- [Data Annotation and Labeling Services for Enterprise AI Models](https://www.cogitotech.com/data-labeling/) Cogito Tech · Checked 10 Nov 2026
 
   > expert-verified
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.cogito_tech.llm-response-feedback)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -193,26 +166,17 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.cogito_tech.managed-multimodal-annotation](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort6.cogito_tech.managed-multimodal-annotation)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Exact official web.run extraction is pinned; direct origin HTML retrieval ended with RemoteDisconnected (connection closed without response).
 - Evidence is the exact saved official web.run extracted-page snapshot; origin HTML and live HTTP status were not exposed.
 
-Source records
+Sources
 
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/2/#source-cohort6.source.cogito_tech.managed-multimodal-annotation) Locator: text/cogito_tech-web-content.txt:L103-L120; complete support span; concise quotation UTF-8 character offsets \[4446,4462)
+- [Data Annotation and Labeling Services for Enterprise AI Models](https://www.cogitotech.com/data-labeling/) Cogito Tech · Checked 10 Nov 2026
 
   > expertly managed
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-revision002-f1c8af05-42b9-4981-98df-d97ebf99b034
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-revision2-source-verifier-0ee12aeb-3ed3-4a34-9d07-638f7cb6fa84
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort6.cogito_tech.managed-multimodal-annotation)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -232,33 +196,21 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.cogito_tech.published-operator](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.cogito_tech.published-operator)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Website disclosure from exact web extraction; current ownership and customer contracting terms are not independently established.
 - Evidence is the exact saved official web.run extracted-page snapshot; origin HTML and live HTTP status were not exposed.
 
-Source records
+Sources
 
-- [Register Now - Cogitotech (https://www.cogitotech.com/register-now/)](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.cogito_tech.published-operator) Locator: text/cogito_tech-web-01.txt:L111-L115; complete support span; concise quotation UTF-8 character offsets \[3787,3803)
+- [Register Now - Cogitotech](https://www.cogitotech.com/register-now/) Cogito Tech · Checked 10 Nov 2026
 
   > Cogito Tech LLC.
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.cogito_tech.published-operator)
 
 **Sources**
 
 ## Connected evidence
 
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.cogito_tech.custom-review-workflows)
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.cogito_tech.human-quality-roles)
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/8/#source-cohort6.source.cogito_tech.llm-response-feedback)
-- [Data Annotation and Labeling Services for Enterprise AI Models (https://www.cogitotech.com/data-labeling/)](https://sciencetostartup.com/research/data/sources/2/#source-cohort6.source.cogito_tech.managed-multimodal-annotation)
-- [Register Now - Cogitotech (https://www.cogitotech.com/register-now/)](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.cogito_tech.published-operator)
+- [Data Annotation and Labeling Services for Enterprise AI Models](https://www.cogitotech.com/data-labeling/) Cogito Tech · Checked 10 Nov 2026
+- [Register Now - Cogitotech](https://www.cogitotech.com/register-now/) Cogito Tech · Checked 10 Nov 2026

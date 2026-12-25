@@ -1,6 +1,6 @@
 ---
 title: "TabMWP"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TabMWP creators describe a new dataset containing 38,431 tabular math word problems."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.tabmwp/"
 url: "https://sciencetostartup.com/research/datasets/dataset.tabmwp/"
 last-updated: "2026-11-10"

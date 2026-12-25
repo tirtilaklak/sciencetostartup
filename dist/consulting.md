@@ -3,7 +3,7 @@ title: "AI implementation and workflow automation"
 description: "ScienceToStartup LLC builds software and automates workflows. Our $7,500 AI Acceptance Review tests up to 30 scenarios before release."
 canonical: "https://sciencetostartup.com/consulting/"
 url: "https://sciencetostartup.com/consulting/"
-last-updated: "2026-12-17"
+last-updated: "2026-12-25"
 ---
 
 # AI implementation *and workflow automation*

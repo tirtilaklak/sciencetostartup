@@ -1,6 +1,6 @@
 ---
 title: "Shrinking the Generation-Verification Gap with Weak Verifiers (2506.18203v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Shrinking the Generation-Verification Gap with Weak Verifiers (2506.18203v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.18203v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.18203v3/"
 ---

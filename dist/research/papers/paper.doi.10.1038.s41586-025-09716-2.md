@@ -1,6 +1,6 @@
 ---
 title: "Fair human-centric image dataset for ethical AI benchmarking"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Fair human-centric image dataset for ethical AI benchmarking: Most annotations are self-reported by image subjects; observable labels such as pixel…"
 canonical: "https://sciencetostartup.com/research/papers/paper.doi.10.1038.s41586-025-09716-2/"
 url: "https://sciencetostartup.com/research/papers/paper.doi.10.1038.s41586-025-09716-2/"
 last-updated: "2026-11-10"

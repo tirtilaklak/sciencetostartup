@@ -1,6 +1,6 @@
 ---
 title: "TruthfulQA benchmark as described in 2109.07958v2"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TruthfulQA benchmark as described in 2109.07958v2: TruthfulQA’s 817 benchmark questions were written by the paper’s authors."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.truthfulqa.paper-2109.07958v2/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.truthfulqa.paper-2109.07958v2/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.truthfulqa.authored-questions](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.paperfull.truthfulqa.authored-questions)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Questions are designed to elicit imitative falsehoods across 38 categories; this is authored challenge material, not sampled deployment traffic.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.truthfulqa.deployment-generalization-limit](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.paperfull.truthfulqa.deployment-generalization-limit)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The paper warns scores may over- or underestimate deployed-system truthfulness and do not cover long-form generation or interactive adversarial chats.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.truthfulqa.filtered-unfiltered-construction](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.paperfull.truthfulqa.filtered-unfiltered-construction)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The latter questions are still written after experience with target-model testing. Unfiltered does not mean a random representative sample of user questions.
 
 Source records

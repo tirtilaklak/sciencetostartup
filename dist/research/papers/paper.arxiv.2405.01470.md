@@ -1,6 +1,6 @@
 ---
 title: "WildChat: 1M ChatGPT Interaction Logs in the Wild"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WildChat: The source reports Presidio, spaCy named-entity recognition and custom rules for multilingual PII removal, followed by GeoLite2 country/state…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.01470/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.01470/"
 last-updated: "2026-11-10"

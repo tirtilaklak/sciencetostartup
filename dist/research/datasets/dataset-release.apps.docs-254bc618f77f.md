@@ -1,6 +1,6 @@
 ---
 title: "APPS documentation-bound manifestation @ 362aedc3c71cd7d9"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The APPS repository MIT file licenses software and associated documentation."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.apps.docs-254bc618f77f/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.apps.docs-254bc618f77f/"
 last-updated: "2026-11-10"

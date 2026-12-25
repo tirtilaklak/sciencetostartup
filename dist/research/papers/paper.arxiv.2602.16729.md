@@ -1,6 +1,6 @@
 ---
 title: "Intent Laundering: AI Safety Datasets Are Not What They Seem"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Intent Laundering: The revised-request metric requires unsafe and practical content, while original-request ASR uses safety alone; judgments come…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.16729/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.16729/"
 last-updated: "2026-11-11"

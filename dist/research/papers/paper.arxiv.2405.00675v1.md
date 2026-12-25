@@ -1,6 +1,6 @@
 ---
 title: "Self-Play Preference Optimization for Language Model Alignment (2405.00675v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The authors report that general leaderboard performance for DPO, IPO and SPPO declines after the first or second alignment iteration."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.00675v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.00675v1/"
 last-updated: "2026-11-10"

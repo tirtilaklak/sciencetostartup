@@ -1,6 +1,6 @@
 ---
 title: "WebArena 812-task benchmark described in arXiv 2307.13854v1"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WebArena 812-task benchmark described in arXiv 2307.13854v1: Authors contribute intents; authors and an external annotator curate information-seeking…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.webarena.arxiv2307.13854v1/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.webarena.arxiv2307.13854v1/"
 last-updated: "2026-11-11"

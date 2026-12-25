@@ -16,20 +16,21 @@
 <meta property="og:url" content="https://sciencetostartup.com/consulting/rlhf/">
 <meta property="og:site_name" content="ScienceToStartup">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://sciencetostartup.com/assets/share/sciencetostartup-1200x630.png">
+<meta property="og:image" content="https://sciencetostartup.com/assets/share/consulting-1200x630.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ScienceToStartup, the AI data field guide: the businesses behind AI data. Company profiles and paid work listings, with every figure linked to its source.">
+<meta property="og:image:alt" content="ScienceToStartup consulting: AI implementation and workflow automation.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Evaluation &amp; Technical Consulting · ScienceToStartup">
 <meta name="twitter:description" content="ScienceToStartup LLC offers independent AI and software evaluation in Washington. Review a runnable test and the company’s contracting information.">
-<meta name="twitter:image:alt" content="ScienceToStartup, the AI data field guide: the businesses behind AI data. Company profiles and paid work listings, with every figure linked to its source.">
+<meta name="twitter:image:alt" content="ScienceToStartup consulting: AI implementation and workflow automation.">
+<link rel="preload" href="/assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static-pages.css">
 <link rel="stylesheet" href="/field-guide.css">
 <link rel="stylesheet" href="/page-layout.css">
 <link rel="stylesheet" href="/consulting.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@id":"https://sciencetostartup.com/consulting/rlhf/","@type":"WebPage","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://sciencetostartup.com/","name":"Overview","position":1},{"@type":"ListItem","item":"https://sciencetostartup.com/consulting/","name":"Consulting","position":2},{"@type":"ListItem","item":"https://sciencetostartup.com/consulting/rlhf/","name":"AI Evaluation \u0026 Technical Consulting","position":3}]},"dateModified":"2026-12-15","description":"ScienceToStartup LLC offers independent AI and software evaluation in Washington. Review a runnable test and the company’s contracting information.","inLanguage":"en","isPartOf":{"@id":"https://sciencetostartup.com/#website","@type":"WebSite","name":"ScienceToStartup","publisher":{"@id":"https://sciencetostartup.com/#publisher"},"url":"https://sciencetostartup.com/"},"name":"AI Evaluation \u0026 Technical Consulting","publisher":{"@id":"https://sciencetostartup.com/#publisher","@type":"Person","description":"Musa Ozdem publishes ScienceToStartup, a field guide to AI training data companies and paid work.","name":"Musa Ozdem","sameAs":["https://musaeminozdem.com","https://github.com/tirtilaklak","https://www.linkedin.com/in/musa-emin-ozdem/"],"url":"https://sciencetostartup.com/method/#about"},"url":"https://sciencetostartup.com/consulting/rlhf/"}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@id":"https://sciencetostartup.com/consulting/rlhf/","@type":"WebPage","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://sciencetostartup.com/","name":"Overview","position":1},{"@type":"ListItem","item":"https://sciencetostartup.com/consulting/","name":"Consulting","position":2},{"@type":"ListItem","item":"https://sciencetostartup.com/consulting/rlhf/","name":"AI Evaluation \u0026 Technical Consulting","position":3}]},"dateModified":"2026-12-25","description":"ScienceToStartup LLC offers independent AI and software evaluation in Washington. Review a runnable test and the company’s contracting information.","inLanguage":"en","isPartOf":{"@id":"https://sciencetostartup.com/#website","@type":"WebSite","name":"ScienceToStartup","publisher":{"@id":"https://sciencetostartup.com/#publisher"},"url":"https://sciencetostartup.com/"},"name":"AI Evaluation \u0026 Technical Consulting","publisher":{"@id":"https://sciencetostartup.com/#publisher","@type":"Person","description":"Musa Ozdem publishes ScienceToStartup, a field guide to AI training data companies and paid work.","name":"Musa Ozdem","sameAs":["https://musaeminozdem.com","https://github.com/tirtilaklak","https://www.linkedin.com/in/musa-emin-ozdem/"],"url":"https://sciencetostartup.com/method/#about"},"url":"https://sciencetostartup.com/consulting/rlhf/"}]</script>
 <link rel="alternate" type="text/markdown" href="/consulting/rlhf.md">
 </head>
 <body class="static-page">
@@ -151,23 +152,32 @@
     <form id="consulting-inquiry" class="consulting-form" aria-label="Project inquiry draft" aria-describedby="consulting-inquiry-hint" hidden>
       <p id="consulting-inquiry-hint">Prepare a draft here, then review and send it from your email app.</p>
       <label for="consulting-email">Your email</label>
-      <input id="consulting-email" name="email" type="email" autocomplete="email" required maxlength="160">
+      <input id="consulting-email" name="email" type="email" autocomplete="email" required>
       <label for="consulting-organization">Organization (optional)</label>
-      <input id="consulting-organization" name="organization" autocomplete="organization" maxlength="100">
+      <input id="consulting-organization" name="organization" autocomplete="organization">
       <label for="consulting-project">What are you evaluating?</label>
-      <textarea id="consulting-project" name="project" rows="4" required maxlength="500"></textarea>
+      <textarea id="consulting-project" name="project" rows="4" required aria-describedby="consulting-limit"></textarea>
+      <p class="consulting-count" id="consulting-count" aria-hidden="true"></p>
+      <span class="sr-only" id="consulting-limit">Up to 5,000 characters.</span>
+      <span class="sr-only" id="consulting-count-spoken" role="status"></span>
       <button class="cta" type="submit">Prepare email</button>
     </form>
     <div class="consulting-form consulting-draft" id="consulting-draft" hidden>
       <label for="consulting-draft-body">Your draft message</label>
       <textarea id="consulting-draft-body" rows="6" readonly></textarea>
-      <a class="cta" id="consulting-draft-link" href="mailto:musa@sciencetostartup.com?subject=ScienceToStartup%20project%20inquiry">Open email draft</a>
+      <p id="consulting-draft-help"><span id="consulting-draft-long" hidden>Some email apps cut off a message this long, so use “Copy message” if the draft is missing text. </span>If no email app opens, copy the message and paste it into a new email to <span id="consulting-draft-address">musa@sciencetostartup.com</span>.</p>
+      <div class="consulting-draft-actions">
+        <a class="cta" id="consulting-draft-link" href="mailto:musa@sciencetostartup.com?subject=ScienceToStartup%20project%20inquiry" aria-describedby="consulting-draft-help">Open email draft</a>
+        <button class="cta consulting-copy" id="consulting-copy-message" type="button">Copy message</button>
+        <button class="cta consulting-copy" id="consulting-copy-address" type="button">Copy email address</button>
+      </div>
+      <p id="consulting-draft-status" role="status"></p>
     </div>
   </div>
 </section>
 <script src="/consulting-inquiry.js" defer></script>
 </div></main>
-<footer class="site-footer"><div class="footer-line"><p>ScienceToStartup <span>by Musa Ozdem</span></p><nav aria-label="Site map"><a href="https://sciencetostartup.com/method/#about">About</a><a href="https://sciencetostartup.com/method/#downloads">Historical company data</a><a href="https://sciencetostartup.com/research/data/">Research data</a><a href="https://sciencetostartup.com/method/#corrections">Corrections</a><a href="https://sciencetostartup.com/method/#disclosures">Disclosures</a></nav></div><p class="site-footer-meta">Historical company dataset v2.5.0 · Snapshot 15 Oct 2026</p></footer>
+<footer class="site-footer"><div class="footer-line"><p>ScienceToStartup <span>by Musa Ozdem</span></p><nav aria-label="Site map"><a href="https://sciencetostartup.com/method/#about">About</a><a href="https://sciencetostartup.com/method/#downloads">Historical company data</a><a href="https://sciencetostartup.com/research/data/">Research data</a><a href="https://sciencetostartup.com/method/#corrections">Corrections</a><a href="https://sciencetostartup.com/method/#disclosures">Disclosures</a><a class="ext" href="https://www.linkedin.com/company/sciencetostartup">LinkedIn</a><a href="https://sciencetostartup.com/daily/feed.xml" aria-label="RSS feed for the Daily scan">RSS</a></nav></div><p class="site-footer-meta">Historical company dataset v2.5.0 · Snapshot 15 Oct 2026</p></footer>
 <script src="/guide-search-shell.js" defer></script>
 </body>
 </html>

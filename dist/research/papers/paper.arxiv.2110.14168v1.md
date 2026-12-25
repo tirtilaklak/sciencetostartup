@@ -1,6 +1,6 @@
 ---
 title: "Training Verifiers to Solve Math Word Problems (arXiv 2110.14168v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: For the paper's 6B verifier, increasing candidate completions helps up to 400 and then reduces performance; the authors attribute…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2110.14168v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2110.14168v1/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "TACO"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TACO credits APPS and CodeContests for some source material while also describing manual curation from additional programming sites."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.taco/"
 url: "https://sciencetostartup.com/research/datasets/dataset.taco/"
 last-updated: "2026-11-10"

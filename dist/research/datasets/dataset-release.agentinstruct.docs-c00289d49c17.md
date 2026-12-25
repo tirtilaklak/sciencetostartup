@@ -1,6 +1,6 @@
 ---
 title: "AgentInstruct (AgentTuning) documentation-bound manifestation @ e252cf78ced8a0ea"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: AgentInstruct describes new GPT-4 interaction trajectories filtered with strict task rewards and ReAct-style thought explanations."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.agentinstruct.docs-c00289d49c17/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.agentinstruct.docs-c00289d49c17/"
 last-updated: "2026-11-10"

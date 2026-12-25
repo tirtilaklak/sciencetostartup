@@ -1,6 +1,6 @@
 ---
 title: "HarmBench documentation snapshot CenterForAISafety/HarmBench @ 8e1604d1171f"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: HarmBench evaluates whether each completion instantiates its corresponding behavior using separate text and multimodal classifier models."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.harmbench.8e1604d1171f/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.harmbench.8e1604d1171f/"
 last-updated: "2026-11-10"

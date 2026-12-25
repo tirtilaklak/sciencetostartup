@@ -1,6 +1,6 @@
 ---
 title: "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE-Lancer Diamond contains 502 tasks: 237 implementation tasks and 265 managerial tasks."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.12115/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.12115/"
 last-updated: "2026-11-10"

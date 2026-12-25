@@ -1,6 +1,6 @@
 ---
 title: "Is It Thinking or Cheating? Detecting Implicit Reward Hacking by Measuring Reasoning Effort"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Is It Thinking or Cheating?: TRACE truncates a response’s CoT, forces an answer and computes the area under verifier pass rate versus retained-CoT…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2510.01367/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2510.01367/"
 last-updated: "2026-11-10"

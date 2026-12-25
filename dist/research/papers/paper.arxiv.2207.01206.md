@@ -1,6 +1,6 @@
 ---
 title: "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WebShop instructions are written by human annotators from target-product attributes, options and price constraints; reward compares the selected product…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2207.01206/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2207.01206/"
 last-updated: "2026-11-10"

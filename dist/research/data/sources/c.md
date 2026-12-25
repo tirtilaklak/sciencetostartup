@@ -1,6 +1,6 @@
 ---
 title: "Source ledger · Part 13"
-description: "Source records and retained traceability identifiers for this part of the versioned ledger."
+description: "Source ledger, part 13 of 16: 200 source records with original links and dates, from arXiv, MedXpertQA creators, Google PLE authors, and others."
 canonical: "https://sciencetostartup.com/research/data/sources/c/"
 url: "https://sciencetostartup.com/research/data/sources/c/"
 last-updated: "2026-11-12"

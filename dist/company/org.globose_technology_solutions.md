@@ -1,6 +1,6 @@
 ---
 title: "Globose Technology Solutions"
-description: "Approved public research evidence and its qualifications."
+description: "Globose Technology Solutions: GTS describes explaining collection purposes and data use, secure processing, access controls and encrypted transfer/storage."
 canonical: "https://sciencetostartup.com/company/org.globose_technology_solutions/"
 url: "https://sciencetostartup.com/company/org.globose_technology_solutions/"
 last-updated: "2026-11-10"
@@ -8,7 +8,7 @@ last-updated: "2026-11-10"
 
 # Globose Technology Solutions
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://gts.ai/)
 
@@ -62,128 +62,80 @@ Approved evidence · As of 10 Nov 2026
 
 [Globose Technology Solutions](https://sciencetostartup.com/company/org.globose_technology_solutions/) · documents: GTS describes explaining collection purposes and data use, secure processing, access controls and encrypted transfer/storage.
 
-Permanent record ID: [candidate.mandatory14.globose_technology_solutions.consent-security-description](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory14.globose_technology_solutions.consent-security-description)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - These are first-party policy statements; execution and regulatory compliance were not independently validated.
 
-Source records
+Sources
 
-- [About- AI Dataset Collection Services for Machine Learning | GTS](https://sciencetostartup.com/research/data/sources/4/#source-mandatory14.source.globose_technology_solutions.consent-security-description) Locator: e434330cc5edc3e5.txt:L85-L96; complete paragraph/table context in private extraction manifest
+- [About- AI Dataset Collection Services for Machine Learning | GTS](https://gts.ai/about-us/) Globose Technology Solutions · Checked 10 Nov 2026
 
   > Informed Consent
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory14.globose_technology_solutions.consent-security-description)
 
 Approved evidence · As of 10 Nov 2026
 
 [Globose Technology Solutions](https://sciencetostartup.com/company/org.globose_technology_solutions/) · has capability: About describes GTS Dash as a global work platform with flexible tasks and a multilingual workforce.
 
-Permanent record ID: [candidate.mandatory14.globose_technology_solutions.crowd-platform](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.mandatory14.globose_technology_solutions.crowd-platform)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - No promotional pool total is treated as employees or active contributors; recruitment verification and assignment counts remain unestablished in the inspected contexts.
 
-Source records
+Sources
 
-- [About- AI Dataset Collection Services for Machine Learning | GTS](https://sciencetostartup.com/research/data/sources/c/#source-mandatory14.source.globose_technology_solutions.crowd-platform) Locator: e434330cc5edc3e5.txt:L97-L100; complete paragraph/table context in private extraction manifest
+- [About- AI Dataset Collection Services for Machine Learning | GTS](https://gts.ai/about-us/) Globose Technology Solutions · Checked 10 Nov 2026
 
   > GTS Dash
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.mandatory14.globose_technology_solutions.crowd-platform)
 
 Approved evidence · As of 10 Nov 2026
 
 [Globose Technology Solutions](https://sciencetostartup.com/company/org.globose_technology_solutions/) · has capability: GTS describes labeling and production pipelines using human-in-the-loop methods.
 
-Permanent record ID: [candidate.mandatory14.globose_technology_solutions.human-in-loop-process](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.globose_technology_solutions.human-in-loop-process)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - A process marketing statement is not observed delivery, professional credentials or a measured annotation outcome.
 
-Source records
+Sources
 
-- [AI Dataset Collection Company | Dataset for Machine Learning](https://sciencetostartup.com/research/data/sources/5/#source-mandatory14.source.globose_technology_solutions.human-in-loop-process) Locator: ccfb54a439f297cf.txt:L79-L82; complete paragraph/table context in private extraction manifest
+- [AI Dataset Collection Company | Dataset for Machine Learning](https://gts.ai/) Globose Technology Solutions · Checked 10 Nov 2026
 
   > human-in-the-loop methodologies
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.globose_technology_solutions.human-in-loop-process)
 
 Approved evidence · As of 10 Nov 2026
 
 [Globose Technology Solutions](https://sciencetostartup.com/company/org.globose_technology_solutions/) · has capability: GTS offers image, video, speech and text data collection, image/video annotation and audio transcription.
 
-Permanent record ID: [candidate.mandatory14.globose_technology_solutions.modalities-and-annotation](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory14.globose_technology_solutions.modalities-and-annotation)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Offered formats and services do not establish independently audited quality or named customer delivery.
 
-Source records
+Sources
 
-- [AI Dataset Collection Company | Dataset for Machine Learning](https://sciencetostartup.com/research/data/sources/d/#source-mandatory14.source.globose_technology_solutions.modalities-and-annotation) Locator: ccfb54a439f297cf.txt:L94-L112; complete paragraph/table context in private extraction manifest
+- [AI Dataset Collection Company | Dataset for Machine Learning](https://gts.ai/) Globose Technology Solutions · Checked 10 Nov 2026
 
   > Image And Video Annotation
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory14.globose_technology_solutions.modalities-and-annotation)
 
 Approved evidence · As of 10 Nov 2026
 
 [Globose Technology Solutions](https://sciencetostartup.com/company/org.globose_technology_solutions/) · documents: The gts.ai footer identifies Globose Technology Solutions Pvt Ltd (GTS) as an AI data-collection company.
 
-Permanent record ID: [candidate.mandatory14.globose_technology_solutions.official-identity](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory14.globose_technology_solutions.official-identity)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - This exact gts.ai source establishes the company name; the historic seed domain is not used to establish identity.
 
-Source records
+Sources
 
-- [About- AI Dataset Collection Services for Machine Learning | GTS](https://sciencetostartup.com/research/data/sources/5/#source-mandatory14.source.globose_technology_solutions.official-identity) Locator: e434330cc5edc3e5.txt:L166-L172; complete paragraph/table context in private extraction manifest
+- [About- AI Dataset Collection Services for Machine Learning | GTS](https://gts.ai/about-us/) Globose Technology Solutions · Checked 10 Nov 2026
 
   > Globose Technology Solutions Pvt
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory14.globose_technology_solutions.official-identity)
 
 **Sources**
 
 ## Connected evidence
 
-- [About- AI Dataset Collection Services for Machine Learning | GTS](https://sciencetostartup.com/research/data/sources/4/#source-mandatory14.source.globose_technology_solutions.consent-security-description)
-- [About- AI Dataset Collection Services for Machine Learning | GTS](https://sciencetostartup.com/research/data/sources/c/#source-mandatory14.source.globose_technology_solutions.crowd-platform)
-- [AI Dataset Collection Company | Dataset for Machine Learning](https://sciencetostartup.com/research/data/sources/5/#source-mandatory14.source.globose_technology_solutions.human-in-loop-process)
-- [AI Dataset Collection Company | Dataset for Machine Learning](https://sciencetostartup.com/research/data/sources/d/#source-mandatory14.source.globose_technology_solutions.modalities-and-annotation)
-- [About- AI Dataset Collection Services for Machine Learning | GTS](https://sciencetostartup.com/research/data/sources/5/#source-mandatory14.source.globose_technology_solutions.official-identity)
+- [About- AI Dataset Collection Services for Machine Learning | GTS](https://gts.ai/about-us/) Globose Technology Solutions · Checked 10 Nov 2026
+- [AI Dataset Collection Company | Dataset for Machine Learning](https://gts.ai/) Globose Technology Solutions · Checked 10 Nov 2026

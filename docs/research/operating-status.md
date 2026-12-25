@@ -8,7 +8,8 @@ without an actually published predecessor and an observed weekly event.
 
 The source path is `data/research/operating-status.json`, with schema
 `schema/research-operating-status.schema.json`. There is no free-text field.
-Only these exact fields are permitted:
+Version 1 describes one scheduled edition. Version 2 says that no next edition
+date is set. Each version permits only its own exact fields. Version 1:
 
 ```json
 {
@@ -67,6 +68,44 @@ JSON, malformed dates, a future observation, unsafe files, and stale bindings
 fail closed. A file without a verified current public selector is refused. The
 loader reuses public historical verification and does not require fresh-candidate
 `archival_ready`; verified frozen replay correctly has that flag false.
+
+## No next edition date
+
+Use version 2 when at least one weekly target has passed and no new date is set.
+The source binding, clock, and file checks above apply unchanged. This example is
+invented, like the first one:
+
+```json
+{
+  "schema_version": "research-operating-status-v2",
+  "state": "unscheduled",
+  "observed_on": "2026-11-24T09:00:00Z",
+  "published_source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "current_release_id": "SYNTHETIC-NEVER-PUBLISHED",
+  "current_edition_date": "2026-11-12",
+  "next_edition_date": null,
+  "missed_edition_dates": ["2026-11-16", "2026-11-23"],
+  "reason_codes": ["research_review", "publishing_paused"]
+}
+```
+
+`missed_edition_dates` must list every Monday whose 09:00 America/Los_Angeles
+target had passed at `observed_on`, in order, from the first Monday after the
+current edition date. A gap, an extra date, or a date still ahead is refused.
+`next_edition_date` must be null, and at least one known reason is required. The
+version 1 codes stay valid and are named in one sentence, such as “The research
+review and source checks aren’t finished.” Version 2 adds `publishing_paused`,
+which prints “New editions are on hold until we fix our publishing tool.” After
+another reason, that sentence says “also on hold.”
+
+The notice is open. It gives the observation date, says that the next edition
+date isn’t set, names the missed Mondays, and gives the reasons. While it is
+shown, `/research/` links to it from the line above the report title, and the
+paragraphs in chapters 2 and 12 that promise Monday editions link to it from the
+dated note above them.
+
+Version 1 accepts only the first Monday after the current edition date, so
+neither version can announce a later target. That needs a further version.
 
 ## Weekly publisher workflow
 
@@ -130,15 +169,14 @@ of frozen source context.
 
 Insert the fragment in these three current-page bodies:
 
-* `_hub`: immediately after the hero header and before the coverage section.
-* `_report`: immediately after `header`; use `'' if edition else
-  operating_status_notice(context)` so immutable edition pages never gain it.
-* `_data`: immediately after the page header and before the coverage section.
+* `_hub`: after the Research index and before the coverage section.
+* `_report`: after the findings and before chapter 1, inside the branch that
+  renders the live page, so immutable edition pages never gain it.
+* `_data`: before the coverage section.
 
-Each insertion is `+ operating_status_notice(context)` except the explicit
-immutable-edition guard above. It emits ordinary HTML with a heading, fixed
-human wording, published edition date/release, target time, and actual observed
-time. It requires no CSS addition or JavaScript, including for the data hub.
+Each insertion is `+ operating_status_notice(context)`. It emits ordinary HTML
+with fixed human wording and the actual observed time. Version 1 also gives the
+published edition date/release and the target time. It requires no JavaScript.
 Do not change `_status`, `_meta`, research counts, evidence/review dates, citation
 content, current published report identity, immutable routes, downloads, or feeds.
 

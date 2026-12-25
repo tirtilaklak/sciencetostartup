@@ -3,7 +3,7 @@ title: "AfterQuery paid work sources"
 description: "Original sources cited in the AfterQuery paid work records."
 canonical: "https://sciencetostartup.com/company/afterquery/work-sources/"
 url: "https://sciencetostartup.com/company/afterquery/work-sources/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # AfterQuery paid work sources

@@ -1,6 +1,6 @@
 ---
 title: "Encord"
-description: "Approved public research evidence and its qualifications."
+description: "Encord describes role-based platform permissions restricting team members to the information needed for their role."
 canonical: "https://sciencetostartup.com/company/org.encord/"
 url: "https://sciencetostartup.com/company/org.encord/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Describes role-based platform permissions restricting team members to the inform
 
 [Read finding](https://sciencetostartup.com/company/org.encord/#assertion-candidate.cohort3.encord.access-roles)
 
-6 approved findings · 6 source records
+6 approved findings · 2 sources
 
 [Website](https://encord.com/)
 
@@ -90,25 +90,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.encord.access-roles](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort3.encord.access-roles)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - Platform control disclosure; no independently inspected assurance report or project-specific deployment is established.
 
-Source records
+Sources
 
-- [Security at Encord | Encord](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.encord.security.e452e57a59.1b11dff4) Locator: Captured extracted text lines 15-16; Platform access controls
+- [Security at Encord | Encord](https://encord.com/security/) Encord · Checked 10 Nov 2026
 
   > role-based system
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort3.encord.access-roles)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -120,24 +111,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.encord.expert-matching](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort3.encord.expert-matching)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/2/#source-cohort3.source.encord.annotation.034a8d5fbd.f1f42431) Locator: Captured extracted text lines 16-17; Phase 2 / expert matching
+- [Data Annotation | Encord](https://encord.com/data-annotation/) Encord · Checked 10 Nov 2026
 
   > native speakers with subject matter background
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort3.encord.expert-matching)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -149,25 +131,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.encord.human-review](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort3.encord.human-review)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - This is a disclosed workflow, not a measured accuracy or cost advantage.
 
-Source records
+Sources
 
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/e/#source-cohort3.source.encord.annotation.b03bdf17ba.5cc7cbbc) Locator: Captured extracted text lines 18-19; Phase 3 / AI-assisted execution
+- [Data Annotation | Encord](https://encord.com/data-annotation/) Encord · Checked 10 Nov 2026
 
   > human experts handle review and correction
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort3.encord.human-review)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -188,24 +161,15 @@ first-party disclosure; execution not independently audited
 
 managed annotation
 
-Permanent record ID: [candidate.cohort3.encord.managed-annotation](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort3.encord.managed-annotation)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.encord.annotation.50f365338a.40e6cc11) Locator: Captured extracted text lines 2-3; Expert annotation service
+- [Data Annotation | Encord](https://encord.com/data-annotation/) Encord · Checked 10 Nov 2026
 
   > Encord runs annotation projects
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort3.encord.managed-annotation)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -217,24 +181,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.encord.pilot-guidelines](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort3.encord.pilot-guidelines)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.encord.annotation.ca904f0fbb.0fce7155) Locator: Captured extracted text lines 14-15; Phase 1 / quality alignment
+- [Data Annotation | Encord](https://encord.com/data-annotation/) Encord · Checked 10 Nov 2026
 
   > small pilot
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort3.encord.pilot-guidelines)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -246,32 +201,19 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.encord.traceability](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort3.encord.traceability)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.encord.annotation.d36719412c.b8c5d62f) Locator: Captured extracted text lines 20-21; Phase 4 / traceability
+- [Data Annotation | Encord](https://encord.com/data-annotation/) Encord · Checked 10 Nov 2026
 
   > Every annotation decision is logged
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort3.encord.traceability)
 
 **Sources**
 
 ## Connected evidence
 
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/2/#source-cohort3.source.encord.annotation.034a8d5fbd.f1f42431)
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.encord.annotation.50f365338a.40e6cc11)
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/e/#source-cohort3.source.encord.annotation.b03bdf17ba.5cc7cbbc)
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.encord.annotation.ca904f0fbb.0fce7155)
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.encord.annotation.d36719412c.b8c5d62f)
-- [Security at Encord | Encord](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.encord.security.e452e57a59.1b11dff4)
+- [Data Annotation | Encord](https://encord.com/data-annotation/) Encord · Checked 10 Nov 2026
+- [Security at Encord | Encord](https://encord.com/security/) Encord · Checked 10 Nov 2026

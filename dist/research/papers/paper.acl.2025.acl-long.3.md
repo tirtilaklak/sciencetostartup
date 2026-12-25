@@ -1,6 +1,6 @@
 ---
 title: "M-RewardBench: Evaluating Reward Models in Multilingual Settings"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "M-RewardBench: The translation component draws from MAPLE, which supplies five human-rated translations per source with scores 1–6."
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2025.acl-long.3/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2025.acl-long.3/"
 last-updated: "2026-11-10"

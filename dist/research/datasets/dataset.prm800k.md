@@ -1,6 +1,6 @@
 ---
 title: "PRM800K"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PRM800K: The paper describes the full unfiltered PRM800K release as 1,085,590 step-level labels over 101,599 solutions; the filtered training data…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.prm800k/"
 url: "https://sciencetostartup.com/research/datasets/dataset.prm800k/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "surge enterprisebench-corecraft"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge enterprisebench-corecraft: The captured CoreCraft creator article evaluates agents through a lightweight Vercel AI SDK harness…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.enterprisebench-corecraft/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.enterprisebench-corecraft/"
 last-updated: "2026-11-12"

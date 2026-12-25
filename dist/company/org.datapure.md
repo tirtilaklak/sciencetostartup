@@ -1,6 +1,6 @@
 ---
 title: "DataPure"
-description: "Approved public research evidence and its qualifications."
+description: "DataPure offers AI-plus-human validation of model-flagged edge cases, LLM output checking and custom data gathering."
 canonical: "https://sciencetostartup.com/company/org.datapure/"
 url: "https://sciencetostartup.com/company/org.datapure/"
 last-updated: "2026-11-10"
@@ -8,7 +8,7 @@ last-updated: "2026-11-10"
 
 # DataPure
 
-4 approved findings · 4 source records
+4 approved findings · 2 sources
 
 [Website](https://datapure.ai/)
 
@@ -60,103 +60,65 @@ Approved evidence · As of 10 Nov 2026
 
 [DataPure](https://sciencetostartup.com/company/org.datapure/) · has capability: DataPure offers AI-plus-human validation of model-flagged edge cases, LLM output checking and custom data gathering.
 
-Permanent record ID: [candidate.mandatory14.datapure.human-validation-platform](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.datapure.human-validation-platform)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Marketing capability statement; no independently measured accuracy, expert credentials or paid task rate is established.
 
-Source records
+Sources
 
-- [DataPure](https://sciencetostartup.com/research/data/sources/1/#source-mandatory14.source.datapure.human-validation-platform) Locator: 06c6d987e066958b.txt:L57-L69; complete paragraph/table context in private extraction manifest
+- [DataPure](https://www.datapure.ai/) DataPure · Checked 10 Nov 2026
 
   > Human-in-the-Loop
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.datapure.human-validation-platform)
 
 Approved evidence · As of 10 Nov 2026
 
 [DataPure](https://sciencetostartup.com/company/org.datapure/) · documents: A hosted testimonial attributed to Podchaser co-founder Cole Raven describes DataPure support for its podcast database and ad detection.
 
-Permanent record ID: [candidate.mandatory14.datapure.podchaser-hosted-delivery-testimonial](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.mandatory14.datapure.podchaser-hosted-delivery-testimonial)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - This is supplier-hosted customer testimony. No separate customer artifact, contract or operational verification was inspected.
 
-Source records
+Sources
 
-- [DataPure](https://sciencetostartup.com/research/data/sources/d/#source-mandatory14.source.datapure.podchaser-hosted-delivery-testimonial) Locator: 06c6d987e066958b.txt:L113-L116; complete paragraph/table context in private extraction manifest
+- [DataPure](https://www.datapure.ai/) DataPure · Checked 10 Nov 2026
 
   > Podchaser
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.mandatory14.datapure.podchaser-hosted-delivery-testimonial)
 
 Approved evidence · As of 10 Nov 2026
 
 [DataPure](https://sciencetostartup.com/company/org.datapure/) · documents: The resources listing describes DataPure working with a mystery-shopping firm on a beverage-brand shelf audit.
 
-Permanent record ID: [candidate.mandatory14.datapure.retail-scope](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.datapure.retail-scope)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Only a listing summary was read; the buyer is unnamed and reported benefits are not independently verified.
 
-Source records
+Sources
 
-- [Blogs and Case Studies](https://sciencetostartup.com/research/data/sources/b/#source-mandatory14.source.datapure.retail-scope) Locator: 22c980b25383f11d.txt:L78-L80; complete paragraph/table context in private extraction manifest
+- [Blogs and Case Studies](https://www.datapure.ai/blogs-and-case-studies) DataPure · Checked 10 Nov 2026
 
   > mystery shopping company
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.datapure.retail-scope)
 
 Approved evidence · As of 10 Nov 2026
 
 [DataPure](https://sciencetostartup.com/company/org.datapure/) · has capability: DataPure describes AI crawlers that extract and organize online data for customer use.
 
-Permanent record ID: [candidate.mandatory14.datapure.web-data-gathering](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.datapure.web-data-gathering)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Claimed privacy compliance is not rights clearance for every source or downstream training use.
 
-Source records
+Sources
 
-- [DataPure](https://sciencetostartup.com/research/data/sources/c/#source-mandatory14.source.datapure.web-data-gathering) Locator: 06c6d987e066958b.txt:L31-L44; complete paragraph/table context in private extraction manifest
+- [DataPure](https://www.datapure.ai/) DataPure · Checked 10 Nov 2026
 
   > AI-Enabled Web Data Gathering
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.datapure.web-data-gathering)
 
 **Sources**
 
 ## Connected evidence
 
-- [DataPure](https://sciencetostartup.com/research/data/sources/1/#source-mandatory14.source.datapure.human-validation-platform)
-- [DataPure](https://sciencetostartup.com/research/data/sources/d/#source-mandatory14.source.datapure.podchaser-hosted-delivery-testimonial)
-- [Blogs and Case Studies](https://sciencetostartup.com/research/data/sources/b/#source-mandatory14.source.datapure.retail-scope)
-- [DataPure](https://sciencetostartup.com/research/data/sources/c/#source-mandatory14.source.datapure.web-data-gathering)
+- [DataPure](https://www.datapure.ai/) DataPure · Checked 10 Nov 2026
+- [Blogs and Case Studies](https://www.datapure.ai/blogs-and-case-studies) DataPure · Checked 10 Nov 2026

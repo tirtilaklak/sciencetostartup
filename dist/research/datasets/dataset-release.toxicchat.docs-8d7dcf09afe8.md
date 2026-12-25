@@ -1,6 +1,6 @@
 ---
 title: "ToxicChat documentation-bound manifestation @ 29df8e4dba60e1f4"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: ToxicChat adds toxicity annotations to about 10K user prompts from the Vicuna demo through a human-AI collaborative annotation framework."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.toxicchat.docs-8d7dcf09afe8/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.toxicchat.docs-8d7dcf09afe8/"
 last-updated: "2026-11-10"

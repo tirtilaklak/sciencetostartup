@@ -1,6 +1,6 @@
 ---
 title: "OpenR1-Math"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenR1-Math card metadata lists 225,129 all, 93,733 default and 131,396 extended training examples."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.openr1-math/"
 url: "https://sciencetostartup.com/research/datasets/dataset.openr1-math/"
 last-updated: "2026-11-10"

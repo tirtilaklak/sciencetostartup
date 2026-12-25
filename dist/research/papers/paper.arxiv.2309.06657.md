@@ -1,6 +1,6 @@
 ---
 title: "Statistical Rejection Sampling Improves Preference Optimization"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Statistical Rejection Sampling Improves Preference Optimization: The standard RSO experiment generates 64 SFT-policy candidates and rejection-subsamples…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2309.06657/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2309.06657/"
 last-updated: "2026-11-10"

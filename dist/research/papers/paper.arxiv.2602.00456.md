@@ -1,6 +1,6 @@
 ---
 title: "Benchmarking Agents in Insurance Underwriting Environments"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Benchmarking Agents in Insurance Underwriting Environments: The correctness judge is calibrated against one expert’s annotations on held-out 100-trace…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.00456/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.00456/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2602.00456
 Permanent record ID: [mandatory2.claim.arxiv.2602.00456.limitation](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory2.claim.arxiv.2602.00456.limitation)
 
 - Applies to the pinned primary version 2602.00456v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2602.00456
 Permanent record ID: [mandatory2.claim.arxiv.2602.00456.method](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory2.claim.arxiv.2602.00456.method)
 
 - Applies to the pinned primary version 2602.00456v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2602.00456
 Permanent record ID: [mandatory2.claim.arxiv.2602.00456.provenance](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory2.claim.arxiv.2602.00456.provenance)
 
 - Applies to the pinned primary version 2602.00456v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2602.00456
 Permanent record ID: [mandatory2.claim.arxiv.2602.00456.result](https://sciencetostartup.com/research/data/assertions/2/#assertion-mandatory2.claim.arxiv.2602.00456.result)
 
 - Applies to the pinned primary version 2602.00456v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

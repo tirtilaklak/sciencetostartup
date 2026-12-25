@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks: The source reports mean within-group label agreement of about 56% for MTurk, 79% for trained…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2303.15056/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2303.15056/"
 last-updated: "2026-11-10"

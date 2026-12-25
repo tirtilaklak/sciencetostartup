@@ -1,6 +1,6 @@
 ---
 title: "Trupp Global"
-description: "Approved public research evidence and its qualifications."
+description: "Trupp Global: A March 2026 company announcement reports a third-party VAPT of internal network infrastructure with remediation within the assessment scope."
 canonical: "https://sciencetostartup.com/company/org.trupp_global/"
 url: "https://sciencetostartup.com/company/org.trupp_global/"
 last-updated: "2026-11-10"
@@ -8,7 +8,7 @@ last-updated: "2026-11-10"
 
 # Trupp Global
 
-4 approved findings · 4 source records
+4 approved findings · 4 sources
 
 [Website](https://www.truppglobal.com/)
 
@@ -60,103 +60,67 @@ Approved evidence · As of 10 Nov 2026
 
 [Trupp Global](https://sciencetostartup.com/company/org.trupp_global/) · documents: A March 2026 company announcement reports a third-party VAPT of internal network infrastructure with remediation within the assessment scope.
 
-Permanent record ID: [candidate.mandatory14.trupp_global.internal-network-vapt](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.trupp_global.internal-network-vapt)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Provider announcement only; testing agency/report was not inspected. This is not an audit of annotation quality or every customer environment.
 
-Source records
+Sources
 
-- [Trupp Global Successfully Completes VAPT for Secure Operations](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.trupp_global.internal-network-vapt) Locator: e307b9331a2ce7fe.txt:L22-L41; complete paragraph/table context in private extraction manifest
+- [Trupp Global Successfully Completes VAPT for Secure Operations](https://www.truppglobal.com/press-and-news/trupp-global-successful-vapt-completion/) Trupp Global · Checked 10 Nov 2026
 
   > internal network infrastructure
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.trupp_global.internal-network-vapt)
 
 Approved evidence · As of 10 Nov 2026
 
 [Trupp Global](https://sciencetostartup.com/company/org.trupp_global/) · has capability: TruppGlobal offers dedicated outsourced teams and describes AI/ML metadata work among its BPO services.
 
-Permanent record ID: [candidate.mandatory14.trupp_global.outsourced-teams](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.mandatory14.trupp_global.outsourced-teams)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Commercial BPO offer does not establish delivery to a particular model or dataset.
 
-Source records
+Sources
 
-- [Business Process Outsourcing Company India | Trupp Global](https://sciencetostartup.com/research/data/sources/2/#source-mandatory14.source.trupp_global.outsourced-teams) Locator: org.trupp_global.seed.txt:L40-L58; complete paragraph/table context in private extraction manifest
+- [Business Process Outsourcing Company India | Trupp Global](https://www.truppglobal.com/) Trupp Global · Checked 9 Nov 2026
 
   > dedicated outsourcing team
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.mandatory14.trupp_global.outsourced-teams)
 
 Approved evidence · As of 10 Nov 2026
 
 [Trupp Global](https://sciencetostartup.com/company/org.trupp_global/) · has capability: Its official 2024 annotation article explicitly offers text-labeling and outsourced data-annotation services.
 
-Permanent record ID: [candidate.mandatory14.trupp_global.text-labeling-offer](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory14.trupp_global.text-labeling-offer)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - The requested service URL redirects to this article. General method explanations do not establish completed customer delivery.
 
-Source records
+Sources
 
-- [Data Annotation: Definition, Types, & Benefits | Trupp Global](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.trupp_global.text-labeling-offer) Locator: eb969a6979d0f384.txt:L55-L86; complete paragraph/table context in private extraction manifest
+- [Data Annotation: Definition, Types, & Benefits | Trupp Global](https://www.truppglobal.com/what-we-do/data-annotation/) Trupp Global · Checked 10 Nov 2026
 
   > text labeling services
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory14.trupp_global.text-labeling-offer)
 
 Approved evidence · As of 10 Nov 2026
 
 [Trupp Global](https://sciencetostartup.com/company/org.trupp_global/) · access terms: Its privacy policy describes website forms, cookies and access logs, website-data security and marketing/newsletter use.
 
-Permanent record ID: [candidate.mandatory14.trupp_global.website-privacy-boundary](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.trupp_global.website-privacy-boundary)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Website privacy terms do not establish training-data IP ownership, data custody or a customer output license.
 
-Source records
+Sources
 
-- [Trupp Global Privacy Policy: Safeguarding Your Information](https://sciencetostartup.com/research/data/sources/2/#source-mandatory14.source.trupp_global.website-privacy-boundary) Locator: 3ca9c09fe5caf3ad.txt:L26-L40; complete paragraph/table context in private extraction manifest
+- [Trupp Global Privacy Policy: Safeguarding Your Information](https://www.truppglobal.com/privacy-policy/) Trupp Global · Checked 10 Nov 2026
 
   > data on our website
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.trupp_global.website-privacy-boundary)
 
 **Sources**
 
 ## Connected evidence
 
-- [Trupp Global Successfully Completes VAPT for Secure Operations](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.trupp_global.internal-network-vapt)
-- [Business Process Outsourcing Company India | Trupp Global](https://sciencetostartup.com/research/data/sources/2/#source-mandatory14.source.trupp_global.outsourced-teams)
-- [Data Annotation: Definition, Types, & Benefits | Trupp Global](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.trupp_global.text-labeling-offer)
-- [Trupp Global Privacy Policy: Safeguarding Your Information](https://sciencetostartup.com/research/data/sources/2/#source-mandatory14.source.trupp_global.website-privacy-boundary)
+- [Trupp Global Successfully Completes VAPT for Secure Operations](https://www.truppglobal.com/press-and-news/trupp-global-successful-vapt-completion/) Trupp Global · Checked 10 Nov 2026
+- [Business Process Outsourcing Company India | Trupp Global](https://www.truppglobal.com/) Trupp Global · Checked 9 Nov 2026
+- [Data Annotation: Definition, Types, & Benefits | Trupp Global](https://www.truppglobal.com/what-we-do/data-annotation/) Trupp Global · Checked 10 Nov 2026
+- [Trupp Global Privacy Policy: Safeguarding Your Information](https://www.truppglobal.com/privacy-policy/) Trupp Global · Checked 10 Nov 2026

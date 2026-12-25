@@ -1,6 +1,6 @@
 ---
 title: "FineWeb"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "FineWeb: The paper-described FineWeb release is produced from 96 Common Crawl snapshots and contains about 15 trillion GPT-2-tokenized tokens."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.fineweb/"
 url: "https://sciencetostartup.com/research/datasets/dataset.fineweb/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.crawl-release-lineage](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.paperfull.fineweb.crawl-release-lineage)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This is the release described by the pinned 2024 paper, not a current mutable Hub snapshot. Common Crawl sourcing does not establish a commercial supplier contract.
 
 Source records
@@ -60,7 +60,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.harmful-content-remains](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.paperfull.fineweb.harmful-content-remains)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - URL filtering and limited regex treatment of email/public IP addresses do not guarantee safety, absence of bias or full de-identification. This is a scoped author-reported limitation.
 
 Source records
@@ -84,7 +84,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.per-crawl-deduplication](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.paperfull.fineweb.per-crawl-deduplication)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Section 3.4 (p.5) compares this with global MinHash. The paper’s empirical choice is scoped to its data/training/evaluation setup and does not prove global deduplication is universally worse.
 
 Source records
@@ -108,7 +108,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.synthetic-classifier-groundtruth](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.paperfull.fineweb.synthetic-classifier-groundtruth)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - A linear regressor uses frozen Snowflake-arctic-embed-m representations; score threshold 3 is selected. The reported F1 validates agreement with Llama annotations, not agreement with independent human educators.
 
 Source records
@@ -132,7 +132,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.synthetic-educational-labels](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.paperfull.fineweb.synthetic-educational-labels)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - These are synthetic model annotations. The educational rubric emphasizes primary/grade-school content; no human labelling vendor is established by this step.
 
 Source records

@@ -1,6 +1,6 @@
 ---
 title: "Step-DPO: Step-wise Preference Optimization for Long-chain Reasoning of LLMs"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Step-DPO: On MATH, the Qwen2-7B-SFT ablation reports 54.8% baseline,55.0% with DPO and 55.8% with Step-DPO."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.18629/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.18629/"
 last-updated: "2026-11-10"

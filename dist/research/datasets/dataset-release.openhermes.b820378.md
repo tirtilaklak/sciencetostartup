@@ -1,6 +1,6 @@
 ---
 title: "OpenHermes creator documentation at b820378"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenHermes creator documentation at b820378: The listed mixture sources include Airoboros 2.2, GPT-4-only ChatBot Arena and ShareGPT, Evol Instruct…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.openhermes.b820378/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.openhermes.b820378/"
 last-updated: "2026-11-10"

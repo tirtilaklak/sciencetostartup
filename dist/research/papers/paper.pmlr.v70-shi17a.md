@@ -1,6 +1,6 @@
 ---
 title: "World of Bits: An Open-Domain Platform for Web-Based Agents"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "World of Bits: An Open-Domain Platform for Web-Based Agents: In FormWoB, an unseen HTTP request terminates the episode with zero reward."
 canonical: "https://sciencetostartup.com/research/papers/paper.pmlr.v70-shi17a/"
 url: "https://sciencetostartup.com/research/papers/paper.pmlr.v70-shi17a/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "MMLU pinned HF distribution"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MMLU pinned HF distribution: The pinned HF distribution describes 57 multiple-choice subjects with a five-example development set per subject."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mmlu.c30699e/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mmlu.c30699e/"
 last-updated: "2026-11-10"

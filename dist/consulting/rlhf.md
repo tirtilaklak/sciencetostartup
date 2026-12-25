@@ -3,7 +3,7 @@ title: "AI Evaluation & Technical Consulting"
 description: "ScienceToStartup LLC offers independent AI and software evaluation in Washington. Review a runnable test and the company’s contracting information."
 canonical: "https://sciencetostartup.com/consulting/rlhf/"
 url: "https://sciencetostartup.com/consulting/rlhf/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # AI Evaluation & Technical Consulting

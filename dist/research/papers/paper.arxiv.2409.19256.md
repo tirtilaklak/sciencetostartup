@@ -1,6 +1,6 @@
 ---
 title: "HybridFlow: A Flexible and Efficient RLHF Framework"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HybridFlow: The single controller passes data futures between roles, while required output data is transferred directly between GPUs according…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2409.19256/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2409.19256/"
 last-updated: "2026-11-10"

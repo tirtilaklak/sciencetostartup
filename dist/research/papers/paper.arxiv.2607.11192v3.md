@@ -1,6 +1,6 @@
 ---
 title: "GDP.pdf: Benchmarking Grounded Multimodal Reasoning over Professional PDF Documents (2607.11192v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: GDP.pdf (2607.11192v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.11192v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.11192v3/"
 ---

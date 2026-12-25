@@ -1,6 +1,6 @@
 ---
 title: "M-IFEval: Multilingual Instruction-Following Evaluation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "M-IFEval: For Japanese,the construction removes word-count length constraints and uppercase/lowercase instructions from the English IFEval list."
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2025.findings-naacl.344/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2025.findings-naacl.344/"
 last-updated: "2026-11-10"

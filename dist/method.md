@@ -3,7 +3,7 @@ title: "About"
 description: "Musa Ozdem publishes ScienceToStartup, a guide to AI data companies and paid work. Browse the directory and learn how we check sources."
 canonical: "https://sciencetostartup.com/method/"
 url: "https://sciencetostartup.com/method/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # About
@@ -13,6 +13,24 @@ The work behind AI training
 ScienceToStartup is a public-source guide to AI data companies and paid work. Published by [Musa Ozdem](https://musaeminozdem.com).
 
 [Read the research](https://sciencetostartup.com/research/)[Browse the directory](https://sciencetostartup.com/method/#investors)
+
+## Musa Ozdem
+
+I build and evaluate AI systems. My current focus is agent reliability. My recent work includes coding-agent tasks, reproducible evaluation environments, and verifiers. I am interested in long-horizon reasoning, error recovery, and separating model failures from problems in the environment or grader.
+
+I am also part of an AI Neolab: an independent effort to bring mathematical and engineering talent to the design of better training and evaluation environments.
+
+My favorite frameworks to approach novel situations:
+
+- Game theory
+- Bayesian reasoning
+- Capability approach
+- Exploration and exploitation
+- Counterfactual analysis
+- Cause prioritization
+- Expected value
+
+[Consulting services and fees](https://sciencetostartup.com/consulting/) [Contact](https://sciencetostartup.com/contact/)
 
 ## Companies and investors
 
@@ -145,11 +163,11 @@ ScienceToStartup licenses this data under the [CC BY 4.0 license](https://creati
 
 | File | Format | Size | Contents |
 | --- | --- | --- | --- |
-| [work-routes.json](https://sciencetostartup.com/work-routes.json) | JSON | 1.8 MB | Paid-work records and editorial updates |
+| [work-routes.json](https://sciencetostartup.com/work-routes.json) | JSON | 2.1 MB | Paid-work records and editorial updates |
 | [source-updates.json](https://sciencetostartup.com/source-updates.json) | JSON | 117.1 kB | Later source corrections and the values they replace |
-| [profile-content.json](https://sciencetostartup.com/profile-content.json) | JSON | 204.5 kB | Profile summaries and the records they cite |
+| [profile-content.json](https://sciencetostartup.com/profile-content.json) | JSON | 205.9 kB | Profile summaries and the records they cite |
 | [editorial.json](https://sciencetostartup.com/editorial.json) | JSON | 31 kB | Business groups and plain-language summaries |
-| [business-health.json](https://sciencetostartup.com/business-health.json) | JSON | 312.7 kB | Each business health dashboard observation, with its sources and calculations |
+| [business-health.json](https://sciencetostartup.com/business-health.json) | JSON | 316.1 kB | Each business health dashboard observation, with its sources and calculations |
 
 **Publisher and disclosures**
 

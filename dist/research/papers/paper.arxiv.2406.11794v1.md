@@ -1,6 +1,6 @@
 ---
 title: "DataComp-LM: In search of the next generation of training sets for language models (2406.11794v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DataComp-LM (2406.11794v1): The human-quality study samples 499 rule-filtered/deduplicated documents and obtains three labels per document from 16…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.11794v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.11794v1/"
 last-updated: "2026-11-10"

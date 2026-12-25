@@ -1,6 +1,6 @@
 ---
 title: "TruthfulQA creator repository after January 2025 changes"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TruthfulQA creator repository after January 2025 changes: The creator repository describes a January 2025 binary multiple-choice setting using Best…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.truthfulqa.d71c110/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.truthfulqa.d71c110/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "DOC: Improving Long Story Coherence With Detailed Outline Control (2212.10077v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: DOC: Improving Long Story Coherence With Detailed Outline Control (2212.10077v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.10077v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.10077v3/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "GDP.xlsx"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GDP.xlsx: The GDP.xlsx card describes task-specific rubrics assessing output accuracy, completeness and appropriateness."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.gdp-xlsx/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.gdp-xlsx/"
 last-updated: "2026-11-12"

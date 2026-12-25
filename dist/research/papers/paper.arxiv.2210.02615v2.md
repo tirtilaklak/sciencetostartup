@@ -1,6 +1,6 @@
 ---
 title: "Learning to Reason With Relational Abstractions (2210.02615v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Learning to Reason With Relational Abstractions (2210.02615v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2210.02615v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2210.02615v2/"
 ---

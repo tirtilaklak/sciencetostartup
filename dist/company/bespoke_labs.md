@@ -3,7 +3,7 @@ title: "Bespoke Labs"
 description: "Bespoke Labs builds realistic practice tasks for AI programs that carry out work. Its tools help teams train and test those programs."
 canonical: "https://sciencetostartup.com/company/bespoke_labs/"
 url: "https://sciencetostartup.com/company/bespoke_labs/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Bespoke Labs
@@ -73,7 +73,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Fulfillment Operations Associate** Availability unconfirmedPay: $35K–$55K / year. Where: LATAM, remote. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-timeExperience running scaled expert/contractor fulfillment, onboarding, matching, satisfaction, and retention.
+- **Fulfillment Operations Associate** Availability unconfirmedPay: $35K–$55K / year. Where: LATAM, remote. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Staff employmentFull-timeExperience running scaled expert/contractor fulfillment, onboarding, matching, satisfaction, and retention.
 
   **Terms & sources**
 
@@ -88,7 +88,7 @@ Pay and availability may have changed. Check the current terms on the company’
     > $35,000 – $55,000 USD / year
 
   [View role](https://jobs.ashbyhq.com/bespokelabs/300df43d-3ec2-4652-a2ac-de17b739d373)
-- **MTS, Post-Training**Pay: $300K–350K base. Where: On-site preferred · remote considered. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employment
+- **MTS, Post-Training**Pay: $300K–350K base. Where: On-site preferred · remote considered. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Staff employment
 
   **Terms & sources**
 

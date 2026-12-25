@@ -1,6 +1,6 @@
 ---
 title: "TTRL: Test-Time Reinforcement Learning (2504.16084v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TTRL (2504.16084v3): The example reward function extracts final answers and gives reward one for matching the most frequent sampled answer and zero…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.16084v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.16084v3/"
 last-updated: "2026-11-10"

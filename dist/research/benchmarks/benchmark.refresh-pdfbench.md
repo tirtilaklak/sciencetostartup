@@ -1,6 +1,6 @@
 ---
 title: "refresh-pdfbench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "refresh-pdfbench: PDFBench distinguishes explicit field-name tasks supplying field names, locations and values from semantic tasks describing what fields…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.refresh-pdfbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.refresh-pdfbench/"
 last-updated: "2026-11-12"

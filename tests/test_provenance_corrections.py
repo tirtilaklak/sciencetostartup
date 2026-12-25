@@ -33,21 +33,67 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
     def test_release_binds_exact_work_bytes_and_unchanged_frozen_canonical(self):
         self.assertEqual(hashlib.sha256((ROOT / "data/canonical.json").read_bytes()).hexdigest(),
                          "948e69229fa24a4a1e6b5eed6d9c11570568a3c05bf9512e442d19611061a061")
-        self.assertEqual(self.release["release_id"], "2026-12-19.1")
-        self.assertEqual(self.release["as_of"], "2026-12-19")
-        self.assertEqual(self.release["publication_as_of"], "2026-12-19T20:16:56Z")
+        self.assertEqual(self.release["release_id"], "2026-12-25.1")
+        self.assertEqual(self.release["as_of"], "2026-12-25")
+        self.assertEqual(self.release["publication_as_of"], "2026-12-25T10:20:00Z")
         self.assertEqual(self.release["work_routes_sha256"],
-                         "bb13c368f2510b7acddd2c0eba89b655cf90846f58a6c7e2fa1379f906510fec")
+                         "89305899609292b90de8b229aee9f7275da927f23542e868e6be58b73f0b78e8")
         self.assertEqual(hashlib.sha256((ROOT / "data/work-routes.json").read_bytes()).hexdigest(),
                          self.release["work_routes_sha256"])
         validate_editorial_release(self.work, self.release, self.canonical)
         counts = editorial_counts(self.work)
         self.assertEqual(counts["records"], 136)
-        self.assertEqual(counts["work_routes"], 69)
-        self.assertEqual(counts["named_listings"], 48)
-        self.assertEqual(counts["past_other_records"], 37)
+        self.assertEqual(counts["work_routes"], 64)
+        self.assertEqual(counts["named_listings"], 44)
+        self.assertEqual(counts["past_other_records"], 42)
         self.assertEqual(counts["career_pages"], 22)
         self.assertEqual(counts["other_company_jobs"], 8)
+
+    def test_25_december_review_dates_every_overdue_record_and_moves_five_out(self):
+        """The 32 overdue records were re-read, recorded as blocked or moved out. Two more roles had closed."""
+        moved = {"afterquery.work.data-acquisition-lead": ("listed", "historical"),
+                 "labelbox.work.mechanical-engineering": ("listed", "historical"),
+                 "trajectory_labs_pbc.work.ai-red-teamer": ("listed", "paused"),
+                 "trajectory_labs_pbc.work.cyber-red-teamer": ("listed", "paused"),
+                 "pareto.work.forte-experts": ("intake_unverified", "historical")}
+        blocked = {"afterquery.work." + slug for slug in ("world-models", "college-swe", "fullstack-evaluation", "esl-expert",
+                                                          "content-writer-ai-evaluation-specialist-uk-us")}
+        reviewed = {rid for rid, row in self.routes.items()
+                    if row["editorial_review"].get("correction_history")
+                    and row["editorial_review"]["correction_history"][-1]["id"] == rid + ".source-review-2026-12-25"}
+        self.assertEqual(len(reviewed), 34)
+        self.assertLessEqual(moved.keys() | blocked, reviewed)
+        for rid, statuses in moved.items():
+            row = self.routes[rid]
+            self.assertEqual((prior_values(row, "source-review-2026-12-25")["status"], row["status"]), statuses, rid)
+        for rid in reviewed:
+            row = self.routes[rid]
+            fresh = [r for r in row["editorial_review"]["receipts"] if r["checked_on"] == "2026-12-25"]
+            self.assertTrue(fresh, rid)
+            self.assertTrue(all(r["reviewer"] == "Claude Code source review" for r in fresh if r["approved"]), rid)
+            terms = [r for r in fresh if r["scope"] == "key_terms"]
+            if rid in blocked:
+                # A blocked page refreshes no term, and the older values stay as they were.
+                self.assertEqual([(r["http_status"], r["result"], r["approved"]) for r in fresh], [(429, "blocked", False)], rid)
+                self.assertNotIn("field_reviews", prior_values(row, "source-review-2026-12-25"), rid)
+                self.assertNotIn("pay_label", prior_values(row, "source-review-2026-12-25"), rid)
+            elif rid not in moved or row["status"] == "paused":
+                self.assertEqual([r["id"] for r in terms], [row["editorial_review"]["approved_terms_receipt_id"]], rid)
+                self.assertEqual({v["reviewed_on"] for v in row["field_reviews"].values()}, {"2026-12-25"}, rid)
+            else:
+                self.assertEqual(terms, [], rid)
+
+    def test_advertised_network_rates_stay_dated_and_out_of_hourly_sort(self):
+        for rid, amounts in (("handshake_ai.work.ai-program", ("$17", "$125")), ("labelbox.work.expert-network", ("$40", "$250"))):
+            row = self.routes[rid]
+            self.assertEqual(row["pay_label"], "Set by role")
+            self.assertEqual(prior_values(row, "source-review-2026-12-25")["pay_label"], "Not published")
+            for text in (row["pay_indicator"], row["pay_context"]):
+                self.assertRegex(text, r"25 Dec(?:ember)? 2026")
+                for amount in amounts:
+                    self.assertIn(amount, text)
+            self.assertFalse(row["pay_terms"]["hourly_comparable"])
+            self.assertFalse(row["numeric_pay"])
 
     def test_december_missing_roles_require_both_board_and_exact_posting_evidence(self):
         for slug in ("business-operations-generalist", "corporate-counsel", "quality-control-lead", "research-program-manager"):
@@ -105,6 +151,8 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
                     self.assertLess(checks[0]["checked_at"], checks[1]["checked_at"])
 
                 destination = row["field_reviews"]["destination"]
+                if role == "senior-software-engineer-security-infrastructure":
+                    destination = prior_values(row, "source-review-2026-12-25")["field_reviews"]["destination"]
                 self.assertEqual(destination["reviewed_on"], "2026-11-22")
                 self.assertEqual([sources[sid]["url"] for sid in destination["source_ids"]],
                                  [AFTERQUERY_BOARD, AFTERQUERY_CAREERS])
@@ -127,11 +175,16 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         self.assertTrue(security["form_available"])
         new_board = next(r for r in security["editorial_review"]["receipts"] if r.get("url") == AFTERQUERY_BOARD)
         self.assertIn("publishedAt 2026-11-09T17:22:34.994+00:00", " ".join(new_board["evidence"]))
-        new_form = security["last_route_check"]["application_check"]
+        november = prior_values(security, "source-review-2026-12-25")
+        new_form = november["last_route_check"]["application_check"]
         self.assertEqual((new_form["url"], new_form["retrieval_reason"], new_form["rendered_checked_at"]),
                          (security["url"], "application_form_rendered", "2026-11-22T13:59:23Z"))
         self.assertIn("labeled fields and a Submit Application control", new_form["rendered_observation"])
-        self.assertIn("Application acceptance remains unconfirmed", security["availability_note"])
+        self.assertIn("Application acceptance remains unconfirmed", november["availability_note"])
+        latest_form = security["last_route_check"]["application_check"]
+        self.assertEqual((latest_form["url"], latest_form["http_status"], latest_form["checked_on"], latest_form["result"]),
+                         (security["url"], 200, "2026-12-25", "readable"))
+        self.assertIn("The application form was open on 25 December 2026.", security["availability_note"])
 
         people = self.routes["afterquery.work.people-programs-lead"]
         old_people = prior_values(people, RECONCILIATION)
@@ -255,7 +308,7 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         directions = "Email a CV or relevant work samples using the address on the official fellowship page."
         self.assertEqual(row["availability_note"], directions)
         review = row["editorial_review"]
-        self.assertNotIn("approved_terms_receipt_id", review)
+        november = prior_values(row, "source-review-2026-12-25")
         receipt_id = f"{row['id']}.application-location-2026-11-22.review"
         receipt = next(item for item in review["receipts"] if item["id"] == receipt_id)
         self.assertTrue(receipt["approved"])
@@ -266,18 +319,22 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
         source = next(item for item in row["sources"] if item["id"] == receipt["source_id"])
         self.assertEqual(source["url"], "https://surgehq.ai/fellowship")
         self.assertEqual(source["accessed_on"], receipt["checked_on"])
-        self.assertEqual(review["actions"], [{
+        self.assertEqual(november["actions"], [{
             "label": "Read application instructions",
             "url": source["url"],
             "source_id": source["id"],
             "purpose": "application",
         }])
         for field, state in (("destination", "sourced"), ("location", "source_not_stated")):
-            binding = row["field_reviews"][field]
+            binding = november["field_reviews"][field]
             self.assertEqual(binding["state"], state)
             self.assertEqual(binding["basis"], "direct_source")
             self.assertEqual(binding["source_ids"], [source["id"]])
             self.assertEqual(binding["reviewed_on"], receipt["checked_on"])
+            self.assertEqual((row["field_reviews"][field]["state"], row["field_reviews"][field]["reviewed_on"]), (state, "2026-12-25"))
+        self.assertEqual([(a["label"], a["url"], a["purpose"]) for a in review["actions"]],
+                         [("Read application instructions", source["url"], "application")])
+        self.assertEqual(review["approved_terms_receipt_id"], row["id"] + ".page-2026-12-25.review")
         self.assertEqual(prior_values(row, "application-location-2026-11-22.correction")["geography"], "Project-specific")
         self.assertNotRegex(json.dumps(row), r"mailto:|[\w.+-]+@surgehq\.ai")
 
@@ -418,25 +475,33 @@ class ProvenanceCorrectionsTests(unittest.TestCase):
                     field_review = prior_values(row, "w1-correction-2026-11-22")["field_reviews"][field]
                 if rid == "aixi.work.machine-learning-research-scientist":
                     field_review = prior_values(row, "source-review-2026-12-19")["field_reviews"][field]
+                if rid == "proximal.work.frontierswe-fellowship":
+                    field_review = prior_values(row, "source-review-2026-12-25")["field_reviews"][field]
                 self.assertEqual(field_review["reviewed_on"], "2026-11-18")
                 self.assertEqual(field_review["source_ids"], [receipt["source_id"]])
                 self.assertEqual(row["last_link_check"]["date"], "2026-10-28")
-                if rid != "mercor.work.expert-network":
-                    self.assertNotIn("approved_terms_receipt_id", row["editorial_review"])
+                terms_id = row["editorial_review"].get("approved_terms_receipt_id")
+                self.assertEqual(terms_id, {"mercor.work.expert-network": rid + ".experts-page-2026-12-25.review",
+                                            "proximal.work.frontierswe-fellowship": rid + ".page-2026-12-25.review"}.get(rid))
                 for name, review in row["field_reviews"].items():
                     if name != field:
                         self.assertNotEqual(review["reviewed_on"], "2026-11-18")
         mercor = self.routes["mercor.work.expert-network"]
-        self.assertEqual(mercor["editorial_review"]["approved_terms_receipt_id"], "mercor.work.expert-network.key-terms-2026-11-08")
+        november_terms = next(r for r in mercor["editorial_review"]["receipts"] if r["id"] == "mercor.work.expert-network.key-terms-2026-11-08")
+        self.assertEqual((november_terms["scope"], november_terms["approved"], november_terms["checked_on"]), ("key_terms", True, "2026-11-08"))
         self.assertFalse(mercor["numeric_pay"])
         self.assertFalse(mercor["pay_terms"]["hourly_comparable"])
         previous = prior_values(mercor, "w1-correction-2026-11-22")
         self.assertIn("$91/hour", previous["pay_context"])
         self.assertIn("Network context", previous["pay_context"])
-        self.assertIn("$94/hour average contracted rate on 22 November 2026", mercor["pay_context"])
+        later = prior_values(mercor, "source-review-2026-12-25")
+        self.assertIn("$94/hour average contracted rate on 22 November 2026", later["pay_context"])
+        self.assertEqual(later["field_reviews"]["pay"]["reviewed_on"], "2026-11-22")
+        self.assertEqual(later["field_reviews"]["pay"]["source_ids"], ["mercor.work.expert-network.w1-expert-network-2026-11-22"])
+        self.assertIn("$130/hour average contracted rate on 25 December 2026", mercor["pay_context"])
         current = mercor["field_reviews"]["pay"]
-        self.assertEqual(current["reviewed_on"], "2026-11-22")
-        self.assertEqual(current["source_ids"], ["mercor.work.expert-network.w1-expert-network-2026-11-22"])
+        self.assertEqual(current["reviewed_on"], "2026-12-25")
+        self.assertEqual(current["source_ids"], ["mercor.work.expert-network.experts-page-2026-12-25"])
         self.assertTrue(any("$90" in h["note"] for h in mercor["check_history"]))
         self.assertTrue(any("$97" in h["note"] for h in mercor["check_history"]))
         self.assertEqual(self.routes["proximal.work.frontierswe-fellowship"]["pay_terms"]["unit"], "undisclosed")

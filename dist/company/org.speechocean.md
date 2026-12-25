@@ -1,6 +1,6 @@
 ---
 title: "Dataocean AI / Speechocean"
-description: "Approved public research evidence and its qualifications."
+description: "Dataocean AI / Speechocean: The DOTS platform description offers automated pre-labeling, interactive assisted annotation, automated quality control…"
 canonical: "https://sciencetostartup.com/company/org.speechocean/"
 url: "https://sciencetostartup.com/company/org.speechocean/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ The DOTS platform description offers automated pre-labeling, interactive assiste
 
 [Read finding](https://sciencetostartup.com/company/org.speechocean/#assertion-candidate.cohort6.speechocean.annotation-assistance)
 
-4 approved findings · 4 source records
+4 approved findings · 3 sources
 
 [Website](https://dataoceanai.com/)
 
@@ -80,25 +80,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.speechocean.annotation-assistance](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort6.speechocean.annotation-assistance)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Available software controls do not establish actual delivered accuracy or certification.
 
-Source records
+Sources
 
-- [AI Leading Data Provider | AI Data Solutions | DataOcean AI](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.speechocean.annotation-assistance) Locator: text/speechocean-02.txt:L221-L239; complete support span; concise quotation UTF-8 character offsets \[18603,18628)
+- [AI Leading Data Provider | AI Data Solutions | DataOcean AI](https://dataoceanai.com/) Dataocean AI / Speechocean · Checked 10 Nov 2026
 
   > automated quality control
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort6.speechocean.annotation-assistance)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -118,25 +109,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.speechocean.speech-collection-transcription](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.cohort6.speechocean.speech-collection-transcription)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Advertised language breadth is not independently tested or converted into active workforce coverage.
 
-Source records
+Sources
 
-- [AI Leading Data Provider | AI Data Solutions | DataOcean AI](https://sciencetostartup.com/research/data/sources/a/#source-cohort6.source.speechocean.speech-collection-transcription) Locator: text/speechocean-02.txt:L173-L175; complete support span; concise quotation UTF-8 character offsets \[13000,13029)
+- [AI Leading Data Provider | AI Data Solutions | DataOcean AI](https://dataoceanai.com/) Dataocean AI / Speechocean · Checked 10 Nov 2026
 
   > linguists and native speakers
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.cohort6.speechocean.speech-collection-transcription)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -156,25 +138,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.speechocean.speechocean-domain-brand](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort6.speechocean.speechocean-domain-brand)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - This is a direct primary brand/domain association. It is not proof of the exact registered company name or a dated ownership/renaming transaction. Dataocean and Speechocean are conservatively represented by one entity. No login or account creation was attempted.
 
-Source records
+Sources
 
-- [登录](https://sciencetostartup.com/research/data/sources/a/#source-cohort6.source.speechocean.speechocean-domain-brand) Locator: text/speechocean-05.txt:L1-L8; complete support span; concise quotation UTF-8 character offsets \[3,15)
+- [登录](https://people.speechocean.com/login) Dataocean AI / Speechocean · Checked 10 Nov 2026
 
   > DATAOCEAN AI
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort6.speechocean.speechocean-domain-brand)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -194,31 +167,21 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.speechocean.website-privacy-scope](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort6.speechocean.website-privacy-scope)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - The page identifies a brand operator rather than fully resolving a legal contracting entity or ultimate parent.
 
-Source records
+Sources
 
-- [Our Privacy Policy | AI Data Solutions | DataOcean AI](https://sciencetostartup.com/research/data/sources/0/#source-cohort6.source.speechocean.website-privacy-scope) Locator: text/speechocean-04.txt:L58-L73; complete support span; concise quotation UTF-8 character offsets \[887,899)
+- [Our Privacy Policy | AI Data Solutions | DataOcean AI](https://dataoceanai.com/privacy-policy/) Dataocean AI / Speechocean · Checked 10 Nov 2026
 
   > DATAOCEAN AI
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort6.speechocean.website-privacy-scope)
 
 **Sources**
 
 ## Connected evidence
 
-- [AI Leading Data Provider | AI Data Solutions | DataOcean AI](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.speechocean.annotation-assistance)
-- [AI Leading Data Provider | AI Data Solutions | DataOcean AI](https://sciencetostartup.com/research/data/sources/a/#source-cohort6.source.speechocean.speech-collection-transcription)
-- [登录](https://sciencetostartup.com/research/data/sources/a/#source-cohort6.source.speechocean.speechocean-domain-brand)
-- [Our Privacy Policy | AI Data Solutions | DataOcean AI](https://sciencetostartup.com/research/data/sources/0/#source-cohort6.source.speechocean.website-privacy-scope)
+- [AI Leading Data Provider | AI Data Solutions | DataOcean AI](https://dataoceanai.com/) Dataocean AI / Speechocean · Checked 10 Nov 2026
+- [登录](https://people.speechocean.com/login) Dataocean AI / Speechocean · Checked 10 Nov 2026
+- [Our Privacy Policy | AI Data Solutions | DataOcean AI](https://dataoceanai.com/privacy-policy/) Dataocean AI / Speechocean · Checked 10 Nov 2026

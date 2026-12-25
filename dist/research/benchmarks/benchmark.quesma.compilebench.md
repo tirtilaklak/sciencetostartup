@@ -1,6 +1,6 @@
 ---
 title: "quesma compilebench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "quesma compilebench: The captured CompileBench LICENSE document declares the MIT license for its software and associated documentation."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.compilebench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.compilebench/"
 last-updated: "2026-11-12"

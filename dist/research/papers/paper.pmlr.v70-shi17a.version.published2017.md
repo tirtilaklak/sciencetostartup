@@ -1,6 +1,6 @@
 ---
 title: "World of Bits: An Open-Domain Platform for Web-Based Agents (PMLR-v70-shi17a-2017)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "World of Bits (PMLR-v70-shi17a-2017): In FormWoB, an unseen HTTP request terminates the episode with zero reward."
 canonical: "https://sciencetostartup.com/research/papers/paper.pmlr.v70-shi17a.version.published2017/"
 url: "https://sciencetostartup.com/research/papers/paper.pmlr.v70-shi17a.version.published2017/"
 last-updated: "2026-11-10"

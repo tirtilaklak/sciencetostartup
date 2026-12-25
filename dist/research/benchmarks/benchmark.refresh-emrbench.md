@@ -1,6 +1,6 @@
 ---
 title: "refresh-emrbench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "refresh-emrbench: The EMRBench study-design section specifies 10 replicas per task per model configuration."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.refresh-emrbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.refresh-emrbench/"
 last-updated: "2026-11-12"

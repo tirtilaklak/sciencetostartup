@@ -1,6 +1,6 @@
 ---
 title: "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research (2402.00159v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Dolma (2402.00159v1): The paper introduces Dolma as approximately 3T tokens across 5B documents from seven public data sources, alongside an open-source…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.00159v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.00159v1/"
 last-updated: "2026-11-10"

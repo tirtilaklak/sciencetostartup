@@ -1,6 +1,6 @@
 ---
 title: "TabMWP documentation-bound manifestation @ 5a1a52214521590b"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: TabMWP creators describe a new dataset containing 38,431 tabular math word problems."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.tabmwp.docs-d00858fb1692/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.tabmwp.docs-d00858fb1692/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "Efficient Data Labeling by Hierarchical Crowdsourcing with Large Language Models (ACL-Anthology-2025.coling-main.748-captured-copy)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The tariff comparison counts API or annotation charges while excluding model selection, GPT-4 prompt selection and worker-selection…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2025.coling-main.748.anthology-capture-20261110/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2025.coling-main.748.anthology-capture-20261110/"
 last-updated: "2026-11-10"

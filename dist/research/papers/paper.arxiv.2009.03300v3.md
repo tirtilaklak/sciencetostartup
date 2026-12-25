@@ -1,6 +1,6 @@
 ---
 title: "Measuring Massive Multitask Language Understanding (arXiv 2009.03300v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Measuring Massive Multitask Language Understanding (arXiv 2009.03300v3): The paper estimates expert-level accuracy at approximately 89.8%."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2009.03300v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2009.03300v3/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.mmlu.estimated-expert-baseline](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.paperfull.mmlu.estimated-expert-baseline)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This is an author estimate combining 95th-percentile examination scores with educated guesses where unavailable, not a measured expert panel across every subject.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.mmlu.multiplechoice-scoring](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.paperfull.mmlu.multiplechoice-scoring)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Few-shot prompts use up to five fixed examples per subject; this describes the paper’s GPT-3 evaluation procedure, not all later MMLU implementations.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.mmlu.unspecialized-human-baseline](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.paperfull.mmlu.unspecialized-human-baseline)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This human population is distinct from the authors’ expert-level estimate; the source does not establish a managed supplier annotation contract or population-representative benchmark.
 
 Source records

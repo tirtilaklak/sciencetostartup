@@ -1,6 +1,6 @@
 ---
 title: "CodeContests documentation-bound manifestation @ fa7a4f8139aab083"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: CodeContests draws programming problems from CodeNet, description2code and Codeforces, with correct and incorrect human solutions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.codecontests.docs-d930fd3ab906/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.codecontests.docs-d930fd3ab906/"
 last-updated: "2026-11-10"

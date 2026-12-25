@@ -24,40 +24,22 @@ From [DataArt on Wikipedia](https://en.wikipedia.org/wiki/DataArt) by [Wikipedia
 
 - LLM safety testing with adversarial prompts [\[1\]](https://www.dataart.com/services/security/llm-penetration-testing-services)
 
-**Current source receipts**
+**Official sources**
 
 1. [DataArt AI Security | Expert LLM Penetration Testing Services](https://www.dataart.com/services/security/llm-penetration-testing-services)
 
-   LLM Penetration Testing; in-house experts assess model responses to crafted prompts, including harmful or unintended outputs. Conventional application testing is separate.
-
-   Observed 23 Nov 2026
-
-   `SHA-256 ecc29384a9d7c8c280334c067f15011efd7132cfb057bc6e28618ff9fecdb469`
+   DataArt · Checked 23 Nov 2026
 2. [About DataArt | Data and AI Transformation Partner](https://www.dataart.com/company/about-us)
 
-   About DataArt; software engineering, data and AI services.
-
-   Observed 23 Nov 2026
-
-   `SHA-256 59b09154b9310b61623c9cf40cdf2a787ee45ede011aac6897c9f35850b353bb`
+   DataArt · Checked 23 Nov 2026
 3. [Legal Information | DataArt Companies](https://www.dataart.com/legal-information)
 
-   United States legal entities and New York City office address.
-
-   Observed 23 Nov 2026
-
-   `SHA-256 ed67737711191ea47b19fb7b485468acc699bb59c5018031e034643357042ad5`
+   DataArt · Checked 23 Nov 2026
 4. [DataArt Privacy and Cookie Policy](https://www.dataart.com/dataart-privacy-policy)
 
-   Privacy Policy, 11 June 2026: DataArt headquarters in New York; worldwide operations.
+   DataArt · Checked 23 Nov 2026
 
-   Observed 23 Nov 2026
-
-   `SHA-256 c9883be1263d83d8d454965ab2881f3da9919e98bcddba2ff80eebf041eb07df`
-
-Wikipedia revision 2026-11-13T21:46:50Z · Observed 23 Nov 2026
-
-`SHA-256 9459ead88c345694aed84d7e6825a99ffac7fa3d4692b448a2f9d9c4a4fe993f`
+Wikipedia revision of 13 Nov 2026 · Checked 23 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

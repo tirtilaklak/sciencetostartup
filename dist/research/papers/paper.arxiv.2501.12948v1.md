@@ -1,6 +1,6 @@
 ---
 title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (2501.12948v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DeepSeek-R1 (2501.12948v1): Table 6 reports AIME 2024 pass@1 of 72.6 for DeepSeek-R1-Distill-Qwen-32B versus 47.0 for DeepSeek-R1-Zero-Qwen-32B."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.12948v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.12948v1/"
 last-updated: "2026-11-10"

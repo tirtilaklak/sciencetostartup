@@ -1,6 +1,6 @@
 ---
 title: "MuSiQue original dataset-construction methods documentation snapshot"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: MuSiQue uses MTurk workers to write coherent new multi-hop questions from DAGs of source single-hop questions after checking bridge-entity…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.musique.docs-3d216663e1cb/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.musique.docs-3d216663e1cb/"
 last-updated: "2026-11-10"

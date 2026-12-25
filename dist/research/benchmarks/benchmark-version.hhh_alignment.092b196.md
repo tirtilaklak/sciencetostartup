@@ -1,6 +1,6 @@
 ---
 title: "HHH alignment task at pinned BIG-bench commit"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HHH alignment task at pinned BIG-bench commit: HHH examples were written by contributors and each evaluation received discussion and approval…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.hhh_alignment.092b196/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.hhh_alignment.092b196/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "The Data Provenance Initiative: A Large Scale Audit of Dataset Licensing & Attribution in AI"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Data Provenance Initiative: The initial audit covers 44 instruction/alignment finetuning collections comprising 1,858 individual datasets selected…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.16787/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.16787/"
 last-updated: "2026-11-10"

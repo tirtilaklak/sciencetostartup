@@ -1,6 +1,6 @@
 ---
 title: "Chartography: A Benchmark for Professional Chart Understanding"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Chartography: Items are adversarially screened and require specialist standing knowledge under a no-tools single-image protocol. The judge shares…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.10677/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.10677/"
 last-updated: "2026-11-11"

@@ -1,6 +1,6 @@
 ---
 title: "STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings (2504.13416v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "STAMP Your Content (2504.13416v2): STAMP requires watermarking before online release and access to model token probabilities; it does not retroactively…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.13416v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.13416v2/"
 last-updated: "2026-11-10"

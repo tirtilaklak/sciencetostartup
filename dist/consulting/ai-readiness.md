@@ -3,7 +3,7 @@ title: "AI strategy and readiness"
 description: "Assess whether a workflow is a good candidate for AI. Review the available data and decide what a pilot would need to prove."
 canonical: "https://sciencetostartup.com/consulting/ai-readiness/"
 url: "https://sciencetostartup.com/consulting/ai-readiness/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # AI strategy *and readiness*

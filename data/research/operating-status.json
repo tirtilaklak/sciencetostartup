@@ -1,13 +1,22 @@
 {
-  "schema_version": "research-operating-status-v1",
-  "state": "held",
-  "observed_on": "2026-12-19T20:06:42Z",
+  "schema_version": "research-operating-status-v2",
+  "state": "unscheduled",
+  "observed_on": "2026-12-25T09:00:00Z",
   "published_source_sha256": "87810e9745651d1370694be75b13d09f611ff748603bb00e9fa13b03591da0e3",
   "current_release_id": "research-2026-11-12.1",
   "current_edition_date": "2026-11-12",
-  "next_edition_date": "2026-11-16",
+  "next_edition_date": null,
+  "missed_edition_dates": [
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30",
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21"
+  ],
   "reason_codes": [
     "research_review",
-    "source_checks"
+    "source_checks",
+    "publishing_paused"
   ]
 }

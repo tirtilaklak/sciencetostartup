@@ -1,6 +1,6 @@
 ---
 title: "HotpotQA documentation-bound manifestation @ 3635853403a87356"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: HotpotQA fullwiki dev context replaces gold paragraphs with the baseline retriever top ten, which may omit gold evidence."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.hotpotqa.docs-8da303068b75/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.hotpotqa.docs-8da303068b75/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "SciCode"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SciCode: In the v1 paper’s standard setup, models receive no supplied scientific background and carry forward generated solutions; a main problem counts…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.scicode/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.scicode/"
 last-updated: "2026-11-12"

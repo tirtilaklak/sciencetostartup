@@ -1,6 +1,6 @@
 ---
 title: "OpenMathInstruct"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenMathInstruct-1 problems come from the GSM8K and MATH training subsets."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.openmathinstruct/"
 url: "https://sciencetostartup.com/research/datasets/dataset.openmathinstruct/"
 last-updated: "2026-11-10"

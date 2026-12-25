@@ -1,6 +1,6 @@
 ---
 title: "BenchGuard: Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks (2604.24955v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "BenchGuard (2604.24955v1): The intended workflow surfaces findings with evidence for expert adjudication rather than autonomously deciding benchmark truth."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.24955v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.24955v1/"
 last-updated: "2026-11-10"

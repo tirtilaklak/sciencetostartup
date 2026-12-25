@@ -1,6 +1,6 @@
 ---
 title: "LabelAId: Just-in-time AI Interventions for Improving Human Labeling Quality and Domain Knowledge in Crowdsourcing Systems (2403.09810v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "LabelAId (2403.09810v1): The 34-participant university/snowball study required consent and paid $30 per hour. Two researchers independently validated all…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2403.09810v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2403.09810v1/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "Data Labeling for Machine Learning Engineers: Project-Based Curriculum and Data-Centric Competitions (AAAI-37-13-26886-26658-captured-2026-11-10)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Data Labeling for Machine Learning Engineers…"
 canonical: "https://sciencetostartup.com/research/papers/paper.aaai.26886.version.captured.5a9acc7aa55b/"
 url: "https://sciencetostartup.com/research/papers/paper.aaai.26886.version.captured.5a9acc7aa55b/"
 ---

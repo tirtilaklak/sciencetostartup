@@ -1,6 +1,6 @@
 ---
 title: "Quantifying and Avoiding Unfair Qualification Labour in Crowdsourcing (ACL-Anthology-2021.acl-short.44-captured-2026-11-10)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Quantifying and Avoiding Unfair Qualification Labour in Crowdsourcing…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2021.acl-short.44.version.captured.1d69e7ee4388/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2021.acl-short.44.version.captured.1d69e7ee4388/"
 ---

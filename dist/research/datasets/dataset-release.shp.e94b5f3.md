@@ -1,6 +1,6 @@
 ---
 title: "SHP pinned Reddit preference release"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SHP pinned Reddit preference release: SHP uses naturally occurring human-written Reddit posts/comments and collectively inferred preference labels…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.shp.e94b5f3/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.shp.e94b5f3/"
 last-updated: "2026-11-10"

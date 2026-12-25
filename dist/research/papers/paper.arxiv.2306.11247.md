@@ -1,6 +1,6 @@
 ---
 title: "DICES Dataset: Diversity in Conversational AI Evaluation for Safety"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DICES Dataset: For DICES-350, a trust/safety gold rating is first assigned by one rater and verified by a pool of five experts; the paper reports…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2306.11247/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2306.11247/"
 last-updated: "2026-11-10"

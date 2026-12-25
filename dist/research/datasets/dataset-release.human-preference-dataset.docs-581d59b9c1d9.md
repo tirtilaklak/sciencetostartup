@@ -1,6 +1,6 @@
 ---
 title: "Human Preference Dataset (HPD/HPS) documentation-bound manifestation @ bb0f2563e451e11c"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The official HPDv2 card declares Apache 2.0 for the dataset."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.human-preference-dataset.docs-581d59b9c1d9/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.human-preference-dataset.docs-581d59b9c1d9/"
 last-updated: "2026-11-10"

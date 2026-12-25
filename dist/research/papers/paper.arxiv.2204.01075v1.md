@@ -1,6 +1,6 @@
 ---
 title: "Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI (2204.01075v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Data Cards (2204.01075v1): Data Cards document critical dataset information across its life cycle and allow tailored templates rather than one fixed…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2204.01075v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2204.01075v1/"
 last-updated: "2026-11-10"

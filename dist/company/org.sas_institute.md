@@ -24,33 +24,19 @@ From [SAS Institute on Wikipedia](https://en.wikipedia.org/wiki/SAS_Institute) b
 
 - SAS Model Manager validation and model cards (software) [\[1\]](https://www.sas.com/en_us/software/model-manager.html)
 
-**Current source receipts**
+**Official sources**
 
 1. [SAS Model Manager | SAS](https://www.sas.com/en_us/software/model-manager.html)
 
-   SAS Model Manager, text 405-429: external model-management software supporting SAS/Python/R; validate scoring logic and assess accuracy/fairness with model cards. Demo at 407; trial 465-467 and pricing 469-474. Conventional analytical-model software, not a staffed evaluation service. Undated current product page.
-
-   Observed 29 Nov 2026
-
-   `SHA-256 fd783386dc8bf195a10dbf68db2ad50873084c2476aa7f52a8efda68b34cdd78`
+   SAS Institute · Checked 29 Nov 2026
 2. [About SAS | SAS](https://www.sas.com/en_us/company-information.html)
 
-   About SAS, text 524: headquartered in Cary, North Carolina. Footer text 583 identifies SAS Institute Inc. Undated current company page.
-
-   Observed 29 Nov 2026
-
-   `SHA-256 493a03146d64bc89ecc560948001bf6fd0a6cee0fb7ee0fd5e5c3993f264ad3d`
+   SAS Institute · Checked 29 Nov 2026
 3. [SAS History | SAS](https://www.sas.com/en_us/company-information/history.html)
 
-   SAS History, text 425-427: late 1960 s university collaboration and statistical-software project housed at NC State. Text 438-445: incorporation in 1976; text 541 July 1976. Undated current history page.
+   SAS Institute · Checked 29 Nov 2026
 
-   Observed 29 Nov 2026
-
-   `SHA-256 a47790b07037e6be0c49da5060bdedba01352ca0d934c50a4fde1c8d5452efa2`
-
-Wikipedia revision 2026-11-02T02:36:10Z · Observed 29 Nov 2026
-
-`SHA-256 ef0f90003e12c78f7702ec1f499a6c670aff136fae403efb0cee6601341fe47d`
+Wikipedia revision of 2 Nov 2026 · Checked 29 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

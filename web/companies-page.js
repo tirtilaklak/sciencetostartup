@@ -16,6 +16,7 @@
   if(!search){document.documentElement.removeAttribute('data-page-enhancement');return;}
   const aliases=node=>{try{const value=JSON.parse(node.dataset.searchAliases||'[]');return Array.isArray(value)?value:[];}catch{return [];}};
   const cards=sections.map((section,order)=>({section,order,rows:[...section.querySelectorAll('[data-company]')].map((node,index)=>({node,index,compiled:search.compile({name:node.dataset.searchName||node.querySelector('.directory-company-heading a')?.textContent||'',aliases:aliases(node),text:node.dataset.search||node.textContent})}))}));
+  const companies=cards.flatMap(({rows})=>rows.map(row=>row.compiled));
   const disclosures=new Map();
   for(const detail of document.querySelectorAll('.directory-company details, .directory-scope')){
     const company=detail.closest('[data-company]')?.dataset.company||'';
@@ -30,11 +31,13 @@
   };
   function filter(updateURL=true){
     const key=search.normalize(query.value);
+    const {matches,company}=search.find(companies,key);
+    const ranks=new Map(matches.map(({entry,rank})=>[entry,rank]));
     let visible=0;
     cards.forEach(entry=>{
       const {section,rows}=entry;let own=0;entry.best=Infinity;
       rows.forEach(row=>{
-        const {node}=row;row.rank=search.rank(row.compiled,key);
+        const {node}=row;row.rank=ranks.get(row.compiled)??-1;
         const match=(!group.value||section.dataset.group===group.value)&&row.rank>=0;
         node.hidden=!match;
         if(match){own++;visible++;entry.best=Math.min(entry.best,row.rank);}
@@ -45,7 +48,7 @@
       section.querySelector('.directory-section-heading>span').textContent=`${own} ${own===1?'company':'companies'}`;
     });
     if(sectionParent) [...cards].sort((a,b)=>(key?a.best-b.best:0)||a.order-b.order).forEach(entry=>sectionParent.insertBefore(entry.section,sectionAnchor));
-    count.textContent=`${visible} ${visible===1?'company':'companies'}`;
+    count.textContent=`${visible} ${visible===1?'company':'companies'}${visible&&company?.close?' with a similar name':''}`;
     empty.hidden=visible!==0;
     const scoped=Boolean(group.value);
     if(emptyMessage)emptyMessage.textContent=scoped

@@ -1,6 +1,6 @@
 ---
 title: "The Dataset Nutrition Label: A Framework To Drive Higher Data Quality Standards"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Dataset Nutrition Label: The paper warns that the validity of a ground-truth comparison module depends on its reference dataset and can be harmed…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1805.03677/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1805.03677/"
 last-updated: "2026-11-11"

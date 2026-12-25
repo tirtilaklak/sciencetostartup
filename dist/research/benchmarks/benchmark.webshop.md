@@ -1,6 +1,6 @@
 ---
 title: "WebShop"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WebShop defaults to loading 1,000 products for preview and documents changing paths to load all products."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.webshop/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.webshop/"
 last-updated: "2026-11-10"

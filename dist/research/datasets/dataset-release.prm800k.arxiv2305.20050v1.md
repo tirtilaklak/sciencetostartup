@@ -1,6 +1,6 @@
 ---
 title: "PRM800K as described in arXiv 2305.20050v1"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PRM800K as described in arXiv 2305.20050v1: The paper describes the full unfiltered PRM800K release as 1,085,590 step-level labels over 101,599…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.prm800k.arxiv2305.20050v1/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.prm800k.arxiv2305.20050v1/"
 last-updated: "2026-11-10"

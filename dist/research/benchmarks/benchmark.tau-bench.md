@@ -1,6 +1,6 @@
 ---
 title: "τ-bench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "τ-bench: The pinned τ-bench repository contains an MIT license."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.tau-bench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.tau-bench/"
 last-updated: "2026-11-10"

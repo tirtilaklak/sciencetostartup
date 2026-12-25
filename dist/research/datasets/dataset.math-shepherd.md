@@ -1,6 +1,6 @@
 ---
 title: "Math-Shepherd"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Math-Shepherd defines label as the problem and solution with automatic step labels."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.math-shepherd/"
 url: "https://sciencetostartup.com/research/datasets/dataset.math-shepherd/"
 last-updated: "2026-11-10"

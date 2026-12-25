@@ -1,6 +1,6 @@
 ---
 title: "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks (2510.04374v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GDPval (2510.04374v1): Model-based screening does not autonomously alter tasks; human experts retain responsibility for accuracy and completeness."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2510.04374v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2510.04374v1/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "paper.knox-stone.2008.tamer"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: paper.knox-stone.2008.tamer"
 canonical: "https://sciencetostartup.com/research/papers/paper.knox-stone.2008.tamer/"
 url: "https://sciencetostartup.com/research/papers/paper.knox-stone.2008.tamer/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "How do data owners say no? A case study of data consent mechanisms in web-scraped vision-language AI training datasets"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "How do data owners say no?: Copyright-notice detection applies regular expressions to captions and PaddleOCR-extracted image text."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2511.08637/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2511.08637/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "WebGPT: Browser-assisted question-answering with human feedback (2112.09332v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: WebGPT: Browser-assisted question-answering with human feedback (2112.09332v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2112.09332v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2112.09332v3/"
 ---

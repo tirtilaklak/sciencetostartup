@@ -1,6 +1,6 @@
 ---
 title: "TACO documentation-bound manifestation @ d593ed0a2becbbc9"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: TACO credits APPS and CodeContests for some source material while also describing manual curation from additional programming sites."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.taco.docs-169a456fda4a/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.taco.docs-169a456fda4a/"
 last-updated: "2026-11-10"

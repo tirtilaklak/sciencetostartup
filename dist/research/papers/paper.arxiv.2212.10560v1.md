@@ -1,6 +1,6 @@
 ---
 title: "SELF-INSTRUCT: Aligning Language Model with Self Generated Instructions (arXiv 2212.10560v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SELF-INSTRUCT (arXiv 2212.10560v1): For user-oriented evaluation, the authors create 252 new instructions with one instance each, and the instruction…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.10560v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.10560v1/"
 last-updated: "2026-11-10"

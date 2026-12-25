@@ -1,6 +1,6 @@
 ---
 title: "VerifiAgent: a Unified Verification Agent in Language Model Reasoning (2504.00406v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "VerifiAgent (2504.00406v1): The framework returns a Correct/Incorrect result and can provide an error reason and a possible revision method."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.00406v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.00406v1/"
 last-updated: "2026-11-10"

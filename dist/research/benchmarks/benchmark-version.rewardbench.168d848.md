@@ -1,6 +1,6 @@
 ---
 title: "RewardBench 1 filtered/raw datasets"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RewardBench 1 filtered/raw datasets: RewardBench declares ODC-BY aggregation while requiring users to follow the licenses of its components…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.rewardbench.168d848/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.rewardbench.168d848/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "PivotRL: High Accuracy Agentic Post-Training at Low Compute Cost (2603.21383v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: PivotRL: High Accuracy Agentic Post-Training at Low Compute Cost (2603.21383v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2603.21383v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2603.21383v1/"
 ---

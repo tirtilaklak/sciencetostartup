@@ -1,6 +1,6 @@
 ---
 title: "WSDM Cup 2023 Challenge on Visual Question Answering"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WSDM Cup 2023 Challenge on Visual Question Answering: The dataset contains 45,199 question-image instances: 38,990 training, 1,705 public-test and 4,504…"
 canonical: "https://sciencetostartup.com/research/papers/paper.ceur.vol3357.invited1/"
 url: "https://sciencetostartup.com/research/papers/paper.ceur.vol3357.invited1/"
 last-updated: "2026-11-12"

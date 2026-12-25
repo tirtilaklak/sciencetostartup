@@ -1,6 +1,6 @@
 ---
 title: "MMMU documentation snapshot MMMU/MMMU @ 876ce5cb130f"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The MMMU creator HF card declares Apache-2.0."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mmmu.876ce5cb130f/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mmmu.876ce5cb130f/"
 last-updated: "2026-11-10"

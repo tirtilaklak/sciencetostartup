@@ -25,40 +25,22 @@ From [Tata Consultancy Services on Wikipedia](https://en.wikipedia.org/wiki/Tata
 - Data Annotation Studio: autonomous vehicle training-data curation [\[1\]](https://www.tcs.com/what-we-do/industries/manufacturing/solution/mobility-suite-autonomous-vehicles-future)
 - Smart validation: simulation-led AV scenario and test-case generation [\[1\]](https://www.tcs.com/what-we-do/industries/manufacturing/solution/mobility-suite-autonomous-vehicles-future)
 
-**Current source receipts**
+**Official sources**
 
 1. [TCS Mobility Suite: Easing the Development of Autonomous Vehicles](https://www.tcs.com/what-we-do/industries/manufacturing/solution/mobility-suite-autonomous-vehicles-future)
 
-   Official web-tool text L813-L874; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.
-
-   Observed 19 Nov 2026
-
-   `SHA-256 32b71e2be14aa1eae8edd88064489ed9ee3d10046ec8d4869237daad3bc1ab96`
+   Tata Consultancy Services · Checked 19 Nov 2026
 2. [Who We Are | Tata Consultancy Services](https://www.tcs.com/who-we-are)
 
-   Official web-tool text L767-L775; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.
-
-   Observed 19 Nov 2026
-
-   `SHA-256 11bb0711e619a690dfcf6e86eba35b0557f19cf2e8c7f86cc21b8a6c00507435`
+   Tata Consultancy Services · Checked 19 Nov 2026
 3. [Tata Consultancy Services Limited FY2026 audited consolidated results: identity header](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/IND%20AS/Consolidated%20and%20Standalone.pdf)
 
-   Official web-tool text L64-L67; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.
-
-   Observed 19 Nov 2026
-
-   `SHA-256 5a6deb034d962c29026d5717176e6b1b4909da67179b119143ba11648e8463e7`
+   Tata Consultancy Services · Checked 19 Nov 2026
 4. [TCS Consulting Services to Achieve Success in the Digital Era](https://www.tcs.com/what-we-do/services/consulting)
 
-   Official web-tool text L773-L828; retained excerpt. Direct raw HTTP returned 403; hash identifies web-tool text, not raw response bytes.
+   Tata Consultancy Services · Checked 19 Nov 2026
 
-   Observed 19 Nov 2026
-
-   `SHA-256 c07f796440805de3d61419a50d72c8ab3519a43be0620388d45bed29e3eb37ec`
-
-Wikipedia revision 2026-10-29T19:13:33Z · Observed 19 Nov 2026
-
-`SHA-256 e6ba4d407ed6ed52213931055910aa95b59796886feb27f6ab954ac15ee54f3f`
+Wikipedia revision of 29 Oct 2026 · Checked 19 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

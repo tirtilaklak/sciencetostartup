@@ -1,6 +1,6 @@
 ---
 title: "IMDB-WIKI-SbS: An Evaluation Dataset for Crowdsourced Pairwise Comparisons"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "IMDB-WIKI-SbS: The authors noticed incorrect gender metadata in the source and allowed a person to appear in multiple age groups; within-age-group…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2110.14990/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2110.14990/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2110.14990
 Permanent record ID: [mandatory1.claim.arxiv.2110.14990.limitation](https://sciencetostartup.com/research/data/assertions/8/#assertion-mandatory1.claim.arxiv.2110.14990.limitation)
 
 - Applies to the pinned primary version 2110.14990v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2110.14990
 Permanent record ID: [mandatory1.claim.arxiv.2110.14990.method](https://sciencetostartup.com/research/data/assertions/8/#assertion-mandatory1.claim.arxiv.2110.14990.method)
 
 - Applies to the pinned primary version 2110.14990v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2110.14990
 Permanent record ID: [mandatory1.claim.arxiv.2110.14990.provenance](https://sciencetostartup.com/research/data/assertions/8/#assertion-mandatory1.claim.arxiv.2110.14990.provenance)
 
 - Applies to the pinned primary version 2110.14990v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2110.14990
 Permanent record ID: [mandatory1.claim.arxiv.2110.14990.result](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory1.claim.arxiv.2110.14990.result)
 
 - Applies to the pinned primary version 2110.14990v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

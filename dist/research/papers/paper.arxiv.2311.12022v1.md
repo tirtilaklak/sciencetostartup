@@ -1,6 +1,6 @@
 ---
 title: "GPQA: A Graduate-Level Google-Proof Q&A Benchmark (2311.12022v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GPQA: A Graduate-Level Google-Proof Q&A Benchmark (2311.12022v1): The authors hire 61 contractors through Upwork to write and validate the dataset."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.12022v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.12022v1/"
 last-updated: "2026-11-10"

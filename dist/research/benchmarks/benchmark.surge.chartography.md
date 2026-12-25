@@ -1,6 +1,6 @@
 ---
 title: "surge chartography"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge chartography: Chartography tasks are authored by working domain professionals with a target answer and a complete walkthrough of the visual…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.chartography/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.chartography/"
 last-updated: "2026-11-12"

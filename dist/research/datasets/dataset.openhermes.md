@@ -1,6 +1,6 @@
 ---
 title: "OpenHermes"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenHermes: The listed mixture sources include Airoboros 2.2, GPT-4-only ChatBot Arena and ShareGPT, Evol Instruct, MetaMath, and SlimOrca."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.openhermes/"
 url: "https://sciencetostartup.com/research/datasets/dataset.openhermes/"
 last-updated: "2026-11-10"

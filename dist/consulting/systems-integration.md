@@ -3,7 +3,7 @@ title: "Enterprise systems integration"
 description: "Connect the tools your team already uses. Test how records move between systems and what happens when a handoff fails."
 canonical: "https://sciencetostartup.com/consulting/systems-integration/"
 url: "https://sciencetostartup.com/consulting/systems-integration/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # Enterprise *systems integration*

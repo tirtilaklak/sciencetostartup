@@ -1,6 +1,6 @@
 ---
 title: "Proximal Policy Optimization Algorithms"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Proximal Policy Optimization Algorithms: On 49 Atari games with metrics averaged over three trials, PPO wins 30 games by average reward across training…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1707.06347/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1707.06347/"
 last-updated: "2026-11-10"

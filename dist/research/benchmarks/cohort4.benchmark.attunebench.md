@@ -1,6 +1,6 @@
 ---
 title: "Pareto AttuneBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Pareto AttuneBench: The pinned repository separates MIT code from CC-BY-4.0 conversation data and asks that benchmark conversations/annotations/metadata…"
 canonical: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.attunebench/"
 url: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.attunebench/"
 last-updated: "2026-11-10"
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.attunebench.code-data-and-use-terms](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory19.cohort4.benchmark.attunebench.code-data-and-use-terms)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Anonymization is a documented process, not proof of formal regulatory de-identification. Code, data, subsamples and evaluation modes remain one benchmark family.
 
 Source records
@@ -91,7 +91,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.attunebench.composite-and-judge-scope](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.cohort4.benchmark.attunebench.composite-and-judge-scope)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Default, Verbose and profile-informed Omniscient contexts differ. An LLM draft judge is not objective emotional intelligence or a clinical outcome measure.
 
 Source records
@@ -118,7 +118,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.attunebench.ethics-and-generalization](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.cohort4.benchmark.attunebench.ethics-and-generalization)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The small, text-only US/native-English participant pool and selective/self-reported disclosures limit generalization. A three-annotator seven-conversation baseline is a pilot, not a full human ceiling.
 
 Source records
@@ -148,7 +148,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.attunebench.human-model-annotation-roles](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.mandatory19.cohort4.benchmark.attunebench.human-model-annotation-roles)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - GPT-4o-mini suggests a subset of binary questions; alternate responses are model-generated. These roles do not make all outputs purely human-authored.
 
 Source records
@@ -172,7 +172,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.attunebench.participant-and-task.units](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.mandatory19.cohort4.benchmark.attunebench.participant-and-task.units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Conversations and 50,000-plus annotations are not separate people. Participation is imbalanced and demographic/diagnostic information is self-reported.
 
 Source records

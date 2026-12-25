@@ -3,7 +3,7 @@ title: "Turing"
 description: "Turing uses specialist knowledge to build AI training data and practice tasks. It also helps businesses use AI in their existing work."
 canonical: "https://sciencetostartup.com/company/turing/"
 url: "https://sciencetostartup.com/company/turing/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Turing
@@ -94,19 +94,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Expert contract network** General network intakePay not listed. Where: Location set per role. Recheck failed 22 Nov 2026Expert network or program · Engagement varies
+- **Expert contract network** General network intakePay: Set by role. Where: Location set per role. Terms checked 25 Dec 2026On 25 Dec 2026, one senior software engineer role advertised $100–$150 an hour.Expert network or program · Engagement varies
 
   **Terms & sources**
 
   Explore the official expert-work program and its requirements.
 
-  Turing provides a general role directory. The latest check did not confirm a role count or individual project availability.
+  Turing’s role directory showed 299 roles on 25 December 2026. The 12 on its first page each give a location and say contract or full-time.
 
-  - Reviewed 14 Oct 2026 · Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. The recorded route determines location per project or role; no universal country rule is established. (location)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The role directory showed 299 roles. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. The directory gives no rate for the network. One senior software engineer role shows $100–$150 an hour. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. The 12 roles on the first page each give a location. (location)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The directory sets no requirements for the network. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Some roles are contracts and some are full-time. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The directory gives no project length. (duration)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The directory describes no test or interview. (assessment)
 
   Terms recorded · date not stated
 
-  - [Expert contract network](https://work.turing.com/)Turing · Program page · Recorded 14 Oct 2026 · Source for application destination, locationPublic source retrieval for editorial calibration · turing · URL checked 8 Nov 2026 · HTTP 200 · Unreadable shell · Retrieval receipt only; it does not refresh any fact review date.[Turing general role directory](https://work.turing.com/jobs)Turing · Program page · Recorded 22 Nov 2026[General Turing intake redirect](https://developers.turing.com/)Turing · Program page · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell · The CTA reaches the general roles directory. It was still loading in the latest Chromium view.[View Turing talent directory](https://www.turing.com/talent)Turing · Program page · URL checked 22 Nov 2026 · HTTP 200
+  - [Expert contract network](https://work.turing.com/)Turing · Program page · Recorded 14 Oct 2026 · Earlier source for application destination, locationPublic source retrieval for editorial calibration · turing · URL checked 8 Nov 2026 · HTTP 200 · Unreadable shell · Retrieval receipt only; it does not refresh any fact review date.[Turing general role directory](https://work.turing.com/jobs)Turing · Program page · Recorded 22 Nov 2026Turing general role directory · Turing · Recorded 25 Dec 2026 · Source for all terms[General Turing intake redirect](https://developers.turing.com/)Turing · Program page · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell[View Turing talent directory](https://www.turing.com/talent)Turing · Program page · URL checked 22 Nov 2026 · HTTP 200
 
   [Browse Turing roles](https://work.turing.com/jobs)
 

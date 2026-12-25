@@ -75,26 +75,16 @@ Not separately disclosed in the announcement [\[3\]](https://news.cognizant.com/
 
 Financial terms undisclosed [\[3\]](https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration)
 
-**Current source receipts**
+**Official sources**
 
 1. [AI Model Training and Data Services | Cognizant](https://www.cognizant.com/us/en/services/ai/ai-training-data-services)
 
-   Our services: Model-ready data preparation; Train and validate models; AI in action: human-aligned data for conversational AI; RLHF benefits.
-
-   Observed 17 Nov 2026
-
-   `SHA-256 c4220aace30ca3e706dee3dbf3067b5ff6b98a276420c045815a63536e9beeba`
+   Cognizant · Checked 17 Nov 2026
 2. [Cognizant Technology Solutions Corporation — Form 8-K (October 5, 2026)](https://www.sec.gov/Archives/edgar/data/1058290/000105829026000033/ctsh-20261005.htm)
 
-   Form 8-K cover: exact registrant name; Delaware incorporation; principal executive offices at 300 Frank W. Burr Blvd., Teaneck, New Jersey. Retained raw filing body.
+   U.S. Securities and Exchange Commission · Published 5 Oct 2026
 
-   Observed 17 Nov 2026 · Published 5 Oct 2026
-
-   `SHA-256 64087c5c86de962d37229d568856d24eb7f3e4680b68cc8f8a8596229676890e`
-
-Wikipedia revision 2026-05-14T20:48:33Z · Observed 17 Nov 2026
-
-`SHA-256 f9baa4c4a1a1724198fbb0cb8d49c2c64f0e2b14478b7a8e1fc662f1df739fb5`
+Wikipedia revision of 14 May 2026 · Checked 17 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

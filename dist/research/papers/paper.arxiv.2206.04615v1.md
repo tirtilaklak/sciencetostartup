@@ -1,6 +1,6 @@
 ---
 title: "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models (2206.04615v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Beyond the Imitation Game (2206.04615v1): BIG-bench task-definition files include a canary identifier intended to help exclude benchmark text…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2206.04615v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2206.04615v1/"
 last-updated: "2026-11-10"

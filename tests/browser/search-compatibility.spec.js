@@ -9,7 +9,7 @@ const previous = name => name.endsWith('.gz') ? gunzipSync(fs.readFileSync(path.
 const current = name => read('web/search-core.js') + '\n' + read('web/' + name);
 const companies = require('../../data/canonical.json').companies;
 const currentWorkCount = require('../../data/work-routes.json').routes.length;
-const directoryCount = companies.length + require('../../data/current-companies.json').entries.length;
+const { directoryCount } = require('./directory-count');
 const origin = 'http://127.0.0.1:18769';
 const baselineEntries = JSON.parse(previous('index.json.gz')).entries;
 async function home(page, { oldMarkup = false, oldIndex = false, oldComponent = false, oldRuntime = false, query = '', fixtureOrigin = origin } = {}) {

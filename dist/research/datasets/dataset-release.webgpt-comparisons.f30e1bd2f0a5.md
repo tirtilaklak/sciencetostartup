@@ -1,6 +1,6 @@
 ---
 title: "WebGPT Comparisons documentation snapshot openai/webgpt_comparisons @ f30e1bd2f0a5"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: WebGPT quotes fields store model-found browsing extracts and source-page titles, while answers are composed using those quotes."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.webgpt-comparisons.f30e1bd2f0a5/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.webgpt-comparisons.f30e1bd2f0a5/"
 last-updated: "2026-11-10"

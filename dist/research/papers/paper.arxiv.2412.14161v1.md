@@ -1,6 +1,6 @@
 ---
 title: "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks (2412.14161v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TheAgentCompany (2412.14161v1): Claude 3.5 Sonnet with the common OpenHands CodeAct scaffold achieves 24.0% full task success."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2412.14161v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2412.14161v1/"
 last-updated: "2026-11-10"

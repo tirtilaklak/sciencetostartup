@@ -3,7 +3,7 @@ title: "Custom software and product engineering"
 description: "Build a new software product or deliver a feature in an existing one. Define the first release around what users need to do."
 canonical: "https://sciencetostartup.com/consulting/product-engineering/"
 url: "https://sciencetostartup.com/consulting/product-engineering/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # Custom software and *product engineering*

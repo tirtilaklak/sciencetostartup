@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer2: Open-source dataset for training top-performing reward models (2406.08673v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer2 (2406.08673v1): Each HelpSteer2 response initially receives three annotator ratings; if their helpfulness range exceeds two points, two more…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.08673v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.08673v1/"
 last-updated: "2026-11-10"

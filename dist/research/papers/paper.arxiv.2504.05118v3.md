@@ -1,6 +1,6 @@
 ---
 title: "VAPO: Efficient and Reliable Reinforcement Learning for Advanced Reasoning Tasks (2504.05118v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "VAPO (2504.05118v3): VAPO adjusts policy GAE lambda as a function of output length and a bias-variance control parameter."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.05118v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.05118v3/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "Compare harnesses, not models: Blitzy vs. GPT-5.4 on SWE-Bench Pro"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: Compare harnesses, not models: Blitzy vs. GPT-5.4 on SWE-Bench Pro"
 canonical: "https://sciencetostartup.com/research/papers/paper.report.quesma.blitzy-swebench-pro-audit/"
 url: "https://sciencetostartup.com/research/papers/paper.report.quesma.blitzy-swebench-pro-audit/"
 ---

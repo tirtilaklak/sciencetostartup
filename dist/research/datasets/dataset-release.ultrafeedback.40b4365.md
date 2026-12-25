@@ -1,6 +1,6 @@
 ---
 title: "UltraFeedback pinned release"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "UltraFeedback pinned release: The repository documents a December 2023 correction of faulty overall-score values using fine-grained-score thresholds…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.ultrafeedback.40b4365/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.ultrafeedback.40b4365/"
 last-updated: "2026-11-10"

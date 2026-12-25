@@ -1,6 +1,6 @@
 ---
 title: "Keymakr"
-description: "Approved public research evidence and its qualifications."
+description: "Keymakr offers human-in-the-loop review for specialized AI through verified industry professionals."
 canonical: "https://sciencetostartup.com/company/org.keymakr/"
 url: "https://sciencetostartup.com/company/org.keymakr/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Offers human-in-the-loop review for specialized AI through verified industry pro
 
 [Read finding](https://sciencetostartup.com/company/org.keymakr/#assertion-candidate.cohort3.keymakr.expert-review)
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://keymakr.com/)
 
@@ -94,24 +94,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.keymakr.expert-review](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort3.keymakr.expert-review)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Image & Video Annotation, Data Collection | Keymakr](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.keymakr.home.05beecc4d4.82c9c89f) Locator: Captured extracted text lines 61-63; Domain experts / review offering
+- [Image & Video Annotation, Data Collection | Keymakr](https://keymakr.com/) Keymakr · Checked 9 Nov 2026
 
   > verified industry professionals
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort3.keymakr.expert-review)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -131,24 +122,15 @@ first-party disclosure; execution not independently audited
 
 tooling within Keymakr provider scope; no separate supplier count
 
-Permanent record ID: [candidate.cohort3.keymakr.keylabs-tooling](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort3.keymakr.keylabs-tooling)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/2/#source-cohort3.source.keymakr.delivery.63e7fe0bdc.8ceede25) Locator: Captured extracted text lines 71-73; SeeChange / tooling
+- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://keymakr.com/seechange-case.html) Keymakr · Checked 10 Nov 2026
 
   > Keymakr's proprietary annotation platform
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort3.keymakr.keylabs-tooling)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -160,24 +142,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.keymakr.project-guidelines](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort3.keymakr.project-guidelines)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.keymakr.delivery.6f07149ec9.88d6d35c) Locator: Captured extracted text lines 69-70; SeeChange / annotation guidelines
+- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://keymakr.com/seechange-case.html) Keymakr · Checked 10 Nov 2026
 
   > standardized annotation guidelines
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort3.keymakr.project-guidelines)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -209,25 +182,16 @@ Not stated in the source
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.keymakr.project-team](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort3.keymakr.project-team)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - Historical project-team disclosure without a calendar-defined paid-active window. It is not company headcount, recruitable pool, or paid assignment total.
 
-Source records
+Sources
 
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.keymakr.delivery.97f693a8fc.46a364a0) Locator: Captured extracted text lines 71-73; SeeChange / project team
+- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://keymakr.com/seechange-case.html) Keymakr · Checked 10 Nov 2026
 
   > core team of 30 annotators
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort3.keymakr.project-team)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -247,32 +211,20 @@ SeeChange
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.keymakr.seechange-delivery](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort3.keymakr.seechange-delivery)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - Provider-authored named case. No public dataset release, model identity, independent performance result or current contract is inferred.
 
-Source records
+Sources
 
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.keymakr.delivery.8fc8310dcb.e989d4ae) Locator: Captured extracted text lines 59-82; SeeChange / annotation and delivery
+- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://keymakr.com/seechange-case.html) Keymakr · Checked 10 Nov 2026
 
   > annotated datasets were delivered
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort3.keymakr.seechange-delivery)
 
 **Sources**
 
 ## Connected evidence
 
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/2/#source-cohort3.source.keymakr.delivery.63e7fe0bdc.8ceede25)
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.keymakr.delivery.6f07149ec9.88d6d35c)
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.keymakr.delivery.8fc8310dcb.e989d4ae)
-- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.keymakr.delivery.97f693a8fc.46a364a0)
-- [Image & Video Annotation, Data Collection | Keymakr](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.keymakr.home.05beecc4d4.82c9c89f)
+- [SeeChange Retail Theft Detection AI Training Data | Keymakr](https://keymakr.com/seechange-case.html) Keymakr · Checked 10 Nov 2026
+- [Image & Video Annotation, Data Collection | Keymakr](https://keymakr.com/) Keymakr · Checked 9 Nov 2026

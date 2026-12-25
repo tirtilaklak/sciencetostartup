@@ -1,6 +1,6 @@
 ---
 title: "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks: The paper cautions that even unanimous five-worker corrections can be wrong."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2103.14749/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2103.14749/"
 last-updated: "2026-11-10"

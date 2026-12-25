@@ -1,6 +1,6 @@
 ---
 title: "Inverse Scaling: When Bigger Isn't Better (2306.09479v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Inverse Scaling: When Bigger Isn't Better (2306.09479v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2306.09479v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2306.09479v2/"
 ---

@@ -3,7 +3,7 @@ title: "iMerit / EXL"
 description: "iMerit / EXL combines specialist workers and software to prepare AI training data and test AI systems. Revenue: about $59M (1 Apr 2025 to 31 Mar 2026)."
 canonical: "https://sciencetostartup.com/company/imerit/"
 url: "https://sciencetostartup.com/company/imerit/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # iMerit / EXL
@@ -109,23 +109,23 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **iMerit Scholars expert route** Program · project intake variesPay not listed. Where: Location set per role. Page checked 22 Nov 2026Expert network or program · Engagement varies
+- **iMerit Scholars expert route** Program · project intake variesPay: Hourly. Where: Remote · each role names its countries. Terms checked 25 Dec 2026iMerit’s description for search engines says $40 or more an hour. The page shows no rate.Expert network or program · Contract workSome tasks need a set number of hours a weekOpen to anyone of legal age; sign-up is free. · iMerit must approve your sign-up. It then assesses your skills.
 
   **Terms & sources**
 
   Explore the official expert-work program and its requirements.
 
-  The former public network URL redirects to iMerit Scholars. Project selection and allocation vary.
+  iMerit’s old join-scholars.imerit.net address now leads to iMerit Scholars. Joining does not guarantee work.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. The recorded route determines location per project or role; no universal country rule is established. (location)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page takes sign-ups and lists 25 roles. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Tasks pay by the hour. The visible page gives no rate. Its description for search engines says $40 or more an hour. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. Each role names its countries. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Open to anyone of legal age. Sign-up is free. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Some tasks need a set number of hours a week. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. iMerit must approve your sign-up. It then assesses your skills. (assessment)
 
   Terms recorded · date not stated
 
-  - [Former public network URL](https://join-scholars.imerit.net/)iMerit / EXL · Program page · Recorded 14 Oct 2026iMerit Scholars expert route · October 15 source review · iMerit / EXL · Recorded 15 Oct 2026Official listing checked 28 October 2026 · imerit · Recorded 28 Oct 2026 · Source for location · Earlier source for application destinationFormer public network URL · iMerit · Historical observation · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed
+  - [Former public network URL](https://join-scholars.imerit.net/)iMerit / EXL · Program page · Recorded 14 Oct 2026iMerit Scholars expert route · October 15 source review · iMerit / EXL · Recorded 15 Oct 2026Official listing checked 28 October 2026 · imerit · Recorded 28 Oct 2026 · Earlier source for application destination, locationFormer public network URL · iMerit · Historical observation · URL checked 22 Nov 2026 · Earlier source for application destination · HTTP 200 · Specific fields reviewediMerit Scholars expert route · iMerit · Recorded 25 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200
 
     > Becoming a Scholar, however, does not provide a guarantee that you will be contacted or accepted to work on tasks.
 
-    [Explore iMerit Scholars](https://scholars.net/en)iMerit · Program page · Recorded 22 Nov 2026
+    [Explore iMerit Scholars](https://scholars.net/en)iMerit · Program page · Recorded 22 Nov 2026Explore iMerit Scholars · iMerit · Recorded 25 Dec 2026 · Source for all terms
 
   [Explore iMerit Scholars](https://scholars.net/en)
 

@@ -310,7 +310,7 @@ const peopleDescription = ashby + '2ba013e1-d254-4436-afd7-19d0b451424f';
 const shoppingStart = 'https://terac.com/apply/start/58b90b6b-a97d-478e-817c-6666a230e213';
 const reconciled = [
   { id: security, jobId: '99afbbe0-5ad1-4f25-a00a-049f14428ac6',
-    pay: '$200,000–$350,000 annual salary', status: 'Listed again', note: /labeled fields and a Submit Application control/ },
+    pay: '$200,000–$350,000 annual salary', status: 'Listed again', note: /The application form was open on 25 December 2026\./ },
   { id: operations, pay: '$160,000–$250,000 annual salary', status: 'Past listing · page unavailable',
     action: ['Browse current company careers', 'https://www.afterquery.com/careers'],
     note: /posting and application returned 404.*Neither AfterQuery’s careers page nor its job board listed this role ID/ },

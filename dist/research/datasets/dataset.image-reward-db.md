@@ -1,6 +1,6 @@
 ---
 title: "ImageRewardDB"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ImageRewardDB: All ImageRewardDB images are collected from DiffusionDB and grouped by their shared prompt."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.image-reward-db/"
 url: "https://sciencetostartup.com/research/datasets/dataset.image-reward-db/"
 last-updated: "2026-11-11"

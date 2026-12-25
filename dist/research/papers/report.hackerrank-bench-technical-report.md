@@ -1,6 +1,6 @@
 ---
 title: "report.hackerrank-bench-technical-report"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: report.hackerrank-bench-technical-report"
 canonical: "https://sciencetostartup.com/research/papers/report.hackerrank-bench-technical-report/"
 url: "https://sciencetostartup.com/research/papers/report.hackerrank-bench-technical-report/"
 ---

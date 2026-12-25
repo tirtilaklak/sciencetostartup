@@ -1,6 +1,6 @@
 ---
 title: "OpenAI Summarize from Feedback documentation snapshot openai/summarize-from-feedback @ 700967448d10"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The OpenAI repository reports 64,832 TL;DR summary comparisons plus TL;DR comparison/Likert evaluation and CNN/DM Likert evaluations."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.summarize-from-feedback.700967448d10/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.summarize-from-feedback.700967448d10/"
 last-updated: "2026-11-10"

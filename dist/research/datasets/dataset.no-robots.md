@@ -1,6 +1,6 @@
 ---
 title: "No Robots"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "No Robots leaves the annotation-process and annotator-identity sections as More Information Needed."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.no-robots/"
 url: "https://sciencetostartup.com/research/datasets/dataset.no-robots/"
 last-updated: "2026-11-10"

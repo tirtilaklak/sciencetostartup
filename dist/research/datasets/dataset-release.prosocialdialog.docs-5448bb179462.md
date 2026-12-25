@@ -1,6 +1,6 @@
 ---
 title: "ProsocialDialog documentation-bound manifestation @ 77a5e2fd363af976"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: ProsocialDialog creator repo says HF dataframe and direct list-of-dialogues downloads differ only in format and contain the same content."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.prosocialdialog.docs-5448bb179462/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.prosocialdialog.docs-5448bb179462/"
 last-updated: "2026-11-10"

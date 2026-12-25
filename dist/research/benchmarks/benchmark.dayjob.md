@@ -1,6 +1,6 @@
 ---
 title: "DAYJOB"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DAYJOB: The pinned cross-domain harness README instead documents a 0–1 trial reward, a task mean over five nonerrored attempts, and an unweighted mean…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.dayjob/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.dayjob/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.dayjob.current-dense-score-protocol](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory19.benchmark.dayjob.current-dense-score-protocol)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This dense-score convention differs from the card pass-threshold view. Infrastructure errors are excluded from the documented mean; no benchmark was run here.
 
 Source records
@@ -60,7 +60,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.dayjob.domain-pass-thresholds](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory19.benchmark.dayjob.domain-pass-thresholds)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Thresholds and domain scores must stay separate; five attempts per task are a configuration, not five independent assignments or an all-domain common pass rule.
 
 Source records
@@ -93,7 +93,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.dayjob.expert-review-and-synthetic-inputs](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.mandatory19.benchmark.dayjob.expert-review-and-synthetic-inputs)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Human expert task construction does not make every supplied document naturally occurring or demonstrate all experts’ credentials or all review outcomes.
 
 Source records
@@ -120,7 +120,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.dayjob.one-domain-family](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory19.benchmark.dayjob.one-domain-family)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Domain components and public samples are not additional families, and sample results do not constitute full-set performance.
 
 Source records
@@ -156,7 +156,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.dayjob.runtime-and-use-restrictions](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory19.benchmark.dayjob.runtime-and-use-restrictions)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - MIT card metadata coexists with explicit exclusion from training, distillation and checkpoint selection. Setup/grading network access is distinct from agent-phase access, and no provider APIs or paid runtime were used here.
 
 Source records

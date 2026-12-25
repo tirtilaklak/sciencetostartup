@@ -1,6 +1,6 @@
 ---
 title: "Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming (2501.18837v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Constitutional Classifiers (2501.18837v1): The approach uses separate input-only and streaming output-only classifiers."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.18837v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.18837v1/"
 last-updated: "2026-11-10"

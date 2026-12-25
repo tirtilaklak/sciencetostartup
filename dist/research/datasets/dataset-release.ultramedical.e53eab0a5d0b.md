@@ -1,6 +1,6 @@
 ---
 title: "UltraMedical documentation snapshot TsinghuaC3I/UltraMedical @ e53eab0a5d0b"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: UltraMedical authors acknowledge hallucinations/GPT-4 bias and describe verifying factual accuracy as future research."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.ultramedical.e53eab0a5d0b/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.ultramedical.e53eab0a5d0b/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer3-Preference as described in 2505.11475v2"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer3-Preference as described in 2505.11475v2: Each HelpSteer3-Preference sample is assigned to 3 to 5 independent human annotators for preference…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.helpsteer3.preference-paper-2505.11475v2/"
 url: "https://sciencetostartup.com/research/datasets/dataset.helpsteer3.preference-paper-2505.11475v2/"
 last-updated: "2026-11-11"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.helpsteer3.independent-human-labels](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.paperfull.helpsteer3.independent-human-labels)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Humans choose preference direction/strength or invalidity and provide brief justifications. The paper permits internet fact-checking but prohibits LLM tools during annotation.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.helpsteer3.postfilter-consensus](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.paperfull.helpsteer3.postfilter-consensus)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Samples with any invalid annotation are removed first. Overall preference averages and rounds the retained annotations; released ties are not used in reward-model training. Agreement statistics are post-filtering, not raw reliability.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [repair20261111.claim.current-reference145](https://sciencetostartup.com/research/data/assertions/1/#assertion-repair20261111.claim.current-reference145)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 11 Nov 2026; adversarial review passed 11 Nov 2026.
 - An explicit example is code prompts written in a non-English language. The source also limits coverage to 14 programming and 13 natural languages and excludes other modalities.
 
 Source records

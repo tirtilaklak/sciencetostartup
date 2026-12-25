@@ -1,6 +1,6 @@
 ---
 title: "VideoFeedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "VideoFeedback includes text-video pairs from eleven video-generative models plus real-world video augmentation."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.videofeedback/"
 url: "https://sciencetostartup.com/research/datasets/dataset.videofeedback/"
 last-updated: "2026-11-10"

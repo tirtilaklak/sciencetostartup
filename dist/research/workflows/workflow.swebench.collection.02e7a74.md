@@ -1,6 +1,6 @@
 ---
 title: "SWE-bench collection procedure at repository commit 02e7a74"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE-bench collection procedure at repository commit 02e7a74: At repository commit 02e7a74ffd0b707aab73d203fe87bdc7c76afc8e, collection documentation…"
 canonical: "https://sciencetostartup.com/research/workflows/workflow.swebench.collection.02e7a74/"
 url: "https://sciencetostartup.com/research/workflows/workflow.swebench.collection.02e7a74/"
 last-updated: "2026-11-10"

@@ -99,7 +99,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  column-gap: clamp(8px, 2vw, 22px);
+  column-gap: clamp(6px, 2vw, 22px);
 }
 .hero-link-text > span { min-width: 0; max-width: 100%; }
 .hero-link-detail {
@@ -251,6 +251,7 @@
   text-decoration: none;
 }
 .landing-page .site-footer a:hover { color: var(--green); text-decoration: underline; }
+.landing-page .site-footer .home-arrow { width: .7em; height: .7em; margin-inline-start: .25em; }
 
 @media (max-width: 900px), (orientation: landscape) and (max-width: 1024px) and (max-height: 450px) {
   .landing-page .site-header { min-height: 56px; gap: 0 8px; }

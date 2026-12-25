@@ -1,6 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const registry = require('../../data/current-companies.json');
 const canonical = require('../../data/canonical.json');
+const { directoryCount } = require('./directory-count');
 
 async function datasetNodes(page) {
   return page.locator('script[type="application/ld+json"]').evaluateAll(nodes => nodes.flatMap(node => {
@@ -21,16 +22,15 @@ async function fitsViewport(locator) {
 }
 
 test('current discovery and historical downloads keep distinct identity and working links', async ({ page }) => {
-  const count = canonical.companies.length + registry.entries.length;
   await page.goto('/');
-  await expect(page.locator('[data-count="companies"]')).toHaveText(String(count));
+  await expect(page.locator('[data-count="companies"]')).toHaveText(String(directoryCount));
   const homeDataset = (await datasetNodes(page)).find(node => node['@id'].endsWith('/#dataset'));
   expect(homeDataset.version).toBe(canonical.dataset_version);
   expect(homeDataset.description).toContain('39 AI data companies');
   expect(homeDataset.distribution.map(item => item.contentUrl)).not.toContain('https://sciencetostartup.com/work-routes.json');
   const browse = page.getByRole('navigation', { name: 'Browse the guide' });
-  await expect(browse.getByRole('link')).toHaveCount(3);
-  for (const [name, href] of [['Companies', '/companies/'], ['Paid work', '/work/'], ['Research', '/research/']]) {
+  await expect(browse.getByRole('link')).toHaveCount(5);
+  for (const [name, href] of [['Companies', '/companies/'], ['Paid work', '/work/'], ['Research', '/research/'], ['Consulting', '/consulting/'], ['Daily scan', '/daily/']]) {
     await expect(browse.getByRole('link', { name, exact: true })).toHaveAttribute('href', href);
   }
   for (const icon of await browse.locator('svg').all()) {
@@ -67,7 +67,12 @@ test('opened company source context and metadata reflow at 320 pixels', async ({
     await card.locator('.company-current-context > summary').click();
     await card.locator('.company-current-source-receipts > summary').click();
     await expect(card.locator('.company-wikipedia-description')).toHaveText(entry.wikipedia.description);
-    for (const source of entry.sources) await expect(card.locator('.company-current-source-receipts')).toContainText(source.locator);
+    const sources = card.locator('.company-current-source-receipts li');
+    await expect(sources).toHaveCount(entry.sources.length);
+    for (const [index, source] of entry.sources.entries()) {
+      await expect(sources.nth(index)).toContainText(source.title);
+      await expect(sources.nth(index)).toContainText(/ · (Published|Checked) \d{1,2} [A-Z][a-z]{2} \d{4}/);
+    }
     if (entry.current_facts) {
       const updates = card.locator('.company-current-update-facts');
       await updates.locator(':scope > summary').click();

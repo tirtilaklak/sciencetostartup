@@ -3,7 +3,7 @@ title: "Polymath"
 description: "Polymath builds simulated software tasks that train AI to complete extended engineering work."
 canonical: "https://sciencetostartup.com/company/polymath_ai_labs/"
 url: "https://sciencetostartup.com/company/polymath_ai_labs/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Polymath
@@ -67,47 +67,51 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Member of Technical Staff: Engineering**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
+- **Member of Technical Staff: Engineering**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Terms checked 25 Dec 2026Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
 
   **Terms & sources**
 
   Build engineering infrastructure for frontier agent research.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and commitment)Not researched (duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The listing links to an application on Y Combinator’s job site. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. The listing shows $150K–$300K for a full-time role. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. On-site in San Francisco, according to Polymath’s own job board. (location)Reviewed 25 Dec 2026 · Source evidence recorded. US citizens and visa holders only. New graduates may apply. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Full-time. The listing gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The listing gives no end date. (duration)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The listing describes no test or interview. (assessment)
 
   Terms recorded · date not stated
 
-  - [Member of Technical Staff: Engineering](https://www.ycombinator.com/companies/polymath/jobs/t8l6gRt-member-of-technical-staff-engineering)Polymath · Recorded 14 Oct 2026Official listing checked 28 October 2026 · polymath_ai_labs · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  - [Member of Technical Staff: Engineering](https://www.ycombinator.com/companies/polymath/jobs/t8l6gRt-member-of-technical-staff-engineering)Polymath · Recorded 14 Oct 2026Official listing checked 28 October 2026 · polymath_ai_labs · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentMember of Technical Staff: Engineering · Polymath via Y Combinator · Recorded 25 Dec 2026 · Source for all terms
 
     > $150K - $300K
 
+    [Polymath job board](https://jobs.ashbyhq.com/polymath)Polymath · Recorded 25 Dec 2026 · Source for location · Specific fields reviewed · HTTP 200
+
   [View role](https://www.ycombinator.com/companies/polymath/jobs/t8l6gRt-member-of-technical-staff-engineering)
-- **Member of Technical Staff: Research**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; post-training and publication experience requested.
+- **Member of Technical Staff: Research**Pay: $150,000–300,000/year. Where: San Francisco · US citizen / visa. Terms checked 25 Dec 2026Specific listing · Staff employmentFull-time; weekly hours not specifiedSan Francisco; US citizen/visa only; post-training and publication experience requested.
 
   **Terms & sources**
 
   Research post-training systems and publish results.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and commitment)Not researched (duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The listing links to an application on Y Combinator’s job site. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. The listing shows $150K–$300K for a full-time role. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. On-site in San Francisco, according to Polymath’s own job board. (location)Reviewed 25 Dec 2026 · Source evidence recorded. US citizens and visa holders only. New graduates may apply. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Full-time. The listing gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The listing gives no end date. (duration)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The listing describes no test or interview. (assessment)
 
   Terms recorded · date not stated
 
-  - [Member of Technical Staff: Research](https://www.ycombinator.com/companies/polymath/jobs/N7ZQQxs-member-of-technical-staff-research)Polymath · Recorded 14 Oct 2026Official listing checked 28 October 2026 · polymath_ai_labs · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  - [Member of Technical Staff: Research](https://www.ycombinator.com/companies/polymath/jobs/N7ZQQxs-member-of-technical-staff-research)Polymath · Recorded 14 Oct 2026Official listing checked 28 October 2026 · polymath_ai_labs · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentMember of Technical Staff: Research · Polymath via Y Combinator · Recorded 25 Dec 2026 · Source for all terms
 
     > $150K - $300K
 
+    [Polymath job board](https://jobs.ashbyhq.com/polymath)Polymath · Recorded 25 Dec 2026 · Source for location · Specific fields reviewed · HTTP 200
+
   [View role](https://www.ycombinator.com/companies/polymath/jobs/N7ZQQxs-member-of-technical-staff-research)
-- **Software Engineer contractor**Pay not listed. Where: Remote. Page checked 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work
+- **Software Engineer contractor**Pay not listed. Where: Remote · San Francisco, US. Terms checked 25 Dec 2026Specific listing · Contract workStrong engineering fundamentals. You should enjoy open-ended problems.
 
   **Terms & sources**
 
   Build environments, tasks and verifiers for AI agents.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. Polymath takes applications on the listing page. (application destination)Reviewed 25 Dec 2026 · Not stated in the reviewed source. Polymath gives no rate. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. The listing says remote and names San Francisco. Its job data gives the United States as the applicant location. (location)Reviewed 25 Dec 2026 · Source evidence recorded. The listing describes who would be a good fit. (requirements)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The listing says contract and gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The listing gives no contract length. (duration)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The listing describes no test or interview. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Software Engineer](https://jobs.ashbyhq.com/polymath/44812b4a-b41c-4288-8232-e0131da6eefe)Polymath · Recorded 12 Oct 2026Official listing checked 28 October 2026 · polymath_ai_labs · Recorded 28 Oct 2026 · Source for application destination, location
+  - [Software Engineer](https://jobs.ashbyhq.com/polymath/44812b4a-b41c-4288-8232-e0131da6eefe)Polymath · Recorded 12 Oct 2026Official listing checked 28 October 2026 · polymath_ai_labs · Recorded 28 Oct 2026 · Earlier source for application destination, locationSoftware Engineer · Polymath · Recorded 25 Dec 2026 · Source for all terms
 
   [View role](https://jobs.ashbyhq.com/polymath/44812b4a-b41c-4288-8232-e0131da6eefe)
 

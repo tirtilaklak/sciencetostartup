@@ -1,7 +1,6 @@
 const { test, expect } = require('@playwright/test');
+const { directoryCount, researchProfileCount } = require('./directory-count');
 const canonical = 'https://sciencetostartup.com';
-const directoryCount = require('../../data/canonical.json').companies.length
-  + require('../../data/current-companies.json').entries.length;
 
 async function openCompareSetup(page) {
   const setup = page.locator('#compare-setup');
@@ -111,6 +110,30 @@ test('the directory offers historical comparisons and current-only profile links
   await market.click();
   await expect(page).toHaveURL(/\/explore\/#business-health$/);
   await expect(page.locator('#business-health-heading')).toBeInViewport();
+});
+
+test('the directory finds research profiles by name, alias and group', async ({ page }) => {
+  await page.goto('/companies/?q=SuperAnnotate');
+  const results = page.locator('[data-company]:visible');
+  await expect(results).toHaveCount(1);
+  await expect(results.getByRole('link', { name: 'SuperAnnotate', exact: true })).toHaveAttribute('href', /\/company\/org\.superannotate\/$/);
+  await expect(results).toContainText(/\d+ approved findings/);
+  await expect(results.locator('.directory-compare')).toHaveCount(0);
+  await expect(page.locator('#company-count')).toHaveText('1 company');
+  await page.getByRole('searchbox', { name: 'Search companies' }).fill('Steldia Services');
+  await expect(results).toHaveCount(1);
+  await expect(results).toHaveAttribute('data-company', 'org.mindy_support');
+
+  await page.getByRole('button', { name: 'Clear', exact: true }).click();
+  await page.getByRole('combobox', { name: 'Business group' }).selectOption({ label: 'Companies with research findings only' });
+  await expect(page).toHaveURL('/companies/?group=research-library');
+  await expect(results).toHaveCount(researchProfileCount);
+  const section = page.locator('.directory-section:visible');
+  await expect(section).toHaveCount(1);
+  await expect(section.getByRole('heading', { level: 2 })).toHaveText('Companies with research findings only');
+  await expect(section.locator('.directory-section-heading > span')).toHaveText(researchProfileCount + ' companies');
+  await expect(section.locator('.directory-section-note')).toBeVisible();
+  await expect(results.filter({ hasText: /\d+ approved findings?/ })).toHaveCount(researchProfileCount);
 });
 
 test('a fresh-document Back reopens the directory sources left open before a profile', async ({ page, context, baseURL }) => {

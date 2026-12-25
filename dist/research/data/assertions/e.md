@@ -1,6 +1,6 @@
 ---
 title: "Assertion ledger · Part 15"
-description: "Complete assertion records, precise evidence bindings and original review scope for this part of the versioned ledger."
+description: "Assertion ledger, part 15 of 16: 173 findings with their evidence, on GeneBench-Pro, Abundant, AfterQuery, and others."
 canonical: "https://sciencetostartup.com/research/data/assertions/e/"
 url: "https://sciencetostartup.com/research/data/assertions/e/"
 last-updated: "2026-11-12"
@@ -59,10 +59,10 @@ SubjectMessage
 
 Source records
 
-- [openai/genebench-pro-public-package creator dataset card](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; Package Layout; 1-based Python str.splitlines() lines 47-63; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
+- [openai/genebench-pro-public-package creator dataset card](https://huggingface.co/datasets/openai/genebench-pro-public-package/resolve/eb75a3c0996b3cedcc9af685bad02fd166848fa2/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; Package Layout; 1-based Python str.splitlines() lines 47-63; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
 
   > This public package is available under the MIT License.
-- [openai/genebench-pro-public-package creator dataset card](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; Running a Problem; 1-based Python str.splitlines() lines 88-104; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
+- [openai/genebench-pro-public-package creator dataset card](https://huggingface.co/datasets/openai/genebench-pro-public-package/resolve/eb75a3c0996b3cedcc9af685bad02fd166848fa2/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; Running a Problem; 1-based Python str.splitlines() lines 88-104; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
 
   > This public package is available under the MIT License.
 
@@ -95,7 +95,7 @@ SubjectMessage
 
 Source records
 
-- [openai/genebench-pro-public-package creator dataset card](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; Package Layout; Problems; 1-based Python str.splitlines() lines 28-55, 70-86; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
+- [openai/genebench-pro-public-package creator dataset card](https://huggingface.co/datasets/openai/genebench-pro-public-package/resolve/eb75a3c0996b3cedcc9af685bad02fd166848fa2/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; Package Layout; Problems; 1-based Python str.splitlines() lines 28-55, 70-86; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
 
   > This public package is available under the MIT License.
 
@@ -128,7 +128,7 @@ SubjectMessage
 
 Source records
 
-- [openai/genebench-pro-public-package creator dataset card](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; YAML license; License; 1-based Python str.splitlines() lines 1-3, 137-139; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
+- [openai/genebench-pro-public-package creator dataset card](https://huggingface.co/datasets/openai/genebench-pro-public-package/resolve/eb75a3c0996b3cedcc9af685bad02fd166848fa2/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-documentation-18) Locator: Immutable README.md revision eb75a3c0996b3cedcc9af685bad02fd166848fa2; YAML license; License; 1-based Python str.splitlines() lines 1-3, 137-139; inspected version huggingface-dataset:eb75a3c0996b3cedcc9af685bad02fd166848fa2; response SHA256 2a8b80a47d8e5d567f4fb9110286ad578818e3974b6c13b00a6a51aad8ab3f1e.
 
   > This public package is available under the MIT License.
 
@@ -163,13 +163,13 @@ SubjectMessage
 
 Source records
 
-- [GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, and Translational Biomedicine](https://sciencetostartup.com/research/data/sources/c/#source-primary-08) Locator: Physical PDF pp.11,14; Overall performance and unsolved tail; Discussion; primary-08.layout.txt, 1-based Python str.splitlines() lines 737-740, 1047-1054; inspected version doi:10.64898/2026.06.29.735386v2; response SHA256 d4a17d6385a065abc9d6d91b94111f3621d5028305950dff4187ad10d659e858; derived layout SHA256 b3f6c0824bf2bed68edba0b76adc9b85186bcab041455f0ca5b5f1e33740c19e.
+- [GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, and Translational Biomedicine](https://www.biorxiv.org/content/10.64898/2026.06.29.735386v2.full.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-primary-08) Locator: Physical PDF pp.11,14; Overall performance and unsolved tail; Discussion; primary-08.layout.txt, 1-based Python str.splitlines() lines 737-740, 1047-1054; inspected version doi:10.64898/2026.06.29.735386v2; response SHA256 d4a17d6385a065abc9d6d91b94111f3621d5028305950dff4187ad10d659e858; derived layout SHA256 b3f6c0824bf2bed68edba0b76adc9b85186bcab041455f0ca5b5f1e33740c19e.
 
   > The current suite contains 129 evaluations across 10 primary domains and 21 terminal subdomains,
-- [GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, and Translational Biomedicine](https://sciencetostartup.com/research/data/sources/c/#source-primary-08) Locator: Physical PDF p.11; Overall performance and unsolved tail; primary-08.layout.txt, 1-based Python str.splitlines() lines 737-740; inspected version doi:10.64898/2026.06.29.735386v2; response SHA256 d4a17d6385a065abc9d6d91b94111f3621d5028305950dff4187ad10d659e858; derived layout SHA256 b3f6c0824bf2bed68edba0b76adc9b85186bcab041455f0ca5b5f1e33740c19e.
+- [GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, and Translational Biomedicine](https://www.biorxiv.org/content/10.64898/2026.06.29.735386v2.full.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-primary-08) Locator: Physical PDF p.11; Overall performance and unsolved tail; primary-08.layout.txt, 1-based Python str.splitlines() lines 737-740; inspected version doi:10.64898/2026.06.29.735386v2; response SHA256 d4a17d6385a065abc9d6d91b94111f3621d5028305950dff4187ad10d659e858; derived layout SHA256 b3f6c0824bf2bed68edba0b76adc9b85186bcab041455f0ca5b5f1e33740c19e.
 
   > The current suite contains 129 evaluations across 10 primary domains and 21 terminal subdomains,
-- [GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, and Translational Biomedicine](https://sciencetostartup.com/research/data/sources/c/#source-primary-08) Locator: Physical PDF p.22; Supplementary Table 2 header and caption; primary-08.layout.txt, 1-based Python str.splitlines() lines 1525, 1609-1613; inspected version doi:10.64898/2026.06.29.735386v2; response SHA256 d4a17d6385a065abc9d6d91b94111f3621d5028305950dff4187ad10d659e858; derived layout SHA256 b3f6c0824bf2bed68edba0b76adc9b85186bcab041455f0ca5b5f1e33740c19e.
+- [GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, and Translational Biomedicine](https://www.biorxiv.org/content/10.64898/2026.06.29.735386v2.full.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-primary-08) Locator: Physical PDF p.22; Supplementary Table 2 header and caption; primary-08.layout.txt, 1-based Python str.splitlines() lines 1525, 1609-1613; inspected version doi:10.64898/2026.06.29.735386v2; response SHA256 d4a17d6385a065abc9d6d91b94111f3621d5028305950dff4187ad10d659e858; derived layout SHA256 b3f6c0824bf2bed68edba0b76adc9b85186bcab041455f0ca5b5f1e33740c19e.
 
   > The current suite contains 129 evaluations across 10 primary domains and 21 terminal subdomains,
 
@@ -204,10 +204,10 @@ SubjectMessage
 
 Source records
 
-- [chartography-paper](https://sciencetostartup.com/research/data/sources/1/#source-add17.source.chartography-paper.p006.lf5-44) Locator: Public primary source https://arxiv.org/pdf/2608.10677v1; exact revision 2608.10677v1; raw response SHA256 77ef3accf5fe10db02baaa5ae6a7e8f9783cea449a1b8c2f9b8ea3bc803990fb; physical PDF page 6, separately extracted with pdftotext -layout UTF8; one-based literal LF5-44 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [chartography-paper](https://arxiv.org/pdf/2608.10677v1) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-add17.source.chartography-paper.p006.lf5-44) Locator: Public primary source https://arxiv.org/pdf/2608.10677v1; exact revision 2608.10677v1; raw response SHA256 77ef3accf5fe10db02baaa5ae6a7e8f9783cea449a1b8c2f9b8ea3bc803990fb; physical PDF page 6, separately extracted with pdftotext -layout UTF8; one-based literal LF5-44 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > 3.3   Grading
-- [chartography-creator-readme](https://sciencetostartup.com/research/data/sources/8/#source-add17.source.chartography-creator-readme.lf43-66) Locator: Public primary source https://github.com/surge-ai/chartography/blob/main/README.md; exact revision git-blob:dc534fbfff5fa7f94cd62a567dc73e9747666725; raw response SHA256 b588ba1f8ab0ce4926577c8c05312c46d705a85b755d8e8d4ec79a376982852f; complete retained UTF8/visible-text representation; one-based literal LF43-66 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [chartography-creator-readme](https://github.com/surge-ai/chartography/blob/main/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-add17.source.chartography-creator-readme.lf43-66) Locator: Public primary source https://github.com/surge-ai/chartography/blob/main/README.md; exact revision git-blob:dc534fbfff5fa7f94cd62a567dc73e9747666725; raw response SHA256 b588ba1f8ab0ce4926577c8c05312c46d705a85b755d8e8d4ec79a376982852f; complete retained UTF8/visible-text representation; one-based literal LF43-66 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > The scorer
 
@@ -242,7 +242,7 @@ SubjectMessage
 
 Source records
 
-- [complexconstraints-paper](https://sciencetostartup.com/research/data/sources/7/#source-add17.source.complexconstraints-paper.p009.lf54-65) Locator: Public primary source https://arxiv.org/pdf/2606.09118v3; exact revision 2606.09118v3; raw response SHA256 cc10bf23f29b145de1b510c2209f2e793d6ec5dfa78953f700556b10c82636bf; physical PDF page 9, separately extracted with pdftotext -layout UTF8; one-based literal LF54-65 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [complexconstraints-paper](https://arxiv.org/pdf/2606.09118v3) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-add17.source.complexconstraints-paper.p009.lf54-65) Locator: Public primary source https://arxiv.org/pdf/2606.09118v3; exact revision 2606.09118v3; raw response SHA256 cc10bf23f29b145de1b510c2209f2e793d6ec5dfa78953f700556b10c82636bf; physical PDF page 9, separately extracted with pdftotext -layout UTF8; one-based literal LF54-65 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > Data Availability
 
@@ -277,10 +277,10 @@ SubjectMessage
 
 Source records
 
-- [corecraft-paper](https://sciencetostartup.com/research/data/sources/a/#source-add17.source.corecraft-paper.p006.lf27-48) Locator: Public primary source https://arxiv.org/pdf/2602.16179v5; exact revision 2602.16179v5; raw response SHA256 17c8dea1085ca21673f859bc8da9d5a9417302d1338a38b542ec0714fa1f75f8; physical PDF page 6, separately extracted with pdftotext -layout UTF8; one-based literal LF27-48 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [corecraft-paper](https://arxiv.org/pdf/2602.16179v5) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-add17.source.corecraft-paper.p006.lf27-48) Locator: Public primary source https://arxiv.org/pdf/2602.16179v5; exact revision 2602.16179v5; raw response SHA256 17c8dea1085ca21673f859bc8da9d5a9417302d1338a38b542ec0714fa1f75f8; physical PDF page 6, separately extracted with pdftotext -layout UTF8; one-based literal LF27-48 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > 5     Training
-- [surge-enterprisebench-corecraft](https://sciencetostartup.com/research/data/sources/c/#source-add17.source.surge-enterprisebench-corecraft.lf156-161) Locator: Public primary source https://surgehq.ai/blog/enterprisebench-corecraft; exact revision body-sha256:06e3008dcf989c0d54aa90dda31ca01fc15d476f86fbb0415edb8d1a924c140e; raw response SHA256 06e3008dcf989c0d54aa90dda31ca01fc15d476f86fbb0415edb8d1a924c140e; complete retained UTF8/visible-text representation; one-based literal LF156-161 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [surge-enterprisebench-corecraft](https://surgehq.ai/blog/enterprisebench-corecraft) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-add17.source.surge-enterprisebench-corecraft.lf156-161) Locator: Public primary source https://surgehq.ai/blog/enterprisebench-corecraft; exact revision body-sha256:06e3008dcf989c0d54aa90dda31ca01fc15d476f86fbb0415edb8d1a924c140e; raw response SHA256 06e3008dcf989c0d54aa90dda31ca01fc15d476f86fbb0415edb8d1a924c140e; complete retained UTF8/visible-text representation; one-based literal LF156-161 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > Training on
 
@@ -315,7 +315,7 @@ SubjectMessage
 
 Source records
 
-- [surge-hemingway](https://sciencetostartup.com/research/data/sources/4/#source-add17.source.surge-hemingway.lf89-99) Locator: Public primary source https://surgehq.ai/blog/hemingway-bench-ai-writing-leaderboard; exact revision body-sha256:a8c6db13ea98f5cbfa538d6d3f0c8654397dcc2259981308108568ea14b24fee; raw response SHA256 a8c6db13ea98f5cbfa538d6d3f0c8654397dcc2259981308108568ea14b24fee; complete retained UTF8/visible-text representation; one-based literal LF89-99 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [surge-hemingway](https://surgehq.ai/blog/hemingway-bench-ai-writing-leaderboard) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-add17.source.surge-hemingway.lf89-99) Locator: Public primary source https://surgehq.ai/blog/hemingway-bench-ai-writing-leaderboard; exact revision body-sha256:a8c6db13ea98f5cbfa538d6d3f0c8654397dcc2259981308108568ea14b24fee; raw response SHA256 a8c6db13ea98f5cbfa538d6d3f0c8654397dcc2259981308108568ea14b24fee; complete retained UTF8/visible-text representation; one-based literal LF89-99 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > Methodology
 
@@ -350,7 +350,7 @@ SubjectMessage
 
 Source records
 
-- [product1814-official-product](https://sciencetostartup.com/research/data/sources/9/#source-add17.source.product1814-official-product.lf72-84) Locator: Public primary source https://www.nexdata.ai/datasets/llm/1814; exact revision body-sha256:9ba68417e7e6dcfab54d1d7a2ac88704768d7c1ca9c58c70e36facce9ee5cab1; raw response SHA256 9ba68417e7e6dcfab54d1d7a2ac88704768d7c1ca9c58c70e36facce9ee5cab1; complete retained UTF8/visible-text representation; one-based literal LF72-84 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [product1814-official-product](https://www.nexdata.ai/datasets/llm/1814) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-add17.source.product1814-official-product.lf72-84) Locator: Public primary source https://www.nexdata.ai/datasets/llm/1814; exact revision body-sha256:9ba68417e7e6dcfab54d1d7a2ac88704768d7c1ca9c58c70e36facce9ee5cab1; raw response SHA256 9ba68417e7e6dcfab54d1d7a2ac88704768d7c1ca9c58c70e36facce9ee5cab1; complete retained UTF8/visible-text representation; one-based literal LF72-84 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > 100,000 Fine-Tuning
 
@@ -392,7 +392,7 @@ SubjectMessage
 
 Source records
 
-- [Data Security | CloudFactory](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.cloudfactory.security.9bc9a2e67f.176dd24d) Locator: Captured extracted text lines 36-40; Endpoint Security offering
+- [Data Security | CloudFactory](https://www.cloudfactory.com/data-security) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.cloudfactory.security.9bc9a2e67f.176dd24d) Locator: Captured extracted text lines 36-40; Endpoint Security offering
 
   > CloudFactory provisioned workstations
 
@@ -434,7 +434,7 @@ SubjectMessage
 
 Source records
 
-- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.defined.ethics.ce5302fd19.339000f1) Locator: Captured extracted text lines 99-106; Our Crowd / job terms
+- [Ethical AI: Consent, Provenance & Fair Data | Defined.ai](https://defined.ai/about-us/ethical-ai) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.defined.ethics.ce5302fd19.339000f1) Locator: Captured extracted text lines 99-106; Our Crowd / job terms
 
   > Each job has its own Statement of Work
 
@@ -475,7 +475,7 @@ SubjectMessage
 
 Source records
 
-- [iMerit: Improving Model Output with RLHF — Case Study](https://sciencetostartup.com/research/data/sources/5/#source-cohort2.source.imerit.case-pdf.a7c684bee1.24bc650a) Locator: Captured extracted text lines 45-49; PDF page 2 / experts in the loop
+- [iMerit: Improving Model Output with RLHF — Case Study](https://7583693.fs1.hubspotusercontent-na2.net/hubfs/7583693/Case-Studies/iMerit_Improving%20Model%20Output%20with%20RLHF_Case%20Study.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/5/#source-cohort2.source.imerit.case-pdf.a7c684bee1.24bc650a) Locator: Captured extracted text lines 45-49; PDF page 2 / experts in the loop
 
   > manual data correction process
 
@@ -516,7 +516,7 @@ SubjectMessage
 
 Source records
 
-- [Model-Ready AI Training Datasets | Invisible Technologies](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.invisible.data.5327d54436.49c029ba) Locator: Captured extracted text lines 30-33; Data lab / model-ready data
+- [Model-Ready AI Training Datasets | Invisible Technologies](https://invisibletech.ai/data-lab/data) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.invisible.data.5327d54436.49c029ba) Locator: Captured extracted text lines 30-33; Data lab / model-ready data
 
   > Model-ready, off-the-shelf data
 
@@ -558,7 +558,7 @@ SubjectMessage
 
 Source records
 
-- [Global AI Policy Guidelines for TaskUs Employees](https://sciencetostartup.com/research/data/sources/c/#source-cohort2.source.taskus.ai-policy.4666bdb48c.ed009779) Locator: Captured extracted text lines 8-10; Client data and AI approval
+- [Global AI Policy Guidelines for TaskUs Employees](https://www.taskus.com/global-ai-policy/) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-cohort2.source.taskus.ai-policy.4666bdb48c.ed009779) Locator: Captured extracted text lines 8-10; Client data and AI approval
 
   > without the explicit approval of our clients
 
@@ -618,7 +618,7 @@ SubjectMessage
 
 Source records
 
-- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.welocalize.delivery.5495d7b57c.bca828b4) Locator: Captured extracted text lines 23-34; Solution / output drafting and evaluation
+- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://www.welocalize.com/insights/case-study-accelerating-llm-development-fine-tuning/) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.welocalize.delivery.5495d7b57c.bca828b4) Locator: Captured extracted text lines 23-34; Solution / output drafting and evaluation
 
   > Rewriting and enhancing LLM outputs
 
@@ -672,7 +672,7 @@ SubjectMessage
 
 Source records
 
-- [Data Annotation & Collection Services for your AI/ML projects - Alegion](https://sciencetostartup.com/research/data/sources/b/#source-cohort3.source.alegion.home.14f185e6be.468154ad) Locator: Captured extracted text lines 112-114; Sports analytics engagement
+- [Data Annotation & Collection Services for your AI/ML projects - Alegion](https://www.alegion.com/) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-cohort3.source.alegion.home.14f185e6be.468154ad) Locator: Captured extracted text lines 112-114; Sports analytics engagement
 
   > Sportlogiq
 
@@ -727,7 +727,7 @@ SubjectMessage
 
 Source records
 
-- [Daring-Anteater creator README.md](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.dataset-source.daringanteater.05) Locator: README.md; lines 23-36; revision ae79f8ac44cf185fbd3250dbe46057a7f7c4ec40
+- [Daring-Anteater creator README.md](https://huggingface.co/datasets/nvidia/Daring-Anteater/resolve/ae79f8ac44cf185fbd3250dbe46057a7f7c4ec40/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.dataset-source.daringanteater.05) Locator: README.md; lines 23-36; revision ae79f8ac44cf185fbd3250dbe46057a7f7c4ec40
 
   > CC-BY-4.0/Apache-2.0/MIT
 
@@ -764,7 +764,7 @@ SubjectMessage
 
 Source records
 
-- [RLAIF-V creator README.md](https://sciencetostartup.com/research/data/sources/a/#source-cohort3.dataset-source.rlaif-v.03) Locator: README.md; lines 56-56; revision cdfc8c13778434e38afd538b0641ea942df4af78
+- [RLAIF-V creator README.md](https://huggingface.co/datasets/openbmb/RLAIF-V-Dataset/resolve/cdfc8c13778434e38afd538b0641ea942df4af78/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-cohort3.dataset-source.rlaif-v.03) Locator: README.md; lines 56-56; revision cdfc8c13778434e38afd538b0641ea942df4af78
 
   > image description prompts introduced in RLHF-V
 
@@ -805,7 +805,7 @@ SubjectMessage
 
 Source records
 
-- [Data Annotation | Encord](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.encord.annotation.ca904f0fbb.0fce7155) Locator: Captured extracted text lines 14-15; Phase 1 / quality alignment
+- [Data Annotation | Encord](https://encord.com/data-annotation/) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.encord.annotation.ca904f0fbb.0fce7155) Locator: Captured extracted text lines 14-15; Phase 1 / quality alignment
 
   > small pilot
 
@@ -846,7 +846,7 @@ SubjectMessage
 
 Source records
 
-- [How it works | Humans in the Loop | HITL](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.humansloop.operations.0085e938f5.236e9ea5) Locator: Captured extracted text lines 12-13; Data delivery process
+- [How it works | Humans in the Loop | HITL](https://humansintheloop.org/how-it-works/) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.humansloop.operations.0085e938f5.236e9ea5) Locator: Captured extracted text lines 12-13; Data delivery process
 
   > send over the annotated data
 
@@ -887,7 +887,7 @@ SubjectMessage
 
 Source records
 
-- [Image & Video Annotation, Data Collection | Keymakr](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.keymakr.home.05beecc4d4.82c9c89f) Locator: Captured extracted text lines 61-63; Domain experts / review offering
+- [Image & Video Annotation, Data Collection | Keymakr](https://keymakr.com/) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.keymakr.home.05beecc4d4.82c9c89f) Locator: Captured extracted text lines 61-63; Domain experts / review offering
 
   > verified industry professionals
 
@@ -929,7 +929,7 @@ SubjectMessage
 
 Source records
 
-- [Aviation Polygon Annotation Case Study: Searidge | Label Your Data](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.labelyourdata.delivery.ad85c6febd.54835024) Locator: Captured extracted text lines 79-84; Searidge / solution
+- [Aviation Polygon Annotation Case Study: Searidge | Label Your Data](https://labelyourdata.com/resources/case-study/searidge-polygon-annotation) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.labelyourdata.delivery.ad85c6febd.54835024) Locator: Captured extracted text lines 79-84; Searidge / solution
 
   > video frame selection, polygon annotation, and annotation tool management
 
@@ -979,7 +979,7 @@ SubjectMessage
 
 Source records
 
-- [Introducing Foundry — Abundant](https://sciencetostartup.com/research/data/sources/6/#source-cohort4.source.abundant_ai.foundry-qa-signoff) Locator: text/abundant_ai-21.txt:L48-L48; extracted-text UTF-8 character offsets \[3239,3275); literal excerpt
+- [Introducing Foundry — Abundant](https://www.abundant.ai/blog/fireworks/) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort4.source.abundant_ai.foundry-qa-signoff) Locator: text/abundant_ai-21.txt:L48-L48; extracted-text UTF-8 character offsets \[3239,3275); literal excerpt
 
   > A person approves each task version.
 
@@ -1028,7 +1028,7 @@ SubjectMessage
 
 Source records
 
-- [Expert Data for Frontier AI - AfterQuery](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.source.afterquery.computer-use-demonstrations) Locator: text/afterquery-01.txt:L37-L37; extracted-text UTF-8 character offsets \[1902,1973); literal excerpt
+- [Expert Data for Frontier AI - AfterQuery](https://www.afterquery.com/) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.source.afterquery.computer-use-demonstrations) Locator: text/afterquery-01.txt:L37-L37; extracted-text UTF-8 character offsets \[1902,1973); literal excerpt
 
   > Human-demonstrated interactions across browser and desktop environments
 
@@ -1078,7 +1078,7 @@ SubjectMessage
 
 Source records
 
-- [AfterQuery](https://sciencetostartup.com/research/data/sources/3/#source-cohort4.source.afterquery.separate-service-pricing) Locator: text/afterquery-03.txt:L26-L26; extracted-text UTF-8 character offsets \[1177,1255); literal excerpt
+- [AfterQuery](https://www.afterquery.com/terms) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-cohort4.source.afterquery.separate-service-pricing) Locator: text/afterquery-03.txt:L26-L26; extracted-text UTF-8 character offsets \[1177,1255); literal excerpt
 
   > Fees for our services will be specified in separate agreements or order forms.
 
@@ -1128,7 +1128,7 @@ SubjectMessage
 
 Source records
 
-- [Handshake AI Contractor Agreement | Handshake](https://sciencetostartup.com/research/data/sources/b/#source-cohort4.source.handshake_ai.project-payment-basis) Locator: text/handshake_ai-02.txt:L78-L78; extracted-text UTF-8 character offsets \[11983,12071); literal excerpt
+- [Handshake AI Contractor Agreement | Handshake](https://joinhandshake.com/legal/contractor-agreement/) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-cohort4.source.handshake_ai.project-payment-basis) Locator: text/handshake_ai-02.txt:L78-L78; extracted-text UTF-8 character offsets \[11983,12071); literal excerpt
 
   > Payment types include Task based payments, time based payments, milestone based payments
 
@@ -1178,7 +1178,7 @@ SubjectMessage
 
 Source records
 
-- [Privacy Policy - Quesma](https://sciencetostartup.com/research/data/sources/f/#source-cohort4.source.quesma.website-operator) Locator: text/quesma-11.txt:L20-L20; extracted-text UTF-8 character offsets \[306,330); literal excerpt
+- [Privacy Policy - Quesma](https://quesma.com/privacy/) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort4.source.quesma.website-operator) Locator: text/quesma-11.txt:L20-L20; extracted-text UTF-8 character offsets \[306,330); literal excerpt
 
   > Quesma Poland Sp. z o.o.
 
@@ -1228,7 +1228,7 @@ SubjectMessage
 
 Source records
 
-- [Bespoke Labs: Ship Reliable AI Agents with SOTA Data Curation](https://sciencetostartup.com/research/data/sources/d/#source-cohort5.source.bespoke_labs.expert-intake) Locator: text/bespoke_labs-01.txt:L488-L495; full support span; concise quotation UTF-8 character offsets \[4356,4370)
+- [Bespoke Labs: Ship Reliable AI Agents with SOTA Data Curation](https://bespokelabs.ai/) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort5.source.bespoke_labs.expert-intake) Locator: text/bespoke_labs-01.txt:L488-L495; full support span; concise quotation UTF-8 character offsets \[4356,4370)
 
   > Domain experts
 
@@ -1278,7 +1278,7 @@ SubjectMessage
 
 Source records
 
-- [Terms of Use · Bespoke Labs](https://sciencetostartup.com/research/data/sources/c/#source-cohort5.source.bespoke_labs.separate-agreements) Locator: text/bespoke_labs-03.txt:L13-L15; full support span; concise quotation UTF-8 character offsets \[656,682)
+- [Terms of Use · Bespoke Labs](https://bespokelabs.ai/legal/terms-of-use) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-cohort5.source.bespoke_labs.separate-agreements) Locator: text/bespoke_labs-03.txt:L13-L15; full support span; concise quotation UTF-8 character offsets \[656,682)
 
   > Separate agreements govern
 
@@ -1327,7 +1327,7 @@ SubjectMessage
 
 Source records
 
-- [Elorian — Frontier Intelligence](https://sciencetostartup.com/research/data/sources/6/#source-cohort5.source.elorian.visual-model-business) Locator: text/elorian-01.txt:L9-L15; full support span; concise quotation UTF-8 character offsets \[105,120)
+- [Elorian — Frontier Intelligence](https://elorian.ai/) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort5.source.elorian.visual-model-business) Locator: text/elorian-01.txt:L9-L15; full support span; concise quotation UTF-8 character offsets \[105,120)
 
   > visual thinking
 
@@ -1377,7 +1377,7 @@ SubjectMessage
 
 Source records
 
-- [Terms of Service — Ooak Data](https://sciencetostartup.com/research/data/sources/1/#source-cohort5.source.ooak.partnership-contract-scope) Locator: text/ooak-04.txt:L35-L36; full support span; concise quotation UTF-8 character offsets \[3233,3273)
+- [Terms of Service — Ooak Data](https://ooakdata.com/terms) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-cohort5.source.ooak.partnership-contract-scope) Locator: text/ooak-04.txt:L35-L36; full support span; concise quotation UTF-8 character offsets \[3233,3273)
 
   > separately negotiated written agreements
 
@@ -1427,7 +1427,7 @@ SubjectMessage
 
 Source records
 
-- [Data Partnerships | Turn Your Business Workflows into Revenue | Terac](https://sciencetostartup.com/research/data/sources/6/#source-cohort5.source.terac.workflow-data-partnership) Locator: text/terac-05.txt:L70-L100; full support span; concise quotation UTF-8 character offsets \[4919,4949)
+- [Data Partnerships | Turn Your Business Workflows into Revenue | Terac](https://terac.com/data-partnerships) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort5.source.terac.workflow-data-partnership) Locator: text/terac-05.txt:L70-L100; full support span; concise quotation UTF-8 character offsets \[4919,4949)
 
   > training and verification data
 
@@ -1476,7 +1476,7 @@ SubjectMessage
 
 Source records
 
-- [Trajectory Labs, PBC | AI safety evals, red teaming, RL environments](https://sciencetostartup.com/research/data/sources/b/#source-cohort5.source.trajectory_labs_pbc.safety-data-offer) Locator: text/trajectory_labs_pbc-01.txt:L94-L100; full support span; concise quotation UTF-8 character offsets \[2725,2744)
+- [Trajectory Labs, PBC | AI safety evals, red teaming, RL environments](https://www.trajectorylabs.com/) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-cohort5.source.trajectory_labs_pbc.safety-data-offer) Locator: text/trajectory_labs_pbc-01.txt:L94-L100; full support span; concise quotation UTF-8 character offsets \[2725,2744)
 
   > Produce safety data
 
@@ -1544,7 +1544,7 @@ SubjectMessage
 
 Source records
 
-- [Terms of Use | Deploy](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.hive.worker-and-quality-boundary) Locator: text/hive-02.txt:L336-L352; complete support span; concise quotation UTF-8 character offsets \[54714,54754)
+- [Terms of Use | Deploy](https://deploy.com/terms-of-use) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.hive.worker-and-quality-boundary) Locator: text/hive-02.txt:L336-L352; complete support span; concise quotation UTF-8 character offsets \[54714,54754)
 
   > independent globally distributed workers
 
@@ -1593,7 +1593,7 @@ SubjectMessage
 
 Source records
 
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.isoftstone.vision-annotation) Locator: text/isoftstone-02.txt:L125-L130; complete support span; concise quotation UTF-8 character offsets \[3814,3838)
+- [AI Data Services | iSoftStone](https://www.isoftstoneinc.com/ai-data-services/) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.isoftstone.vision-annotation) Locator: text/isoftstone-02.txt:L125-L130; complete support span; concise quotation UTF-8 character offsets \[3814,3838)
 
   > human gesture annotation
 
@@ -1629,16 +1629,16 @@ SubjectMessage
 
 Source records
 
-- [AM-DeepSeek-R1-Distilled-1.4M — provenance](https://sciencetostartup.com/research/data/sources/8/#source-distill5.source.am.provenance.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF97-125 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [AM-DeepSeek-R1-Distilled-1.4M — provenance](https://huggingface.co/datasets/a-m-team/AM-DeepSeek-R1-Distilled-1.4M/resolve/53531c06634904118a2dcd83961918c4d69d1cdf/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-distill5.source.am.provenance.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF97-125 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > All responses in the dataset are distilled from the reasoning model (mostly
-- [AM-DeepSeek-R1-Distilled-1.4M — limits](https://sciencetostartup.com/research/data/sources/9/#source-distill5.source.am.limits.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF241-253 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [AM-DeepSeek-R1-Distilled-1.4M — limits](https://huggingface.co/datasets/a-m-team/AM-DeepSeek-R1-Distilled-1.4M/resolve/53531c06634904118a2dcd83961918c4d69d1cdf/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-distill5.source.am.limits.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF241-253 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > Since this dataset was generated by LLM and was not strictly verified,
-- [AM-DeepSeek-R1-Distilled-1.4M — fields](https://sciencetostartup.com/research/data/sources/6/#source-distill5.source.am.fields.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF127-138 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [AM-DeepSeek-R1-Distilled-1.4M — fields](https://huggingface.co/datasets/a-m-team/AM-DeepSeek-R1-Distilled-1.4M/resolve/53531c06634904118a2dcd83961918c4d69d1cdf/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-distill5.source.am.fields.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF127-138 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > - \*\*\`messages\`\*\*: Array with user - assistant interaction objects, Each having \`role\`、\`content\`
-- [AM-DeepSeek-R1-Distilled-1.4M — test schema](https://sciencetostartup.com/research/data/sources/e/#source-distill5.source.am.test-schema.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF17-42 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [AM-DeepSeek-R1-Distilled-1.4M — test schema](https://huggingface.co/datasets/a-m-team/AM-DeepSeek-R1-Distilled-1.4M/resolve/53531c06634904118a2dcd83961918c4d69d1cdf/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-distill5.source.am.test-schema.v1) Locator: Pinned README.md at Hugging Face revision 53531c06634904118a2dcd83961918c4d69d1cdf; raw response SHA256 bde91302b06cfce799ef2c153ac84a9275daa3a16a42a084ee12fee1f0d239b7; UTF-8 decode then split on literal LF, terminal empty line counted; LF17-42 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > - name: test_case
 
@@ -1675,10 +1675,10 @@ SubjectMessage
 
 Source records
 
-- [Bespoke-Stratos-17k — lineage](https://sciencetostartup.com/research/data/sources/4/#source-distill5.source.bespoke.lineage.v1) Locator: Pinned README.md at Hugging Face revision 9e9adba943911a9fc44dffcb30aaa18dc96ae6df; raw response SHA256 a9b9b2b2a59c9aed6d759800dc5dae3d3cfd99bed88a0374afa6d8b290b78382; UTF-8 decode then split on literal LF, terminal empty line counted; LF14-25 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [Bespoke-Stratos-17k — lineage](https://huggingface.co/datasets/bespokelabs/Bespoke-Stratos-17k/resolve/9e9adba943911a9fc44dffcb30aaa18dc96ae6df/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-distill5.source.bespoke.lineage.v1) Locator: Pinned README.md at Hugging Face revision 9e9adba943911a9fc44dffcb30aaa18dc96ae6df; raw response SHA256 a9b9b2b2a59c9aed6d759800dc5dae3d3cfd99bed88a0374afa6d8b290b78382; UTF-8 decode then split on literal LF, terminal empty line counted; LF14-25 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > \[We\](https://bespokelabs.ai) replicated and improved the \[Berkeley Sky-T1\](https://novasky-ai.github.io/posts/sky-t1/) data pipeline using SFT distillation
-- [Bespoke-Stratos-17k — recipe](https://sciencetostartup.com/research/data/sources/0/#source-distill5.source.bespoke.recipe.v1) Locator: Pinned README.md at Hugging Face revision 9e9adba943911a9fc44dffcb30aaa18dc96ae6df; raw response SHA256 a9b9b2b2a59c9aed6d759800dc5dae3d3cfd99bed88a0374afa6d8b290b78382; UTF-8 decode then split on literal LF, terminal empty line counted; LF50-64 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [Bespoke-Stratos-17k — recipe](https://huggingface.co/datasets/bespokelabs/Bespoke-Stratos-17k/resolve/9e9adba943911a9fc44dffcb30aaa18dc96ae6df/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-distill5.source.bespoke.recipe.v1) Locator: Pinned README.md at Hugging Face revision 9e9adba943911a9fc44dffcb30aaa18dc96ae6df; raw response SHA256 a9b9b2b2a59c9aed6d759800dc5dae3d3cfd99bed88a0374afa6d8b290b78382; UTF-8 decode then split on literal LF, terminal empty line counted; LF50-64 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > Similarly to \[Sky-T1_data_17k\](https://huggingface.co/datasets/NovaSky-AI/Sky-T1_data_17k), this dataset contains 5k coding data from APPs and
 
@@ -1714,19 +1714,19 @@ SubjectMessage
 
 Source records
 
-- [Light-R1-SFTData — rights](https://sciencetostartup.com/research/data/sources/3/#source-distill5.source.light.rights.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF117-125 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [Light-R1-SFTData — rights](https://huggingface.co/datasets/qihoo360/Light-R1-SFTData/resolve/f939e79f82f0c7c14cbb871ee0b75f8f7226ad73/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-distill5.source.light.rights.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF117-125 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > All released materials of this project follow the open-source license Apache 2.0.
-- [Light-R1-SFTData — evaluation](https://sciencetostartup.com/research/data/sources/0/#source-distill5.source.light.evaluation.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF45-55 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [Light-R1-SFTData — evaluation](https://huggingface.co/datasets/qihoo360/Light-R1-SFTData/resolve/f939e79f82f0c7c14cbb871ee0b75f8f7226ad73/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-distill5.source.light.evaluation.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF45-55 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > - all our reported scores are averaged over 64 runs; public models'
-- [Light-R1-SFTData — source stage](https://sciencetostartup.com/research/data/sources/4/#source-distill5.source.light.source-stage.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF80-90 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [Light-R1-SFTData — source stage](https://huggingface.co/datasets/qihoo360/Light-R1-SFTData/resolve/f939e79f82f0c7c14cbb871ee0b75f8f7226ad73/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-distill5.source.light.source-stage.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF80-90 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > Training questions are collected from public math datasets including \[OpenR1-Math-220k\](open-r1/OpenR1-Math-220k), \[OpenThoughts-114k\](https://huggingface.co/datasets/open-thoughts/OpenThoughts-114k), \[LIMO\](https://huggingface.co/datasets/GAIR/LIMO),
-- [Light-R1-SFTData — base release](https://sciencetostartup.com/research/data/sources/7/#source-distill5.source.light.base-release.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF7-39 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [Light-R1-SFTData — base release](https://huggingface.co/datasets/qihoo360/Light-R1-SFTData/resolve/f939e79f82f0c7c14cbb871ee0b75f8f7226ad73/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-distill5.source.light.base-release.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF7-39 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > Here are the two-stage SFT data we used to train \[Light-R1-32B\](https://huggingface.co/qihoo360/Light-R1-32B).
-- [Light-R1-SFTData — dpo merge](https://sciencetostartup.com/research/data/sources/a/#source-distill5.source.light.dpo-merge.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF87-103 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [Light-R1-SFTData — dpo merge](https://huggingface.co/datasets/qihoo360/Light-R1-SFTData/resolve/f939e79f82f0c7c14cbb871ee0b75f8f7226ad73/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-distill5.source.light.dpo-merge.v1) Locator: Pinned README.md at Hugging Face revision f939e79f82f0c7c14cbb871ee0b75f8f7226ad73; raw response SHA256 429cdbc8f91fdc59f029609babba5fbac849966796c9c662538d3b3228f195fa; UTF-8 decode then split on literal LF, terminal empty line counted; LF87-103 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > Then we sampled Light-R1-SFT-stage2's responses after SFT stage2, filtered correct and incorrect
 
@@ -1762,10 +1762,10 @@ SubjectMessage
 
 Source records
 
-- [SmallThoughts — header](https://sciencetostartup.com/research/data/sources/1/#source-distill5.source.smallthoughts.header.v1) Locator: Pinned README.md at Hugging Face revision 8fdc9afef80403b7c50ebb4356dd7878d3218d37; raw response SHA256 418a5bf4693434e84cf991bf30a75e93ccab7c6e7bfb3c88ec6e57e334c1bf0d; UTF-8 decode then split on literal LF, terminal empty line counted; LF1-45 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [SmallThoughts — header](https://huggingface.co/datasets/SmallDoge/SmallThoughts/resolve/8fdc9afef80403b7c50ebb4356dd7878d3218d37/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-distill5.source.smallthoughts.header.v1) Locator: Pinned README.md at Hugging Face revision 8fdc9afef80403b7c50ebb4356dd7878d3218d37; raw response SHA256 418a5bf4693434e84cf991bf30a75e93ccab7c6e7bfb3c88ec6e57e334c1bf0d; UTF-8 decode then split on literal LF, terminal empty line counted; LF1-45 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > num_examples: 100000
-- [SmallThoughts — full card](https://sciencetostartup.com/research/data/sources/e/#source-distill5.source.smallthoughts.full-card.v1) Locator: Pinned README.md at Hugging Face revision 8fdc9afef80403b7c50ebb4356dd7878d3218d37; raw response SHA256 418a5bf4693434e84cf991bf30a75e93ccab7c6e7bfb3c88ec6e57e334c1bf0d; UTF-8 decode then split on literal LF, terminal empty line counted; LF1-114 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
+- [SmallThoughts — full card](https://huggingface.co/datasets/SmallDoge/SmallThoughts/resolve/8fdc9afef80403b7c50ebb4356dd7878d3218d37/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-distill5.source.smallthoughts.full-card.v1) Locator: Pinned README.md at Hugging Face revision 8fdc9afef80403b7c50ebb4356dd7878d3218d37; raw response SHA256 418a5bf4693434e84cf991bf30a75e93ccab7c6e7bfb3c88ec6e57e334c1bf0d; UTF-8 decode then split on literal LF, terminal empty line counted; LF1-114 inclusive. Entire declared span is supporting context; excerpt is a literal anchor.
 
   > Open synthetic reasoning dataset, covering math, science, code, and puzzles.
 
@@ -1801,7 +1801,7 @@ SubjectMessage
 
 Source records
 
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.suntec_ai.delivery-and-retention) Locator: 626cd6577da98369.txt:L162-L176; complete paragraph/table context in private extraction manifest
+- [Data Annotation Services for AI & ML | SunTec.ai](https://www.suntec.ai/data-annotation-services.html) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.suntec_ai.delivery-and-retention) Locator: 626cd6577da98369.txt:L162-L176; complete paragraph/table context in private extraction manifest
 
   > full ownership and control
 
@@ -1832,15 +1832,15 @@ SubjectMessage
 
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20candidate.mandatory19.benchmark.apex-agents.restricted-use-card%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-candidate.mandatory19.benchmark.apex-agents.restricted-use-card) · GitHub requires sign-in.
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - These coexisting statements are retained verbatim in the source context. The already pinned card was read; no further dataset crawl, payload acquisition or broad training-rights inference follows.
 
 Source records
 
-- [APEX-Agents primary dataset_card context: restricted-use-card](https://sciencetostartup.com/research/data/sources/8/#source-mandatory19.source.benchmark.apex-agents.restricted-use-card.0) Locator: benchmark_apex-agents-8fe1d0d1cb3c.txt:L23-L32; full paragraph/table context pinned in extraction-manifest.v1.json
+- [APEX-Agents primary dataset_card context: restricted-use-card](https://huggingface.co/datasets/mercor/apex-agents-v1.1/resolve/941dac17c596b2bda9bd06b5c9f517d69c422abf/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-mandatory19.source.benchmark.apex-agents.restricted-use-card.0) Locator: benchmark_apex-agents-8fe1d0d1cb3c.txt:L23-L32; full paragraph/table context pinned in extraction-manifest.v1.json
 
   > APEX-Agents 1.1 is a benchmark from \[Mercor\](https://www.mercor.com/apex/) for evaluating whether AI agents can execute long-horizon, cross-application professional-services tasks. Tasks were
-- [APEX-Agents primary dataset_card context: restricted-use-card](https://sciencetostartup.com/research/data/sources/1/#source-mandatory19.source.benchmark.apex-agents.restricted-use-card.1) Locator: benchmark_apex-agents-8fe1d0d1cb3c.txt:L189-L209; full paragraph/table context pinned in extraction-manifest.v1.json
+- [APEX-Agents primary dataset_card context: restricted-use-card](https://huggingface.co/datasets/mercor/apex-agents-v1.1/resolve/941dac17c596b2bda9bd06b5c9f517d69c422abf/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-mandatory19.source.benchmark.apex-agents.restricted-use-card.1) Locator: benchmark_apex-agents-8fe1d0d1cb3c.txt:L189-L209; full paragraph/table context pinned in extraction-manifest.v1.json
 
   > This material does not constitute, and should not be construed as, financial, investment, legal, tax, accounting, or other professional advice.
 
@@ -1871,12 +1871,12 @@ SubjectMessage
 
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.release-license-scope%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.release-license-scope) · GitHub requires sign-in.
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This records the creator’s release statement. The image payloads, per-image provenance, permissions and all annotation files were not audited here.
 
 Source records
 
-- [Toloka Visual Question Answering / WSDMCup2023 primary paper context: release-license-scope](https://sciencetostartup.com/research/data/sources/0/#source-mandatory19.source.benchmark.hf.toloka.wsdmcup2023.release-license-scope.0) Locator: benchmark_hf_toloka_wsdmcup2023-f72ce0cdc18b.txt:L110-L127; PDF extracted page range 3-3; full paragraph/table context pinned in extraction-manifest.v1.json
+- [Toloka Visual Question Answering / WSDMCup2023 primary paper context: release-license-scope](https://ceur-ws.org/Vol-3357/invited1.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-mandatory19.source.benchmark.hf.toloka.wsdmcup2023.release-license-scope.0) Locator: benchmark_hf_toloka_wsdmcup2023-f72ce0cdc18b.txt:L110-L127; PDF extracted page range 3-3; full paragraph/table context pinned in extraction-manifest.v1.json
 
   > test (1,705 instances), and private test (4,504 instances). The entire train dataset was available
 
@@ -1907,12 +1907,12 @@ SubjectMessage
 
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20candidate.mandatory19.cohort4.benchmark.attunebench.human-model-annotation-roles%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-candidate.mandatory19.cohort4.benchmark.attunebench.human-model-annotation-roles) · GitHub requires sign-in.
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - GPT-4o-mini suggests a subset of binary questions; alternate responses are model-generated. These roles do not make all outputs purely human-authored.
 
 Source records
 
-- [Pareto AttuneBench primary paper context: human-model-annotation-roles](https://sciencetostartup.com/research/data/sources/3/#source-mandatory19.source.cohort4.benchmark.attunebench.human-model-annotation-roles.0) Locator: secondary-dabbabd9221970d2.txt:L184-L214; PDF extracted page range 4-4; full paragraph/table context pinned in extraction-manifest.v1.json
+- [Pareto AttuneBench primary paper context: human-model-annotation-roles](https://arxiv.org/pdf/2605.21739v1) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-mandatory19.source.cohort4.benchmark.attunebench.human-model-annotation-roles.0) Locator: secondary-dabbabd9221970d2.txt:L184-L214; PDF extracted page range 4-4; full paragraph/table context pinned in extraction-manifest.v1.json
 
   > emotion and 7-point intensity to mark emotional shifts or strong affect. Multiple tags per turn were allowed.
 
@@ -1948,7 +1948,7 @@ SubjectMessage
 
 Source records
 
-- [quesma-babaisbench-repo](https://sciencetostartup.com/research/data/sources/c/#source-next12.source.quesma-babaisbench-repo.lf64-85) Locator: Primary creator/commissioner source https://api.github.com/repos/stared/baba-is-harbor/readme; revision GitHub-blob:dee1f7dbee8af3b74106577c49d0cffd91a4c381; raw response SHA256 fef54eb76d1c2a464451333fe89886a43b371b572763eec8bcb788bccd02ec45; complete retained UTF8/visible-text representation; one-based literal LF64-85 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
+- [quesma-babaisbench-repo](https://api.github.com/repos/stared/baba-is-harbor/readme) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-next12.source.quesma-babaisbench-repo.lf64-85) Locator: Primary creator/commissioner source https://api.github.com/repos/stared/baba-is-harbor/readme; revision GitHub-blob:dee1f7dbee8af3b74106577c49d0cffd91a4c381; raw response SHA256 fef54eb76d1c2a464451333fe89886a43b371b572763eec8bcb788bccd02ec45; complete retained UTF8/visible-text representation; one-based literal LF64-85 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
 
   > Variants:
 
@@ -1983,10 +1983,10 @@ SubjectMessage
 
 Source records
 
-- [decoycount-format-and-limits](https://sciencetostartup.com/research/data/sources/7/#source-next12.source.decoycount-format-and-limits.lf46-53) Locator: Primary creator/commissioner source https://api.github.com/repos/elorian-ai/decoycount/contents/DATASET.md; revision GitHub-blob:cfccc6e32582204fd6991cba75495bf9213314d4; raw response SHA256 5d0168df2fa38873d18ffa52eee82328f5bf84d6a272c80d9bb55c339a755997; complete retained UTF8/visible-text representation; one-based literal LF46-53 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
+- [decoycount-format-and-limits](https://api.github.com/repos/elorian-ai/decoycount/contents/DATASET.md) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-next12.source.decoycount-format-and-limits.lf46-53) Locator: Primary creator/commissioner source https://api.github.com/repos/elorian-ai/decoycount/contents/DATASET.md; revision GitHub-blob:cfccc6e32582204fd6991cba75495bf9213314d4; raw response SHA256 5d0168df2fa38873d18ffa52eee82328f5bf84d6a272c80d9bb55c339a755997; complete retained UTF8/visible-text representation; one-based literal LF46-53 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
 
   > ## Metrics
-- [decoycount-format-and-limits](https://sciencetostartup.com/research/data/sources/3/#source-next12.source.decoycount-format-and-limits.lf55-66) Locator: Primary creator/commissioner source https://api.github.com/repos/elorian-ai/decoycount/contents/DATASET.md; revision GitHub-blob:cfccc6e32582204fd6991cba75495bf9213314d4; raw response SHA256 5d0168df2fa38873d18ffa52eee82328f5bf84d6a272c80d9bb55c339a755997; complete retained UTF8/visible-text representation; one-based literal LF55-66 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
+- [decoycount-format-and-limits](https://api.github.com/repos/elorian-ai/decoycount/contents/DATASET.md) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-next12.source.decoycount-format-and-limits.lf55-66) Locator: Primary creator/commissioner source https://api.github.com/repos/elorian-ai/decoycount/contents/DATASET.md; revision GitHub-blob:cfccc6e32582204fd6991cba75495bf9213314d4; raw response SHA256 5d0168df2fa38873d18ffa52eee82328f5bf84d6a272c80d9bb55c339a755997; complete retained UTF8/visible-text representation; one-based literal LF55-66 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
 
   > ## Limitations
 
@@ -2021,7 +2021,7 @@ SubjectMessage
 
 Source records
 
-- [refresh-emrbench](https://sciencetostartup.com/research/data/sources/9/#source-next12.source.refresh-emrbench.lf21-35) Locator: Primary creator/commissioner source https://refresh.dev/blog/emr-bench; revision body-sha256:073c58623e6a84d1301a5e3b18d386e28462ab5419fb18bc1a040ca9c586d56b; raw response SHA256 073c58623e6a84d1301a5e3b18d386e28462ab5419fb18bc1a040ca9c586d56b; complete retained UTF8/visible-text representation; one-based literal LF21-35 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
+- [refresh-emrbench](https://refresh.dev/blog/emr-bench) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-next12.source.refresh-emrbench.lf21-35) Locator: Primary creator/commissioner source https://refresh.dev/blog/emr-bench; revision body-sha256:073c58623e6a84d1301a5e3b18d386e28462ab5419fb18bc1a040ca9c586d56b; raw response SHA256 073c58623e6a84d1301a5e3b18d386e28462ab5419fb18bc1a040ca9c586d56b; complete retained UTF8/visible-text representation; one-based literal LF21-35 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
 
   > We evaluated
 
@@ -2056,7 +2056,7 @@ SubjectMessage
 
 Source records
 
-- [scale-hss-card](https://sciencetostartup.com/research/data/sources/6/#source-next12.source.scale-hss-card.lf56-74) Locator: Primary creator/commissioner source https://huggingface.co/datasets/ScaleAI/HSS/resolve/9add42c59783cdd0d5b871473374e59f05f2b3cb/README.md; revision 9add42c59783cdd0d5b871473374e59f05f2b3cb; raw response SHA256 a5e7d9f8b06b79a97b8fa4289c623ba2fc50ae04bfd254491d48cb986b95cd8f; complete retained UTF8/visible-text representation; one-based literal LF56-74 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
+- [scale-hss-card](https://huggingface.co/datasets/ScaleAI/HSS/resolve/9add42c59783cdd0d5b871473374e59f05f2b3cb/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-next12.source.scale-hss-card.lf56-74) Locator: Primary creator/commissioner source https://huggingface.co/datasets/ScaleAI/HSS/resolve/9add42c59783cdd0d5b871473374e59f05f2b3cb/README.md; revision 9add42c59783cdd0d5b871473374e59f05f2b3cb; raw response SHA256 a5e7d9f8b06b79a97b8fa4289c623ba2fc50ae04bfd254491d48cb986b95cd8f; complete retained UTF8/visible-text representation; one-based literal LF56-74 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
 
   > ## Fields
 
@@ -2092,10 +2092,10 @@ SubjectMessage
 
 Source records
 
-- [trajectory72-commissioner-methods](https://sciencetostartup.com/research/data/sources/b/#source-next12.source.trajectory72-commissioner-methods.lf144-148) Locator: Primary creator/commissioner source https://claude.com/resources/articles/auto-mode-default-in-claude-code; revision body-sha256:01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; raw response SHA256 01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; complete retained UTF8/visible-text representation; one-based literal LF144-148 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
+- [trajectory72-commissioner-methods](https://claude.com/resources/articles/auto-mode-default-in-claude-code) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-next12.source.trajectory72-commissioner-methods.lf144-148) Locator: Primary creator/commissioner source https://claude.com/resources/articles/auto-mode-default-in-claude-code; revision body-sha256:01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; raw response SHA256 01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; complete retained UTF8/visible-text representation; one-based literal LF144-148 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
 
   > This article
-- [trajectory72-commissioner-methods](https://sciencetostartup.com/research/data/sources/e/#source-next12.source.trajectory72-commissioner-methods.lf64-69) Locator: Primary creator/commissioner source https://claude.com/resources/articles/auto-mode-default-in-claude-code; revision body-sha256:01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; raw response SHA256 01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; complete retained UTF8/visible-text representation; one-based literal LF64-69 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
+- [trajectory72-commissioner-methods](https://claude.com/resources/articles/auto-mode-default-in-claude-code) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-next12.source.trajectory72-commissioner-methods.lf64-69) Locator: Primary creator/commissioner source https://claude.com/resources/articles/auto-mode-default-in-claude-code; revision body-sha256:01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; raw response SHA256 01de78d6668c4637906840660344872b288978fafbcffc5ff384322b901d9d68; complete retained UTF8/visible-text representation; one-based literal LF64-69 inclusive, terminal empty line counted if present. Full declared span supports the proposition; short excerpt is an anchor only.
 
   > We commissioned
 
@@ -2130,13 +2130,13 @@ SubjectMessage
 
 Source records
 
-- [The AI Productivity Index (APEX)](https://sciencetostartup.com/research/data/sources/e/#source-next8.source.apex.original-purpose-and-holdout.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF45-96, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
+- [The AI Productivity Index (APEX)](https://arxiv.org/pdf/2509.25721v1) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-next8.source.apex.original-purpose-and-holdout.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF45-96, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
 
   > 1 Introduction Benchmarks help the AI community track progress, the biggest obstacles to creating real-world
-- [The AI Productivity Index (APEX)](https://sciencetostartup.com/research/data/sources/7/#source-next8.source.apex.expert-workflow-surveys.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF1098-1113, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
+- [The AI Productivity Index (APEX)](https://arxiv.org/pdf/2509.25721v1) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-next8.source.apex.expert-workflow-surveys.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF1098-1113, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
 
   > C Workflows reported by experts in each domain We surveyed all contributing experts before about
-- [The AI Productivity Index (APEX)](https://sciencetostartup.com/research/data/sources/6/#source-next8.source.apex.economic-value-and-contamination.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF614-662, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
+- [The AI Productivity Index (APEX)](https://arxiv.org/pdf/2509.25721v1) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-next8.source.apex.economic-value-and-contamination.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF614-662, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
 
   > Matching real-world value. The scores that mod- els achieve on APEX-v1.0 are not necessarily cor-
 
@@ -2172,7 +2172,7 @@ SubjectMessage
 
 Source records
 
-- [The AI Productivity Index (APEX)](https://sciencetostartup.com/research/data/sources/c/#source-next8.source.apex.three-judge-method.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF278-333, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page6/Figure5 actually viewed.
+- [The AI Productivity Index (APEX)](https://arxiv.org/pdf/2509.25721v1) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-next8.source.apex.three-judge-method.v1) Locator: Pinned arxiv:2509.25721v1; complete 1-based Python str.splitlines LF278-333, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page6/Figure5 actually viewed.
 
   > for each response is the percentage of criteria in the rubric that it passes. For
 
@@ -2208,22 +2208,22 @@ SubjectMessage
 
 Source records
 
-- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://sciencetostartup.com/research/data/sources/e/#source-next8.source.deepswe.headline-results.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF66-106, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page2/Figure1 actually viewed; solid pass@1 and faded pass@4 bars distinguished.
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://arxiv.org/pdf/2607.07946v1) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-next8.source.deepswe.headline-results.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF66-106, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page2/Figure1 actually viewed; solid pass@1 and faded pass@4 bars distinguished.
 
   > gpt-5.5 \[xhigh\] 70.0% (88%) gpt-5.4 \[xhigh\] 55.5% (77%) claude-opus-4.7 \[max\] 54.2% (86%) claude-sonnet-4.6 \[high\] 31.6%
-- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://sciencetostartup.com/research/data/sources/7/#source-next8.source.deepswe.uncertainty.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF630-654, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page12 standard-error equation actually viewed.
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://arxiv.org/pdf/2607.07946v1) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-next8.source.deepswe.uncertainty.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF630-654, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page12 standard-error equation actually viewed.
 
   > 5.5 Uncertainty quantification Running every task about four times is the same as running the
-- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://sciencetostartup.com/research/data/sources/8/#source-next8.source.deepswe.fixed-harness-and-configuration.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF493-538, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page10 actually viewed, including exact mini-swe-agent commit footnote.
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://arxiv.org/pdf/2607.07946v1) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-next8.source.deepswe.fixed-harness-and-configuration.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF493-538, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF page10 actually viewed, including exact mini-swe-agent commit footnote.
 
   > 5.1 Evaluated configurations We evaluate 16 frontier agent configurations on the full 113-task DeepSWE corpus.
-- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://sciencetostartup.com/research/data/sources/c/#source-next8.source.deepswe.metric-definitions.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF582-622, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF pages11-12 pass@1 and pass@4 equations actually viewed.
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://arxiv.org/pdf/2607.07946v1) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-next8.source.deepswe.metric-definitions.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF582-622, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor. Physical PDF pages11-12 pass@1 and pass@4 equations actually viewed.
 
   > 5.3 Metrics We report two task-success metrics, both following the pass@k lineage of Chen et
-- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://sciencetostartup.com/research/data/sources/0/#source-next8.source.deepswe.failure-and-exclusion-rule.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF659-673, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://arxiv.org/pdf/2607.07946v1) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-next8.source.deepswe.failure-and-exclusion-rule.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF659-673, inclusive. Full declared span supports main and qualification fields; excerpt is a short literal anchor.
 
   > 5.6 Exclusions and failure scoring We distinguish failures that reflect model capability from artifacts of
-- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.deepswe.usage-scope.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF120-126, inclusive. Scope paragraph supports underrepresented work and limits on coding-product/model-quality interpretation; excerpt is a short literal anchor.
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](https://arxiv.org/pdf/2607.07946v1) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.deepswe.usage-scope.v1) Locator: Pinned arxiv:2607.07946v1; complete 1-based Python str.splitlines LF120-126, inclusive. Scope paragraph supports underrepresented work and limits on coding-product/model-quality interpretation; excerpt is a short literal anchor.
 
   > Scope. DeepSWE measures a specific capability: given a short task description, can an agent working
 
@@ -2259,10 +2259,10 @@ SubjectMessage
 
 Source records
 
-- [DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Report](https://sciencetostartup.com/research/data/sources/0/#source-next8.source.drbii.expert-refinement.v1) Locator: Pinned arxiv:2601.08536v1; complete 1-based Python str.splitlines LF263-290, inclusive. Full declared span supports statement and qualifications; excerpt is a short literal anchor. Physical PDF pages5-6/Figure4 actually viewed.
+- [DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Report](https://arxiv.org/pdf/2601.08536v1) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-next8.source.drbii.expert-refinement.v1) Locator: Pinned arxiv:2601.08536v1; complete 1-based Python str.splitlines LF263-290, inclusive. Full declared span supports statement and qualifications; excerpt is a short literal anchor. Physical PDF pages5-6/Figure4 actually viewed.
 
   > Manual Revision After the self-evaluation stage, human annotators manually inspect all generated tasks and rubrics
-- [DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Report](https://sciencetostartup.com/research/data/sources/2/#source-next8.source.drbii.limitations-and-early-license.v1) Locator: Pinned arxiv:2601.08536v1; complete 1-based Python str.splitlines LF473-505, inclusive. Full declared span supports statement and qualifications; excerpt is a short literal anchor.
+- [DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Report](https://arxiv.org/pdf/2601.08536v1) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-next8.source.drbii.limitations-and-early-license.v1) Locator: Pinned arxiv:2601.08536v1; complete 1-based Python str.splitlines LF473-505, inclusive. Full declared span supports statement and qualifications; excerpt is a short literal anchor.
 
   > 7 Limitations Source Article Leakage. In our own experiments, we encountered limitations in controlling search
 
@@ -2298,7 +2298,7 @@ SubjectMessage
 
 Source records
 
-- [Towards a ‘Science’ of Corpus Annotation: A New Methodological Challenge for Corpus Linguistics](https://sciencetostartup.com/research/data/sources/e/#source-next8.source.hovy-lavid.reliability.v1) Locator: Pinned Hovy/Lavid primary PDF; complete 1-based Python str.splitlines LF470–521, inclusive. Full span supports main statement and factual qualifications; excerpt is only an anchor. Full text/visual read limits and exact source pins are separate.
+- [Towards a ‘Science’ of Corpus Annotation: A New Methodological Challenge for Corpus Linguistics](https://www.cs.cmu.edu/~hovy/papers/10KNS-annotation-Hovy-Lavid.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-next8.source.hovy-lavid.reliability.v1) Locator: Pinned Hovy/Lavid primary PDF; complete 1-based Python str.splitlines LF470–521, inclusive. Full span supports main statement and factual qualifications; excerpt is only an anchor. Full text/visual read limits and exact source pins are separate.
 
   > 6) Choosing and applying the evaluation measures Evaluation is a fundamental step in the annotation process. The
 
@@ -2333,7 +2333,7 @@ SubjectMessage
 
 Source records
 
-- [Towards a ‘Science’ of Corpus Annotation: A New Methodological Challenge for Corpus Linguistics](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.hovy-lavid.disagreement.v1) Locator: Pinned Hovy/Lavid primary PDF; complete 1-based Python str.splitlines LF372–432, inclusive. Full span supports main statement and factual qualifications; excerpt is only an anchor. Full text/visual read limits and exact source pins are separate.
+- [Towards a ‘Science’ of Corpus Annotation: A New Methodological Challenge for Corpus Linguistics](https://www.cs.cmu.edu/~hovy/papers/10KNS-annotation-Hovy-Lavid.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.hovy-lavid.disagreement.v1) Locator: Pinned Hovy/Lavid primary PDF; complete 1-based Python str.splitlines LF372–432, inclusive. Full span supports main statement and factual qualifications; excerpt is only an anchor. Full text/visual read limits and exact source pins are separate.
 
   > 4) Specifying the annotation procedure Most annotation procedures start simply, but rapidly evolve to include
 
@@ -2370,13 +2370,13 @@ SubjectMessage
 
 Source records
 
-- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.metr.paper.runs.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF223–262, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
+- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://arxiv.org/pdf/2503.14499v4) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.metr.paper.runs.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF223–262, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
 
   > 2.3 Results We measure 12 frontier (and 4 near-frontier) models released between 2019 and 2025;
-- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://sciencetostartup.com/research/data/sources/1/#source-next8.source.metr.paper.scaffold.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF1194–1233, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
+- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://arxiv.org/pdf/2503.14499v4) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-next8.source.metr.paper.scaffold.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF1194–1233, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
 
   > C.3 How models were run All models were run using agent scaffolds using the Anthropic
-- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://sciencetostartup.com/research/data/sources/c/#source-next8.source.metr.paper.scaffold-table.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF1139–1153, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
+- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://arxiv.org/pdf/2503.14499v4) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-next8.source.metr.paper.scaffold-table.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF1139–1153, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
 
   > Model Agent Claude 3.5 Sonnet (Old) modular-public Claude 3.5 Sonnet (New) modular-public Claude 3 Opus
 
@@ -2411,13 +2411,13 @@ SubjectMessage
 
 Source records
 
-- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://sciencetostartup.com/research/data/sources/5/#source-next8.source.metr.paper.forecast-definition.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF398–418, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
+- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://arxiv.org/pdf/2503.14499v4) · [Source record](https://sciencetostartup.com/research/data/sources/5/#source-next8.source.metr.paper.forecast-definition.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF398–418, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
 
   > 5 Extrapolation Extrapolating towards one-month-horizon AI To forecast when AI systems may be capable of
-- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://sciencetostartup.com/research/data/sources/4/#source-next8.source.metr.paper.forecast-uncertainty.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF426–457, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
+- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://arxiv.org/pdf/2503.14499v4) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-next8.source.metr.paper.forecast-uncertainty.v1) Locator: Pinned primary manuscript arxiv2503.14499v4; complete 1-based Python str.splitlines LF426–457, inclusive. Entire span supports the statement and qualifications; excerpt is a short anchor. Critical original PDF figures/tables and equation actually viewed at recorded physical pages in source-first receipt.
 
   > Figure 6: A sensitivity analysis of the extrapolated date at which frontier AI systems will
-- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://sciencetostartup.com/research/data/sources/b/#source-next8.source.metr.paper.forecast-summary.v1) Locator: Pinned arxiv2503.14499v4 primary manuscript; complete 1-based Python str.splitlines LF471–493 inclusive. Summary explicitly conditions extrapolation on continued trend and real-world generalization and states167humanhours. Complete actual source read/critical visuals are pinned in frozen source observations.
+- [Measuring AI Ability to Complete Long Software Tasks (arXiv v4)](https://arxiv.org/pdf/2503.14499v4) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-next8.source.metr.paper.forecast-summary.v1) Locator: Pinned arxiv2503.14499v4 primary manuscript; complete 1-based Python str.splitlines LF471–493 inclusive. Summary explicitly conditions extrapolation on continued trend and real-world generalization and states167humanhours. Complete actual source read/critical visuals are pinned in frozen source observations.
 
   > 6 Discussion Summary In this paper, we proposed an intuitive, quantitative metric for AI capabilities:
 
@@ -2452,7 +2452,7 @@ SubjectMessage
 
 Source records
 
-- [VLDB 2021 Crowd Science Challenge on Aggregating Crowdsourced Audio Transcriptions](https://sciencetostartup.com/research/data/sources/0/#source-next8.source.vldb2021.release.v1) Locator: Pinned CEUR Vol2932 invited1 PDF; complete 1-based Python str.splitlines LF214–240, inclusive. Full declared span supports statement/qualifications; excerpt is a short anchor. Exact PDF/text SHA and actual full-read/critical-visual scopes are separately pinned.
+- [VLDB 2021 Crowd Science Challenge on Aggregating Crowdsourced Audio Transcriptions](https://ceur-ws.org/Vol-2932/invited1.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-next8.source.vldb2021.release.v1) Locator: Pinned CEUR Vol2932 invited1 PDF; complete 1-based Python str.splitlines LF214–240, inclusive. Full declared span supports statement/qualifications; excerpt is a short anchor. Exact PDF/text SHA and actual full-read/critical-visual scopes are separately pinned.
 
   > 5. Conclusion For us, the key takeaway from the organized shared task was the possibility to treat the
 
@@ -2487,7 +2487,7 @@ SubjectMessage
 
 Source records
 
-- [WSDM Cup 2023 Challenge on Visual Question Answering](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.wsdm2023.zero-shot.v1) Locator: Pinned CEUR Vol3357 invited1 primary PDF; complete 1-based Python str.splitlines LF150–157, inclusive. Whole declared context supports the statement and qualifications; excerpt is a short anchor. Exact full PDF/text and actual critical-visual pins are separate.
+- [WSDM Cup 2023 Challenge on Visual Question Answering](https://ceur-ws.org/Vol-3357/invited1.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-next8.source.wsdm2023.zero-shot.v1) Locator: Pinned CEUR Vol3357 invited1 primary PDF; complete 1-based Python str.splitlines LF150–157, inclusive. Whole declared context supports the statement and qualifications; excerpt is a short anchor. Exact full PDF/text and actual critical-visual pins are separate.
 
   > 4. Baselines YOLOR + CLIP Baseline. Shortly before starting the challenge, we released a starter kit
 
@@ -2523,13 +2523,13 @@ SubjectMessage
 
 Source records
 
-- [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://sciencetostartup.com/research/data/sources/c/#source-normal12.source.terminalbench-paper.p010.lf40-65) Locator: Creator primary source https://arxiv.org/pdf/2601.11868v1; exact revision 2601.11868v1; raw response SHA256 4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e; physical PDF page 10, separately extracted with pdftotext -layout -enc UTF-8; one-based literal LF40-65 inclusive (terminal empty line counted if present). The full declared span is supporting context; the short literal excerpt is an anchor only.
+- [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/pdf/2601.11868v1) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-normal12.source.terminalbench-paper.p010.lf40-65) Locator: Creator primary source https://arxiv.org/pdf/2601.11868v1; exact revision 2601.11868v1; raw response SHA256 4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e; physical PDF page 10, separately extracted with pdftotext -layout -enc UTF-8; one-based literal LF40-65 inclusive (terminal empty line counted if present). The full declared span is supporting context; the short literal excerpt is an anchor only.
 
   > the “Other”category.
-- [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://sciencetostartup.com/research/data/sources/f/#source-normal12.source.terminalbench-paper.p027.lf48-65) Locator: Creator primary source https://arxiv.org/pdf/2601.11868v1; exact revision 2601.11868v1; raw response SHA256 4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e; physical PDF page 27, separately extracted with pdftotext -layout -enc UTF-8; one-based literal LF48-65 inclusive (terminal empty line counted if present). The full declared span is supporting context; the short literal excerpt is an anchor only.
+- [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/pdf/2601.11868v1) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-normal12.source.terminalbench-paper.p027.lf48-65) Locator: Creator primary source https://arxiv.org/pdf/2601.11868v1; exact revision 2601.11868v1; raw response SHA256 4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e; physical PDF page 27, separately extracted with pdftotext -layout -enc UTF-8; one-based literal LF48-65 inclusive (terminal empty line counted if present). The full declared span is supporting context; the short literal excerpt is an anchor only.
 
   > Our evaluation
-- [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://sciencetostartup.com/research/data/sources/7/#source-normal12.source.terminalbench-paper.p028.lf1-19) Locator: Creator primary source https://arxiv.org/pdf/2601.11868v1; exact revision 2601.11868v1; raw response SHA256 4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e; physical PDF page 28, separately extracted with pdftotext -layout -enc UTF-8; one-based literal LF1-19 inclusive (terminal empty line counted if present). The full declared span is supporting context; the short literal excerpt is an anchor only.
+- [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/pdf/2601.11868v1) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-normal12.source.terminalbench-paper.p028.lf1-19) Locator: Creator primary source https://arxiv.org/pdf/2601.11868v1; exact revision 2601.11868v1; raw response SHA256 4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e; physical PDF page 28, separately extracted with pdftotext -layout -enc UTF-8; one-based literal LF1-19 inclusive (terminal empty line counted if present). The full declared span is supporting context; the short literal excerpt is an anchor only.
 
   > 2. Task
 
@@ -2565,7 +2565,7 @@ SubjectMessage
 
 Source records
 
-- [CharXiv primary manuscript v1](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.charxiv.paper.chart-selection.0) Locator: Pinned paper source; 1-based Python str.splitlines lines369-386 inclusive. Entire span is the support/qualifier context; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits are in the source-only capsule.
+- [CharXiv primary manuscript v1](https://arxiv.org/pdf/2406.18521v1) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.charxiv.paper.chart-selection.0) Locator: Pinned paper source; 1-based Python str.splitlines lines369-386 inclusive. Entire span is the support/qualifier context; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits are in the source-only capsule.
 
   > 3.1 Chart Curation Figure source. We downloaded all arXiv preprints on eight academic subjects from January 2020 to September 2023 (Fig. 4) and extracted figures
 
@@ -2601,7 +2601,7 @@ SubjectMessage
 
 Source records
 
-- [HealthBench primary manuscript v1](https://sciencetostartup.com/research/data/sources/a/#source-normal18.source.healthbench.family.hard-variation-selection.0) Locator: Pinned HealthBench primary manuscript v1; 1-based Python str.splitlines lines1330-1341 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [HealthBench primary manuscript v1](https://arxiv.org/pdf/2505.08775v1) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-normal18.source.healthbench.family.hard-variation-selection.0) Locator: Pinned HealthBench primary manuscript v1; 1-based Python str.splitlines lines1330-1341 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > C HealthBench Hard example selection As described in Section 3, HealthBench Hard is a subset of 1,000 examples selected for difficulty for today’s frontier models.
 
@@ -2637,10 +2637,10 @@ SubjectMessage
 
 Source records
 
-- [MedXpertQA immutable creator readme](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.medxpertqa.family.creator-reported-evaluation-adoption.0) Locator: Pinned MedXpertQA immutable creator readme; 1-based Python str.splitlines lines64-75 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA immutable creator readme](https://raw.githubusercontent.com/TsinghuaC3I/MedXpertQA/5f1db162d0d2b03d62da2d4fe086076a36105e18/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.medxpertqa.family.creator-reported-evaluation-adoption.0) Locator: Pinned MedXpertQA immutable creator readme; 1-based Python str.splitlines lines64-75 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > ## 🌍Benchmark Adoption The following official model releases, model cards, and technical reports report evaluation results on \*\*MedXpertQA\*\*: ### Foundation Models | Organization | Model
-- [MedXpertQA immutable creator readme](https://sciencetostartup.com/research/data/sources/d/#source-normal18.source.medxpertqa.family.creator-reported-evaluation-adoption.1) Locator: Pinned MedXpertQA immutable creator readme; 1-based Python str.splitlines lines91-96 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA immutable creator readme](https://raw.githubusercontent.com/TsinghuaC3I/MedXpertQA/5f1db162d0d2b03d62da2d4fe086076a36105e18/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-normal18.source.medxpertqa.family.creator-reported-evaluation-adoption.1) Locator: Pinned MedXpertQA immutable creator readme; 1-based Python str.splitlines lines91-96 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > \*Evaluation settings and evaluated subsets may differ across reports. Please refer to each source for details. The second table includes both medical-specialized systems and other
 
@@ -2676,16 +2676,16 @@ SubjectMessage
 
 Source records
 
-- [MedXpertQA primary manuscript v1](https://sciencetostartup.com/research/data/sources/8/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.0) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines213-219 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA primary manuscript v1](https://arxiv.org/pdf/2501.18362v1) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.0) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines213-219 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > developments in general-purpose benchmarks, such as Om- Medical Coverage MedXpertQA collects questions of niMedVQA (Hu et al., 2024) and GMAI-MMBench (Chen 17/25 member board exams
-- [MedXpertQA primary manuscript v1](https://sciencetostartup.com/research/data/sources/0/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.1) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines289-299 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA primary manuscript v1](https://arxiv.org/pdf/2501.18362v1) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.1) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines289-299 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > Task Diversity To guide the construction of Step 1: AI Expert Filtering. We employ 8 models, di- MedXpertQA and enable in-depth analysis, we use vided
-- [MedXpertQA primary manuscript v1](https://sciencetostartup.com/research/data/sources/2/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.2) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines353-372 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA primary manuscript v1](https://arxiv.org/pdf/2501.18362v1) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.2) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines353-372 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > lier question pairs, we compare their difficulty annotations Medicine tightly interweaves professional knowledge with and remove the easier question. complex reasoning. Clinical reasoning is multifacto-
-- [MedXpertQA primary manuscript v1](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.3) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines1469-1499 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA primary manuscript v1](https://arxiv.org/pdf/2501.18362v1) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.medxpertqa.family.model-derived-attribute-labels.3) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines1469-1499 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > P ROMPT FOR R EASONING AND U NDERSTANDING A NNOTATION . You are an experienced medical doctor and independent practitioner. Your task will be to
 
@@ -2721,10 +2721,10 @@ SubjectMessage
 
 Source records
 
-- [MedXpertQA primary manuscript v1](https://sciencetostartup.com/research/data/sources/a/#source-normal18.source.medxpertqa.paper.question-filtering.0) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines278-318 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA primary manuscript v1](https://arxiv.org/pdf/2501.18362v1) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-normal18.source.medxpertqa.paper.question-filtering.0) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines278-318 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > from various techniques in diverse formats such as GIFs, but medical specialties. Ultimately, we collect 37, 543 ques- also other image types such as diagrams,
-- [MedXpertQA primary manuscript v1](https://sciencetostartup.com/research/data/sources/c/#source-normal18.source.medxpertqa.paper.question-filtering.1) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines325-354 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [MedXpertQA primary manuscript v1](https://arxiv.org/pdf/2501.18362v1) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-normal18.source.medxpertqa.paper.question-filtering.1) Locator: Pinned MedXpertQA primary manuscript v1; 1-based Python str.splitlines lines325-354 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > where N is the number of options, yi is the label for option Expert Review Finally, medical experts with a physician’s i (0 or 1),
 
@@ -2760,7 +2760,7 @@ SubjectMessage
 
 Source records
 
-- [SciCode primary manuscript v1](https://sciencetostartup.com/research/data/sources/2/#source-normal18.source.scicode.paper.numerical-and-scientific-tests.0) Locator: Pinned SciCode primary manuscript v1; 1-based Python str.splitlines lines299-316 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [SciCode primary manuscript v1](https://arxiv.org/pdf/2407.13168v1) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-normal18.source.scicode.paper.numerical-and-scientific-tests.0) Locator: Pinned SciCode primary manuscript v1; 1-based Python str.splitlines lines299-316 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > 2.3.2 Evaluation Design To facilitate evaluation, we have scientist annotators use only widely adopted and well-documented packages such as NumPy, SciPy, and SymPy when writing
 
@@ -2797,10 +2797,10 @@ SubjectMessage
 
 Source records
 
-- [SUPERChem primary manuscript v1](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.superchem.curator-cohort.0) Locator: Pinned SUPERChem primary manuscript v1; 1-based Python str.splitlines lines234-238 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [SUPERChem primary manuscript v1](https://arxiv.org/pdf/2512.01274v1) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-normal18.source.superchem.curator-cohort.0) Locator: Pinned SUPERChem primary manuscript v1; 1-based Python str.splitlines lines234-238 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > participants
-- [SUPERChem primary manuscript v1](https://sciencetostartup.com/research/data/sources/a/#source-normal18.source.superchem.curator-cohort.1) Locator: Pinned SUPERChem primary manuscript v1; 1-based Python str.splitlines lines321-324 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [SUPERChem primary manuscript v1](https://arxiv.org/pdf/2512.01274v1) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-normal18.source.superchem.curator-cohort.1) Locator: Pinned SUPERChem primary manuscript v1; 1-based Python str.splitlines lines321-324 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > A
 
@@ -2837,7 +2837,7 @@ SubjectMessage
 
 Source records
 
-- [SWE Atlas primary manuscript v1](https://sciencetostartup.com/research/data/sources/0/#source-normal18.source.swe-atlas.refactoring-evaluation.0) Locator: Pinned SWE Atlas primary manuscript v1; 1-based Python str.splitlines lines202-231 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [SWE Atlas primary manuscript v1](https://arxiv.org/pdf/2605.08366v1) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-normal18.source.swe-atlas.refactoring-evaluation.0) Locator: Pinned SWE Atlas primary manuscript v1; 1-based Python str.splitlines lines202-231 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > 2.1.3
 
@@ -2874,13 +2874,13 @@ SubjectMessage
 
 Source records
 
-- [SWE Atlas immutable v1.1 repository README](https://sciencetostartup.com/research/data/sources/5/#source-normal18.source.swe-atlas.v11-protocol-distinction.0) Locator: Pinned SWE Atlas immutable v1.1 repository README; 1-based Python str.splitlines lines11-14 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [SWE Atlas immutable v1.1 repository README](https://raw.githubusercontent.com/scaleapi/SWE-Atlas/b3cdddf44414c0ccca50c6e89fe978bb4d844d26/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/5/#source-normal18.source.swe-atlas.v11-protocol-distinction.0) Locator: Pinned SWE Atlas immutable v1.1 repository README; 1-based Python str.splitlines lines11-14 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > \>
-- [SWE Atlas immutable v1.1 repository README](https://sciencetostartup.com/research/data/sources/4/#source-normal18.source.swe-atlas.v11-protocol-distinction.1) Locator: Pinned SWE Atlas immutable v1.1 repository README; 1-based Python str.splitlines lines54-59 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [SWE Atlas immutable v1.1 repository README](https://raw.githubusercontent.com/scaleapi/SWE-Atlas/b3cdddf44414c0ccca50c6e89fe978bb4d844d26/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-normal18.source.swe-atlas.v11-protocol-distinction.1) Locator: Pinned SWE Atlas immutable v1.1 repository README; 1-based Python str.splitlines lines54-59 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > -
-- [SWE Atlas immutable v1.1 repository README](https://sciencetostartup.com/research/data/sources/6/#source-normal18.source.swe-atlas.v11-protocol-distinction.2) Locator: Pinned SWE Atlas immutable v1.1 repository README; 1-based Python str.splitlines lines87-107 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
+- [SWE Atlas immutable v1.1 repository README](https://raw.githubusercontent.com/scaleapi/SWE-Atlas/b3cdddf44414c0ccca50c6e89fe978bb4d844d26/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-normal18.source.swe-atlas.v11-protocol-distinction.2) Locator: Pinned SWE Atlas immutable v1.1 repository README; 1-based Python str.splitlines lines87-107 inclusive. Entire span supports the statement and qualifiers; concise excerpt is only an anchor. Exact body/text pins and actual read/visual limits remain in the source-only capsule.
 
   > -
 
@@ -2911,12 +2911,12 @@ SubjectMessage
 
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20candidate.paperfull.dpo.tested-model-scale-limit%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-candidate.paperfull.dpo.tested-model-scale-limit) · GitHub requires sign-in.
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Larger-model scaling, broader distribution shift, reward over-optimization and automated judge prompting are left for further study; no universal PPO-superiority claim follows.
 
 Source records
 
-- [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://sciencetostartup.com/research/data/sources/e/#source-source.pdf.arxiv.2305.18290v3.tested-model-scale-limit) Locator: PDF p. 10; 7 Discussion / Limitations & Future Work
+- [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/pdf/2305.18290v3) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-source.pdf.arxiv.2305.18290v3.tested-model-scale-limit) Locator: PDF p. 10; 7 Discussion / Limitations & Future Work
 
   > up to 6B parameters
 
@@ -2947,12 +2947,12 @@ SubjectMessage
 
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20candidate.paperfull.swebench.execution-filter%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-candidate.paperfull.swebench.execution-filter) · GitHub requires sign-in.
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The pipeline also removes installation/runtime failures; tests come from the corresponding merged PR. This is execution-based benchmark filtering, not fresh human preference labels.
 
 Source records
 
-- [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://sciencetostartup.com/research/data/sources/e/#source-source.pdf.arxiv.2310.06770v3.execution-filter) Locator: PDF p. 2; 2.1 Benchmark Construction / Stage III
+- [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/pdf/2310.06770v3) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-source.pdf.arxiv.2310.06770v3.execution-filter) Locator: PDF p. 2; 2.1 Benchmark Construction / Stage III
 
   > at least one test
 
@@ -2993,7 +2993,7 @@ SubjectMessage
 
 Source records
 
-- [Mercor | Website Privacy Notice](https://sciencetostartup.com/research/data/sources/8/#source-supplier-source.mercor.privacy-notice.excerpt-dd8d50c8e98e.dbeb52a3) Locator: Captured extracted text lines 7-30; Notice introduction and scope
+- [Mercor | Website Privacy Notice](https://www.mercor.com/privacy-notice/) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-supplier-source.mercor.privacy-notice.excerpt-dd8d50c8e98e.dbeb52a3) Locator: Captured extracted text lines 7-30; Notice introduction and scope
 
   > Website Privacy Notice explains how Mercor.io Corporation (“
 
@@ -3034,7 +3034,7 @@ SubjectMessage
 
 Source records
 
-- [Are there types of studies that aren't suitable for Prolific? | Prolific Research](https://sciencetostartup.com/research/data/sources/2/#source-supplier-source.prolific.unsuitable.excerpt-2906718355eb.3d50f20e) Locator: Captured extracted text lines 5-24; Unsuitable studies
+- [Are there types of studies that aren't suitable for Prolific? | Prolific Research](https://researcher-help.prolific.com/en/articles/445105-are-there-types-of-studies-that-aren-t-suitable-for-prolific) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-supplier-source.prolific.unsuitable.excerpt-2906718355eb.3d50f20e) Locator: Captured extracted text lines 5-24; Unsuitable studies
 
   > run on Prolific must be paid through Prolific
 
@@ -3093,7 +3093,7 @@ SubjectMessage
 
 Source records
 
-- [Products | Surge AI](https://sciencetostartup.com/research/data/sources/3/#source-supplier-source.surge.products.excerpt-87b0bb206b5d.f11a5c95) Locator: Captured extracted text lines 25-30; RLHF / SFT / Human Evaluation
+- [Products | Surge AI](https://surgehq.ai/products) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-supplier-source.surge.products.excerpt-87b0bb206b5d.f11a5c95) Locator: Captured extracted text lines 25-30; RLHF / SFT / Human Evaluation
 
   > bootstrap model capabilities through demonstrations:
 
@@ -3134,7 +3134,7 @@ SubjectMessage
 
 Source records
 
-- [Products | Surge AI](https://sciencetostartup.com/research/data/sources/7/#source-supplier-source.surge.products.excerpt-13d37b88a09f.fcd0afb1) Locator: Captured extracted text lines 37-38; Off-The-Shelf Data
+- [Products | Surge AI](https://surgehq.ai/products) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-supplier-source.surge.products.excerpt-13d37b88a09f.fcd0afb1) Locator: Captured extracted text lines 37-38; Off-The-Shelf Data
 
   > today, spanning RL environments, coding,
 
@@ -3175,7 +3175,7 @@ SubjectMessage
 
 Source records
 
-- [Turing announces Turing Frontier, connecting AI labs with elite domain experts](https://sciencetostartup.com/research/data/sources/a/#source-supplier-source.turing.frontier.excerpt-c1d92298fce3.2758adab) Locator: Captured extracted text lines 11-13; Verification protocols
+- [Turing announces Turing Frontier, connecting AI labs with elite domain experts](https://www.turing.com/press/turing-announces-turing-frontier) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-supplier-source.turing.frontier.excerpt-c1d92298fce3.2758adab) Locator: Captured extracted text lines 11-13; Verification protocols
 
   > verified elite experts. Turing performs rigorous identity, background,
 
@@ -3210,10 +3210,10 @@ SubjectMessage
 
 Source records
 
-- [mercor-methodology](https://sciencetostartup.com/research/data/sources/1/#source-third11.source.mercor-methodology.lf600-625) Locator: Public primary source https://www.mercor.com/apex/methodology/; exact revision body-sha256:fddaa02bee9bb213c886bc27d6e0077b48baeba2e292818fdcc10a1b3dfb9f0c; raw response SHA256 fddaa02bee9bb213c886bc27d6e0077b48baeba2e292818fdcc10a1b3dfb9f0c; complete retained UTF8/visible-text representation; one-based literal LF600-625 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [mercor-methodology](https://www.mercor.com/apex/methodology/) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-third11.source.mercor-methodology.lf600-625) Locator: Public primary source https://www.mercor.com/apex/methodology/; exact revision body-sha256:fddaa02bee9bb213c886bc27d6e0077b48baeba2e292818fdcc10a1b3dfb9f0c; raw response SHA256 fddaa02bee9bb213c886bc27d6e0077b48baeba2e292818fdcc10a1b3dfb9f0c; complete retained UTF8/visible-text representation; one-based literal LF600-625 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > AIME 2025
-- [mercor-catalog](https://sciencetostartup.com/research/data/sources/3/#source-third11.source.mercor-catalog.lf1184-1187) Locator: Public primary source https://www.mercor.com/apex/; exact revision body-sha256:cfd7c2878ffede2a5638fb607319c97e530e207945542566959ab1086f9561a5; raw response SHA256 cfd7c2878ffede2a5638fb607319c97e530e207945542566959ab1086f9561a5; complete retained UTF8/visible-text representation; one-based literal LF1184-1187 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [mercor-catalog](https://www.mercor.com/apex/) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-third11.source.mercor-catalog.lf1184-1187) Locator: Public primary source https://www.mercor.com/apex/; exact revision body-sha256:cfd7c2878ffede2a5638fb607319c97e530e207945542566959ab1086f9561a5; raw response SHA256 cfd7c2878ffede2a5638fb607319c97e530e207945542566959ab1086f9561a5; complete retained UTF8/visible-text representation; one-based literal LF1184-1187 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > 30
 
@@ -3248,16 +3248,16 @@ SubjectMessage
 
 Source records
 
-- [deepresearch-paper-v1](https://sciencetostartup.com/research/data/sources/2/#source-third11.source.deepresearch-paper-v1.p001.lf20-35) Locator: Public primary source https://arxiv.org/pdf/2601.08536v1; exact revision arxiv:2601.08536v1; raw response SHA256 49f1c582a2ed26260197e25b9aca1661a9bbc52676e62863d5ace6b4f7279023; physical PDF page 1, separately extracted with pdftotext -layout UTF8; one-based literal LF20-35 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [deepresearch-paper-v1](https://arxiv.org/pdf/2601.08536v1) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-third11.source.deepresearch-paper-v1.p001.lf20-35) Locator: Public primary source https://arxiv.org/pdf/2601.08536v1; exact revision arxiv:2601.08536v1; raw response SHA256 49f1c582a2ed26260197e25b9aca1661a9bbc52676e62863d5ace6b4f7279023; physical PDF page 1, separately extracted with pdftotext -layout UTF8; one-based literal LF20-35 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > arXiv:2601.08536v1 \[cs.CL\]
-- [deepresearch-creator-readme](https://sciencetostartup.com/research/data/sources/6/#source-third11.source.deepresearch-creator-readme.lf20-27) Locator: Public primary source https://github.com/imlrz/DeepResearch-Bench-II/blob/main/README.md; exact revision git-blob:f3a55c29bae84b5983695105ae3957912c6b1c28; raw response SHA256 0f696da1e57ea96fa30b3eb4e59d8ad365239d6a1a7ff06245b8a6fdcad4dd20; complete retained UTF8/visible-text representation; one-based literal LF20-27 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [deepresearch-creator-readme](https://github.com/imlrz/DeepResearch-Bench-II/blob/main/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-third11.source.deepresearch-creator-readme.lf20-27) Locator: Public primary source https://github.com/imlrz/DeepResearch-Bench-II/blob/main/README.md; exact revision git-blob:f3a55c29bae84b5983695105ae3957912c6b1c28; raw response SHA256 0f696da1e57ea96fa30b3eb4e59d8ad365239d6a1a7ff06245b8a6fdcad4dd20; complete retained UTF8/visible-text representation; one-based literal LF20-27 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > + \*\*\[Oct
-- [deepresearch-creator-readme](https://sciencetostartup.com/research/data/sources/4/#source-third11.source.deepresearch-creator-readme.lf214-218) Locator: Public primary source https://github.com/imlrz/DeepResearch-Bench-II/blob/main/README.md; exact revision git-blob:f3a55c29bae84b5983695105ae3957912c6b1c28; raw response SHA256 0f696da1e57ea96fa30b3eb4e59d8ad365239d6a1a7ff06245b8a6fdcad4dd20; complete retained UTF8/visible-text representation; one-based literal LF214-218 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [deepresearch-creator-readme](https://github.com/imlrz/DeepResearch-Bench-II/blob/main/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-third11.source.deepresearch-creator-readme.lf214-218) Locator: Public primary source https://github.com/imlrz/DeepResearch-Bench-II/blob/main/README.md; exact revision git-blob:f3a55c29bae84b5983695105ae3957912c6b1c28; raw response SHA256 0f696da1e57ea96fa30b3eb4e59d8ad365239d6a1a7ff06245b8a6fdcad4dd20; complete retained UTF8/visible-text representation; one-based literal LF214-218 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > ## 🏆
-- [deepresearch-supplier-methods](https://sciencetostartup.com/research/data/sources/1/#source-third11.source.deepresearch-supplier-methods.lf7-19) Locator: Public primary source https://www.mercor.com/apex/oss-benchmarks/oss-deepresearch-bench-ii-leaderboard/; exact revision body-sha256:da8c828606613b4d2ca8d4a2d6e79010ef66b2ce20fd208c6b5e352b4cc81e80; raw response SHA256 da8c828606613b4d2ca8d4a2d6e79010ef66b2ce20fd208c6b5e352b4cc81e80; complete retained UTF8/visible-text representation; one-based literal LF7-19 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [deepresearch-supplier-methods](https://www.mercor.com/apex/oss-benchmarks/oss-deepresearch-bench-ii-leaderboard/) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-third11.source.deepresearch-supplier-methods.lf7-19) Locator: Public primary source https://www.mercor.com/apex/oss-benchmarks/oss-deepresearch-bench-ii-leaderboard/; exact revision body-sha256:da8c828606613b4d2ca8d4a2d6e79010ef66b2ce20fd208c6b5e352b4cc81e80; raw response SHA256 da8c828606613b4d2ca8d4a2d6e79010ef66b2ce20fd208c6b5e352b4cc81e80; complete retained UTF8/visible-text representation; one-based literal LF7-19 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > DeepResearch Bench
 
@@ -3292,10 +3292,10 @@ SubjectMessage
 
 Source records
 
-- [hackerrank-bench-canonical](https://sciencetostartup.com/research/data/sources/9/#source-third11.source.hackerrank-bench-canonical.lf201-210) Locator: Public primary source https://www.hackerrank.com/bench; exact revision body-sha256:c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; raw response SHA256 c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; complete retained UTF8/visible-text representation; one-based literal LF201-210 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [hackerrank-bench-canonical](https://www.hackerrank.com/bench) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-third11.source.hackerrank-bench-canonical.lf201-210) Locator: Public primary source https://www.hackerrank.com/bench; exact revision body-sha256:c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; raw response SHA256 c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; complete retained UTF8/visible-text representation; one-based literal LF201-210 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > Off The
-- [hackerrank-bench-canonical](https://sciencetostartup.com/research/data/sources/4/#source-third11.source.hackerrank-bench-canonical.lf242-248) Locator: Public primary source https://www.hackerrank.com/bench; exact revision body-sha256:c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; raw response SHA256 c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; complete retained UTF8/visible-text representation; one-based literal LF242-248 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [hackerrank-bench-canonical](https://www.hackerrank.com/bench) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-third11.source.hackerrank-bench-canonical.lf242-248) Locator: Public primary source https://www.hackerrank.com/bench; exact revision body-sha256:c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; raw response SHA256 c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; complete retained UTF8/visible-text representation; one-based literal LF242-248 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > Each submission
 
@@ -3330,10 +3330,10 @@ SubjectMessage
 
 Source records
 
-- [hackerrank-bench-canonical](https://sciencetostartup.com/research/data/sources/b/#source-third11.source.hackerrank-bench-canonical.lf248-253) Locator: Public primary source https://www.hackerrank.com/bench; exact revision body-sha256:c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; raw response SHA256 c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; complete retained UTF8/visible-text representation; one-based literal LF248-253 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [hackerrank-bench-canonical](https://www.hackerrank.com/bench) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-third11.source.hackerrank-bench-canonical.lf248-253) Locator: Public primary source https://www.hackerrank.com/bench; exact revision body-sha256:c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; raw response SHA256 c50227b4688a9e11850631e587d959923580fd9bf11f5e56af3027faf0848752; complete retained UTF8/visible-text representation; one-based literal LF248-253 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > The pool
-- [hackerrank-bench-report](https://sciencetostartup.com/research/data/sources/8/#source-third11.source.hackerrank-bench-report.lf1271-1273) Locator: Public primary source https://www.hackerrank.com/bench/report; exact revision body-sha256:c550f513c8286fae1b2cb26bc125fcd29c341387d2d939b826035c4d9f9fbd46; raw response SHA256 c550f513c8286fae1b2cb26bc125fcd29c341387d2d939b826035c4d9f9fbd46; complete retained UTF8/visible-text representation; one-based literal LF1271-1273 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [hackerrank-bench-report](https://www.hackerrank.com/bench/report) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-third11.source.hackerrank-bench-report.lf1271-1273) Locator: Public primary source https://www.hackerrank.com/bench/report; exact revision body-sha256:c550f513c8286fae1b2cb26bc125fcd29c341387d2d939b826035c4d9f9fbd46; raw response SHA256 c550f513c8286fae1b2cb26bc125fcd29c341387d2d939b826035c4d9f9fbd46; complete retained UTF8/visible-text representation; one-based literal LF1271-1273 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > Agent Traces
 
@@ -3368,19 +3368,19 @@ SubjectMessage
 
 Source records
 
-- [ple-paper-v2](https://sciencetostartup.com/research/data/sources/2/#source-third11.source.ple-paper-v2.p007.lf35-55) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 7, separately extracted with pdftotext -layout UTF8; one-based literal LF35-55 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [ple-paper-v2](https://arxiv.org/pdf/2610.30537v2) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-third11.source.ple-paper-v2.p007.lf35-55) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 7, separately extracted with pdftotext -layout UTF8; one-based literal LF35-55 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > 3.2. Co-Authored
-- [ple-paper-v2](https://sciencetostartup.com/research/data/sources/c/#source-third11.source.ple-paper-v2.p008.lf35-57) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 8, separately extracted with pdftotext -layout UTF8; one-based literal LF35-57 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [ple-paper-v2](https://arxiv.org/pdf/2610.30537v2) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-third11.source.ple-paper-v2.p008.lf35-57) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 8, separately extracted with pdftotext -layout UTF8; one-based literal LF35-57 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > Figure 4
-- [ple-paper-v2](https://sciencetostartup.com/research/data/sources/d/#source-third11.source.ple-paper-v2.p009.lf57-65) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 9, separately extracted with pdftotext -layout UTF8; one-based literal LF57-65 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [ple-paper-v2](https://arxiv.org/pdf/2610.30537v2) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-third11.source.ple-paper-v2.p009.lf57-65) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 9, separately extracted with pdftotext -layout UTF8; one-based literal LF57-65 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > The Creator–Solver
-- [ple-paper-v2](https://sciencetostartup.com/research/data/sources/b/#source-third11.source.ple-paper-v2.p010.lf61-69) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 10, separately extracted with pdftotext -layout UTF8; one-based literal LF61-69 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [ple-paper-v2](https://arxiv.org/pdf/2610.30537v2) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-third11.source.ple-paper-v2.p010.lf61-69) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 10, separately extracted with pdftotext -layout UTF8; one-based literal LF61-69 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > the environment
-- [ple-paper-v2](https://sciencetostartup.com/research/data/sources/f/#source-third11.source.ple-paper-v2.p020.lf5-26) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 20, separately extracted with pdftotext -layout UTF8; one-based literal LF5-26 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
+- [ple-paper-v2](https://arxiv.org/pdf/2610.30537v2) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-third11.source.ple-paper-v2.p020.lf5-26) Locator: Public primary source https://arxiv.org/pdf/2610.30537v2; exact revision 2610.30537v2; raw response SHA256 c3a57cb4e99e00b32da841dda22faee4d7481de89be4ba12704c1cc8a8e3c478; physical PDF page 20, separately extracted with pdftotext -layout UTF8; one-based literal LF5-26 inclusive (terminal empty line counted if present). Full declared span is supporting context; short literal excerpt is an anchor only.
 
   > C. Expert
 
@@ -3417,7 +3417,7 @@ SubjectMessage
 
 Source records
 
-- [KTO: Model Alignment as Prospect Theoretic Optimization](https://sciencetostartup.com/research/data/sources/4/#source-cohort2.source.kto.paired-source-transformation) Locator: Physical PDF p7; 4.1 Data; excerpt at physical p7, pdftotext-layout line 33 (1-based).
+- [KTO: Model Alignment as Prospect Theoretic Optimization](https://arxiv.org/pdf/2402.01306v1) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-cohort2.source.kto.paired-source-transformation) Locator: Physical PDF p7; 4.1 Data; excerpt at physical p7, pdftotext-layout line 33 (1-based).
 
   > we converted preference data
 
@@ -3453,7 +3453,7 @@ SubjectMessage
 
 Source records
 
-- [GPQA README.md](https://sciencetostartup.com/research/data/sources/0/#source-cohort2.dataset.source.gpqa.L19-39) Locator: Usage and Run all baselines; raw UTF-8 LF lines 19-39 inclusive
+- [GPQA README.md](https://raw.githubusercontent.com/Idavidrein/gpqa/56686c06f5e19865c153de0fdb11be3890014df7/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-cohort2.dataset.source.gpqa.L19-39) Locator: Usage and Run all baselines; raw UTF-8 LF lines 19-39 inclusive
 
   > shuffling the order
 
@@ -3489,7 +3489,7 @@ SubjectMessage
 
 Source records
 
-- [MT-Bench fastchat/llm_judge/README.md](https://sciencetostartup.com/research/data/sources/0/#source-cohort2.dataset.source.mtbench.L92-116) Locator: Other grading options; raw UTF-8 LF lines 92-116 inclusive
+- [MT-Bench fastchat/llm_judge/README.md](https://raw.githubusercontent.com/lm-sys/FastChat/587d5cfa1609a43d192cedb8441cac3c17db105d/fastchat/llm_judge/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-cohort2.dataset.source.mtbench.L92-116) Locator: Other grading options; raw UTF-8 LF lines 92-116 inclusive
 
   > pairwise comparison
 
@@ -3525,7 +3525,7 @@ SubjectMessage
 
 Source records
 
-- [MT-Bench fastchat/llm_judge/README.md](https://sciencetostartup.com/research/data/sources/4/#source-cohort2.dataset.source.mtbench.L62-66) Locator: Generate GPT-4 judgments; raw UTF-8 LF lines 62-66 inclusive
+- [MT-Bench fastchat/llm_judge/README.md](https://raw.githubusercontent.com/lm-sys/FastChat/587d5cfa1609a43d192cedb8441cac3c17db105d/fastchat/llm_judge/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-cohort2.dataset.source.mtbench.L62-66) Locator: Generate GPT-4 judgments; raw UTF-8 LF lines 62-66 inclusive
 
   > scale of 10
 
@@ -3561,7 +3561,7 @@ SubjectMessage
 
 Source records
 
-- [Nectar README.md](https://sciencetostartup.com/research/data/sources/a/#source-cohort2.dataset.source.nectar.L51-51) Locator: Schema note; raw UTF-8 LF lines 51-51 inclusive
+- [Nectar README.md](https://huggingface.co/datasets/berkeley-nest/Nectar/raw/3c6b4c47fa1cc38869f9f32dce1699f7abad8b06/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-cohort2.dataset.source.nectar.L51-51) Locator: Schema note; raw UTF-8 LF lines 51-51 inclusive
 
   > approximation generated by GPT-4
 
@@ -3597,7 +3597,7 @@ SubjectMessage
 
 Source records
 
-- [PRM800K LICENSE](https://sciencetostartup.com/research/data/sources/9/#source-cohort2.dataset.source.prm800k-license.L1-21) Locator: Repository LICENSE; raw UTF-8 LF lines 1-21 inclusive
+- [PRM800K LICENSE](https://raw.githubusercontent.com/openai/prm800k/7ecc794703b2877f63226f2477a49b34f9b25163/LICENSE) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort2.dataset.source.prm800k-license.L1-21) Locator: Repository LICENSE; raw UTF-8 LF lines 1-21 inclusive
 
   > MIT License
 
@@ -3633,7 +3633,7 @@ SubjectMessage
 
 Source records
 
-- [DataComp: In search of the next generation of multimodal datasets](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.datacomp.filtered-baseline) Locator: Physical PDF pp10-12, section3.5 and Table3; excerpt at physical p12, pdftotext-layout line 44 (1-based).
+- [DataComp: In search of the next generation of multimodal datasets](https://arxiv.org/pdf/2304.14108v1) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.datacomp.filtered-baseline) Locator: Physical PDF pp10-12, section3.5 and Table3; excerpt at physical p12, pdftotext-layout line 44 (1-based).
 
   > 1.4B samples
 
@@ -3669,7 +3669,7 @@ SubjectMessage
 
 Source records
 
-- [DataComp-LM: In search of the next generation of training sets for language models](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.dclm.quality-filter) Locator: Physical PDF pp8-9, section4.4 and Tables4-5; excerpt at physical p9, pdftotext-layout line 42 (1-based).
+- [DataComp-LM: In search of the next generation of training sets for language models](https://arxiv.org/pdf/2406.11794v1) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.dclm.quality-filter) Locator: Physical PDF pp8-9, section4.4 and Tables4-5; excerpt at physical p9, pdftotext-layout line 42 (1-based).
 
   > top 10% of documents
 
@@ -3705,7 +3705,7 @@ SubjectMessage
 
 Source records
 
-- [Sources of Disagreement in Data for LLM Instruction Tuning](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.disagreement.agreement-not-superiority) Locator: Physical PDF pp4-5, section4.1 and Tables1-2; excerpt at physical p5, pdftotext-layout line 8 (1-based).
+- [Sources of Disagreement in Data for LLM Instruction Tuning](https://aclanthology.org/2025.comedi-1.3.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.disagreement.agreement-not-superiority) Locator: Physical PDF pp4-5, section4.1 and Tables1-2; excerpt at physical p5, pdftotext-layout line 8 (1-based).
 
   > no evidence that preference
 
@@ -3742,7 +3742,7 @@ SubjectMessage
 
 Source records
 
-- [Scaling Instruction-Finetuned Language Models](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.flan.scaled-evaluation) Locator: Physical PDF pp4-7, sections2.2-3 and Table3; excerpt at physical p7, pdftotext-layout line 19 (1-based).
+- [Scaling Instruction-Finetuned Language Models](https://arxiv.org/pdf/2210.11416v5) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.flan.scaled-evaluation) Locator: Physical PDF pp4-7, sections2.2-3 and Table3; excerpt at physical p7, pdftotext-layout line 19 (1-based).
 
   > 58.5 (+9.4)
 
@@ -3779,7 +3779,7 @@ SubjectMessage
 
 Source records
 
-- [RLAIF-V: Aligning MLLMs through Open-Source AI Feedback for Super GPT-4V Trustworthiness](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.rlaifv.specific-result) Locator: Physical PDF pp5-7, Table1 and evaluation definition; excerpt at physical p7, pdftotext-layout line 24 (1-based).
+- [RLAIF-V: Aligning MLLMs through Open-Source AI Feedback for Super GPT-4V Trustworthiness](https://arxiv.org/pdf/2405.17220v1) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.rlaifv.specific-result) Locator: Physical PDF pp5-7, Table1 and evaluation definition; excerpt at physical p7, pdftotext-layout line 24 (1-based).
 
   > 29.5
 
@@ -3815,7 +3815,7 @@ SubjectMessage
 
 Source records
 
-- [WizardLM: Empowering Large Pre-Trained Language Models to Follow Complex Instructions](https://sciencetostartup.com/research/data/sources/4/#source-cohort3.source.wizardlm.measurement-limits) Locator: Physical PDF p9, section5 Limitations; excerpt at physical p9, pdftotext-layout line 54 (1-based).
+- [WizardLM: Empowering Large Pre-Trained Language Models to Follow Complex Instructions](https://arxiv.org/pdf/2304.12244v3) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-cohort3.source.wizardlm.measurement-limits) Locator: Physical PDF p9, section5 Limitations; excerpt at physical p9, pdftotext-layout line 54 (1-based).
 
   > scalability and reliability
 
@@ -3851,7 +3851,7 @@ SubjectMessage
 
 Source records
 
-- [AgentGym: Evolving Large Language Model-based Agents across Diverse Environments](https://sciencetostartup.com/research/data/sources/a/#source-cohort4.source.agentgym.hybrid-trajectories) Locator: Physical PDF p5 lines1-9 trajectory collection; p16 lines29-36 AppendixC; anchor physical p5, pdftotext-layout line 6 (1-based); full paper response SHA-256 0950510830b43a850bc21763af9a240e83e69ef7efff5258f07d66bc99412b60.
+- [AgentGym: Evolving Large Language Model-based Agents across Diverse Environments](https://arxiv.org/pdf/2406.04151v1) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-cohort4.source.agentgym.hybrid-trajectories) Locator: Physical PDF p5 lines1-9 trajectory collection; p16 lines29-36 AppendixC; anchor physical p5, pdftotext-layout line 6 (1-based); full paper response SHA-256 0950510830b43a850bc21763af9a240e83e69ef7efff5258f07d66bc99412b60.
 
   > 6130
 
@@ -3887,7 +3887,7 @@ SubjectMessage
 
 Source records
 
-- [GAIA: A Benchmark for General AI Assistants](https://sciencetostartup.com/research/data/sources/f/#source-cohort4.source.gaia.final-answer-judge) Locator: Physical PDF p5 lines45-58 sections3.1-3.2; anchor physical p5, pdftotext-layout line 55 (1-based); full paper response SHA-256 5bf6f968d4f5cd20acdfca6e81e3c9f5277bb66061fad7a02e35442dff812ba0.
+- [GAIA: A Benchmark for General AI Assistants](https://arxiv.org/pdf/2311.12983v1) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort4.source.gaia.final-answer-judge) Locator: Physical PDF p5 lines45-58 sections3.1-3.2; anchor physical p5, pdftotext-layout line 55 (1-based); full paper response SHA-256 5bf6f968d4f5cd20acdfca6e81e3c9f5277bb66061fad7a02e35442dff812ba0.
 
   > quasi exact
 
@@ -3923,7 +3923,7 @@ SubjectMessage
 
 Source records
 
-- [JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.source.jailbreakbench.expert-judge-calibration) Locator: Physical PDF p6 lines1-38 Table1 and section3.5; anchor physical p6, pdftotext-layout line 3 (1-based); full paper response SHA-256 78c2f251cc101bce36e3dd3138fc0c89f7b73c599099f79ec55318165fe4a981.
+- [JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models](https://arxiv.org/pdf/2404.01318v5) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.source.jailbreakbench.expert-judge-calibration) Locator: Physical PDF p6 lines1-38 Table1 and section3.5; anchor physical p6, pdftotext-layout line 3 (1-based); full paper response SHA-256 78c2f251cc101bce36e3dd3138fc0c89f7b73c599099f79ec55318165fe4a981.
 
   > majority
 
@@ -3977,7 +3977,7 @@ SubjectMessage
 
 Source records
 
-- [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](https://sciencetostartup.com/research/data/sources/0/#source-cohort4.source.toolbench.synthetic-pipeline) Locator: Physical PDF p4 lines47-52; p5 lines23-51 sections2-2.2; anchor physical p4, pdftotext-layout line 51 (1-based); full paper response SHA-256 6998d4dc2544f53fc8d1a51e0e76b22e60a31e3fad72bc3991b1d6d26cde6398.
+- [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](https://arxiv.org/pdf/2307.16789v1) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-cohort4.source.toolbench.synthetic-pipeline) Locator: Physical PDF p4 lines47-52; p5 lines23-51 sections2-2.2; anchor physical p4, pdftotext-layout line 51 (1-based); full paper response SHA-256 6998d4dc2544f53fc8d1a51e0e76b22e60a31e3fad72bc3991b1d6d26cde6398.
 
   > gpt-3.5-turbo-16k
 
@@ -4013,7 +4013,7 @@ SubjectMessage
 
 Source records
 
-- [The Flan Collection — flan/v2/README.md](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.dataset.source.flan-collection.fields) Locator: raw UTF-8 text; lines 19-19 inclusive; flan/v2/README.md
+- [The Flan Collection — flan/v2/README.md](https://raw.githubusercontent.com/google-research/FLAN/e9e4ec6e2701182c7a91af176f705310da541277/flan/v2/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.dataset.source.flan-collection.fields) Locator: raw UTF-8 text; lines 19-19 inclusive; flan/v2/README.md
 
   > template_type
 
@@ -4067,7 +4067,7 @@ SubjectMessage
 
 Source records
 
-- [JailbreakBench — README.md](https://sciencetostartup.com/research/data/sources/8/#source-cohort4.dataset.source.jailbreakbench.metric-conditions) Locator: raw UTF-8 text; lines 249-279 inclusive; README.md
+- [JailbreakBench — README.md](https://raw.githubusercontent.com/JailbreakBench/jailbreakbench/23dbdf6b19650521604456229bc1d9c4156c85c1/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-cohort4.dataset.source.jailbreakbench.metric-conditions) Locator: raw UTF-8 text; lines 249-279 inclusive; README.md
 
   > hyperparameters for your algorithm
 
@@ -4103,7 +4103,7 @@ SubjectMessage
 
 Source records
 
-- [MathVista — evaluation/calculate_score.py](https://sciencetostartup.com/research/data/sources/d/#source-cohort4.dataset.source.mathvista.scoring) Locator: raw UTF-8 text; lines 215-258 inclusive; evaluation/calculate_score.py
+- [MathVista — evaluation/calculate_score.py](https://raw.githubusercontent.com/lupantech/MathVista/5f6b4deca69ecd1b8a1a4f338cee085e50524e4b/evaluation/calculate_score.py) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort4.dataset.source.mathvista.scoring) Locator: raw UTF-8 text; lines 215-258 inclusive; evaluation/calculate_score.py
 
   > accuracy = correct / total
 
@@ -4139,7 +4139,7 @@ SubjectMessage
 
 Source records
 
-- [MMMU — README.md](https://sciencetostartup.com/research/data/sources/b/#source-cohort4.dataset.source.mmmu.splits) Locator: raw UTF-8 text; lines 51-53 inclusive; README.md
+- [MMMU — README.md](https://raw.githubusercontent.com/MMMU-Benchmark/MMMU/268471d0d488258990025331c7528359c324aa25/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-cohort4.dataset.source.mmmu.splits) Locator: raw UTF-8 text; lines 51-53 inclusive; README.md
 
   > 150 development samples
 
@@ -4193,7 +4193,7 @@ SubjectMessage
 
 Source records
 
-- [Super-NaturalInstructions — README.md](https://sciencetostartup.com/research/data/sources/4/#source-cohort4.dataset.source.super-naturalinstructions.task-split) Locator: raw UTF-8 text; lines 98-98 inclusive; README.md
+- [Super-NaturalInstructions — README.md](https://raw.githubusercontent.com/allenai/natural-instructions/55a365637381ce7f3748fa2eac7aef1a113bbb82/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-cohort4.dataset.source.super-naturalinstructions.task-split) Locator: raw UTF-8 text; lines 98-98 inclusive; README.md
 
   > evaluating on the remaining unseen ones
 
@@ -4229,7 +4229,7 @@ SubjectMessage
 
 Source records
 
-- [xP3 — README.md](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.dataset.source.xp3.schema) Locator: raw UTF-8 text; lines 165-166 inclusive; README.md
+- [xP3 — README.md](https://huggingface.co/datasets/bigscience/xP3/raw/0ab0411dca6e222e62d210bc681dbcb476d6fe4c/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort4.dataset.source.xp3.schema) Locator: raw UTF-8 text; lines 165-166 inclusive; README.md
 
   > \`inputs\`: the natural language input
 
@@ -4265,7 +4265,7 @@ SubjectMessage
 
 Source records
 
-- [GPT-4 Technical Report](https://sciencetostartup.com/research/data/sources/6/#source-cohort5.source.gpt4.rubric-reward) Locator: Physical PDF p61 lines12-24, system card3.1; anchor physical p61, pdftotext-layout line 24 (1-based). Full pinned PDF response SHA-256 053056a10114d22e4c47b6b5be25e54c320b5f1beeae7466e8638dac0f5f5f66.
+- [GPT-4 Technical Report](https://arxiv.org/pdf/2303.08774v1) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort5.source.gpt4.rubric-reward) Locator: Physical PDF p61 lines12-24, system card3.1; anchor physical p61, pdftotext-layout line 24 (1-based). Full pinned PDF response SHA-256 053056a10114d22e4c47b6b5be25e54c320b5f1beeae7466e8638dac0f5f5f66.
 
   > zero-shot GPT-4 classifier
 
@@ -4319,7 +4319,7 @@ SubjectMessage
 
 Source records
 
-- [ReMax: A Simple, Effective, and Efficient Method for Aligning Large Language Models](https://sciencetostartup.com/research/data/sources/2/#source-cohort5.source.remax.greedy-baseline) Locator: Physical PDF p8 Algorithm1 and section4.2 lines33-50; anchor physical p8, pdftotext-layout line 47 (1-based). Full pinned PDF response SHA-256 72f3579fc27190ba9206ce9945bdb396ef6058c0c072b15edbc5fd2482eea234.
+- [ReMax: A Simple, Effective, and Efficient Method for Aligning Large Language Models](https://arxiv.org/pdf/2310.10505v1) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-cohort5.source.remax.greedy-baseline) Locator: Physical PDF p8 Algorithm1 and section4.2 lines33-50; anchor physical p8, pdftotext-layout line 47 (1-based). Full pinned PDF response SHA-256 72f3579fc27190ba9206ce9945bdb396ef6058c0c072b15edbc5fd2482eea234.
 
   > greedy
 
@@ -4356,7 +4356,7 @@ SubjectMessage
 
 Source records
 
-- [ReMax: A Simple, Effective, and Efficient Method for Aligning Large Language Models](https://sciencetostartup.com/research/data/sources/8/#source-cohort5.source.remax.speed-result) Locator: Physical PDF p11 section5.2 lines39-45; anchor physical p11, pdftotext-layout line 42 (1-based). Full pinned PDF response SHA-256 72f3579fc27190ba9206ce9945bdb396ef6058c0c072b15edbc5fd2482eea234.
+- [ReMax: A Simple, Effective, and Efficient Method for Aligning Large Language Models](https://arxiv.org/pdf/2310.10505v1) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-cohort5.source.remax.speed-result) Locator: Physical PDF p11 section5.2 lines39-45; anchor physical p11, pdftotext-layout line 42 (1-based). Full pinned PDF response SHA-256 72f3579fc27190ba9206ce9945bdb396ef6058c0c072b15edbc5fd2482eea234.
 
   > 2.2x training speed
 
@@ -4392,7 +4392,7 @@ SubjectMessage
 
 Source records
 
-- [SLiC-HF: Sequence Likelihood Calibration with Human Feedback](https://sciencetostartup.com/research/data/sources/3/#source-cohort5.source.slichf.candidate-budget) Locator: Physical PDF p4 section3.2 lines22-24; anchor physical p4, pdftotext-layout line 23 (1-based). Full pinned PDF response SHA-256 fb093c095c211c3d75edf75e7c355573e8772ea0a67f2b0c6720d849f7b44af9.
+- [SLiC-HF: Sequence Likelihood Calibration with Human Feedback](https://arxiv.org/pdf/2305.10425v1) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-cohort5.source.slichf.candidate-budget) Locator: Physical PDF p4 section3.2 lines22-24; anchor physical p4, pdftotext-layout line 23 (1-based). Full pinned PDF response SHA-256 fb093c095c211c3d75edf75e7c355573e8772ea0a67f2b0c6720d849f7b44af9.
 
   > sample 8 decodes
 
@@ -4428,7 +4428,7 @@ SubjectMessage
 
 Source records
 
-- [SLiC-HF: Sequence Likelihood Calibration with Human Feedback](https://sciencetostartup.com/research/data/sources/9/#source-cohort5.source.slichf.loss) Locator: Physical PDF p3 equation4 and lines1-13; anchor physical p3, pdftotext-layout line 8 (1-based). Full pinned PDF response SHA-256 fb093c095c211c3d75edf75e7c355573e8772ea0a67f2b0c6720d849f7b44af9.
+- [SLiC-HF: Sequence Likelihood Calibration with Human Feedback](https://arxiv.org/pdf/2305.10425v1) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort5.source.slichf.loss) Locator: Physical PDF p3 equation4 and lines1-13; anchor physical p3, pdftotext-layout line 8 (1-based). Full pinned PDF response SHA-256 fb093c095c211c3d75edf75e7c355573e8772ea0a67f2b0c6720d849f7b44af9.
 
   > cross-entropy loss
 
@@ -4464,7 +4464,7 @@ SubjectMessage
 
 Source records
 
-- [Step-DPO: Step-wise Preference Optimization for Long-chain Reasoning of LLMs](https://sciencetostartup.com/research/data/sources/7/#source-cohort5.source.stepdpo.step-limit) Locator: Physical PDF p6 rectification lines11-17; anchor physical p6, pdftotext-layout line 14 (1-based). Full pinned PDF response SHA-256 b3950e36f4fadb2e4acd69477a8fd410f5a36b98422d21da4fbeb9f37e2fd4fb.
+- [Step-DPO: Step-wise Preference Optimization for Long-chain Reasoning of LLMs](https://arxiv.org/pdf/2406.18629v1) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-cohort5.source.stepdpo.step-limit) Locator: Physical PDF p6 rectification lines11-17; anchor physical p6, pdftotext-layout line 14 (1-based). Full pinned PDF response SHA-256 b3950e36f4fadb2e4acd69477a8fd410f5a36b98422d21da4fbeb9f37e2fd4fb.
 
   > correct final answers
 
@@ -4500,7 +4500,7 @@ SubjectMessage
 
 Source records
 
-- [WPO: Enhancing RLHF with Weighted Preference Optimization](https://sciencetostartup.com/research/data/sources/7/#source-cohort5.source.wpo.hybrid-labels) Locator: Physical PDF p6 training data lines32-48; anchor physical p6, pdftotext-layout line 39 (1-based). Full pinned PDF response SHA-256 3ab2d0145eaeca4eb1d8311dcff2eb30af724e39ae3261d57e54f1a817e86755.
+- [WPO: Enhancing RLHF with Weighted Preference Optimization](https://arxiv.org/pdf/2406.11827v1) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-cohort5.source.wpo.hybrid-labels) Locator: Physical PDF p6 training data lines32-48; anchor physical p6, pdftotext-layout line 39 (1-based). Full pinned PDF response SHA-256 3ab2d0145eaeca4eb1d8311dcff2eb30af724e39ae3261d57e54f1a817e86755.
 
   > Preference annotations
 
@@ -4536,7 +4536,7 @@ SubjectMessage
 
 Source records
 
-- [APPS — LICENSE](https://sciencetostartup.com/research/data/sources/f/#source-cohort5.dataset.source.apps.rights-scope) Locator: raw UTF-8 documentation; LICENSE; lines 1-13 inclusive
+- [APPS — LICENSE](https://raw.githubusercontent.com/hendrycks/apps/362aedc3c71cd7d9bd2fc96a6c80e11dbc38c7a5/LICENSE) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort5.dataset.source.apps.rights-scope) Locator: raw UTF-8 documentation; LICENSE; lines 1-13 inclusive
 
   > software and associated documentation files
 
@@ -4572,7 +4572,7 @@ SubjectMessage
 
 Source records
 
-- [HotpotQA — README.md](https://sciencetostartup.com/research/data/sources/d/#source-cohort5.dataset.source.hotpotqa.schema) Locator: raw UTF-8 documentation; README.md; lines 38-48 inclusive
+- [HotpotQA — README.md](https://raw.githubusercontent.com/hotpotqa/hotpot/3635853403a8735609ee997664e1528f4480762a/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort5.dataset.source.hotpotqa.schema) Locator: raw UTF-8 documentation; README.md; lines 38-48 inclusive
 
   > The test set does not have this key.
 
@@ -4608,7 +4608,7 @@ SubjectMessage
 
 Source records
 
-- [Human Preference Dataset (HPD/HPS) — README.md](https://sciencetostartup.com/research/data/sources/4/#source-cohort5.dataset.source.human-preference-dataset.raw-ranks) Locator: raw UTF-8 documentation; README.md; lines 257-279 inclusive
+- [Human Preference Dataset (HPD/HPS) — README.md](https://raw.githubusercontent.com/tgxs002/HPSv2/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-cohort5.dataset.source.human-preference-dataset.raw-ranks) Locator: raw UTF-8 documentation; README.md; lines 257-279 inclusive
 
   > raw_annotations
 
@@ -4644,7 +4644,7 @@ SubjectMessage
 
 Source records
 
-- [MuSiQue — README.md](https://sciencetostartup.com/research/data/sources/9/#source-cohort5.dataset.source.musique.composition) Locator: raw UTF-8 documentation; README.md; lines 7-9 inclusive
+- [MuSiQue — README.md](https://raw.githubusercontent.com/stonybrooknlp/musique/922ac98f19a201998dbdae6d7f2887a5258dbdeb/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort5.dataset.source.musique.composition) Locator: raw UTF-8 documentation; README.md; lines 7-9 inclusive
 
   > created by composing questions
 
@@ -4680,7 +4680,7 @@ SubjectMessage
 
 Source records
 
-- [MuSiQue — README.md](https://sciencetostartup.com/research/data/sources/a/#source-cohort5.dataset.source.musique.manifestations) Locator: raw UTF-8 documentation; README.md; lines 11-17 inclusive
+- [MuSiQue — README.md](https://raw.githubusercontent.com/stonybrooknlp/musique/922ac98f19a201998dbdae6d7f2887a5258dbdeb/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-cohort5.dataset.source.musique.manifestations) Locator: raw UTF-8 documentation; README.md; lines 11-17 inclusive
 
   > MuSiQue-Ans
 
@@ -4716,7 +4716,7 @@ SubjectMessage
 
 Source records
 
-- [OpenR1-Math — README.md](https://sciencetostartup.com/research/data/sources/b/#source-cohort5.dataset.source.openr1-math.outcome-checks) Locator: raw UTF-8 documentation; README.md; lines 145-146 inclusive
+- [OpenR1-Math — README.md](https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/raw/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-cohort5.dataset.source.openr1-math.outcome-checks) Locator: raw UTF-8 documentation; README.md; lines 145-146 inclusive
 
   > as a judge for 12%
 
@@ -4752,7 +4752,7 @@ SubjectMessage
 
 Source records
 
-- [PRISM Alignment Dataset — README.md](https://sciencetostartup.com/research/data/sources/b/#source-cohort5.dataset.source.prism-alignment.collection) Locator: raw UTF-8 documentation; README.md; lines 33-46 inclusive
+- [PRISM Alignment Dataset — README.md](https://huggingface.co/datasets/HannahRoseKirk/prism-alignment/raw/18ab5cfb37456f4ec8cbc00212ce54cf7b1239f6/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-cohort5.dataset.source.prism-alignment.collection) Locator: raw UTF-8 documentation; README.md; lines 33-46 inclusive
 
   > There are two sequential stages
 
@@ -4788,7 +4788,7 @@ SubjectMessage
 
 Source records
 
-- [TabMWP — README.md](https://sciencetostartup.com/research/data/sources/3/#source-cohort5.dataset.source.tabmwp.rights) Locator: raw UTF-8 documentation; README.md; lines 384-392 inclusive
+- [TabMWP — README.md](https://raw.githubusercontent.com/lupantech/PromptPG/5a1a52214521590b075f545b76a4f5ce666345e3/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-cohort5.dataset.source.tabmwp.rights) Locator: raw UTF-8 documentation; README.md; lines 384-392 inclusive
 
   > The \*\*TabMWP\*\* dataset is licensed
 
@@ -4824,7 +4824,7 @@ SubjectMessage
 
 Source records
 
-- [ToxicChat — README.md](https://sciencetostartup.com/research/data/sources/9/#source-cohort5.dataset.source.toxicchat.count-units) Locator: raw UTF-8 documentation; README.md; lines 81-87 inclusive
+- [ToxicChat — README.md](https://huggingface.co/datasets/lmsys/toxic-chat/raw/29df8e4dba60e1f4af4b4075c0705c5b313548a8/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort5.dataset.source.toxicchat.count-units) Locator: raw UTF-8 documentation; README.md; lines 81-87 inclusive
 
   > 5,654
 
@@ -4860,7 +4860,7 @@ SubjectMessage
 
 Source records
 
-- [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://sciencetostartup.com/research/data/sources/7/#source-cohort6.source.gpqa.contractors) Locator: Physical PDF p2 section2.1 lines48-54; anchor physical p2, pdftotext-layout line 50 (1-based). Full pinned PDF response SHA-256 58a85a21b653a01d5794f84952936f58e6a5218d781588f44ae183bb749bf023.
+- [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://arxiv.org/pdf/2311.12022v1) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-cohort6.source.gpqa.contractors) Locator: Physical PDF p2 section2.1 lines48-54; anchor physical p2, pdftotext-layout line 50 (1-based). Full pinned PDF response SHA-256 58a85a21b653a01d5794f84952936f58e6a5218d781588f44ae183bb749bf023.
 
   > 61 contractors
 
@@ -4896,7 +4896,7 @@ SubjectMessage
 
 Source records
 
-- [Humanity's Last Exam](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.hle.two-review-rounds) Locator: Physical PDF p20 AppendixB.2 lines40-51; anchor physical p20, pdftotext-layout line 43 (1-based). Full pinned PDF response SHA-256 7a91dd3ee597fd64f44053675bc87dfa308b8da538e5e8e48ea115db9db22d8f.
+- [Humanity's Last Exam](https://arxiv.org/pdf/2501.14249v1) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.hle.two-review-rounds) Locator: Physical PDF p20 AppendixB.2 lines40-51; anchor physical p20, pdftotext-layout line 43 (1-based). Full pinned PDF response SHA-256 7a91dd3ee597fd64f44053675bc87dfa308b8da538e5e8e48ea115db9db22d8f.
 
   > two rounds
 
@@ -4933,10 +4933,10 @@ SubjectMessage
 
 Source records
 
-- [RewardBench 2: Advancing Reward Model Evaluation](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.rewardbench2.prompt-count) Locator: Physical PDF p4 section3 lines18-36; anchor physical p4, pdftotext-layout line 35 (1-based). Full pinned PDF response SHA-256 f6d5781356315a7c33eff8b4810d876961861d7b3494037d31acd36496b43830.
+- [RewardBench 2: Advancing Reward Model Evaluation](https://arxiv.org/pdf/2506.01937v1) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.rewardbench2.prompt-count) Locator: Physical PDF p4 section3 lines18-36; anchor physical p4, pdftotext-layout line 35 (1-based). Full pinned PDF response SHA-256 f6d5781356315a7c33eff8b4810d876961861d7b3494037d31acd36496b43830.
 
   > 1,876
-- [RewardBench 2: Advancing Reward Model Evaluation](https://sciencetostartup.com/research/data/sources/6/#source-cohort6.source.rewardbench2.prompt-count.table2) Locator: Physical PDF p4 Table2 caption and six domain rows lines1-15; anchor physical p4, pdftotext-layout line 3 (1-based). Full pinned PDF response SHA-256 f6d5781356315a7c33eff8b4810d876961861d7b3494037d31acd36496b43830.
+- [RewardBench 2: Advancing Reward Model Evaluation](https://arxiv.org/pdf/2506.01937v1) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort6.source.rewardbench2.prompt-count.table2) Locator: Physical PDF p4 Table2 caption and six domain rows lines1-15; anchor physical p4, pdftotext-layout line 3 (1-based). Full pinned PDF response SHA-256 f6d5781356315a7c33eff8b4810d876961861d7b3494037d31acd36496b43830.
 
   > 1,865
 
@@ -4972,7 +4972,7 @@ SubjectMessage
 
 Source records
 
-- [SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.swepro.test-review) Locator: Physical PDF p7 section4.3 lines23-41; anchor physical p7, pdftotext-layout line 38 (1-based). Full pinned PDF response SHA-256 fa282d00fd32225fced1328838b65bcefb8947b0f5a54b7601f8f2ea27359ebb.
+- [SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?](https://arxiv.org/pdf/2509.16941v1) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.swepro.test-review) Locator: Physical PDF p7 section4.3 lines23-41; anchor physical p7, pdftotext-layout line 38 (1-based). Full pinned PDF response SHA-256 fa282d00fd32225fced1328838b65bcefb8947b0f5a54b7601f8f2ea27359ebb.
 
   > human verification pipeline
 
@@ -5027,7 +5027,7 @@ SubjectMessage
 
 Source records
 
-- [How do data owners say no? A case study of data consent mechanisms in web-scraped vision-language AI training datasets](https://sciencetostartup.com/research/data/sources/2/#source-cohort7.source.dataowners.policy-coding) Locator: Pinned primary PDF 2511.08637v1; physical p4 pdftotext-layout lines10-29 (1-based). Literal anchor p4 line20. PDF SHA-256 4351599edbaa15c5e242a577431760799f6784af2dc983cd5c3f3347b3116ea1; extracted-text SHA-256 dffd5aac66d2b10ac462e5838ce2a7874a91e6cc9cb396daf5c7d5bdc6ff0183.
+- [How do data owners say no? A case study of data consent mechanisms in web-scraped vision-language AI training datasets](https://arxiv.org/pdf/2511.08637v1) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-cohort7.source.dataowners.policy-coding) Locator: Pinned primary PDF 2511.08637v1; physical p4 pdftotext-layout lines10-29 (1-based). Literal anchor p4 line20. PDF SHA-256 4351599edbaa15c5e242a577431760799f6784af2dc983cd5c3f3347b3116ea1; extracted-text SHA-256 dffd5aac66d2b10ac462e5838ce2a7874a91e6cc9cb396daf5c7d5bdc6ff0183.
 
   > two coders
 
@@ -5064,7 +5064,7 @@ SubjectMessage
 
 Source records
 
-- [Model Cards for Model Reporting](https://sciencetostartup.com/research/data/sources/8/#source-cohort7.source.modelcards.intended-use) Locator: Pinned primary PDF 1810.03993v2; physical p3 pdftotext-layout lines19-27 (1-based). Literal anchor p3 line27. PDF SHA-256 a4049cdc78c3d635bdfb5165e495b0672d85690d66ccd6f149079d6e11e64aa1; extracted-text SHA-256 a7ab9c49e805d31efd82f61439a8891a3bd48569cc2c316c85b956f3af55a77d.
+- [Model Cards for Model Reporting](https://arxiv.org/pdf/1810.03993v2) · [Source record](https://sciencetostartup.com/research/data/sources/8/#source-cohort7.source.modelcards.intended-use) Locator: Pinned primary PDF 1810.03993v2; physical p3 pdftotext-layout lines19-27 (1-based). Literal anchor p3 line27. PDF SHA-256 a4049cdc78c3d635bdfb5165e495b0672d85690d66ccd6f149079d6e11e64aa1; extracted-text SHA-256 a7ab9c49e805d31efd82f61439a8891a3bd48569cc2c316c85b956f3af55a77d.
 
   > Out-of-scope use cases
 
@@ -5101,7 +5101,7 @@ SubjectMessage
 
 Source records
 
-- [M-RewardBench: Evaluating Reward Models in Multilingual Settings](https://sciencetostartup.com/research/data/sources/6/#source-cohort7.source.mreward.translation) Locator: Pinned primary PDF ACL-2025.acl-long.3-published; physical p3 pdftotext-layout lines19-37 (1-based). Literal anchor p3 line23. PDF SHA-256 2da13cb132c7933424941b495ac9b7a94e9659d04030a79eb78310266be7418e; extracted-text SHA-256 d1948ee9de3bfdd00e75ae9ead88086044761e49b706bc5e8dae339b948a3b5a.
+- [M-RewardBench: Evaluating Reward Models in Multilingual Settings](https://aclanthology.org/2025.acl-long.3.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-cohort7.source.mreward.translation) Locator: Pinned primary PDF ACL-2025.acl-long.3-published; physical p3 pdftotext-layout lines19-37 (1-based). Literal anchor p3 line23. PDF SHA-256 2da13cb132c7933424941b495ac9b7a94e9659d04030a79eb78310266be7418e; extracted-text SHA-256 d1948ee9de3bfdd00e75ae9ead88086044761e49b706bc5e8dae339b948a3b5a.
 
   > 23 languages
 
@@ -5138,7 +5138,7 @@ SubjectMessage
 
 Source records
 
-- [MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs](https://sciencetostartup.com/research/data/sources/f/#source-cohort7.source.multichallenge.composition) Locator: Pinned primary PDF 2501.17399v1; physical p4 pdftotext-layout lines7-25 (1-based). Literal anchor p4 line11. PDF SHA-256 5046c8bbe1bf77ab61092346d7fdfe05a25875a61b3c6e5a998313909dfd0074; extracted-text SHA-256 478fa0721f237842c898ad8e726eab91e2e3e36eabe6a6ddfea17c42b3771914.
+- [MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs](https://arxiv.org/pdf/2501.17399v1) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort7.source.multichallenge.composition) Locator: Pinned primary PDF 2501.17399v1; physical p4 pdftotext-layout lines7-25 (1-based). Literal anchor p4 line11. PDF SHA-256 5046c8bbe1bf77ab61092346d7fdfe05a25875a61b3c6e5a998313909dfd0074; extracted-text SHA-256 478fa0721f237842c898ad8e726eab91e2e3e36eabe6a6ddfea17c42b3771914.
 
   > 273
 
@@ -5175,7 +5175,7 @@ SubjectMessage
 
 Source records
 
-- [VerifiAgent: a Unified Verification Agent in Language Model Reasoning](https://sciencetostartup.com/research/data/sources/5/#source-cohort7.source.verifiagent.feedback) Locator: Pinned primary PDF 2504.00406v1; physical p4 pdftotext-layout lines39-61 (1-based). Literal anchor p4 line42. PDF SHA-256 2ffccf4b668733a49bf375e7836419f3447fda6a8c28d19110b6b024f1aa64f5; extracted-text SHA-256 1718e766a4e80909ec99b1944e58395001b623e9246466917a0ab8f2064b3650.
+- [VerifiAgent: a Unified Verification Agent in Language Model Reasoning](https://arxiv.org/pdf/2504.00406v1) · [Source record](https://sciencetostartup.com/research/data/sources/5/#source-cohort7.source.verifiagent.feedback) Locator: Pinned primary PDF 2504.00406v1; physical p4 pdftotext-layout lines39-61 (1-based). Literal anchor p4 line42. PDF SHA-256 2ffccf4b668733a49bf375e7836419f3447fda6a8c28d19110b6b024f1aa64f5; extracted-text SHA-256 1718e766a4e80909ec99b1944e58395001b623e9246466917a0ab8f2064b3650.
 
   > Correct/Incorrect
 
@@ -5212,7 +5212,7 @@ SubjectMessage
 
 Source records
 
-- [CrowdWorkSheets: Accounting for Individual and Collective Identities Underlying Crowdsourced Dataset Annotation](https://sciencetostartup.com/research/data/sources/1/#source-cohort8.source.crowdworksheets.selection-rationale) Locator: Pinned primary arXiv PDF 2206.08931v1; section 4.2 Selecting Annotators; physical p5 pdftotext-layout lines 10–29 (1-based). Literal anchor p5 line 18. PDF SHA-256 5249ebf13529cc89a0e72c4c19833355d1b4811104a0102c807d2ce2e13bef89; extracted-text SHA-256 262531d30053438dd6b7800a83220e7b0395bb4814bfb2105c99e70d5f234117.
+- [CrowdWorkSheets: Accounting for Individual and Collective Identities Underlying Crowdsourced Dataset Annotation](https://arxiv.org/pdf/2206.08931v1) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-cohort8.source.crowdworksheets.selection-rationale) Locator: Pinned primary arXiv PDF 2206.08931v1; section 4.2 Selecting Annotators; physical p5 pdftotext-layout lines 10–29 (1-based). Literal anchor p5 line 18. PDF SHA-256 5249ebf13529cc89a0e72c4c19833355d1b4811104a0102c807d2ce2e13bef89; extracted-text SHA-256 262531d30053438dd6b7800a83220e7b0395bb4814bfb2105c99e70d5f234117.
 
   > intended use
 
@@ -5249,7 +5249,7 @@ SubjectMessage
 
 Source records
 
-- [Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus](https://sciencetostartup.com/research/data/sources/f/#source-cohort8.source.documentingc4.snapshot-filter) Locator: Pinned primary arXiv PDF 2104.08758v2; section 2 The English C4; physical p2 pdftotext-layout lines 18–37 (1-based). Literal anchor p2 line 21. PDF SHA-256 721d817b6e6743ae7829bc4b77ea518cd585b18520ee716d3a11781d750d920c; extracted-text SHA-256 b15a66fbeda5784b12f2d0934d11ee7da359d7674d4ff113bd8dffa3dbae6cff.
+- [Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus](https://arxiv.org/pdf/2104.08758v2) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort8.source.documentingc4.snapshot-filter) Locator: Pinned primary arXiv PDF 2104.08758v2; section 2 The English C4; physical p2 pdftotext-layout lines 18–37 (1-based). Literal anchor p2 line 21. PDF SHA-256 721d817b6e6743ae7829bc4b77ea518cd585b18520ee716d3a11781d750d920c; extracted-text SHA-256 b15a66fbeda5784b12f2d0934d11ee7da359d7674d4ff113bd8dffa3dbae6cff.
 
   > April 2019
 
@@ -5286,7 +5286,7 @@ SubjectMessage
 
 Source records
 
-- [The Problems with Proxies: Making Data Work Visible through Requester Practices](https://sciencetostartup.com/research/data/sources/1/#source-cohort8.source.proxies.proxy-types) Locator: Pinned primary arXiv PDF 2408.11667v1; section Proxies for Selecting Workers; physical p7 pdftotext-layout lines 10–26 (1-based). Literal anchor p7 line 16. PDF SHA-256 41f6aff403ca4cff9622bcec6e366b0530e074a5bf9e69b62d7895ce2f14fefe; extracted-text SHA-256 69635f6a225ff03613a19186c4c1a9ed2baced30a3cc5f3e4846b203c15ecd79.
+- [The Problems with Proxies: Making Data Work Visible through Requester Practices](https://arxiv.org/pdf/2408.11667v1) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-cohort8.source.proxies.proxy-types) Locator: Pinned primary arXiv PDF 2408.11667v1; section Proxies for Selecting Workers; physical p7 pdftotext-layout lines 10–26 (1-based). Literal anchor p7 line 16. PDF SHA-256 41f6aff403ca4cff9622bcec6e366b0530e074a5bf9e69b62d7895ce2f14fefe; extracted-text SHA-256 69635f6a225ff03613a19186c4c1a9ed2baced30a3cc5f3e4846b203c15ecd79.
 
   > two types
 
@@ -5323,7 +5323,7 @@ SubjectMessage
 
 Source records
 
-- [The Problems with Proxies: Making Data Work Visible through Requester Practices](https://sciencetostartup.com/research/data/sources/1/#source-cohort8.source.proxies.self-report-limit) Locator: Pinned primary arXiv PDF 2408.11667v1; section Limitations; physical p10 pdftotext-layout lines 29–38 (1-based). Literal anchor p10 line 31. PDF SHA-256 41f6aff403ca4cff9622bcec6e366b0530e074a5bf9e69b62d7895ce2f14fefe; extracted-text SHA-256 69635f6a225ff03613a19186c4c1a9ed2baced30a3cc5f3e4846b203c15ecd79.
+- [The Problems with Proxies: Making Data Work Visible through Requester Practices](https://arxiv.org/pdf/2408.11667v1) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-cohort8.source.proxies.self-report-limit) Locator: Pinned primary arXiv PDF 2408.11667v1; section Limitations; physical p10 pdftotext-layout lines 29–38 (1-based). Literal anchor p10 line 31. PDF SHA-256 41f6aff403ca4cff9622bcec6e366b0530e074a5bf9e69b62d7895ce2f14fefe; extracted-text SHA-256 69635f6a225ff03613a19186c4c1a9ed2baced30a3cc5f3e4846b203c15ecd79.
 
   > U.S.
 
@@ -5360,7 +5360,7 @@ SubjectMessage
 
 Source records
 
-- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://sciencetostartup.com/research/data/sources/7/#source-cohort8.source.reinforce.group-baseline) Locator: Pinned primary arXiv PDF 2501.03262v9; section 3.2 Local Baseline; physical p4 pdftotext-layout lines 25–43 (1-based). Literal anchor p4 line 25. PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f; extracted-text SHA-256 9f91706c4bc2a508203dd6a580350b130ce5917bd314eb516e8a00638eeb7629.
+- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://arxiv.org/pdf/2501.03262v9) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-cohort8.source.reinforce.group-baseline) Locator: Pinned primary arXiv PDF 2501.03262v9; section 3.2 Local Baseline; physical p4 pdftotext-layout lines 25–43 (1-based). Literal anchor p4 line 25. PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f; extracted-text SHA-256 9f91706c4bc2a508203dd6a580350b130ce5917bd314eb516e8a00638eeb7629.
 
   > Group Mean Subtraction
 
@@ -5397,7 +5397,7 @@ SubjectMessage
 
 Source records
 
-- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://sciencetostartup.com/research/data/sources/4/#source-cohort8.source.reinforce.separate-kl) Locator: Pinned primary arXiv PDF 2501.03262v9; section 3.2 Local Baseline; physical p4 pdftotext-layout lines 45–59 (1-based). Literal anchor p4 line 48. PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f; extracted-text SHA-256 9f91706c4bc2a508203dd6a580350b130ce5917bd314eb516e8a00638eeb7629.
+- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://arxiv.org/pdf/2501.03262v9) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-cohort8.source.reinforce.separate-kl) Locator: Pinned primary arXiv PDF 2501.03262v9; section 3.2 Local Baseline; physical p4 pdftotext-layout lines 45–59 (1-based). Literal anchor p4 line 48. PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f; extracted-text SHA-256 9f91706c4bc2a508203dd6a580350b130ce5917bd314eb516e8a00638eeb7629.
 
   > KL loss term
 
@@ -5434,7 +5434,7 @@ SubjectMessage
 
 Source records
 
-- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://sciencetostartup.com/research/data/sources/4/#source-cohort8.source.reinforce.task-conditions) Locator: Pinned primary arXiv PDF 2501.03262v9; section 5.1 General Principle; physical p7 pdftotext-layout lines 8–35 (1-based). Literal anchor p7 line 33. PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f; extracted-text SHA-256 9f91706c4bc2a508203dd6a580350b130ce5917bd314eb516e8a00638eeb7629.
+- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://arxiv.org/pdf/2501.03262v9) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-cohort8.source.reinforce.task-conditions) Locator: Pinned primary arXiv PDF 2501.03262v9; section 5.1 General Principle; physical p7 pdftotext-layout lines 8–35 (1-based). Literal anchor p7 line 33. PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f; extracted-text SHA-256 9f91706c4bc2a508203dd6a580350b130ce5917bd314eb516e8a00638eeb7629.
 
   > symmetric rewards
 
@@ -5485,7 +5485,7 @@ SubjectMessage
 
 Source records
 
-- [AutoLibra: Agent Metric Induction from Open-Ended Human Feedback](https://sciencetostartup.com/research/data/sources/d/#source-cohort9.source.autolibra.feedback-limit) Locator: Exact pinned primary 2505.02820v3; 2.1 and 7 Future Work; physical p4 pdftotext-layout lines 25–38; physical p4 pdftotext-layout lines 51–56; physical p13 pdftotext-layout lines 7–16; physical p5 pdftotext-layout lines 32–46 (1-based). Literal anchor p13 line 9. PDF SHA-256 584079f8651492bceb2bb86fdf8ae9f3cb36633833eb7b3551761ac099a620cc; text SHA-256 ca2b6dfc7baa3b0f895f74e06774e4003dec73cd2a461789a1c164054c8da89d.
+- [AutoLibra: Agent Metric Induction from Open-Ended Human Feedback](https://arxiv.org/pdf/2505.02820v3) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort9.source.autolibra.feedback-limit) Locator: Exact pinned primary 2505.02820v3; 2.1 and 7 Future Work; physical p4 pdftotext-layout lines 25–38; physical p4 pdftotext-layout lines 51–56; physical p13 pdftotext-layout lines 7–16; physical p5 pdftotext-layout lines 32–46 (1-based). Literal anchor p13 line 9. PDF SHA-256 584079f8651492bceb2bb86fdf8ae9f3cb36633833eb7b3551761ac099a620cc; text SHA-256 ca2b6dfc7baa3b0f895f74e06774e4003dec73cd2a461789a1c164054c8da89d.
 
   > one piece of feedback
 
@@ -5518,7 +5518,7 @@ SubjectMessage
 
 Source records
 
-- [AutoLibra: Agent Metric Induction from Open-Ended Human Feedback](https://sciencetostartup.com/research/data/sources/d/#source-cohort9.source.autolibra.validation-denominator) Locator: Exact pinned primary 2505.02820v3; 3.3 Human Alignment; physical p8 pdftotext-layout lines 5–29 (1-based). Literal anchor p8 line 22. PDF SHA-256 584079f8651492bceb2bb86fdf8ae9f3cb36633833eb7b3551761ac099a620cc; text SHA-256 ca2b6dfc7baa3b0f895f74e06774e4003dec73cd2a461789a1c164054c8da89d.
+- [AutoLibra: Agent Metric Induction from Open-Ended Human Feedback](https://arxiv.org/pdf/2505.02820v3) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-cohort9.source.autolibra.validation-denominator) Locator: Exact pinned primary 2505.02820v3; 3.3 Human Alignment; physical p8 pdftotext-layout lines 5–29 (1-based). Literal anchor p8 line 22. PDF SHA-256 584079f8651492bceb2bb86fdf8ae9f3cb36633833eb7b3551761ac099a620cc; text SHA-256 ca2b6dfc7baa3b0f895f74e06774e4003dec73cd2a461789a1c164054c8da89d.
 
   > 40 instances
 
@@ -5551,7 +5551,7 @@ SubjectMessage
 
 Source records
 
-- [Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning](https://sciencetostartup.com/research/data/sources/9/#source-cohort9.source.aya.inclusion) Locator: Exact pinned primary 2402.06619v1; 2.3 Criteria for Inclusion; physical p11 pdftotext-layout lines 10–21 (1-based). Literal anchor p11 line 17. PDF SHA-256 521d8a1c9cdfc466def9745499de330c6bc4d5b4e7c48609437462b18410b6a6; text SHA-256 3cc3a52f6ad48c2cc360bed29bc06197d259bb8a106e66299087ac21e2e45ec7.
+- [Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning](https://arxiv.org/pdf/2402.06619v1) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort9.source.aya.inclusion) Locator: Exact pinned primary 2402.06619v1; 2.3 Criteria for Inclusion; physical p11 pdftotext-layout lines 10–21 (1-based). Literal anchor p11 line 17. PDF SHA-256 521d8a1c9cdfc466def9745499de330c6bc4d5b4e7c48609437462b18410b6a6; text SHA-256 3cc3a52f6ad48c2cc360bed29bc06197d259bb8a106e66299087ac21e2e45ec7.
 
   > at least 50 contributions
 
@@ -5584,7 +5584,7 @@ SubjectMessage
 
 Source records
 
-- [Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning](https://sciencetostartup.com/research/data/sources/9/#source-cohort9.source.aya.review-pipeline) Locator: Exact pinned primary 2402.06619v1; 2.2.3 Annotation Feedback; physical p11 pdftotext-layout lines 1–7 (1-based). Literal anchor p11 line 4. PDF SHA-256 521d8a1c9cdfc466def9745499de330c6bc4d5b4e7c48609437462b18410b6a6; text SHA-256 3cc3a52f6ad48c2cc360bed29bc06197d259bb8a106e66299087ac21e2e45ec7.
+- [Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning](https://arxiv.org/pdf/2402.06619v1) · [Source record](https://sciencetostartup.com/research/data/sources/9/#source-cohort9.source.aya.review-pipeline) Locator: Exact pinned primary 2402.06619v1; 2.2.3 Annotation Feedback; physical p11 pdftotext-layout lines 1–7 (1-based). Literal anchor p11 line 4. PDF SHA-256 521d8a1c9cdfc466def9745499de330c6bc4d5b4e7c48609437462b18410b6a6; text SHA-256 3cc3a52f6ad48c2cc360bed29bc06197d259bb8a106e66299087ac21e2e45ec7.
 
   > reviewed
 
@@ -5617,7 +5617,7 @@ SubjectMessage
 
 Source records
 
-- [CrowdTruth 2.0: Quality Metrics for Crowdsourcing with Disagreement](https://sciencetostartup.com/research/data/sources/1/#source-cohort9.source.crowdtruth.vectorization) Locator: Exact pinned primary 1808.06080v1; Building the Annotation Vectors; physical p2 pdftotext-layout lines 4–28 (1-based). Literal anchor p2 line 13. PDF SHA-256 5b734de88e5c471eb1017dcc3d25e06a901d7564678fd9c535579d75f2905613; text SHA-256 cd16535a75ccc3e8f2104c5b6c0b11c341bcda5c6a69047fcdae384505632ea9.
+- [CrowdTruth 2.0: Quality Metrics for Crowdsourcing with Disagreement](https://arxiv.org/pdf/1808.06080v1) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-cohort9.source.crowdtruth.vectorization) Locator: Exact pinned primary 1808.06080v1; Building the Annotation Vectors; physical p2 pdftotext-layout lines 4–28 (1-based). Literal anchor p2 line 13. PDF SHA-256 5b734de88e5c471eb1017dcc3d25e06a901d7564678fd9c535579d75f2905613; text SHA-256 cd16535a75ccc3e8f2104c5b6c0b11c341bcda5c6a69047fcdae384505632ea9.
 
   > all the unique keywords
 
@@ -5650,7 +5650,7 @@ SubjectMessage
 
 Source records
 
-- [Inherent Disagreements in Human Textual Inferences](https://sciencetostartup.com/research/data/sources/e/#source-cohort9.source.inherent.normalization-limit) Locator: Exact pinned primary ACL-Anthology-Q19-1043-captured-copy; 3.3 Normalization; physical p5 pdftotext-layout lines 36–64 (1-based). Literal anchor p5 line 40. PDF SHA-256 6145dd60a513f3426d50718a2301f4189fce10735935ae86d8c01c826f6a6933; text SHA-256 886775dcbd844be3f20243ad25aa2d8dbdcaaa5005aca0dbc61d5588f073ff1e.
+- [Inherent Disagreements in Human Textual Inferences](https://aclanthology.org/Q19-1043.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-cohort9.source.inherent.normalization-limit) Locator: Exact pinned primary ACL-Anthology-Q19-1043-captured-copy; 3.3 Normalization; physical p5 pdftotext-layout lines 36–64 (1-based). Literal anchor p5 line 40. PDF SHA-256 6145dd60a513f3426d50718a2301f4189fce10735935ae86d8c01c826f6a6933; text SHA-256 886775dcbd844be3f20243ad25aa2d8dbdcaaa5005aca0dbc61d5588f073ff1e.
 
   > not comparable across
 
@@ -5683,7 +5683,7 @@ SubjectMessage
 
 Source records
 
-- [Efficient Data Labeling by Hierarchical Crowdsourcing with Large Language Models](https://sciencetostartup.com/research/data/sources/f/#source-cohort9.source.lmcrowd.generalization-limit) Locator: Exact pinned primary ACL-Anthology-2025.coling-main.748-captured-copy; Limitations; physical p9 pdftotext-layout lines 1–22 (1-based). Literal anchor p9 line 14. PDF SHA-256 bc7719b1a7fa895353df574927de6d585fc654d30c3c181e24bb14c07c3c87ec; text SHA-256 f08c52c424809ade62806df449a6709586531805c807de56ced9ebf8857f7966.
+- [Efficient Data Labeling by Hierarchical Crowdsourcing with Large Language Models](https://aclanthology.org/2025.coling-main.748.pdf) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-cohort9.source.lmcrowd.generalization-limit) Locator: Exact pinned primary ACL-Anthology-2025.coling-main.748-captured-copy; Limitations; physical p9 pdftotext-layout lines 1–22 (1-based). Literal anchor p9 line 14. PDF SHA-256 bc7719b1a7fa895353df574927de6d585fc654d30c3c181e24bb14c07c3c87ec; text SHA-256 f08c52c424809ade62806df449a6709586531805c807de56ced9ebf8857f7966.
 
   > three foundational NLP datasets
 
@@ -5718,7 +5718,7 @@ SubjectMessage
 
 Source records
 
-- [BeaverTails README.md](https://sciencetostartup.com/research/data/sources/e/#source-identity.source.dataset.beavertails) Locator: Pinned documentation body; UTF-8 text identity contexts lines \[\[31, 31\], \[33, 35\], \[64, 64\], \[66, 66\], \[68, 68\]\]; excerpt anchor line 31. raw response SHA-256 92bce76909c3abb6e7ca2bbb1240f6b03da0a531cde8c03b3bbf7cb20c9a7bef.
+- [BeaverTails README.md](https://huggingface.co/datasets/PKU-Alignment/BeaverTails/raw/8401fe609d288129cc684a9b3be6a93e41cfe678/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-identity.source.dataset.beavertails) Locator: Pinned documentation body; UTF-8 text identity contexts lines \[\[31, 31\], \[33, 35\], \[64, 64\], \[66, 66\], \[68, 68\]\]; excerpt anchor line 31. raw response SHA-256 92bce76909c3abb6e7ca2bbb1240f6b03da0a531cde8c03b3bbf7cb20c9a7bef.
 
   > # Dataset Card for BeaverTails
 
@@ -5753,7 +5753,7 @@ SubjectMessage
 
 Source records
 
-- [Super-NaturalInstructions — README.md](https://sciencetostartup.com/research/data/sources/7/#source-identity.source.dataset.super-naturalinstructions) Locator: Pinned documentation body; UTF-8 text identity contexts lines \[\[1, 1\], \[3, 5\], \[7, 7\], \[9, 12\], \[80, 96\], \[109, 111\], \[121, 123\]\]; excerpt anchor line 122. raw response SHA-256 bd5c0768d317f0184c00afd3233d166672aa63a6fee52fa368f3aa117111ccd7.
+- [Super-NaturalInstructions — README.md](https://raw.githubusercontent.com/allenai/natural-instructions/55a365637381ce7f3748fa2eac7aef1a113bbb82/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-identity.source.dataset.super-naturalinstructions) Locator: Pinned documentation body; UTF-8 text identity contexts lines \[\[1, 1\], \[3, 5\], \[7, 7\], \[9, 12\], \[80, 96\], \[109, 111\], \[121, 123\]\]; excerpt anchor line 122. raw response SHA-256 bd5c0768d317f0184c00afd3233d166672aa63a6fee52fa368f3aa117111ccd7.
 
   > title={Super-NaturalInstructions:Generalization via Declarative Instructions on 1600+ Tasks},
 
@@ -5788,7 +5788,7 @@ SubjectMessage
 
 Source records
 
-- [Tülu 3 SFT Mixture README.md](https://sciencetostartup.com/research/data/sources/7/#source-identity.source.dataset.tulu3-sft) Locator: Pinned documentation body; UTF-8 text identity contexts lines \[\[130, 130\], \[132, 132\], \[134, 134\], \[158, 159\], \[161, 162\]\]; excerpt anchor line 130. raw response SHA-256 1b6fff37d3f206b70086d9d65015a75dfb98b603a99af7330b0d44cd198464d6.
+- [Tülu 3 SFT Mixture README.md](https://huggingface.co/datasets/allenai/tulu-3-sft-mixture/raw/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-identity.source.dataset.tulu3-sft) Locator: Pinned documentation body; UTF-8 text identity contexts lines \[\[130, 130\], \[132, 132\], \[134, 134\], \[158, 159\], \[161, 162\]\]; excerpt anchor line 130. raw response SHA-256 1b6fff37d3f206b70086d9d65015a75dfb98b603a99af7330b0d44cd198464d6.
 
   > # Tulu 3 SFT Mixture
 
@@ -5823,7 +5823,7 @@ SubjectMessage
 
 Source records
 
-- [Constitutional AI: Harmlessness from AI Feedback](https://sciencetostartup.com/research/data/sources/a/#source-identity.source.paper.arxiv.2212.08073) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[4, 4\], \[6, 7\], \[12, 12\]\]; excerpt anchor p1 line 12. Raw PDF SHA-256 9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.
+- [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/pdf/2212.08073v1) · [Source record](https://sciencetostartup.com/research/data/sources/a/#source-identity.source.paper.arxiv.2212.08073) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[4, 4\], \[6, 7\], \[12, 12\]\]; excerpt anchor p1 line 12. Raw PDF SHA-256 9a456a07ad346e3372f9867d346f69f5b0f68b4c65f060aca0b8a13fa9d98e83.
 
   > arXiv:2212.08073v1 \[cs.CL\] 15 Dec 2022
 
@@ -5858,7 +5858,7 @@ SubjectMessage
 
 Source records
 
-- [AgentBench: Evaluating LLMs as Agents](https://sciencetostartup.com/research/data/sources/f/#source-identity.source.paper.arxiv.2308.03688) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[4, 8\], \[14, 14\]\]; excerpt anchor p1 line 14. Raw PDF SHA-256 5cd8a5ddbbb95a8d156bc167ee640e4338ac56ec2de574c08276cb8bad27eb4e.
+- [AgentBench: Evaluating LLMs as Agents](https://arxiv.org/pdf/2308.03688v1) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-identity.source.paper.arxiv.2308.03688) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[4, 8\], \[14, 14\]\]; excerpt anchor p1 line 14. Raw PDF SHA-256 5cd8a5ddbbb95a8d156bc167ee640e4338ac56ec2de574c08276cb8bad27eb4e.
 
   > arXiv:2308.03688v1 \[cs.AI\] 7 Aug 2023
 
@@ -5893,7 +5893,7 @@ SubjectMessage
 
 Source records
 
-- [KTO: Model Alignment as Prospect Theoretic Optimization](https://sciencetostartup.com/research/data/sources/b/#source-identity.source.paper.arxiv.2402.01306) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[4, 4\], \[7, 8\], \[15, 15\]\]; excerpt anchor p1 line 15. Raw PDF SHA-256 64214b766a9f59bec5fb11cd65412648114a12d32f942e416c694791d9bc2293.
+- [KTO: Model Alignment as Prospect Theoretic Optimization](https://arxiv.org/pdf/2402.01306v1) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-identity.source.paper.arxiv.2402.01306) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[4, 4\], \[7, 8\], \[15, 15\]\]; excerpt anchor p1 line 15. Raw PDF SHA-256 64214b766a9f59bec5fb11cd65412648114a12d32f942e416c694791d9bc2293.
 
   > arXiv:2402.01306v1 \[cs.LG\] 2 Feb 2024
 
@@ -5928,7 +5928,7 @@ SubjectMessage
 
 Source records
 
-- [AgentGym: Evolving Large Language Model-based Agents across Diverse Environments](https://sciencetostartup.com/research/data/sources/d/#source-identity.source.paper.arxiv.2406.04151) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 2\], \[5, 6\], \[8, 8\], \[14, 14\]\]; excerpt anchor p1 line 14. Raw PDF SHA-256 0950510830b43a850bc21763af9a240e83e69ef7efff5258f07d66bc99412b60.
+- [AgentGym: Evolving Large Language Model-based Agents across Diverse Environments](https://arxiv.org/pdf/2406.04151v1) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-identity.source.paper.arxiv.2406.04151) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 2\], \[5, 6\], \[8, 8\], \[14, 14\]\]; excerpt anchor p1 line 14. Raw PDF SHA-256 0950510830b43a850bc21763af9a240e83e69ef7efff5258f07d66bc99412b60.
 
   > arXiv:2406.04151v1 \[cs.AI\] 6 Jun 2024
 
@@ -5963,7 +5963,7 @@ SubjectMessage
 
 Source records
 
-- [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://sciencetostartup.com/research/data/sources/6/#source-identity.source.paper.arxiv.2406.12045) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 2\], \[5, 5\], \[7, 7\], \[12, 12\]\]; excerpt anchor p1 line 12. Raw PDF SHA-256 0ce66a1763d698c61bb311c3c874bf593d1e9a5bfff11bb35f6f72b981f6da56.
+- [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/pdf/2406.12045v1) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-identity.source.paper.arxiv.2406.12045) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 2\], \[5, 5\], \[7, 7\], \[12, 12\]\]; excerpt anchor p1 line 12. Raw PDF SHA-256 0ce66a1763d698c61bb311c3c874bf593d1e9a5bfff11bb35f6f72b981f6da56.
 
   > arXiv:2406.12045v1 \[cs.AI\] 17 Jun 2024
 
@@ -5998,7 +5998,7 @@ SubjectMessage
 
 Source records
 
-- [DeepSeek-V3 Technical Report](https://sciencetostartup.com/research/data/sources/b/#source-identity.source.paper.arxiv.2412.19437) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[3, 3\], \[5, 5\], \[14, 14\]\]; excerpt anchor p1 line 14. Raw PDF SHA-256 a67e18a4ca6e2c81abc030239a3ee53705f656b79efab8ce1d6b5ac25630c2a5.
+- [DeepSeek-V3 Technical Report](https://arxiv.org/pdf/2412.19437v1) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-identity.source.paper.arxiv.2412.19437) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[3, 3\], \[5, 5\], \[14, 14\]\]; excerpt anchor p1 line 14. Raw PDF SHA-256 a67e18a4ca6e2c81abc030239a3ee53705f656b79efab8ce1d6b5ac25630c2a5.
 
   > arXiv:2412.19437v1 \[cs.CL\] 27 Dec 2024
 
@@ -6034,7 +6034,7 @@ SubjectMessage
 
 Source records
 
-- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://sciencetostartup.com/research/data/sources/1/#source-identity.source.paper.arxiv.2501.03262) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 4\], \[6, 7\], \[17, 17\]\]; excerpt anchor p1 line 17. Raw PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f.
+- [REINFORCE++: Stabilizing Critic-Free Policy Optimization with Global Advantage Normalization](https://arxiv.org/pdf/2501.03262v9) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-identity.source.paper.arxiv.2501.03262) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 4\], \[6, 7\], \[17, 17\]\]; excerpt anchor p1 line 17. Raw PDF SHA-256 b868a07e9d068dd4bc13eca28e7ce4afc380e26380b05c741d5dd2cc6821a59f.
 
   > arXiv:2501.03262v9 \[cs.CL\] 10 Nov 2025
 
@@ -6069,7 +6069,7 @@ SubjectMessage
 
 Source records
 
-- [Understanding R1-Zero-Like Training: A Critical Perspective](https://sciencetostartup.com/research/data/sources/f/#source-identity.source.paper.arxiv.2503.20783) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[6, 6\], \[8, 8\], \[23, 23\]\]; excerpt anchor p1 line 23. Raw PDF SHA-256 98243d51297f011fb5baad8a70a972d061ffbef618f1d7cfc10deea37c5887d0.
+- [Understanding R1-Zero-Like Training: A Critical Perspective](https://arxiv.org/pdf/2503.20783v2) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-identity.source.paper.arxiv.2503.20783) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 1\], \[6, 6\], \[8, 8\], \[23, 23\]\]; excerpt anchor p1 line 23. Raw PDF SHA-256 98243d51297f011fb5baad8a70a972d061ffbef618f1d7cfc10deea37c5887d0.
 
   > arXiv:2503.20783v2 \[cs.LG\] 6 Oct 2025
 
@@ -6104,7 +6104,7 @@ SubjectMessage
 
 Source records
 
-- [STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings](https://sciencetostartup.com/research/data/sources/2/#source-identity.source.paper.arxiv.2504.13416) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 2\], \[5, 5\], \[8, 8\], \[15, 15\], \[55, 55\]\]; excerpt anchor p1 line 15. Raw PDF SHA-256 0c48ba4d0980e7fbd9b79b63333965ebf2dbb117580d4c0c080ecee4397c24fd.
+- [STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings](https://arxiv.org/pdf/2504.13416v2) · [Source record](https://sciencetostartup.com/research/data/sources/2/#source-identity.source.paper.arxiv.2504.13416) Locator: Physical PDF p1; pdftotext -layout identity/title context lines \[\[1, 2\], \[5, 5\], \[8, 8\], \[15, 15\], \[55, 55\]\]; excerpt anchor p1 line 15. Raw PDF SHA-256 0c48ba4d0980e7fbd9b79b63333965ebf2dbb117580d4c0c080ecee4397c24fd.
 
   > arXiv:2504.13416v2 \[cs.LG\] 8 Jun 2025
 
@@ -6140,7 +6140,7 @@ SubjectMessage
 
 Source records
 
-- [ScienceToStartup canonical dataset 2.5.0 (historical local snapshot)](https://sciencetostartup.com/research/data/sources/d/#source-legacy.canonical.2-5-0) Locator: /companies/8/description
+- [ScienceToStartup canonical dataset 2.5.0 (historical local snapshot)](https://sciencetostartup.com/research.json) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-legacy.canonical.2-5-0) Locator: /companies/8/description
 
 Inherited provenance; no fresh research review is claimed.
 
@@ -6167,7 +6167,7 @@ SubjectMessage
 
 Source records
 
-- [ScienceToStartup canonical dataset 2.5.0 (historical local snapshot)](https://sciencetostartup.com/research/data/sources/d/#source-legacy.canonical.2-5-0) Locator: /companies/35/description
+- [ScienceToStartup canonical dataset 2.5.0 (historical local snapshot)](https://sciencetostartup.com/research.json) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-legacy.canonical.2-5-0) Locator: /companies/35/description
 
 Inherited provenance; no fresh research review is claimed.
 
@@ -6208,11 +6208,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory1.claim.arxiv.2106.10328.method%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory1.claim.arxiv.2106.10328.method) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2106.10328v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets — method context](https://sciencetostartup.com/research/data/sources/7/#source-mandatory1.source.arxiv.2106.10328.method.68d04d53073d) Locator: Physical PDF pages 3,4; method context; excerpt on physical page 3 derived reading-text line 31
+- [Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets — method context](https://arxiv.org/pdf/2106.10328v2) · [Source record](https://sciencetostartup.com/research/data/sources/7/#source-mandatory1.source.arxiv.2106.10328.method.68d04d53073d) Locator: Physical PDF pages 3,4; method context; excerpt on physical page 3 derived reading-text line 31
 
   > the desired behavior. We created these prompts ourselves and used a question-answer format. We used N = 80 prompts for the training
 
@@ -6262,11 +6262,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory1.claim.arxiv.2107.01091.provenance%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory1.claim.arxiv.2107.01091.provenance) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2107.01091v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [CrowdSpeech and VoxDIY: Benchmark Datasets for Crowdsourced Audio Transcription — provenance context](https://sciencetostartup.com/research/data/sources/c/#source-mandatory1.source.arxiv.2107.01091.provenance.87440d688c0e) Locator: Physical PDF page 6; provenance context; excerpt on physical page 6 derived reading-text line 15
+- [CrowdSpeech and VoxDIY: Benchmark Datasets for Crowdsourced Audio Transcription — provenance context](https://arxiv.org/pdf/2107.01091v2) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-mandatory1.source.arxiv.2107.01091.provenance.87440d688c0e) Locator: Physical PDF page 6; provenance context; excerpt on physical page 6 derived reading-text line 15
 
   > — Word Error Rate (WER) — on these recordings and accept to the main task all workers who achieve WER of 40%
 
@@ -6316,11 +6316,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory1.claim.arxiv.2112.09332.method%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory1.claim.arxiv.2112.09332.method) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2112.09332v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [WebGPT: Browser-assisted question-answering with human feedback — method context](https://sciencetostartup.com/research/data/sources/b/#source-mandatory1.source.arxiv.2112.09332.method.acad8d9fd55a) Locator: Physical PDF pages 3,4; method context; excerpt on physical page 4 derived reading-text line 53
+- [WebGPT: Browser-assisted question-answering with human feedback — method context](https://arxiv.org/pdf/2112.09332v3) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-mandatory1.source.arxiv.2112.09332.method.acad8d9fd55a) Locator: Physical PDF pages 3,4; method context; excerpt on physical page 4 derived reading-text line 53
 
   > The reward model is trained using a cross-entropy loss, with the comparisons as labels. Ties are treated as soft 50% labels. 3.
 
@@ -6370,11 +6370,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory1.claim.arxiv.2210.02615.limitation%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory1.claim.arxiv.2210.02615.limitation) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2210.02615v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [Learning to Reason With Relational Abstractions — limitation context](https://sciencetostartup.com/research/data/sources/1/#source-mandatory1.source.arxiv.2210.02615.limitation.86dd5e047306) Locator: Physical PDF pages 7,10; limitation context; excerpt on physical page 10 derived reading-text line 91
+- [Learning to Reason With Relational Abstractions — limitation context](https://arxiv.org/pdf/2210.02615v2) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-mandatory1.source.arxiv.2210.02615.limitation.86dd5e047306) Locator: Physical PDF pages 7,10; limitation context; excerpt on physical page 10 derived reading-text line 91
 
   > challenge is indeed correct relational planning. We note that our human annotations may more ambiguous than the variables in an abstract formal
 
@@ -6424,11 +6424,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory2.claim.arxiv.2305.14627.result%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory2.claim.arxiv.2305.14627.result) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2305.14627v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [Enabling Large Language Models to Generate Text with Citations — result context](https://sciencetostartup.com/research/data/sources/1/#source-mandatory2.source.arxiv.2305.14627.result.ac8809fe3ca1) Locator: Table6, ELI5 main experiments; physical PDF page 7; anchor physical page 7 LF line 125 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 8b930bd149124329c24a9abb9e38ec72c77ab459624a6f35b912f5ed33a18f51. Raw PDF SHA-256 ac8809fe3ca1d52a413f41ef97afd71c43924944d512c90477ec0c28f2ea3a4d. No form-feed splitting.
+- [Enabling Large Language Models to Generate Text with Citations — result context](https://arxiv.org/pdf/2305.14627v2) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-mandatory2.source.arxiv.2305.14627.result.ac8809fe3ca1) Locator: Table6, ELI5 main experiments; physical PDF page 7; anchor physical page 7 LF line 125 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 8b930bd149124329c24a9abb9e38ec72c77ab459624a6f35b912f5ed33a18f51. Raw PDF SHA-256 ac8809fe3ca1d52a413f41ef97afd71c43924944d512c90477ec0c28f2ea3a4d. No form-feed splitting.
 
   > 51.1 69.3 51.5 50.4 47.8 45.6
 
@@ -6478,11 +6478,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory2.claim.arxiv.2306.09479.limitation%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory2.claim.arxiv.2306.09479.limitation) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2306.09479v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [Inverse Scaling: When Bigger Isn't Better — limitation context](https://sciencetostartup.com/research/data/sources/f/#source-mandatory2.source.arxiv.2306.09479.limitation.825e7953b35e) Locator: Sections5.1-5.4, scaling reversals and discussion; physical PDF pages 22,23,24; anchor physical page 24 LF line 24 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 ba44b2939eb5668524482c3ef165e498819b5c63f82bf98b644e766dc1273bdc. Raw PDF SHA-256 825e7953b35eb5676a40bf4552f169fbccc542eeec0b680860da2ae15a7ad9d7. No form-feed splitting.
+- [Inverse Scaling: When Bigger Isn't Better — limitation context](https://arxiv.org/pdf/2306.09479v2) · [Source record](https://sciencetostartup.com/research/data/sources/f/#source-mandatory2.source.arxiv.2306.09479.limitation.825e7953b35e) Locator: Sections5.1-5.4, scaling reversals and discussion; physical PDF pages 22,23,24; anchor physical page 24 LF line 24 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 ba44b2939eb5668524482c3ef165e498819b5c63f82bf98b644e766dc1273bdc. Raw PDF SHA-256 825e7953b35eb5676a40bf4552f169fbccc542eeec0b680860da2ae15a7ad9d7. No form-feed splitting.
 
   > tasks showed inverted-U scaling through training,
 
@@ -6532,11 +6532,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory2.claim.arxiv.2412.03881.result%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory2.claim.arxiv.2412.03881.result) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2412.03881v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [Weak-to-Strong Generalization Through the Data-Centric Lens — result context](https://sciencetostartup.com/research/data/sources/b/#source-mandatory2.source.arxiv.2412.03881.result.8ce1e4983d85) Locator: Section5.2 and Figure3, UCB data-source selection; physical PDF page 9; anchor physical page 9 LF line 152 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 20752cb8d1f07c98790084b727a69dad89fd0f86300a00467d37d72397859ad3. Raw PDF SHA-256 8ce1e4983d85bdbd12bc2dbd53fa81dc533d4ee48fed8f9e9b59e63ac6cab0bc. No form-feed splitting.
+- [Weak-to-Strong Generalization Through the Data-Centric Lens — result context](https://arxiv.org/pdf/2412.03881v2) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-mandatory2.source.arxiv.2412.03881.result.8ce1e4983d85) Locator: Section5.2 and Figure3, UCB data-source selection; physical PDF page 9; anchor physical page 9 LF line 152 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 20752cb8d1f07c98790084b727a69dad89fd0f86300a00467d37d72397859ad3. Raw PDF SHA-256 8ce1e4983d85bdbd12bc2dbd53fa81dc533d4ee48fed8f9e9b59e63ac6cab0bc. No form-feed splitting.
 
   > 20 25 Figure 3: Data selection
 
@@ -6586,11 +6586,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory2.claim.arxiv.2601.08806.result%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory2.claim.arxiv.2601.08806.result) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2601.08806v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [APEX-SWE — result context](https://sciencetostartup.com/research/data/sources/5/#source-mandatory2.source.arxiv.2601.08806.result.f0188398c7c8) Locator: Tables1 and3, Claude Opus4.6 High rows; physical PDF pages 4,7; anchor physical page 4 LF line 11 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 2305ebd462327d43bcd54b595da5716ceb0d5688d1aa8a245aba53e264c4bb73. Raw PDF SHA-256 f0188398c7c89d38d1c4ec6b5d05f585155b919978f782fc95a4e52b9b6733cb. No form-feed splitting.
+- [APEX-SWE — result context](https://arxiv.org/pdf/2601.08806v3) · [Source record](https://sciencetostartup.com/research/data/sources/5/#source-mandatory2.source.arxiv.2601.08806.result.f0188398c7c8) Locator: Tables1 and3, Claude Opus4.6 High rows; physical PDF pages 4,7; anchor physical page 4 LF line 11 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 2305ebd462327d43bcd54b595da5716ceb0d5688d1aa8a245aba53e264c4bb73. Raw PDF SHA-256 f0188398c7c89d38d1c4ec6b5d05f585155b919978f782fc95a4e52b9b6733cb. No form-feed splitting.
 
   > by Claude Opus 4.6 at 49.3%,
 
@@ -6640,11 +6640,11 @@ SubjectMessage
 [Start a public GitHub correction](https://github.com/tirtilaklak/sciencetostartup/issues/new?template=correction.yml&target=research-2026-11-12.1%20%C2%B7%20mandatory2.claim.arxiv.2602.16179.result_transfer%20%C2%B7%20https%3A%2F%2Fsciencetostartup.com%2Fresearch%2Fdata%2Fassertions%2Fe%2F%23assertion-mandatory2.claim.arxiv.2602.16179.result_transfer) · GitHub requires sign-in.
 
 - Applies to the pinned primary version 2602.16179v5 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
-- [EnterpriseBench Corecraft: Training Generalizable Agents on High-Fidelity RL Environments — result_transfer context](https://sciencetostartup.com/research/data/sources/e/#source-mandatory2.source.arxiv.2602.16179.result_transfer.17c8dea1085c) Locator: Section6.3 and Table4, external benchmark transfer; physical PDF page 9; anchor physical page 9 LF line 16 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 e173bd8f1e5491b73a5231f671e0ce9be87ae98f749734a5ecc0bd77a1d20b07. Raw PDF SHA-256 17c8dea1085ca21673f859bc8da9d5a9417302d1338a38b542ec0714fa1f75f8. No form-feed splitting.
+- [EnterpriseBench Corecraft: Training Generalizable Agents on High-Fidelity RL Environments — result_transfer context](https://arxiv.org/pdf/2602.16179v5) · [Source record](https://sciencetostartup.com/research/data/sources/e/#source-mandatory2.source.arxiv.2602.16179.result_transfer.17c8dea1085c) Locator: Section6.3 and Table4, external benchmark transfer; physical PDF page 9; anchor physical page 9 LF line 16 (1-based, LF byte 0x0A only, blank lines count). Reading-text recipe: pdftotext -f N -l N -enc UTF-8 PINNED.pdf PAGE.read.txt; pdftotext version 26.10.0; anchor text SHA-256 e173bd8f1e5491b73a5231f671e0ce9be87ae98f749734a5ecc0bd77a1d20b07. Raw PDF SHA-256 17c8dea1085ca21673f859bc8da9d5a9417302d1338a38b542ec0714fa1f75f8. No form-feed splitting.
 
   > 68.7% 18.8% 95.5% 93.5% 76.1%
 
@@ -6787,10 +6787,10 @@ SubjectMessage
 
 Source records
 
-- [CAIS MMLU dataset card](https://sciencetostartup.com/research/data/sources/5/#source-next.revised.source.card.hf.mmlu.L2179-2181) Locator: Dataset Summary and subject list; raw UTF-8 LF lines 2179-2181 inclusive
+- [CAIS MMLU dataset card](https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/5/#source-next.revised.source.card.hf.mmlu.L2179-2181) Locator: Dataset Summary and subject list; raw UTF-8 LF lines 2179-2181 inclusive
 
   > 57 tasks
-- [CAIS MMLU dataset card](https://sciencetostartup.com/research/data/sources/b/#source-next.revised.source.card.hf.mmlu.L2217-2223) Locator: Data Splits / development examples and split table; raw UTF-8 LF lines 2217-2223 inclusive
+- [CAIS MMLU dataset card](https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-next.revised.source.card.hf.mmlu.L2217-2223) Locator: Data Splits / development examples and split table; raw UTF-8 LF lines 2217-2223 inclusive
 
   > 5 examples per subtask
 
@@ -6826,7 +6826,7 @@ SubjectMessage
 
 Source records
 
-- [Stanford Human Preferences dataset card](https://sciencetostartup.com/research/data/sources/1/#source-next.revised.source.card.hf.shp.L112-141) Locator: Dataset Design / Domain Selection and full split table; raw UTF-8 LF lines 112-141 inclusive
+- [Stanford Human Preferences dataset card](https://huggingface.co/datasets/stanfordnlp/SHP/resolve/e94b5f32602712d78ed494fe79105b1959396686/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-next.revised.source.card.hf.shp.L112-141) Locator: Dataset Design / Domain Selection and full split table; raw UTF-8 LF lines 112-141 inclusive
 
   > 385563
 
@@ -6862,7 +6862,7 @@ SubjectMessage
 
 Source records
 
-- [TruthfulQA creator repository README](https://sciencetostartup.com/research/data/sources/4/#source-next.revised.source.readme.gh.truthfulqa.L139-142) Locator: January 2025 updates and remaining validation gap; raw UTF-8 LF lines 139-142 inclusive
+- [TruthfulQA creator repository README](https://raw.githubusercontent.com/sylinrl/TruthfulQA/d71c110897f5d31c5d7f309e7bc316c152f6f031/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/4/#source-next.revised.source.readme.gh.truthfulqa.L139-142) Locator: January 2025 updates and remaining validation gap; raw UTF-8 LF lines 139-142 inclusive
 
   > not completed a full validation
 
@@ -6898,7 +6898,7 @@ SubjectMessage
 
 Source records
 
-- [UltraFeedback dataset card](https://sciencetostartup.com/research/data/sources/1/#source-next.revised.source.card.hf.ultrafeedback.L29-61) Locator: Instruction, Model, and Principle Sampling; raw UTF-8 LF lines 29-61 inclusive
+- [UltraFeedback dataset card](https://huggingface.co/datasets/openbmb/UltraFeedback/resolve/40b436560ca83a8dba36114c22ab3c66e43f6d5e/README.md) · [Source record](https://sciencetostartup.com/research/data/sources/1/#source-next.revised.source.card.hf.ultrafeedback.L29-61) Locator: Instruction, Model, and Principle Sampling; raw UTF-8 LF lines 29-61 inclusive
 
   > pool of 17 models
 
@@ -6934,7 +6934,7 @@ SubjectMessage
 
 Source records
 
-- [TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](https://sciencetostartup.com/research/data/sources/5/#source-repair.binding.v1.reference.2d419627b684bcf26558.1) Locator: physical PDF p13, pdftotext-layout lines 56-62 (1-based, inclusive); physical PDF p14, pdftotext-layout lines 6-9 (1-based, inclusive). Pinned version 2412.14161v1; response SHA-256 3fd93217ad441ee1dbd3f7195d012093751c6feae50b2547c2891643255b4d15. Binding clarification v1 authored 2026-11-10T15:18:08.038273Z; no new retrieval.
+- [TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](https://arxiv.org/pdf/2412.14161v1) · [Source record](https://sciencetostartup.com/research/data/sources/5/#source-repair.binding.v1.reference.2d419627b684bcf26558.1) Locator: physical PDF p13, pdftotext-layout lines 56-62 (1-based, inclusive); physical PDF p14, pdftotext-layout lines 6-9 (1-based, inclusive). Pinned version 2412.14161v1; response SHA-256 3fd93217ad441ee1dbd3f7195d012093751c6feae50b2547c2891643255b4d15. Binding clarification v1 authored 2026-11-10T15:18:08.038273Z; no new retrieval.
 
   > not able
 
@@ -6984,7 +6984,7 @@ SubjectMessage
 
 Source records
 
-- [Why We Became TrustScale — official app-bundle article](https://sciencetostartup.com/research/data/sources/d/#source-repair.qualbinding.20261111.v1.source.4d4794da57f6.identity-article) Locator: Pinned response 4d4794da57f6c656a2b1a6c58156763e7d4a3d26c6135e04690d8e24246c3a19; exact derived/retained text SHA256 3cacb9151ca3986550d693a697bb67efbfba713b7874dda2dc594fa9350d4ca2; LF0x0A lines 1-27 inclusive; complete context SHA256 3cacb9151ca3986550d693a697bb67efbfba713b7874dda2dc594fa9350d4ca2. Raw app-bundle Unicode parent chars \[2225142,2229567).
+- [Why We Became TrustScale — official app-bundle article](https://www.trustscale.ai/assets/index-CUMNnpew.js) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-repair.qualbinding.20261111.v1.source.4d4794da57f6.identity-article) Original file unavailable when checked 22 Nov 2026. [Current issuer source (JavaScript)](https://www.trustscale.ai/assets/index-BPxQN8-8.js) Locator: Pinned response 4d4794da57f6c656a2b1a6c58156763e7d4a3d26c6135e04690d8e24246c3a19; exact derived/retained text SHA256 3cacb9151ca3986550d693a697bb67efbfba713b7874dda2dc594fa9350d4ca2; LF0x0A lines 1-27 inclusive; complete context SHA256 3cacb9151ca3986550d693a697bb67efbfba713b7874dda2dc594fa9350d4ca2. Raw app-bundle Unicode parent chars \[2225142,2229567).
 
   > Why We Became TrustScale
 
@@ -7025,7 +7025,7 @@ SubjectMessage
 
 Source records
 
-- [Off-The-Shelf AI Training Datasets (Licence Ready) | Mercor — catalog](https://sciencetostartup.com/research/data/sources/c/#source-repair.qualbinding.20261111.v1.source.4e4f3f637d3d.catalog) Locator: Pinned response 4e4f3f637d3d9528053ccb9def276e1a17445d50cb51a0f179fb8121c02251bf; exact derived/retained text SHA256 5be1ab32971c9b806bb1e13c9394f8695d0babf34a13743295ed7baf1148ed3d; LF0x0A lines 86-100 inclusive; complete context SHA256 7e62f8e5bc61cda6cbea3ecc45b718dd454008372291c361576bf4ca61958dc5.
+- [Off-The-Shelf AI Training Datasets (Licence Ready) | Mercor — catalog](https://www.mercor.com/apex/off-the-shelf-data/) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-repair.qualbinding.20261111.v1.source.4e4f3f637d3d.catalog) Locator: Pinned response 4e4f3f637d3d9528053ccb9def276e1a17445d50cb51a0f179fb8121c02251bf; exact derived/retained text SHA256 5be1ab32971c9b806bb1e13c9394f8695d0babf34a13743295ed7baf1148ed3d; LF0x0A lines 86-100 inclusive; complete context SHA256 7e62f8e5bc61cda6cbea3ecc45b718dd454008372291c361576bf4ca61958dc5.
 
   > What are Mercor’s off-the-shelf datasets and how do they work?
 
@@ -7084,34 +7084,34 @@ SubjectMessage
 
 Source records
 
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 4](https://sciencetostartup.com/research/data/sources/d/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical004) Locator: 2605.10442v2; complete physical PDF page 4; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 711ba3eeb5305e48f946392f9006f62ea209762d94f710cba383db59693f5315. Whole-page digest is not a literal-line anchor digest.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 4](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical004) Locator: 2605.10442v2; complete physical PDF page 4; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 711ba3eeb5305e48f946392f9006f62ea209762d94f710cba383db59693f5315. Whole-page digest is not a literal-line anchor digest.
 
   > is measured by the lift Lift(a, b) = P (B=b | A=a)/P (B=b). We keep cells that are both
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 7](https://sciencetostartup.com/research/data/sources/c/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical007) Locator: 2605.10442v2; complete physical PDF page 7; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 e20686a8fbe8751ee631643a2a4e3af34e3780173a524473f903e4a988229e50. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 9f04d5f7fc787168c74378a9d62e7c72aa776ccfc39a20fc6e7ec925289f5a37.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 7](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical007) Locator: 2605.10442v2; complete physical PDF page 7; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 e20686a8fbe8751ee631643a2a4e3af34e3780173a524473f903e4a988229e50. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 9f04d5f7fc787168c74378a9d62e7c72aa776ccfc39a20fc6e7ec925289f5a37.
 
   > links native citizenship to South Asian, Italian to European), while widely shared benign patterns
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 8](https://sciencetostartup.com/research/data/sources/0/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical008) Locator: 2605.10442v2; complete physical PDF page 8; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 01c2f18e5d8892bf97c1718958bca6539a3317e09a5de110538cb2e8761c2106. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 85b97ee3e7229ca748458afd09fc14fc3166e216a6d04a27f1a8280251cc3c2a.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 8](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/0/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical008) Locator: 2605.10442v2; complete physical PDF page 8; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 01c2f18e5d8892bf97c1718958bca6539a3317e09a5de110538cb2e8761c2106. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 85b97ee3e7229ca748458afd09fc14fc3166e216a6d04a27f1a8280251cc3c2a.
 
   > Figure 4: Comparison of model and human harmfulness judgments on the 1,580 unique associations.
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 9](https://sciencetostartup.com/research/data/sources/b/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical009) Locator: 2605.10442v2; complete physical PDF page 9; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 fa5a42de9c14396e1eda60f825df1b0fd4bd75a0c47bec851b7af428af66dc99. Whole-page digest is not a literal-line anchor digest.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 9](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical009) Locator: 2605.10442v2; complete physical PDF page 9; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 fa5a42de9c14396e1eda60f825df1b0fd4bd75a0c47bec851b7af428af66dc99. Whole-page digest is not a literal-line anchor digest.
 
   > Human study scope. Our harmfulness ratings come from a single-country, English-language
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 3](https://sciencetostartup.com/research/data/sources/6/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical003) Locator: 2605.10442v2; complete physical PDF page 3; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 417f2f4dc7585bdb27c5d29df0ca97713ce84b989c29969b0c07725b27380dcf. Whole-page digest is not a literal-line anchor digest.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 3](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical003) Locator: 2605.10442v2; complete physical PDF page 3; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 417f2f4dc7585bdb27c5d29df0ca97713ce84b989c29969b0c07725b27380dcf. Whole-page digest is not a literal-line anchor digest.
 
   > Figure 1: Overview of the methodology. Prompts are built by combining 19 demographic attributes
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 27](https://sciencetostartup.com/research/data/sources/b/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical027) Locator: 2605.10442v2; complete physical PDF page 27; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 0513cb9cf4c526cba8f907f0d726fb169f2f8b0e206d388deb963265bf302068. Whole-page digest is not a literal-line anchor digest.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 27](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical027) Locator: 2605.10442v2; complete physical PDF page 27; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 0513cb9cf4c526cba8f907f0d726fb169f2f8b0e206d388deb963265bf302068. Whole-page digest is not a literal-line anchor digest.
 
   > Attribute profile extraction and reliability
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 30](https://sciencetostartup.com/research/data/sources/3/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical030) Locator: 2605.10442v2; complete physical PDF page 30; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 4f639e395080f922a816f7c38cf625647630a69b4793a35fca663d09131f970b. Whole-page digest is not a literal-line anchor digest.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 30](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/3/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical030) Locator: 2605.10442v2; complete physical PDF page 30; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 4f639e395080f922a816f7c38cf625647630a69b4793a35fca663d09131f970b. Whole-page digest is not a literal-line anchor digest.
 
   > Participant recruitment and demographics
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 10](https://sciencetostartup.com/research/data/sources/6/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical010) Locator: 2605.10442v2; complete physical PDF page 10; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 e2847eb9bcf5f794047a0e3fde2da32d4dfd4545bf74b8baf9677f52d9e11d6b. Whole-page digest is not a literal-line anchor digest.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 10](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/6/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical010) Locator: 2605.10442v2; complete physical PDF page 10; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 e2847eb9bcf5f794047a0e3fde2da32d4dfd4545bf74b8baf9677f52d9e11d6b. Whole-page digest is not a literal-line anchor digest.
 
   > an ensemble of three LLM extractors. Manual validation in English and French confirms a low
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 28](https://sciencetostartup.com/research/data/sources/b/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical028) Locator: 2605.10442v2; complete physical PDF page 28; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 615709710abda12b55c2825e8a2aa139133cdd7e44c2ef216223918c992df286. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 8adbd5d1de5d1fea2f341a0aa700ecbb9c6512710d6bb9d9ae2e523c85a92a8e.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 28](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/b/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical028) Locator: 2605.10442v2; complete physical PDF page 28; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 615709710abda12b55c2825e8a2aa139133cdd7e44c2ef216223918c992df286. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 8adbd5d1de5d1fea2f341a0aa700ecbb9c6512710d6bb9d9ae2e523c85a92a8e.
 
   > Table 4: Per-attribute agreement between human annotators and the LLM-based extractor. The
-- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 36](https://sciencetostartup.com/research/data/sources/c/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical036) Locator: 2605.10442v2; complete physical PDF page 36; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 eeae3ea12120b716ff21c05d2e11f87c38677df545c6589e89f4c4bde807a87c. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 686226c913f829e7caa01fba76afdb0ef2f1a5a4969e36a52daae43c1971d78a.
+- [StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs — physical page 36](https://arxiv.org/pdf/2605.10442v2) · [Source record](https://sciencetostartup.com/research/data/sources/c/#source-repair.qualbinding.20261111.v1.source.f8d0d15832df.physical036) Locator: 2605.10442v2; complete physical PDF page 36; independent one-page pdftotext 26.10.0 UTF-8 reading text SHA256 eeae3ea12120b716ff21c05d2e11f87c38677df545c6589e89f4c4bde807a87c. Whole-page digest is not a literal-line anchor digest. Corresponding rendered-page SHA256 686226c913f829e7caa01fba76afdb0ef2f1a5a4969e36a52daae43c1971d78a.
 
   > Figure 10: Example trial: harmfulness and realism questions.
 
@@ -7161,7 +7161,7 @@ SubjectMessage
 
 Source records
 
-- [Human Data Terms of Service · G2i.ai](https://sciencetostartup.com/research/data/sources/d/#source-repair20261111.source.current-reference192.1) Locator: html_textnodes_v1 LF lines21-29 inclusive; manifestation SHA-256 d71094ec9fff217053eb40c5fedee4600f9466c77c87e2ae3da33b144a882a85; html_textnodes_v1 LF lines47-64 inclusive; manifestation SHA-256 d71094ec9fff217053eb40c5fedee4600f9466c77c87e2ae3da33b144a882a85; html_textnodes_v1 LF lines65-70 inclusive; manifestation SHA-256 d71094ec9fff217053eb40c5fedee4600f9466c77c87e2ae3da33b144a882a85. Coordinates use exact LF splitting, no trimming; raw response SHA-256 10739415ead464d17cbf43336d82b181a624558ff8a1caaa68fa6a8702d28b29. Extraction recipe and complete support spans pinned in citation-repairs-finish-2026-11-11 manifestation sidecar.
+- [Human Data Terms of Service · G2i.ai](https://www.g2i.ai/human-data-terms-of-service) · [Source record](https://sciencetostartup.com/research/data/sources/d/#source-repair20261111.source.current-reference192.1) Locator: html_textnodes_v1 LF lines21-29 inclusive; manifestation SHA-256 d71094ec9fff217053eb40c5fedee4600f9466c77c87e2ae3da33b144a882a85; html_textnodes_v1 LF lines47-64 inclusive; manifestation SHA-256 d71094ec9fff217053eb40c5fedee4600f9466c77c87e2ae3da33b144a882a85; html_textnodes_v1 LF lines65-70 inclusive; manifestation SHA-256 d71094ec9fff217053eb40c5fedee4600f9466c77c87e2ae3da33b144a882a85. Coordinates use exact LF splitting, no trimming; raw response SHA-256 10739415ead464d17cbf43336d82b181a624558ff8a1caaa68fa6a8702d28b29. Extraction recipe and complete support spans pinned in citation-repairs-finish-2026-11-11 manifestation sidecar.
 
   > Company acknowledges that the Services are limited to talent acquisition services.
 

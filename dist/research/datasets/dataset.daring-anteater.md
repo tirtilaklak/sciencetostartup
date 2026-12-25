@@ -1,6 +1,6 @@
 ---
 title: "Daring-Anteater"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Daring-Anteater: The majority of Daring-Anteater is generated using NVIDIA proprietary models and Mixtral-8x7B-Instruct-v0.1."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.daring-anteater/"
 url: "https://sciencetostartup.com/research/datasets/dataset.daring-anteater/"
 last-updated: "2026-11-10"

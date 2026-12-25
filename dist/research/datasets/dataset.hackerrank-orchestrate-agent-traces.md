@@ -1,6 +1,6 @@
 ---
 title: "hackerrank-orchestrate-agent-traces"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "hackerrank-orchestrate-agent-traces: HackerRank’s Bench page describes Orchestrate as a monthly coding challenge with cash prizes, typically more…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.hackerrank-orchestrate-agent-traces/"
 url: "https://sciencetostartup.com/research/datasets/dataset.hackerrank-orchestrate-agent-traces/"
 last-updated: "2026-11-12"

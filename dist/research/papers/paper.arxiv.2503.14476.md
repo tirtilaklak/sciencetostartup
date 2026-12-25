@@ -1,6 +1,6 @@
 ---
 title: "DAPO: An Open-Source LLM Reinforcement Learning System at Scale"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DAPO separates lower and upper clipping ranges, increasing the upper range while retaining the lower range to encourage low-probability-token exploration."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.14476/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.14476/"
 last-updated: "2026-11-10"

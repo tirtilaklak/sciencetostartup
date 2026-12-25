@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "release_id": "2026-12-19.1",
-  "as_of": "2026-12-19",
-  "publication_as_of": "2026-12-19T20:16:56Z",
+  "release_id": "2026-12-25.1",
+  "as_of": "2026-12-25",
+  "publication_as_of": "2026-12-25T10:20:00Z",
   "canonical_dataset_version": "2.5.0",
   "canonical_sha256": "948e69229fa24a4a1e6b5eed6d9c11570568a3c05bf9512e442d19611061a061",
-  "work_routes_sha256": "bb13c368f2510b7acddd2c0eba89b655cf90846f58a6c7e2fa1379f906510fec",
+  "work_routes_sha256": "89305899609292b90de8b229aee9f7275da927f23542e868e6be58b73f0b78e8",
   "counts": {
     "records": 136,
-    "work_routes": 69,
-    "named_listings": 48,
-    "networks_programs": 21,
-    "providers": 28,
+    "work_routes": 64,
+    "named_listings": 44,
+    "networks_programs": 20,
+    "providers": 26,
     "career_pages": 22,
-    "past_other_records": 37,
+    "past_other_records": 42,
     "other_company_jobs": 8
   },
   "calibration_route_ids": [
@@ -30,7 +30,7 @@
     "terac.work.finance-experts",
     "toloka.work.mindrift-code"
   ],
-  "review_scope": "On 19 December we checked links for 136 records. We reviewed G2i’s contract terms and Meridial’s project terms. We also checked selected pay figures, including AfterQuery’s compensation disclosures and Prolific’s study rates. Terac marked its shopping assistant listing closed. We moved four missing AfterQuery listings and one missing OOAK listing to the archive. Appen’s former US job board also moved to the archive. A working link alone does not confirm pay or hiring.",
+  "review_scope": "On 25 December we re-read 24 listings and programs that were past their review date. AfterQuery’s Experts site blocked our check of five more. We moved five records out of the open list: AfterQuery’s Data Acquisition Lead, Alignerr’s mechanical engineer, both Trajectory Labs roles, and Pareto AI. Handshake AI and Alignerr now show the hourly rates they advertise. A working link alone does not confirm pay or hiring.",
   "publication_policy": {
     "automated_checks_change_facts": false,
     "automated_check_interval_days": 1,

@@ -1,6 +1,6 @@
 ---
 title: "Civil Comments / Jigsaw toxicity annotations"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Civil Comments / Jigsaw toxicity annotations: Civil Comments warns parent_text can leak information because splits ignored parent links and original…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.civilcomments/"
 url: "https://sciencetostartup.com/research/datasets/dataset.civilcomments/"
 last-updated: "2026-11-10"

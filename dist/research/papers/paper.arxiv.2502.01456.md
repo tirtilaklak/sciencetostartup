@@ -1,6 +1,6 @@
 ---
 title: "Process Reinforcement through Implicit Rewards"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Process Reinforcement through Implicit Rewards: PRIME can initialize its PRM from the starting SFT/base policy and filters prompts by their sampled…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.01456/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.01456/"
 last-updated: "2026-11-10"

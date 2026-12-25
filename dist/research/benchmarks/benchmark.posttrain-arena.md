@@ -1,6 +1,6 @@
 ---
 title: "posttrain-arena"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "posttrain-arena: PostTrain Arena records declared task author, license and original/adapted/generated origin fields and pins submitted content…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.posttrain-arena/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.posttrain-arena/"
 last-updated: "2026-11-12"

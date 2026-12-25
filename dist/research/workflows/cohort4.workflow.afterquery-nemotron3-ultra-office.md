@@ -1,6 +1,6 @@
 ---
 title: "AfterQuery Office Agent tasks used in NVIDIA Nemotron 3 Ultra training workflow"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "AfterQuery Office Agent tasks used in NVIDIA Nemotron 3 Ultra training workflow: AfterQuery supplies data for this workflow."
 canonical: "https://sciencetostartup.com/research/workflows/cohort4.workflow.afterquery-nemotron3-ultra-office/"
 url: "https://sciencetostartup.com/research/workflows/cohort4.workflow.afterquery-nemotron3-ultra-office/"
 last-updated: "2026-11-11"

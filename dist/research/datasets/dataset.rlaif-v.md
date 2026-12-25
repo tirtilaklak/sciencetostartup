@@ -1,6 +1,6 @@
 ---
 title: "RLAIF-V"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RLAIF-V metadata identifies a labeling model providing feedback for chosen and rejected answer pairs."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.rlaif-v/"
 url: "https://sciencetostartup.com/research/datasets/dataset.rlaif-v/"
 last-updated: "2026-11-10"

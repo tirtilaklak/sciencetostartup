@@ -1,6 +1,6 @@
 ---
 title: "RichHF-18K documentation-bound manifestation @ 65290d3ce0e8c9cd"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: RichHF-18K reports 17,760 TensorFlow Examples: 15,810 training, 995 development and 955 test."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.richhf-18k.docs-78d8c7d2d8d9/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.richhf-18k.docs-78d8c7d2d8d9/"
 last-updated: "2026-11-10"

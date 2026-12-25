@@ -1,6 +1,6 @@
 ---
 title: "deepresearch-bench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "deepresearch-bench: DeepResearch Bench II constructs tasks from expert-authored open-access review reports selected for information gathering…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.deepresearch-bench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.deepresearch-bench/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "PRISM Alignment Dataset"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PRISM Alignment Dataset: PRISM participants complete a demographic/preference survey, then write prompts, rate LLM responses and give fine-grained…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.prism-alignment/"
 url: "https://sciencetostartup.com/research/datasets/dataset.prism-alignment/"
 last-updated: "2026-11-10"

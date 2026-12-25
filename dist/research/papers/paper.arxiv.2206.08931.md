@@ -1,6 +1,6 @@
 ---
 title: "CrowdWorkSheets: Accounting for Individual and Collective Identities Underlying Crowdsourced Dataset Annotation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CrowdWorkSheets: The toxicity-labeling case study is explicitly hypothetical and presents its documentation responses as non-prescriptive…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2206.08931/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2206.08931/"
 last-updated: "2026-11-10"

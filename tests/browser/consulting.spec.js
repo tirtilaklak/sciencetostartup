@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const { nativeTabKey } = require('./native-keyboard');
 
 const hub = '/consulting/';
 const rlhf = '/consulting/rlhf/';
@@ -69,6 +70,192 @@ test('the RLHF inquiry prepares an email on the page', async ({ page }) => {
   expect(submissions).toEqual([]);
   await project.fill('Updated evaluation context.');
   await expect(openDraft).toBeHidden();
+});
+
+function inquiry(length) {
+  const sentence = 'We match each invoice line to the receiving log and need the error rate for both models. ';
+  return sentence.repeat(Math.ceil(length / sentence.length)).slice(0, length - 1) + '.';
+}
+
+// insertText edits the field as a person's paste does, so a length limit on the field would cut it.
+async function paste(page, field, text) {
+  await field.fill('');
+  await field.focus();
+  await page.keyboard.insertText(text);
+}
+
+async function openInquiry(page) {
+  await page.goto(rlhf);
+  const form = page.getByRole('form', { name: 'Project inquiry draft' });
+  await form.getByLabel('Your email').fill('buyer@example.test');
+  return {
+    form,
+    project: form.getByLabel('What are you evaluating?'),
+    count: page.locator('#consulting-count'),
+    prepare: form.getByRole('button', { name: 'Prepare email' }),
+    draft: page.getByLabel('Your draft message'),
+    openDraft: page.getByRole('link', { name: 'Open email draft' }),
+    copyMessage: page.getByRole('button', { name: 'Copy message' }),
+    copyAddress: page.getByRole('button', { name: 'Copy email address' }),
+    status: page.locator('#consulting-draft').getByRole('status'),
+  };
+}
+
+test('the RLHF inquiry keeps a 1,640-character message whole and sends nothing', async ({ page }) => {
+  const { form, project, count, prepare, draft, openDraft } = await openInquiry(page);
+  await expect(count).toHaveText('0 of 5,000 characters');
+  await page.waitForLoadState('networkidle');
+  const requests = [];
+  page.on('request', request => requests.push(request.url()));
+
+  const text = inquiry(1640);
+  await paste(page, project, text);
+  await expect(project).toHaveValue(text);
+  await expect(count).toHaveText('1,640 of 5,000 characters');
+  await expect(form.getByRole('status')).toHaveText('1,640 of 5,000 characters');
+  await prepare.click();
+  await expect(openDraft).toBeFocused();
+  await expect(draft).toHaveValue(`${text}\n\nReply to buyer@example.test`);
+  const href = await openDraft.getAttribute('href');
+  expect(new URL(href).searchParams.get('body')).toBe(`${text}\r\n\r\nReply to buyer@example.test`);
+
+  expect(requests).toEqual([]);
+  expect(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie])).toEqual([0, 0, '']);
+});
+
+test('the RLHF inquiry takes 5,000 characters and asks for longer text to be shortened', async ({ page }) => {
+  const { project, count, prepare, draft, openDraft } = await openInquiry(page);
+  await paste(page, project, inquiry(5000));
+  await expect(count).toHaveText('5,000 of 5,000 characters');
+  await prepare.click();
+  await expect(openDraft).toBeFocused();
+  await expect(draft).toHaveValue(`${inquiry(5000)}\n\nReply to buyer@example.test`);
+
+  for (const [length, message] of [
+    [5001, '5,001 of 5,000 characters. Remove 1 character.'],
+    [6250, '6,250 of 5,000 characters. Remove 1,250 characters.'],
+  ]) {
+    await paste(page, project, inquiry(length));
+    await expect(count).toHaveText(message);
+    await prepare.click();
+    await expect(project).toBeFocused();
+    await expect(project).toHaveAttribute('aria-invalid', 'true');
+    expect(await project.evaluate(field => field.validationMessage)).toBe(message.split('. ')[1]);
+    await expect(openDraft).toBeHidden();
+    await expect(project).toHaveValue(inquiry(length));
+  }
+
+  await paste(page, project, inquiry(4999));
+  await expect(count).toHaveText('4,999 of 5,000 characters');
+  await prepare.click();
+  await expect(openDraft).toBeFocused();
+});
+
+test('the RLHF character count matches the message after a return to the page', async ({ page }) => {
+  const { project, count, prepare, openDraft } = await openInquiry(page);
+  await project.fill(inquiry(5120));
+  await page.goto(hub);
+  await page.goBack();
+  await expect(project).toHaveValue(inquiry(5120));
+  await expect(count).toHaveText('5,120 of 5,000 characters. Remove 120 characters.');
+  await prepare.click();
+  await expect(project).toBeFocused();
+  await expect(openDraft).toBeHidden();
+});
+
+test('screen readers hear the RLHF character count after a pause in typing', async ({ page }) => {
+  await page.clock.install({ time: 0 });
+  const { form, project, count } = await openInquiry(page);
+  await page.clock.pauseAt(60_000);
+  const spoken = form.getByRole('status');
+  await expect(project).toHaveAccessibleDescription('Up to 5,000 characters.');
+  await project.pressSequentially('Two');
+  await expect(count).toHaveText('3 of 5,000 characters');
+  await page.clock.runFor(900);
+  await project.pressSequentially(' models');
+  await page.clock.runFor(900);
+  await expect(count).toHaveText('10 of 5,000 characters');
+  await expect(spoken).toHaveText('');
+  await page.clock.runFor(100);
+  await expect(spoken).toHaveText('10 of 5,000 characters');
+});
+
+test('the RLHF draft points to copying when the email link is long', async ({ page }) => {
+  const { project, prepare, openDraft } = await openInquiry(page);
+  const help = page.locator('#consulting-draft-help');
+  const noApp = 'If no email app opens, copy the message and paste it into a new email to musa@sciencetostartup.com.';
+  const tooLong = 'Some email apps cut off a message this long, so use “Copy message” if the draft is missing text.';
+  const href = async length => {
+    await project.fill('a'.repeat(length));
+    await prepare.click();
+    await expect(openDraft).toBeVisible();
+    return openDraft.getAttribute('href');
+  };
+
+  const spare = 2000 - (await href(1)).length + 1;
+  await expect(help).toHaveText(noApp, { useInnerText: true });
+  expect(await href(spare)).toHaveLength(2000);
+  await expect(help).toHaveText(noApp, { useInnerText: true });
+  await expect(openDraft).toHaveAccessibleDescription(noApp);
+  expect(await href(spare + 1)).toHaveLength(2001);
+  await expect(help).toHaveText(`${tooLong} ${noApp}`, { useInnerText: true });
+  await expect(openDraft).toHaveAccessibleDescription(`${tooLong} ${noApp}`);
+});
+
+test('the RLHF draft fits a phone with text at twice its size', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const { project, prepare, openDraft } = await openInquiry(page);
+  await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+  await project.fill('Check a grader.');
+  await prepare.click();
+  await expect(openDraft).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
+
+test('the RLHF draft copies its message and address, and selects them when copying fails', async ({ page, browserName }) => {
+  await page.addInitScript(() => {
+    window.consultingClipboard = { denied: true, writes: [] };
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: {
+        async writeText(text) {
+          if (window.consultingClipboard.denied) throw new Error('Clipboard access denied');
+          window.consultingClipboard.writes.push(text);
+        },
+      },
+    });
+  });
+  const { project, prepare, draft, openDraft, copyMessage, copyAddress, status } = await openInquiry(page);
+  await project.fill('Two models.\nOne invoice set.');
+  await prepare.click();
+  await expect(openDraft).toBeFocused();
+  for (const button of [copyMessage, copyAddress]) {
+    await page.keyboard.press(nativeTabKey(browserName));
+    await expect(button).toBeFocused();
+  }
+
+  const message = 'Two models.\nOne invoice set.\n\nReply to buyer@example.test';
+  await copyAddress.press('Enter');
+  await expect(status).toHaveText('Copying failed. The email address is selected, so you can copy it yourself.');
+  expect(await page.evaluate(() => getSelection().toString())).toBe('musa@sciencetostartup.com');
+  await expect(copyAddress).toBeFocused();
+  await copyMessage.press('Enter');
+  await expect(status).toHaveText('Copying failed. The message is selected, so you can copy it yourself.');
+  await expect(draft).toBeFocused();
+  expect(await draft.evaluate(field => field.value.slice(field.selectionStart, field.selectionEnd))).toBe(message);
+
+  await page.evaluate(() => { window.consultingClipboard.denied = false; });
+  await copyMessage.press('Enter');
+  await expect(status).toHaveText('Message copied.');
+  await expect(copyMessage).toBeFocused();
+  await copyAddress.press('Enter');
+  await expect(status).toHaveText('Email address copied.');
+  await expect(copyAddress).toBeFocused();
+  expect(await page.evaluate(() => window.consultingClipboard.writes)).toEqual([message, 'musa@sciencetostartup.com']);
+
+  await project.fill('Three models.');
+  await prepare.click();
+  await expect(status).toHaveText('');
 });
 
 const demonstrations = [
@@ -222,6 +409,48 @@ test.describe('without JavaScript', () => {
       .toHaveAttribute('href', /^mailto:musa@sciencetostartup\.com\?/);
     await expect(page.getByRole('table', { name: 'How two handwritten implementations scored' })
       .getByRole('row', { name: /Full acceptance/ })).toHaveText(/6\/13.*13\/13/);
+  });
+});
+
+test.describe('late headline fonts', () => {
+  test.skip(({ browserName, isMobile }) => browserName !== 'chromium' || !isMobile, 'Mobile Chromium reports layout shifts');
+
+  test('leave the consulting pages in place', async ({ page }) => {
+    test.setTimeout(60_000);
+    let release;
+    let held;
+    await page.addInitScript(() => {
+      window.consultingShift = 0;
+      new PerformanceObserver(list => {
+        for (const entry of list.getEntries()) window.consultingShift += entry.value;
+      }).observe({ type: 'layout-shift', buffered: true });
+    });
+    await page.route('**/*.woff2', async route => { await held; await route.continue(); });
+    const settle = () => page.evaluate(async () => {
+      for (let frame = 0; frame < 4; frame++) await new Promise(requestAnimationFrame);
+    });
+    const loaded = () => page.evaluate(() => document.fonts.check('400 40px "Instrument Serif"'));
+    const lines = () => page.locator('main h1').evaluate(heading =>
+      Math.round(heading.getBoundingClientRect().height / parseFloat(getComputedStyle(heading).lineHeight)));
+
+    for (const width of [360, 390, 412]) {
+      await page.setViewportSize({ width, height: 823 });
+      for (const path of [hub, rlhf, ...services.map(([route]) => route)]) {
+        held = new Promise(resolve => { release = resolve; });
+        await page.goto(path, { waitUntil: 'domcontentloaded' });
+        await settle();
+        expect(await loaded()).toBe(false);
+        const before = await lines();
+        // Count only the movement that the fonts cause.
+        await page.evaluate(() => { window.consultingShift = 0; });
+        release();
+        await expect.poll(loaded).toBe(true);
+        await page.evaluate(() => document.fonts.ready);
+        await settle();
+        expect(await page.evaluate(() => window.consultingShift),
+          `${path} at ${width} pixels, headline on ${before} then ${await lines()} lines`).toBeLessThanOrEqual(0.05);
+      }
+    }
   });
 });
 

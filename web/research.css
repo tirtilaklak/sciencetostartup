@@ -102,6 +102,9 @@
 .r-page-head h1{max-width:18ch;font-size:clamp(46px,5.6vw,72px);letter-spacing:-2px}
 .r-page-head .r-lede{max-width:66ch}
 .r-callout{padding:18px 20px;border-left:2px solid #7d8c6b;background:#eff2e9;font-size:14px;line-height:1.7}
+.r-callout.r-operating-status{margin-bottom:32px}
+.r-callout.r-operating-status>p{margin-bottom:8px}
+.r-callout.r-operating-status>p:last-child{margin-bottom:0}
 .r-report-layout{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:64px;align-items:start}
 .r-toc{padding-top:26px;border-top:1px solid var(--r-rule)}
 .r-toc h2{font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:20px}
@@ -129,7 +132,13 @@
 .r-paragraph-kind{display:block;color:var(--r-quiet);font-size:10px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:7px;font-weight:600}
 .r-paragraph>p{font-size:16px;line-height:1.85;margin-bottom:10px}
 .r-paragraph>.r-paragraph-citations{font-size:11px;line-height:1.7;overflow-wrap:anywhere}
+/* A repeated source shows only its number. Screen readers also hear its name. */
+.r-paragraph-citations a[data-cited]{display:inline-block;min-width:24px;min-height:24px;text-align:center}
+.r-paragraph-citations a[data-cited]::after{content:" " attr(data-cited);position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .r-paragraph.is-gap{border-left:2px solid #b9bfac;padding-left:18px}
+/* A dated note stays in view when its paragraph is the link target. */
+.r-dated-note{margin-bottom:14px;padding-left:18px;border-left:2px solid #7d8c6b;font-size:14px}
+.r-dated-note+.r-paragraph[id]{scroll-margin-top:10rem}
 .r-paragraph.is-gap>p{font-size:14px;color:var(--r-quiet)}
 .r-holds{margin-top:24px;padding:12px 0;border-block:1px solid var(--r-rule);max-width:880px}
 .r-holds summary,.r-receipts summary{display:list-item;cursor:pointer;min-height:44px;padding:10px 0;color:var(--r-accent);font-size:13px;line-height:1.6}
@@ -326,7 +335,11 @@
 .r-bulk-contents summary{display:list-item;min-height:44px;width:fit-content;cursor:pointer}
 .r-bulk-list{max-block-size:min(46vh,24rem);overflow:auto;overscroll-behavior:contain;padding-inline-end:12px;border-bottom:1px solid var(--r-rule)}
 .r-bulk-list ol{padding-inline-start:1.5em}
+.r-bulk-list details{border-top:1px solid var(--r-rule)}
+.r-bulk-list summary{width:auto;padding-block:10px;font-size:.9375rem}
+.r-bulk-list summary span{margin-inline-start:6px;color:var(--r-quiet);font-size:.8125rem}
 .r-bulk-section{margin:24px 0 44px}
+.r-bulk-section>.r-entry{margin-bottom:14px;font:650 1.1875rem/1.35 var(--sans);letter-spacing:-.022em}
 .r-bulk-target,.r-paragraph[id],#section-contents{scroll-margin-top:24px}
 :is(.r-bulk-target,.r-paragraph[id]):focus-visible{outline:2px solid var(--r-accent);outline-offset:4px}
 .r-paragraph-originals{font-size:13px;line-height:1.7;color:var(--r-quiet)}
@@ -386,7 +399,7 @@
   gap: 0 22px;
   margin-top: 13px;
 }
-.r-editorial-actions a,
+.r-editorial-actions > a,
 .r-editorial-cover .r-bulk-shortcuts a {
   display: inline-flex;
   align-items: center;
@@ -394,11 +407,20 @@
   color: var(--r-accent);
   font-size: .875rem;
 }
-.r-editorial-actions a:first-child {
+.r-editorial-actions > a:first-child {
   color: var(--r-editorial-ink);
   font-weight: 650;
   font-size: 1rem;
 }
+.r-editorial-actions > p {
+  flex-basis: 100%;
+  margin: 0;
+  padding-block: 6px;
+  color: var(--r-quiet);
+  font-size: .875rem;
+}
+.r-editorial-actions > p a { color: var(--r-accent); }
+.r-editorial-feature .r-kicker { max-width: none; }
 .r-editorial-feature > .r-disclosure { margin-top: 14px; }
 .r-editorial-feature > .r-disclosure > summary { font-weight: 500; }
 .r-chapter-list { list-style: none; padding: 0; margin: 0; }
@@ -465,8 +487,7 @@
 .r-editorial-cover { grid-area: cover; min-width: 0; }
 .r-editorial-cover .r-bulk-shortcuts { margin-block: 12px 4px; }
 .r-editorial-cover .r-editorial-edition { margin: 0; }
-.r-editorial-edition > summary,
-.r-editorial-cover .r-operating-status > summary {
+.r-editorial-edition > summary {
   padding: 7px 0;
   color: var(--r-quiet);
   font-size: .875rem;
@@ -474,7 +495,6 @@
 .r-editorial-edition[open] { padding-bottom: 9px; }
 .r-editorial-edition > p { font-size: .9375rem; }
 .r-editorial-edition > .r-meta { font-size: .8125rem; }
-.r-editorial-cover .r-operating-status { margin-bottom: 0; }
 .r-editorial-reading > .r-chapter-index {
   grid-area: contents;
   margin: 0;
@@ -501,6 +521,16 @@
   font: 400 clamp(2.25rem, 4vw, 3.5rem)/1.03 var(--r-editorial-display);
   letter-spacing: -.015em;
 }
+.r-report-findings { margin-bottom: 40px; }
+.r-report-findings > h2 { margin-bottom: 6px; }
+.r-report-findings .r-finding { padding: 20px 0 0; }
+.r-report-findings .r-finding h3 { margin-bottom: 8px; font: 650 1.1875rem/1.35 var(--sans); }
+.r-report-findings .r-finding h3 a { color: inherit; text-decoration: none; }
+.r-report-findings .r-finding h3 a:is(:hover,:focus-visible) { text-decoration: underline; }
+.r-report-findings .r-disclosure { border-bottom: 0; }
+.r-report-findings .r-disclosure > summary { padding-block: 10px; font-size: .875rem; }
+.r-report-findings .r-disclosure > summary > span { margin-left: 15px; }
+.r-report-findings .r-paragraph-citations { margin-top: 14px; font-size: .8125rem; }
 .r-editorial-reading .r-paragraph > p:first-of-type { max-width: 67ch; }
 .r-editorial-reading .r-paragraph-citations a { color: var(--r-accent); }
 @media (max-width: 720px) {
@@ -537,16 +567,23 @@
 /* Defer off-screen layout on fresh enhanced visits. History restoration and
    script-free reading use the complete layout. Native find, focus and fragment
    navigation keep every paragraph reachable, including the final citation. */
-.r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph>:last-child{margin-bottom:0}
+.r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph>:last-child{margin-bottom:0}
+/* A jump down the page gives deferred paragraphs their full height one frame late.
+   Without section boxes, only the headings between them move. WebKit, the one engine
+   that knows -webkit-hyphens, keeps the boxes: without them Back takes it a second. */
+@supports not (-webkit-hyphens:none){
+ .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-bulk-section{display:contents}
+ .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-bulk-target{margin-top:44px}
+}
 @supports(content-visibility:auto){
  @media screen{
-  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph{content-visibility:auto;contain-intrinsic-block-size:auto 32rem}
-  .r-book-reader:has(:target) .r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph{content-visibility:visible;contain-intrinsic-size:none}
+  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph{content-visibility:auto;contain-intrinsic-block-size:auto 32rem}
+  .r-book-reader:has(:target) .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph{content-visibility:visible;contain-intrinsic-size:none}
   /* Pointer focus can change between press and click. Keep the link in place. */
-  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"]:has(:focus-visible)>.r-paragraph{content-visibility:visible}
+  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"]:has(:focus-visible) .r-paragraph{content-visibility:visible}
  }
  @media print{
-  .r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph{content-visibility:visible;contain:none;contain-intrinsic-size:none}
+  .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph{content-visibility:visible;contain:none;contain-intrinsic-size:none}
  }
 }
 

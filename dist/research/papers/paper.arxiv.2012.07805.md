@@ -1,6 +1,6 @@
 ---
 title: "Extracting Training Data from Large Language Models"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Extracting Training Data from Large Language Models: The evaluation generates three pools of 200,000 samples, each sample 256 tokens long."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2012.07805/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2012.07805/"
 last-updated: "2026-11-10"

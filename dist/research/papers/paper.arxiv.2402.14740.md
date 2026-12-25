@@ -1,6 +1,6 @@
 ---
 title: "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Back to Basics: The study does not measure correlation between its simulated preference judgments and final human evaluation preferences."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.14740/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.14740/"
 last-updated: "2026-11-10"

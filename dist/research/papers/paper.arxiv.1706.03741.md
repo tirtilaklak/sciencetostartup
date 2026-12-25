@@ -1,6 +1,6 @@
 ---
 title: "Deep Reinforcement Learning from Human Preferences"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Deep Reinforcement Learning from Human Preferences: The method asynchronously alternates environment interaction/policy updates, eliciting human…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1706.03741/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1706.03741/"
 last-updated: "2026-11-10"

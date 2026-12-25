@@ -1,6 +1,6 @@
 ---
 title: "micro1 MissionReport"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "micro1 MissionReport: The sample card states CC-BY-4.0, explicitly disclaims Department of Defense affiliation/endorsement…"
 canonical: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.missionreport/"
 url: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.missionreport/"
 last-updated: "2026-11-10"
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.missionreport.nonoperational-license-scope](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.mandatory19.cohort4.benchmark.missionreport.nonoperational-license-scope)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This card statement does not establish rights to every upstream input or operational validation of generated reports.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.missionreport.penalty-and-judge-protocol](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.mandatory19.cohort4.benchmark.missionreport.penalty-and-judge-protocol)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The judge does not see source files, point weights or grading guidance. A gold report scoring 100% is a self-check, not independent judge reliability.
 
 Source records
@@ -115,7 +115,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.missionreport.sample-and-full-family](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.cohort4.benchmark.missionreport.sample-and-full-family)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The remaining 15 held-out tasks, report categories, settings and sample release do not create new families. The published 540 reports are attempts, not tasks or people.
 
 Source records
@@ -139,7 +139,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.missionreport.source-and-expert-roles](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory19.cohort4.benchmark.missionreport.source-and-expert-roles)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Real organization names and public doctrine references do not establish official government work, endorsement or exclusively natural source records.
 
 Source records
@@ -166,7 +166,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.missionreport.version-and-runtime](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory19.cohort4.benchmark.missionreport.version-and-runtime)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Creator-reported reruns within variability are not byte-identical scores or independent replication. Current judge model/configuration is separately specified.
 
 Source records

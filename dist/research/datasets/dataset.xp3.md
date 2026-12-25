@@ -1,6 +1,6 @@
 ---
 title: "xP3"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "xP3: The pinned xP3 card distinguishes 13 training task types in 46 languages from the evaluation-inclusive 16-task variant, machine-translated-prompt…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.xp3/"
 url: "https://sciencetostartup.com/research/datasets/dataset.xp3/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.xp3.composite-and-variant-units](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.mandatory19.dataset.xp3.composite-and-variant-units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Variants, languages, prompt templates and the later xP3x extension do not create extra selected families; strict independence from upstream P3 and other constituents remains unresolved.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.xp3.evaluation-and-limits](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.mandatory19.dataset.xp3.evaluation-and-limits)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - These model experiments do not establish universal gains for corpus users or complete language/task contamination freedom. Most of the paper’s prompt catalogue was outside this bounded read.
 
 Source records
@@ -97,7 +97,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.xp3.language-table-units](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.dataset.xp3.language-table-units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Sample counts reflect prompted/processed source data, not unique untemplated examples, annotators or independent people; low-resource language byte shares and sample shares differ.
 
 Source records
@@ -121,7 +121,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.xp3.license-and-artifact-scope](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.dataset.xp3.license-and-artifact-scope)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Card metadata is not blanket clearance of upstream source licenses, and a missing repository LICENSE path supplies no conclusion about rights. No corpus download/recount was performed.
 
 Source records
@@ -151,7 +151,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.xp3.prompt-and-annotation-origin](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory19.dataset.xp3.prompt-and-annotation-origin)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Upstream dataset annotation and PromptSource prompt contributions are heterogeneous; no fresh professional annotation of every sample or universally human-written prompt is established.
 
 Source records

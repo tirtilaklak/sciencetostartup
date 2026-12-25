@@ -1,6 +1,6 @@
 ---
 title: "AttuneBench: A Conversation-Based Benchmark for LLM Emotional Intelligence (2605.21739v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: AttuneBench (2605.21739v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.21739v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.21739v2/"
 ---

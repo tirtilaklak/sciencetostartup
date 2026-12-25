@@ -56,14 +56,16 @@ process.stdout.write(vm.runInContext("JSON.stringify(Object.fromEntries(rows.map
 
     def test_current_scoped_pay_uses_its_source_date_without_renewing_full_terms(self):
         for rid, day in (("aixi.work.machine-learning-research-scientist", "19 Dec 2026"),
-                         ("proximal.work.frontierswe-fellowship", "18 Nov 2026")):
+                         ("scale_ai.work.outlier-statistics", "19 Dec 2026")):
             row = self.routes[rid]
             self.assertEqual(sp.work_freshness(row), f"Pay terms reviewed {day}")
             self.assertEqual(sp.work_terms_age(row, self.release["publication_as_of"])["state"], "not_reviewed")
-        for rid in ("mercor.work.expert-network", "appen.work.sage-media"):
+        for rid, day, stored in (("mercor.work.expert-network", "25 Dec 2026", "2026-12-25"),
+                                 ("proximal.work.frontierswe-fellowship", "25 Dec 2026", "2026-12-25"),
+                                 ("appen.work.sage-media", "8 Nov 2026", "2026-11-08")):
             row = self.routes[rid]
-            self.assertEqual(sp.work_freshness(row), "Terms checked 8 Nov 2026")
-            self.assertEqual(sp.work_terms_review_date(row), "2026-11-08")
+            self.assertEqual(sp.work_freshness(row), "Terms checked " + day)
+            self.assertEqual(sp.work_terms_review_date(row), stored)
         self.assertEqual(self.routes["aixi.work.machine-learning-research-scientist"]["terms_checked_on"], "2026-10-28")
 
     def test_failure_label_uses_actual_newest_status_and_never_publication_date(self):
@@ -98,6 +100,18 @@ process.stdout.write(vm.runInContext("JSON.stringify(Object.fromEntries(rows.map
         for rid in ("turing.work.machine-learning", "rws_trainai.work.polaris-asr", "invisible.work.full-stack-trainer"):
             self.assertIn(html.escape(self.routes[rid]["availability_note"]), rendered)
         self.assertEqual(self.work, before)
+        # Only a listing re-read on 25 December has shortened source notes. Every other listing keeps its own dates and fields.
+        terms = lambda rid: rendered.split(f'data-work-route="{rid}"', 1)[1].split("<details", 1)[1].split("</details>", 1)[0]
+        for rid, recorded in (("invisible.work.meridial-network", "12 Oct 2026"), ("appen.work.sage-media", "12 Oct 2026"),
+                              ("g2i.work.senior-swe-training-7c54f48a", "22 Nov 2026")):
+            with self.subTest(listing=rid):
+                self.assertFalse(sp.reread_listing(self.routes[rid]))
+                self.assertIn("Terms recorded · " + recorded, terms(rid))
+                self.assertNotIn("Source for all terms", terms(rid))
+                self.assertRegex(terms(rid), r"ource for application destination, pay, location, requirements")
+        self.assertTrue(sp.reread_listing(self.routes["appen.work.crowdgen"]))
+        self.assertIn("Recorded 25 Dec 2026 · Source for all terms", terms("appen.work.crowdgen"))
+        self.assertNotIn("Terms recorded", terms("appen.work.crowdgen"))
 
 
 if __name__ == "__main__":

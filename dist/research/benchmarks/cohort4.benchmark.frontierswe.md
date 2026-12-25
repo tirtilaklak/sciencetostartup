@@ -1,6 +1,6 @@
 ---
 title: "Proximal FrontierSWE"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Proximal FrontierSWE: The pinned repository provides task specifications and digest-pinned images for evaluation, directs users to per-task upstream…"
 canonical: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.frontierswe/"
 url: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.frontierswe/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.frontierswe.access-attribution-and-limit](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.cohort4.benchmark.frontierswe.access-attribution-and-limit)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Individual task terms and complete payloads remain unread; Proximus’s evaluation-aware design remains an acknowledged limitation.
 
 Source records
@@ -70,7 +70,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.frontierswe.grading-defenses-and-incident](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory19.cohort4.benchmark.frontierswe.grading-defenses-and-incident)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Stated hardening is not perfect sandboxing. Incident-driven disqualification and infrastructure fixes are part of this scoring snapshot, not normal task failures.
 
 Source records
@@ -97,7 +97,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.frontierswe.performance-proxy-change](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory19.cohort4.benchmark.frontierswe.performance-proxy-change)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The proxy is designed for reproducible comparison; it is not a universal wall-clock speed or production performance guarantee.
 
 Source records
@@ -121,7 +121,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.frontierswe.score-and-budget-protocol](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.mandatory19.cohort4.benchmark.frontierswe.score-and-budget-protocol)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This versioned partial-credit protocol differs from v1 details; a six-task native-harness ablation is not a full benchmark-wide harness equivalence test.
 
 Source records
@@ -151,7 +151,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.frontierswe.v2-family-identity](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory19.cohort4.benchmark.frontierswe.v2-family-identity)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Task categories, v1/v2 repositories, traces and mirrors do not create independent family counts; the pinned README says task content and scoring may still update.
 
 Source records

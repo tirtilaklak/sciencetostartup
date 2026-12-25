@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages (arXiv 2505.11475v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: HelpSteer3-Preference (arXiv 2505.11475v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.11475v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.11475v2/"
 ---

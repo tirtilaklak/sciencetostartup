@@ -1,6 +1,6 @@
 ---
 title: "Intent Laundering: AI Safety Datasets Are Not What They Seem (2602.16729v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Intent Laundering: AI Safety Datasets Are Not What They Seem (2602.16729v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.16729v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.16729v3/"
 ---

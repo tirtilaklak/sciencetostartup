@@ -1,6 +1,6 @@
 ---
 title: "A General Theoretical Paradigm to Understand Learning from Human Preferences (arXiv 2310.12036v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: IPO is an identity-mapping special case of ΨPO that learns directly from preferences without a reward-modeling stage or the Bradley-Terry…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.12036v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.12036v1/"
 last-updated: "2026-11-10"

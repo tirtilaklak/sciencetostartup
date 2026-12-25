@@ -1,6 +1,6 @@
 ---
 title: "WPO: Enhancing RLHF with Weighted Preference Optimization"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WPO: The conceptual WPO preference-labeling construction assumes there are no conflicting pairwise preferences for a prompt."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.11827/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.11827/"
 last-updated: "2026-11-10"

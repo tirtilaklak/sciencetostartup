@@ -1,6 +1,6 @@
 ---
 title: "KTO: Model Alignment as Prospect Theoretic Optimization (arXiv 2402.01306v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "KTO (arXiv 2402.01306v1): KTO directly uses a binary signal indicating whether a given output is desirable or undesirable for its input, instead…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.01306v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.01306v1/"
 last-updated: "2026-11-10"

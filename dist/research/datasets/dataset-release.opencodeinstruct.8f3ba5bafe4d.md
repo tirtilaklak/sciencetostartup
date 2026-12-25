@@ -1,6 +1,6 @@
 ---
 title: "OpenCodeInstruct documentation snapshot nvidia/OpenCodeInstruct @ 8f3ba5bafe4d"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The OpenCodeInstruct card characterizes both data collection and labeling as automated/synthetic."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.opencodeinstruct.8f3ba5bafe4d/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.opencodeinstruct.8f3ba5bafe4d/"
 last-updated: "2026-11-10"

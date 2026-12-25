@@ -1,6 +1,6 @@
 ---
 title: "LMSYS-Chat-1M"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "LMSYS-Chat-1M logs conversations from the Vicuna demo and Chatbot Arena between April and August 2023."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.lmsys-chat-1m/"
 url: "https://sciencetostartup.com/research/datasets/dataset.lmsys-chat-1m/"
 last-updated: "2026-11-10"

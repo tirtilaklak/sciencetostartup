@@ -1,6 +1,6 @@
 ---
 title: "MuSiQue"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MuSiQue README says its questions are composed from SQuAD, T-REx, Natural Questions, MLQA and Zero Shot RE seed questions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.musique/"
 url: "https://sciencetostartup.com/research/datasets/dataset.musique/"
 last-updated: "2026-11-10"

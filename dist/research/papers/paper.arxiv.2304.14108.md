@@ -1,6 +1,6 @@
 ---
 title: "DataComp: In search of the next generation of multimodal datasets"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DataComp’s filtering track fixes the candidate pool and training compute by total samples seen while allowing the filtered dataset size to vary; it also…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.14108/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.14108/"
 last-updated: "2026-11-10"

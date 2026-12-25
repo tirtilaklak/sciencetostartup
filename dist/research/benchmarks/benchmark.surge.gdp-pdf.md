@@ -1,6 +1,6 @@
 ---
 title: "surge gdp-pdf"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge gdp-pdf: GDP.pdf’s v3 paper sources expert tasks from real work, rejects questions answerable from priors or ambiguous private context, and retains…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.gdp-pdf/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.gdp-pdf/"
 last-updated: "2026-11-12"

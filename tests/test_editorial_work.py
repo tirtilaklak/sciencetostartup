@@ -148,8 +148,11 @@ class EditorialWorkTests(unittest.TestCase):
         attempts = row["editorial_review"]["receipts"]
         earlier = [attempt for attempt in attempts if attempt["checked_on"] < "2026-11-22"]
         self.assertEqual(earlier[-1]["result"], "unreadable_shell")
-        self.assertTrue(all(not attempt["approved"] for attempt in attempts))
-        self.assertNotIn("approved_terms_receipt_id", row["editorial_review"])
+        self.assertTrue(all(not attempt["approved"] for attempt in attempts if attempt["checked_on"] < "2026-12-25"))
+        approved = [attempt for attempt in attempts if attempt["approved"]]
+        self.assertEqual([(attempt["checked_on"], attempt["scope"], attempt["result"]) for attempt in approved],
+                         [("2026-12-25", "key_terms", "readable")])
+        self.assertEqual(row["editorial_review"]["approved_terms_receipt_id"], approved[0]["id"])
         self.assertEqual(row["status"], "program")
         self.assertEqual(row["last_link_check"]["date"], "2026-10-28")
 
@@ -335,11 +338,17 @@ class EditorialWorkTests(unittest.TestCase):
             "technical-recruiter": "$150,000–$230,000",
         }
         source_suffix = ".board-reconciliation-ashby-2026-11-22"
+        security = "senior-software-engineer-security-infrastructure"
+        # The security role was read again on 25 December; its November pay review is kept in the correction history.
+        november_pay = {row["id"]: row["field_reviews"]["pay"] for row in self.routes.values()}
+        november_pay["afterquery.work." + security] = next(
+            c for c in self.routes["afterquery.work." + security]["editorial_review"]["correction_history"]
+            if c["id"].endswith(".source-review-2026-12-25"))["previous_values"]["field_reviews"]["pay"]
         rows = {
             row["id"].removeprefix("afterquery.work."): row
             for row in self.routes.values()
             if row["company_id"] == "afterquery" and
-            row["id"] + source_suffix in row["field_reviews"]["pay"]["source_ids"]
+            row["id"] + source_suffix in november_pay[row["id"]]["source_ids"]
         }
         self.assertEqual(rows.keys(), fixed_salary.keys() | {"engagement-manager"})
         for slug, row in rows.items():
@@ -352,8 +361,9 @@ class EditorialWorkTests(unittest.TestCase):
                 period_evidence = ("USD one-year Salary range" if slug == "engagement-manager"
                                    else "Salary component with interval 1 YEAR and currency USD")
                 self.assertTrue(any(period_evidence in item for item in receipt["evidence"]))
-                pay_review = row["field_reviews"]["pay"]
+                pay_review = november_pay[row["id"]]
                 self.assertEqual((pay_review["basis"], pay_review["reviewed_on"]), ("direct_source", "2026-11-22"))
+                self.assertEqual(row["field_reviews"]["pay"]["reviewed_on"], "2026-12-25" if slug == security else "2026-11-22")
                 correction = next(c for c in review["correction_history"]
                                   if c["id"] == row["id"] + ".board-reconciliation-correction-2026-11-22")
                 self.assertEqual(correction["previous_values"]["pay_terms"]["unit"], "undisclosed")
@@ -409,7 +419,7 @@ class EditorialWorkTests(unittest.TestCase):
         self.assertEqual(row["editorial_review"]["receipts"][:-1], previous)
         self.assertEqual(row["editorial_review"]["approved_terms_receipt_id"], old_terms_id)
         terms = next(r for r in row["editorial_review"]["receipts"] if r["id"] == old_terms_id)
-        self.assertEqual(terms["checked_on"], "2026-11-08")
+        self.assertEqual(terms["checked_on"], "2026-12-25")
         self.assertEqual(set(terms["reviewed_fields"]), FIELD_NAMES)
         for field in FIELD_NAMES - {"pay"}:
             self.assertEqual(row["field_reviews"][field], self.routes[row["id"]]["field_reviews"][field])

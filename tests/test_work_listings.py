@@ -64,6 +64,7 @@ assert.deepEqual(pay('monthly').sort(),routes.filter(r=>r.pay_terms.unit==='mont
 assert.deepEqual(pay('yearly').sort(),routes.filter(r=>r.pay_terms.unit==='year').map(r=>r.id).sort());
 for(const v of ['task','hourly','monthly','yearly'])assert.ok(pay(v).length>0,'fixture lost '+v+' pay');
 assert.equal(pay('numeric').length+pay('undisclosed').length,routes.length);
+assert.deepEqual(pay('numeric').sort(),routes.filter(r=>r.numeric_pay||r.pay_indicator).map(r=>r.id).sort());
 // Arrangements can overlap when a source supports more than one; unknown stays distinct.
 const where=v=>{run(`resetWorkFilters();state.workEligibility=${JSON.stringify(v)}`);return ids('filteredWork().map(r=>r.id)');};
 assert.deepEqual([...new Set([...where('remote'),...where('onsite'),...where('varies')])].sort(),routes.map(r=>r.id).sort());
@@ -79,10 +80,11 @@ assert.ok(search('beginner').includes('rws_trainai.work.community'));
 assert.ok(search('no experience').includes('rws_trainai.work.community'));
 assert.ok(search('code').length>0&&search('data labeling').length>0);
 assert.deepEqual(search('  AIXI \t'),search('AIXI'));assert.ok(search('AIXI').every(id=>byId[id].company_id==='aixi'));
-assert.equal(search('india').length,0);
-run(`resetWorkFilters();state.workQuery='india';renderWork()`);
+assert.deepEqual(search('india'),['handshake_ai.work.ai-program'],'a country the listing names is found');
+assert.equal(search('kenya').length,0);
+run(`resetWorkFilters();state.workQuery='kenya';renderWork()`);
 const html=node('work-cards').innerHTML;
-assert.ok(html.includes('No listing mentions “india”')&&html.includes('data-work-clear="search"'));
+assert.ok(html.includes('No listing mentions “kenya”')&&html.includes('data-work-clear="search"'));
 const suggestions=ids("w4DiscoveryGroups(workRouteRows()).programs.filter(route=>W4_PROJECT_RULES.test(route.geography||'')).map(route=>route.id)");
 assert.ok(suggestions.length>0,'the reviewed data includes networks with project-specific location rules');
 assert.deepEqual([...html.matchAll(/data-work-suggestion="([^"]+)"/g)].map(match=>match[1]),suggestions);

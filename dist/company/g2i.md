@@ -3,7 +3,7 @@ title: "G2i"
 description: "G2i supplies experienced engineers who build AI practice tasks and training data. Their work also includes AI testing."
 canonical: "https://sciencetostartup.com/company/g2i/"
 url: "https://sciencetostartup.com/company/g2i/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # G2i
@@ -92,7 +92,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **AI training engineering roles**Pay: Set by engagement. Where: Remote · country rules vary by project. Page checked 28 Oct 2026Talent page FAQ: $50–$200+/hour across projects; hero advertises $75–200/hour.Expert network or program · Contract workFlexible; specific commitment varies by roleExperienced software developers; no prior AI/annotation required; countries supported through Deel; vetting may include take-home task · Vetted independent contractor; engagement through Deel.
+- **AI training engineering roles**Pay: Set by engagement. Where: Remote · country rules vary by project. Terms checked 25 Dec 2026Talent page FAQ: $50–$200+/hour across projects; another section advertises $75–200/hour.Expert network or program · Contract workFlexible; specific commitment varies by roleExperienced software developers; no prior AI/annotation required; countries supported through Deel; vetting may include take-home task · Vetted independent contractor; engagement through Deel.
 
   **Terms & sources**
 
@@ -100,11 +100,11 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Roster admission does not guarantee work.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Source evidence recorded (pay, requirements, commitment and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (duration)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to G2i’s job board. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. The FAQ gives $50–$200+ an hour. Another section gives $75–$200. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote, in countries where Deel is available. G2i hires through Deel. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Experienced software developers. No AI experience needed. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Some projects are flexible. Two roles on the page are full-time. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. A short vetting process that may include a take-home task. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [For Talent](https://www.g2i.ai/for-talent)G2i · Recorded 12 Oct 2026AI training engineering roles · G2i · Recorded 14 Oct 2026Official listing checked 28 October 2026 · g2i · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment, assessment
+  - [For Talent](https://www.g2i.ai/for-talent)G2i · Recorded 12 Oct 2026AI training engineering roles · G2i · Recorded 14 Oct 2026Official listing checked 28 October 2026 · g2i · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, assessmentFor Talent · G2i · Recorded 25 Dec 2026 · Source for all terms
 
   [View program](https://www.g2i.ai/for-talent)
 

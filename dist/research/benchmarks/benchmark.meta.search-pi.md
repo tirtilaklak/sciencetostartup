@@ -1,6 +1,6 @@
 ---
 title: "Search-PI"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Search-PI: Meta states that Search-PI Complex was developed with Trajectory Labs, which pre-generated injections using its proprietary attacker…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.meta.search-pi/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.meta.search-pi/"
 last-updated: "2026-11-12"

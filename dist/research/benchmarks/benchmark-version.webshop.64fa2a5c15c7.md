@@ -1,6 +1,6 @@
 ---
 title: "WebShop documentation snapshot princeton-nlp/WebShop @ 64fa2a5c15c7"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: WebShop defaults to loading 1,000 products for preview and documents changing paths to load all products."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.webshop.64fa2a5c15c7/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.webshop.64fa2a5c15c7/"
 last-updated: "2026-11-10"

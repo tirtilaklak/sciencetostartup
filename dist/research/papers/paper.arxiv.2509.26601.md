@@ -1,6 +1,6 @@
 ---
 title: "MENLO: From Preferences to Proficiency -- Evaluating and Modeling Native-like Quality Across 47 Languages"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MENLO: Each generated response pair is shown in randomized order and rated by at least three annotators."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2509.26601/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2509.26601/"
 last-updated: "2026-11-10"

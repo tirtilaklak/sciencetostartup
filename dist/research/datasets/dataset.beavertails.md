@@ -1,6 +1,6 @@
 ---
 title: "BeaverTails"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "BeaverTails: The captured BeaverTails card defines 14 harm categories."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.beavertails/"
 url: "https://sciencetostartup.com/research/datasets/dataset.beavertails/"
 last-updated: "2026-11-10"

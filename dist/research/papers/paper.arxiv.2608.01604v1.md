@@ -1,6 +1,6 @@
 ---
 title: "Post-Training on Office Work Improves Software Engineering: A Behavioral Account of Cross-Domain Transfer (2608.01604v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Post-Training on Office Work Improves Software Engineering (2608.01604v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.01604v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.01604v1/"
 ---

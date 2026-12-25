@@ -1,6 +1,6 @@
 ---
 title: "quesma babaisbench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "quesma babaisbench: The Baba Is Harbor README warns that oracle move strings are public and the game predates model training cutoffs, and distinguishes…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.babaisbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.babaisbench/"
 last-updated: "2026-11-12"

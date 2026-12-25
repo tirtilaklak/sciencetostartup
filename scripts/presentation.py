@@ -10,6 +10,7 @@ import stat
 import unicodedata
 import uuid
 from decimal import Decimal, ROUND_HALF_UP
+from html import unescape
 from pathlib import Path
 
 
@@ -538,6 +539,48 @@ def company_search_aliases(company_id, aliases=()):
     return list(dict.fromkeys([*aliases, *recorded_names]))
 
 
+# Words readers and clients type for pages whose titles use others. Each page covers its words.
+GUIDE_SEARCH_ALIASES = {
+    "/daily/": ("Newsletter", "RSS", "RSS feed"),
+    "/consulting/": ("Consulting", "AI consulting", "Consulting services", "Consultant", "Services", "Hire",
+                     "AI Acceptance Review", "Pricing", "Fees"),
+    "/consulting/product-engineering/": ("Custom software",),
+    "/consulting/systems-integration/": ("Systems integration",),
+    "/consulting/cloud-modernization/": ("Cloud modernization",),
+    "/consulting/managed-services/": ("Managed services",),
+    "/consulting/delivery-leadership/": ("Delivery leadership",),
+    "/consulting/ai-readiness/": ("AI strategy & readiness",),
+    "/consulting/rlhf/": ("AI evaluation & RLHF",),
+    "/method/": ("About us", "Musa Ozdem", "Publisher", "Disclosures"),
+    "/contact/": ("Contact us", "Email"),
+    "/privacy/": ("Privacy policy",),
+}
+
+
+def publisher_search_rows(research, reader_pages):
+    """Consulting, About, Contact and Privacy, named and described by the pages themselves."""
+    from static_pages import CONSULTING_PAGES, SUFFIX, reader_information, render_method
+
+    found = [("consulting", name, title, summary) for name, (title, summary) in CONSULTING_PAGES.items()]
+    pages = {"method": render_method(research, {}, research.as_of)}
+    # Contact and Privacy are published with the research, never with a fixture dataset.
+    if reader_pages:
+        pages.update(reader_information(research, research.as_of))
+    for name, page in pages.items():
+        title = unescape(re.search(r"<title>(.*?)</title>", page)[1]).removesuffix(SUFFIX)
+        summary = unescape(re.search(r'<meta name="description" content="(.*?)">', page)[1])
+        found.append(("site", name, title, summary))
+    return [{"id": name, "name": title, "summary": summary, "group": group, "products": [],
+             "aliases": list(GUIDE_SEARCH_ALIASES.get(f"/{name}/", ())), "href": f"/{name}/"}
+            for group, name, title, summary in found]
+
+
+def explore_site_pages(rows):
+    """The same pages for Explore's own search box. Explore already has an About view, so it keeps that one."""
+    return [{"url": row["href"], "title": row["name"], "summary": row["summary"], "kind": "site", "aliases": row["aliases"]}
+            for row in rows if row["href"] != "/method/"]
+
+
 EDITORIAL_RUNTIME_FIELDS = frozenset({'company_id', 'summary', 'primary_offering',
                                      'capability_tags', 'product_media'})
 
@@ -575,12 +618,14 @@ def work_native_selection(work, companies):
     from static_pages import work_approved_terms_receipt
 
     fields = ("id", "company_id", "role", "route_kind", "engagement_type", "status", "group", "ai_data_work",
-              "arrangements", "geography", "numeric_pay", "pay_label", "pay_basis", "terms_checked_on",
+              "arrangements", "geography", "numeric_pay", "pay_indicator", "pay_label", "pay_basis", "terms_checked_on",
               "reviewed_on", "availability_checked_on")
     rows = []
     for route in work.get("routes", []):
         row = {key: value for key, value in route.items() if key in fields}
         row["company_name"] = companies.get(route["company_id"], {}).get("name") or route["company_id"]
+        if aliases := companies.get(route["company_id"], {}).get("aliases"):
+            row["company_aliases"] = aliases
         row["searchText"] = work_search_text(route, companies)
         row["uncertain"] = work_uncertain(route)
         for key, keys in (("pay_terms", ("unit", "currency", "hourly_comparable")),
@@ -748,10 +793,11 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
                    publicationAsOf=release.get("publication_as_of", release.get("published_at", "2026-11-08T20:30:00Z")))
     summary["workResults"] = write_asset(destination, "work-results", dict(identity, routes=work_export_rows(sidecars["WORK_ROUTES"], research)))
     search_rows = []
+    listed = {route["company_id"] for route in sidecars["WORK_ROUTES"].get("routes", [])}
     for company in data["companies"]:
         entry = next((e for e in sidecars["EDITORIAL"]["entries"] if e["company_id"] == company["id"]), {})
         products = next((e.get("products", []) for e in sidecars["PROFILE_CONTENT"]["entries"] if e["company_id"] == company["id"]), [])
-        search_rows.append({"id": company["id"], "name": company["name"], "summary": entry.get("summary", company.get("description", "")), "group": entry.get("primary_offering", ""), "products": [value for p in products for value in [p["name"], p.get("description", ""), *p.get("aliases", [])] if value], "aliases": company_search_aliases(company["id"], company.get("aliases", [])), "href": "/company/" + company["id"] + "/"})
+        search_rows.append({"id": company["id"], "name": company["name"], "summary": entry.get("summary", company.get("description", "")), "group": entry.get("primary_offering", ""), "products": [value for p in products for value in [p["name"], p.get("description", ""), *p.get("aliases", [])] if value], "aliases": company_search_aliases(company["id"], company.get("aliases", [])), "paidWork": company["id"] in listed, "href": "/company/" + company["id"] + "/"})
     from daily_scan import daily_search_entries, daily_search_scope
     market_search_entry = {
         "id": "market-revenue", "title": "Revenue & growth", "kind": "market", "url": "/explore/#business-health",
@@ -774,7 +820,10 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
         for key in ("identifiers", "recordKind", "aliases"):
             if entry.get(key):
                 row[key] = entry[key]
+        if entry["url"] in GUIDE_SEARCH_ALIASES:
+            row["aliases"] = [*row.get("aliases", []), *GUIDE_SEARCH_ALIASES[entry["url"]]]
         search_rows.append(row)
+    publisher_rows = publisher_search_rows(research, bool(sidecars.get("RESEARCH_SEARCH")))
     search_rows.extend([
         {"id": "company-directory", "name": "Companies",
          "summary": "Browse AI data company profiles by name or business group.",
@@ -789,6 +838,7 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
          "aliases": ["Compare", "Company comparison", "Company comparisons", "Shortlist",
                      "Company shortlist", "Compare AI data companies"],
          "href": "/explore/#compare"},
+        *publisher_rows,
     ])
     summary["homeSearch"] = write_asset(destination, "search", dict(identity, entries=search_rows, workTitles=work_titles))
     company_map = {company["id"]: company for company in data["companies"]}
@@ -801,7 +851,7 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
         company_search[cid] = " ".join(str(value) for value in values if value).lower()
     summary["fullSearch"] = write_asset(destination, "full-search", dict(identity, data={"dataset_version": data["dataset_version"]}, companySearch=company_search,
                                                                      profileProducts=rooted_assets(current_products), editorialReadouts=copy.deepcopy(data["editorial_readouts"]),
-                                                                     researchSearchEntries=public_search_entries, workTitles=work_titles,
+                                                                     researchSearchEntries=public_search_entries, sitePages=explore_site_pages(publisher_rows), workTitles=work_titles,
                                                                      workSearch={route["id"]: work_search_text(route, company_map) for route in sidecars["WORK_ROUTES"]["routes"]}))
     source_updates = sidecars["SOURCE_UPDATES"]
     app_source_updates = {key: value for key, value in source_updates.items() if key != "source_locations"} if source_updates else None

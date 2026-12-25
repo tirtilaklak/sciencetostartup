@@ -3,7 +3,7 @@ title: "RWS / TrainAI"
 description: "RWS / TrainAI prepares AI training data in many languages. Specialists also review AI answers and test systems for harmful behavior."
 canonical: "https://sciencetostartup.com/company/rws_trainai/"
 url: "https://sciencetostartup.com/company/rws_trainai/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # RWS / TrainAI
@@ -114,7 +114,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **TrainAI community**Pay: Task-specific fees. Where: Remote · country rules vary by project. Page checked 14 Oct 2026Expert network or program · Contract workRemote, part-time and flexible; assignments depend on fit18+; no experience needed for entry; Windows/Mac computer, Chrome and high-speed internet; project-specific qualifications · Project qualification and training; joining is free.
+- **TrainAI community**Pay: Task-specific fees. Where: Remote · country rules vary by project. Terms checked 25 Dec 2026Expert network or program · Contract workRemote, part-time and flexible; assignments depend on fit18+; no experience needed for entry; Windows/Mac computer, Chrome and high-speed internet; project-specific qualifications · Project qualification and training; joining is free.
 
   **Terms & sources**
 
@@ -122,11 +122,11 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Allocation and pay depend on the project; payment via PayPal or bank.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Source evidence recorded (pay, requirements and commitment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to open opportunities. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. RWS pays for each completed task and gives the amount in advance. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. (location)Reviewed 25 Dec 2026 · Source evidence recorded. At least 18. You need no experience, and joining is free. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Part-time, when you choose. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. Training and tests give access to more projects. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [TrainAI community](https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/)RWS · Recorded 12 Oct 2026TrainAI community · RWS / TrainAI · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  - [TrainAI community](https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/)RWS · Recorded 12 Oct 2026TrainAI community · RWS / TrainAI · Recorded 14 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentTrainAI community · RWS · Recorded 25 Dec 2026 · Source for all terms
 
   [View program](https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/)
 

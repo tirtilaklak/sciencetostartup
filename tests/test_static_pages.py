@@ -164,6 +164,8 @@ class StaticPageTests(unittest.TestCase):
         cls.editorial = {e["company_id"]: e for e in json.loads((ROOT / "data/editorial.json").read_text())["entries"]}
         current_path = ROOT / "data/current-companies.json"
         cls.current_companies = json.loads(current_path.read_text()) if current_path.exists() else {"entries": []}
+        # The directory also lists the 36 research profiles outside both sets.
+        cls.directory_count = len(cls.companies) + len(cls.current_companies["entries"]) + 36
         profiles = json.loads((ROOT / "data/profile-content.json").read_text())["entries"]
         overlay = ROOT / "data/profile-afterquery.json"
         if overlay.exists(): profiles = [e for e in profiles if e["company_id"] != "afterquery"] + [json.loads(overlay.read_text())]
@@ -342,8 +344,11 @@ class StaticPageTests(unittest.TestCase):
                     self.assertEqual(html.count('id="founder-experience"'), 1)
                     self.assertIn('>Team experience</h2>', html)
                     self.assertNotIn('>Founder experience</h2>', html)
-            elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
+            elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/'):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
+            elif loc == ORIGIN + '/privacy/':
+                self.assertEqual(lastmod, sp.PRIVACY_REVISED)
+                self.assertIn(f'"dateModified":"{lastmod}"', (self.dist / 'privacy/index.html').read_text())
             else:
                 self.assertLessEqual(lastmod, newest, loc)
         self.assertEqual(lastmods[ORIGIN + "/"], home_modified)
@@ -380,6 +385,48 @@ class StaticPageTests(unittest.TestCase):
                 self.assertIn(js, [script.get('src') for script in facts.scripts])
                 self.assertTrue((self.dist / css.lstrip('/')).is_file())
                 self.assertTrue((self.dist / js.lstrip('/')).is_file())
+                fonts = ['/assets/fonts/instrument-serif-regular.woff2']
+                if not legacy: fonts.append('/assets/fonts/instrument-serif-italic.woff2')
+                preloads = [link for link in facts.links if link.get('rel') == 'preload']
+                self.assertEqual([link['href'] for link in preloads], fonts)
+                for link in preloads:
+                    self.assertEqual((link['as'], link['type']), ('font', 'font/woff2'))
+                    self.assertIn('crossorigin', link)
+                    self.assertTrue((self.dist / link['href'].lstrip('/')).is_file())
+
+    def test_consulting_pages_share_their_own_picture(self):
+        alt = 'ScienceToStartup consulting: AI implementation and workflow automation.'
+        for route in CONSULTING_PAGES:
+            with self.subTest(route=route):
+                meta = PageFacts((self.dist / route.strip('/') / 'index.html').read_text()).meta
+                self.assertEqual(meta['og:image'], ORIGIN + '/assets/share/consulting-1200x630.png')
+                self.assertEqual((meta['og:image:type'], meta['og:image:width'], meta['og:image:height']), ('image/png', '1200', '630'))
+                self.assertEqual(meta['twitter:card'], 'summary_large_image')
+                self.assertEqual((meta['og:image:alt'], meta['twitter:image:alt']), (alt, alt))
+
+    def test_consulting_fallback_faces_are_scaled_to_the_headline_font(self):
+        """A fallback face takes the ascent (990) and descent (310) of Instrument Serif's 1,000-unit em, so its lines are as tall."""
+        faces = {}
+        for name in ('consulting.css', 'consulting-services.css'):
+            css = (ROOT / 'web' / name).read_text()
+            self.assertIn('--print-display: "Instrument Serif", "Instrument Georgia", "Instrument Noto", "Instrument Times", Georgia, serif;', css)
+            faces[name] = {}
+            for block in re.findall(r'@font-face \{(.*?)\}', css, re.S):
+                rules = dict(re.findall(r'([a-z-]+): ([^;]+);', block))
+                if 'local(' not in rules['src']: continue
+                face = (rules['font-family'].strip('"'), rules.get('font-style', 'normal'))
+                scale, ascent, descent = (float(rules[key].rstrip('%')) for key in ('size-adjust', 'ascent-override', 'descent-override'))
+                self.assertAlmostEqual(scale * ascent / 100, 99, delta=.05, msg=(name, face))
+                self.assertAlmostEqual(scale * descent / 100, 31, delta=.05, msg=(name, face))
+                self.assertEqual(rules['line-gap-override'], '0%', (name, face))
+                faces[name][face] = (rules['src'], scale)
+        families = ('Instrument Georgia', 'Instrument Noto', 'Instrument Times')
+        single_headlines = {('Instrument Georgia Wide', 'italic'), ('Instrument Times Narrow', 'italic'), ('Instrument Times Readiness', 'normal'), ('Instrument Times Readiness', 'italic')}
+        self.assertEqual(set(faces['consulting-services.css']), {(family, style) for family in families for style in ('normal', 'italic')} | single_headlines)
+        self.assertEqual(faces['consulting.css'], {face: value for face, value in faces['consulting-services.css'].items() if face[1] == 'normal' and face not in single_headlines})
+        sources = ' '.join(source for source, _ in faces['consulting-services.css'].values())
+        for font in ('Georgia', 'Georgia Italic', 'Noto Serif', 'Noto Serif Italic', 'Times New Roman', 'Times New Roman Italic', 'Liberation Serif', 'Liberation Serif Italic'):
+            self.assertIn(f'local("{font}")', sources)
 
     def test_rlhf_page_keeps_the_original_downloads(self):
         page = self.dist / CONSULTING_RLHF.lstrip('/') / 'index.html'
@@ -407,8 +454,13 @@ class StaticPageTests(unittest.TestCase):
             self.assertIn(f'<h2 id="{slug}" tabindex="-1">{labels.get(group, group).replace("&", "&amp;")}</h2>', text)
             self.assertIn(f'<section class="directory-section" data-group="{slug}">', text)
         nonprofits = sum(1 for e in self.editorial.values() if e["primary_offering"] == "Nonprofit research")
-        total = len(self.companies) + len(self.current_companies["entries"])
-        self.assertIn(f"{sp.count_word(nonprofits)} of the {total} companies are nonprofit research groups.", text)
+        cards = re.findall(r'<li class="directory-company" data-company="([^"]+)"', text)
+        self.assertCountEqual(cards, [page.parent.name for page in (self.dist / "company").glob("*/index.html")])
+        self.assertEqual(len(cards), self.directory_count)
+        self.assertIn(f"{sp.count_word(nonprofits)} of the {len(cards)} companies are nonprofit research groups.", text)
+        self.assertIn(f'aria-live="polite">{len(cards)} companies</p>', text)
+        self.assertIn(f'<strong data-count="companies">{len(cards)}</strong>', (self.dist / "index.html").read_text())
+        self.assertIn(f"profiles of all {len(cards)} companies", (self.dist / "404.html").read_text())
 
     def test_index_states_coverage_limits(self):
         text = (self.dist / "companies/index.html").read_text()
@@ -432,8 +484,9 @@ class StaticPageTests(unittest.TestCase):
             for source in addition["sources"]:
                 self.assertIn(f'href="{html.escape(source["url"], quote=True)}"', card)
         missing = re.search(r"Firms not yet listed in this directory include ([^<]+)", text).group(1)
-        remaining = [name for name in sp.NOT_YET_PROFILED if not any(name.casefold() in entry["name"].casefold().split(" / ") for entry in self.current_companies["entries"])]
-        self.assertEqual(missing, sp.join_words(remaining) + ".")
+        self.assertEqual(missing, "Uber AI Solutions.")
+        listed = {part for name in re.findall(r' data-search-name="([^"]+)"', text) for part in html.unescape(name).casefold().split(" / ")}
+        self.assertFalse(listed & {name.casefold() for name in sp.NOT_YET_PROFILED})
         footer = self.footer(self.dist / "companies/index.html")
         self.assertIn("Company names and logos belong to their owners and identify them here.", footer)
         self.assertIn('<summary>Credits</summary>', footer)
@@ -506,6 +559,8 @@ class StaticPageTests(unittest.TestCase):
             self.assertIn(sp.PUBLISHER_NAME, text, path)
             self.assertIn(f'<a href="{ORIGIN}/method/#disclosures">Disclosures</a>', footer, path)
             self.assertIn(f'<a href="{ORIGIN}/method/#corrections">Corrections</a>', footer, path)
+            self.assertIn('<a class="ext" href="https://www.linkedin.com/company/sciencetostartup">LinkedIn</a>', footer, path)
+            self.assertIn(f'<a href="{ORIGIN}/daily/feed.xml" aria-label="RSS feed for the Daily scan">RSS</a>', footer, path)
         self.assertIn(sp.DISCLOSURE, html.unescape(re.sub(r"<[^>]+>", "", method_about)))
 
     def test_head_tags_make_every_page_share_ready(self):
@@ -531,10 +586,11 @@ class StaticPageTests(unittest.TestCase):
             self.assertEqual(meta["og:image:alt"], sp.SHARE_ALT, label)
 
     def test_share_image_and_icons_are_the_right_files(self):
-        image = (self.dist / sp.SHARE_IMAGE.replace(ORIGIN + "/", "")).read_bytes()
-        self.assertEqual(image[:8], b"\x89PNG\r\n\x1a\n")
-        self.assertEqual(png_size(image), (1200, 630))
-        self.assertLess(len(image), 100_000)
+        for url in (sp.SHARE_IMAGE, sp.CONSULTING_SHARE_IMAGE):
+            image = (self.dist / url.replace(ORIGIN + "/", "")).read_bytes()
+            self.assertEqual(image[:8], b"\x89PNG\r\n\x1a\n", url)
+            self.assertEqual(png_size(image), (1200, 630), url)
+            self.assertLess(len(image), 100_000, url)
         self.assertFalse((self.dist / "assets/og").exists(), "the older share card with a typed company count is gone")
         self.assertFalse((self.dist / "assets/icon-192.png").exists())
         self.assertTrue((self.dist / "assets/favicon.svg").read_text().lstrip().startswith("<svg"))
@@ -561,8 +617,7 @@ class StaticPageTests(unittest.TestCase):
         nodes = ld_nodes(head)
         website = next(node for node in nodes if node.get("@type") == "WebSite")
         self.assertEqual((website["@type"], website["@id"], website["url"], website["name"]), ("WebSite", ORIGIN + "/#website", ORIGIN + "/", "ScienceToStartup"))
-        current_count = len(self.companies) + len(self.current_companies["entries"])
-        self.assertIn(f"{current_count} AI data companies", website["description"])
+        self.assertIn(f"{self.directory_count} AI data companies", website["description"])
         # One publisher, the Person, defined once on the page; every other node names it by @id.
         people = [node for node in nodes if node.get("@type") == "Person"] + [value for node in nodes for value in node.values() if isinstance(value, dict) and value.get("@type") == "Person"]
         self.assertEqual([(p["@id"], p["name"]) for p in people], [(sp.PUBLISHER["@id"], sp.PUBLISHER_NAME)])
@@ -597,7 +652,7 @@ class StaticPageTests(unittest.TestCase):
 
     def test_manifest_covers_the_static_pages(self):
         manifest = json.loads((self.dist / "manifest.json").read_text())["sha256"]
-        for name in ("sitemap.xml", "companies/index.html", "company/mercor/index.html", "work/index.html", "method/index.html", "404.html", "favicon.ico", "assets/favicon.svg", "assets/favicon-48.png", "assets/apple-touch-icon.png", "assets/share/sciencetostartup-1200x630.png"): self.assertIn(name, manifest)
+        for name in ("sitemap.xml", "companies/index.html", "company/mercor/index.html", "work/index.html", "method/index.html", "404.html", "favicon.ico", "assets/favicon.svg", "assets/favicon-48.png", "assets/apple-touch-icon.png", "assets/share/sciencetostartup-1200x630.png", "assets/share/consulting-1200x630.png"): self.assertIn(name, manifest)
         company_pages = {path.relative_to(self.dist).as_posix()
                          for path in (self.dist / "company").rglob("index.html")}
         self.assertIn("company/afterquery/work-sources/index.html", company_pages)
@@ -1053,7 +1108,9 @@ class StaticPageTests(unittest.TestCase):
             if paid: self.assertEqual(lead, "Pay and availability may have changed. Check the current terms on the company’s website.", cid)
             else: self.assertEqual(lead, "No confirmed paid listing. Career pages and past records appear below.", cid)
         self.assertIn("No confirmed paid listing.", self.pages["quesma"])
-        self.assertIn("Pay not listed. Where:", self.pages["turing"] + self.pages["prolific"])
+        unlisted = {r["company_id"] for r in self.routes if sp.work_primary(r) and sp.work_pay(r) == "Pay not listed"}
+        self.assertTrue(unlisted)
+        for cid in unlisted: self.assertIn("Pay not listed. Where:", self.pages[cid], cid)
 
     def test_native_work_keeps_pay_qualifications_quotes_and_action_context(self):
         def cards(text):

@@ -1,6 +1,6 @@
 ---
 title: "quesma binaryaudit"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "quesma binaryaudit: BinaryAudit’s creator README describes manually inserting artificial backdoors into open-source projects, compiling modified code…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.binaryaudit/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.binaryaudit/"
 last-updated: "2026-11-12"

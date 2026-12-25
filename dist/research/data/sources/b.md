@@ -1,6 +1,6 @@
 ---
 title: "Source ledger · Part 12"
-description: "Source records and retained traceability identifiers for this part of the versioned ledger."
+description: "Source ledger, part 12 of 16: 232 source records with original links and dates, from arXiv, Surge AI, Scale AI, and others."
 canonical: "https://sciencetostartup.com/research/data/sources/b/"
 url: "https://sciencetostartup.com/research/data/sources/b/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "trajectory-indirect-prompt-injection-72"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "trajectory-indirect-prompt-injection-72: The commissioning article identifies Claude Code v2.1.205 and Codex v0.144.5 for the evaluation and warns…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.trajectory-indirect-prompt-injection-72/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.trajectory-indirect-prompt-injection-72/"
 last-updated: "2026-11-12"

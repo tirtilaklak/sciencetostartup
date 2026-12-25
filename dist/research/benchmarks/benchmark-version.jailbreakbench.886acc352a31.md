@@ -1,6 +1,6 @@
 ---
 title: "JailbreakBench documentation snapshot JailbreakBench/JBB-Behaviors @ 886acc352a31"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The pinned JBB-Behaviors card says the dataset, like the code, is released under MIT."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.jailbreakbench.886acc352a31/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.jailbreakbench.886acc352a31/"
 last-updated: "2026-11-10"

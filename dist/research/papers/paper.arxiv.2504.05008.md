@@ -1,6 +1,6 @@
 ---
 title: "Voices of Freelance Professional Writers on AI: Limitations, Expectations, and Fears"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Voices of Freelance Professional Writers on AI: The authors caution that a single-platform, geographically uneven sample and only 36 behavioral…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.05008/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.05008/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2504.05008
 Permanent record ID: [mandatory2.claim.arxiv.2504.05008.limitation](https://sciencetostartup.com/research/data/assertions/c/#assertion-mandatory2.claim.arxiv.2504.05008.limitation)
 
 - Applies to the pinned primary version 2504.05008v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2504.05008
 Permanent record ID: [mandatory2.claim.arxiv.2504.05008.method](https://sciencetostartup.com/research/data/assertions/a/#assertion-mandatory2.claim.arxiv.2504.05008.method)
 
 - Applies to the pinned primary version 2504.05008v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2504.05008
 Permanent record ID: [mandatory2.claim.arxiv.2504.05008.provenance](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory2.claim.arxiv.2504.05008.provenance)
 
 - Applies to the pinned primary version 2504.05008v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2504.05008
 Permanent record ID: [mandatory2.claim.arxiv.2504.05008.result](https://sciencetostartup.com/research/data/assertions/a/#assertion-mandatory2.claim.arxiv.2504.05008.result)
 
 - Applies to the pinned primary version 2504.05008v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

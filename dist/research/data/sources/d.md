@@ -1,6 +1,6 @@
 ---
 title: "Source ledger · Part 14"
-description: "Source records and retained traceability identifiers for this part of the versioned ledger."
+description: "Source ledger, part 14 of 16: 192 source records with original links and dates, from arXiv, Surge AI, Appen Limited, and others."
 canonical: "https://sciencetostartup.com/research/data/sources/d/"
 url: "https://sciencetostartup.com/research/data/sources/d/"
 last-updated: "2026-11-12"

@@ -3,7 +3,7 @@ title: "Managed services and continuous improvement"
 description: "Get ongoing engineering support for a defined system. Agree on maintenance and monitoring and decide who owns an incident."
 canonical: "https://sciencetostartup.com/consulting/managed-services/"
 url: "https://sciencetostartup.com/consulting/managed-services/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # Managed services and *continuous improvement*

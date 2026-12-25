@@ -1,6 +1,6 @@
 ---
 title: "AgentBench initial eight-environment benchmark described in arXiv 2308.03688v1"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: For the Mind2Web browsing component, the reported primary metric is step success from element/action matching rather than whole-task…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.agentbench.arxiv2308.03688v1/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.agentbench.arxiv2308.03688v1/"
 last-updated: "2026-11-10"

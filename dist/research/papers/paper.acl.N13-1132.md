@@ -1,6 +1,6 @@
 ---
 title: "Learning Whom to Trust with MACE"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Learning Whom to Trust with MACE: The simple categorical model assumes an annotator is correct whenever not spamming and learns spamming biases…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.N13-1132/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.N13-1132/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.acl.N13-1132
 Permanent record ID: [mandatory1.claim.acl.N13-1132.limitation](https://sciencetostartup.com/research/data/assertions/6/#assertion-mandatory1.claim.acl.N13-1132.limitation)
 
 - Applies to the pinned primary version ACL-Anthology-N13-1132-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.acl.N13-1132
 Permanent record ID: [mandatory1.claim.acl.N13-1132.method](https://sciencetostartup.com/research/data/assertions/2/#assertion-mandatory1.claim.acl.N13-1132.method)
 
 - Applies to the pinned primary version ACL-Anthology-N13-1132-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.acl.N13-1132
 Permanent record ID: [mandatory1.claim.acl.N13-1132.provenance](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory1.claim.acl.N13-1132.provenance)
 
 - Applies to the pinned primary version ACL-Anthology-N13-1132-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.acl.N13-1132
 Permanent record ID: [mandatory1.claim.acl.N13-1132.result](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.acl.N13-1132.result)
 
 - Applies to the pinned primary version ACL-Anthology-N13-1132-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

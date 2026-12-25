@@ -1,6 +1,6 @@
 ---
 title: "VLDB 2021 Crowd Science Challenge on Aggregating Crowdsourced Audio Transcriptions"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ROVER aligns submitted word sequences and votes at each token, allowing an output different from every worker submission; RASA and HRRASA instead choose…"
 canonical: "https://sciencetostartup.com/research/papers/paper.ceur.vol2932.invited1/"
 url: "https://sciencetostartup.com/research/papers/paper.ceur.vol2932.invited1/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "nexdata product2145"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "nexdata product2145: Nexdata’s product 2145 page labels the collection as a paid dataset licensed for commercial use and offers sample/quote requests."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.nexdata.product2145/"
 url: "https://sciencetostartup.com/research/datasets/dataset.nexdata.product2145/"
 last-updated: "2026-11-12"

@@ -51,26 +51,16 @@ Announced 25 Nov 2026 · expected operating start in 2027, subject to conditions
 
 Around 3,000 bp finance staff · India, Hungary and Malaysia [\[2\]](https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/)
 
-**Current source receipts**
+**Official sources**
 
 1. [Wipro Named a Leader in Everest Group’s Trust and Safety Services PEAK Matrix® Assessment 2026 for the Second Consecutive Year](https://www.wipro.com/analyst-speak/wipro-named-a-leader-in-everest-groups-trust-and-safety-services-peak-matrix-assessment-2026-for-the-second-consecutive-year/)
 
-   2026 Trust and Safety assessment; quoted analyst description of annotation, RLHF/RLAIF, model quality evaluation and red teaming; Wipro AI & Immersive Operations executive response.
-
-   Observed 17 Nov 2026
-
-   `SHA-256 62f6c48a2d3ae28e0f718b37bda8decf4c049afe2f3cac541e3844f935a15b6f`
+   Wipro · Checked 17 Nov 2026
 2. [Wipro Frequently Asked Questions](https://www.wipro.com/investors/faqs/)
 
-   Corporate Information: What does Wipro do?; When was Wipro incorporated?; Where is Wipro located? Official FAQ confirms global IT, consulting and business process services, Indian incorporation and Bangalore headquarters. Retained literal web-tool excerpt.
+   Wipro · Checked 17 Nov 2026
 
-   Observed 17 Nov 2026
-
-   `SHA-256 011a7ba204d2b212ac024793e7a02006daf8df4d507aabd9f0359b1741290a0a`
-
-Wikipedia revision 2020-12-22T15:13:25Z · Observed 17 Nov 2026
-
-`SHA-256 4c2a534634dfdacef8c07865257dcc42f3bdcc849cafc1280e2f8ea75687efb5`
+Wikipedia revision of 22 Dec 2020 · Checked 17 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

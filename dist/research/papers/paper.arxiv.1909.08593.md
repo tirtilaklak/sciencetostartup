@@ -1,6 +1,6 @@
 ---
 title: "paper.arxiv.1909.08593"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: arXiv 1909.08593"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1909.08593/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1909.08593/"
 ---

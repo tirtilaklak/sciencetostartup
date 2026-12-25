@@ -1,6 +1,6 @@
 ---
 title: "GDP.pdf: Benchmarking Grounded Multimodal Reasoning over Professional PDF Documents"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GDP.pdf: Every retained item was selected because at least two frontier models failed it at collection time. The authors explicitly caution that absolute…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.11192/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.11192/"
 last-updated: "2026-11-11"

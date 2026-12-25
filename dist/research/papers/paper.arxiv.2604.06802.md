@@ -1,6 +1,6 @@
 ---
 title: "Riemann-Bench: A Benchmark for Moonshot Mathematics"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Riemann-Bench: The problems have known solutions and the benchmark is private. The paper distinguishes this from genuinely open-ended mathematical…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.06802/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.06802/"
 last-updated: "2026-11-11"

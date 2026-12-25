@@ -1,6 +1,6 @@
 ---
 title: "CharXiv"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CharXiv: The primary paper and creator releases distinguish CC BY-SA 4.0 questions and answers from Apache 2.0 code, while chart copyright remains…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.charxiv/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.charxiv/"
 last-updated: "2026-11-12"

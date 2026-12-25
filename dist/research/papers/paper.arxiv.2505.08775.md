@@ -1,6 +1,6 @@
 ---
 title: "HealthBench: Evaluating Large Language Models Towards Improved Human Health"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HealthBench: The v1 main text reports that 262 physicians created HealthBench tasks over eleven months, with practice experience in 60 countries and 26…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.08775/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.08775/"
 last-updated: "2026-11-12"

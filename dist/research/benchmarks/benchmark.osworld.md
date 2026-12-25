@@ -1,6 +1,6 @@
 ---
 title: "OSWorld"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OSWorld evaluate() fetches result/expected state and invokes configured metric functions; multiple metrics use configured and/or combination."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.osworld/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.osworld/"
 last-updated: "2026-11-10"

@@ -38,15 +38,18 @@ from public_identity import load_identity, publisher_node
 PUBLIC_IDENTITY = load_identity()
 PUBLISHER_NAME = PUBLIC_IDENTITY["publisher"]["name"]
 CORRECTION_EMAIL = "musa@sciencetostartup.com"
+LINKEDIN_PAGE = "https://www.linkedin.com/company/sciencetostartup"
 DESCRIPTION_LIMIT = 155
 # Search results show about 60 characters of a title, so every title stays under 60.
 TITLE_LIMIT = 59
 METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
-SITE_REVISED = "2026-12-04"
-CONSULTING_REVISED = "2026-12-15"
-CONSULTING_HUB_REVISED = "2026-12-17"
+SITE_REVISED = "2026-12-25"
+# The policy text sets this date, so a change elsewhere on the site doesn't make it look revised.
+PRIVACY_REVISED = "2026-12-04"
+CONSULTING_REVISED = "2026-12-25"
+CONSULTING_HUB_REVISED = "2026-12-25"
 CONSULTING_PAGES = {
     "consulting": (
         "AI implementation and workflow automation",
@@ -101,6 +104,8 @@ NUMBER_WORDS = ("No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Ei
 
 SHARE_IMAGE = f"{ORIGIN}/assets/share/sciencetostartup-1200x630.png"
 SHARE_ALT = "ScienceToStartup, the AI data field guide: the businesses behind AI data. Company profiles and paid work listings, with every figure linked to its source."
+CONSULTING_SHARE_IMAGE = f"{ORIGIN}/assets/share/consulting-1200x630.png"
+CONSULTING_SHARE_ALT = "ScienceToStartup consulting: AI implementation and workflow automation."
 # The icon set web/index.html links: an SVG, a 48 px PNG and an opaque 180 px Apple touch icon. /favicon.ico sits at the root.
 ICON_LINKS = '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">\n<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">\n'
 PUBLISHER = publisher_node(PUBLIC_IDENTITY)
@@ -117,9 +122,15 @@ DISCLOSURE = "The publisher is also proposing an AI research lab, described on t
 WORK_DISCLOSURE = "The publisher has applied for paid work at some profiled companies and is a member of A.Team's talent network."
 # Cloudflare Web Analytics is injected at the edge. Both About texts (web/index.html and /method/) say so in these words.
 VISITS_NOTE = "Visits are counted by Cloudflare Web Analytics, which sets no cookies."
+# The publisher's own words, in the first person. Keep the wording.
+PROFILE = (
+    "I build and evaluate AI systems. My current focus is agent reliability. My recent work includes coding-agent tasks, reproducible evaluation environments, and verifiers. I am interested in long-horizon reasoning, error recovery, and separating model failures from problems in the environment or grader.",
+    "I am also part of an AI Neolab: an independent effort to bring mathematical and engineering talent to the design of better training and evaluation environments.",
+)
+FRAMEWORKS = ("Game theory", "Bayesian reasoning", "Capability approach", "Exploration and exploitation", "Counterfactual analysis", "Cause prioritization", "Expected value")
 COVERAGE = "The guide covers selected companies."
 LOGO_NOTE = "Company names and logos belong to their owners and identify them here."
-NOT_YET_PROFILED = ("Uber AI Solutions", "TELUS Digital", "CloudFactory", "SuperAnnotate", "Encord", "Defined.ai", "LXT", "Welocalize")
+NOT_YET_PROFILED = ("Uber AI Solutions",)
 LINK_STATES = {"not_found": "page unavailable", "gone": "page unavailable", "sign_in": "sign-in required"}
 
 # ---------------------------------------------------------------------------
@@ -1094,12 +1105,15 @@ def disclosure_html():
     return escape(DISCLOSURE).replace("overview page", f'<a href="{ORIGIN}/explore/#venture">overview page</a>', 1)
 
 
-def site_footer(research, note=""):
-    """Keep research release context separate from the historical company snapshot."""
+def site_footer(research, note="", *, follow=True):
+    """Keep research release context separate from the historical company snapshot. `follow` adds LinkedIn and RSS."""
     links = (("About", "/method/#about"), ("Historical company data", "/method/#downloads"),
              ("Research data", "/research/data/"),
              ("Corrections", "/method/#corrections"), ("Disclosures", "/method/#disclosures"))
     nav = "".join(f'<a href="{ORIGIN}{path}">{label}</a>' for label, path in links)
+    if follow:
+        nav += external_link(LINKEDIN_PAGE, "LinkedIn")
+        nav += f'<a href="{ORIGIN}/daily/feed.xml" aria-label="RSS feed for the Daily scan">RSS</a>'
     data = research.data
     version, snapshot = data.get("dataset_version"), data.get("meta", {}).get("as_of")
     release = getattr(research, "research_release_context", None) or {}
@@ -1139,7 +1153,7 @@ def page_node(page_type, title, description, canonical, modified, crumbs, **extr
     return node
 
 
-def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None, *, stylesheet=None):
+def document(research, title, description, canonical, body, structured=None, current=None, state="page", robots="", note="", work_script=None, markdown_url=None, *, stylesheet=None, fonts=(), share_image=SHARE_IMAGE, share_alt=SHARE_ALT):
     """One static page: its head tags, the site header, the body and the footer."""
     head = ['<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="color-scheme" content="light">\n',
             f"<title>{escape(title)}</title>\n<meta name=\"description\" content=\"{escape(description)}\">\n"]
@@ -1156,8 +1170,10 @@ def document(research, title, description, canonical, body, structured=None, cur
     head.append(ICON_LINKS)
     if canonical:
         head.append(f'<meta property="og:type" content="website">\n<meta property="og:title" content="{escape(title)}">\n<meta property="og:description" content="{escape(description)}">\n<meta property="og:url" content="{escape(canonical)}">\n<meta property="og:site_name" content="{SITE_NAME}">\n<meta property="og:locale" content="en_US">\n'
-                    f'<meta property="og:image" content="{SHARE_IMAGE}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{escape(SHARE_ALT)}">\n'
-                    f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{escape(title)}">\n<meta name="twitter:description" content="{escape(description)}">\n<meta name="twitter:image:alt" content="{escape(SHARE_ALT)}">\n')
+                    f'<meta property="og:image" content="{escape(share_image)}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{escape(share_alt)}">\n'
+                    f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{escape(title)}">\n<meta name="twitter:description" content="{escape(description)}">\n<meta name="twitter:image:alt" content="{escape(share_alt)}">\n')
+    for font in fonts:
+        head.append(f'<link rel="preload" href="/assets/fonts/{font}" as="font" type="font/woff2" crossorigin>\n')
     head.append('<link rel="stylesheet" href="/static-pages.css">\n<link rel="stylesheet" href="/field-guide.css">\n<link rel="stylesheet" href="/page-layout.css">\n')
     if stylesheet:
         head.append(f'<link rel="stylesheet" href="{escape(stylesheet)}">\n')
@@ -1173,9 +1189,11 @@ def document(research, title, description, canonical, body, structured=None, cur
                  or path.startswith("/consulting/")
                  or path.startswith("/research/state-of-ai-data-labs/")
                  or bool(re.fullmatch(r"/company/[^/]+/", path)))
-    navigation = FROZEN_EDITION_NAV if path.startswith("/research/editions/") else NAV
+    # The frozen editions keep the header and footer published with them.
+    frozen = path.startswith("/research/editions/")
+    navigation = FROZEN_EDITION_NAV if frozen else NAV
     header = site_header(current, state, browse_fallback=browse_fallback, editorial=editorial, navigation=navigation)
-    return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note) + details_script + search_script + '</body>\n</html>\n'
+    return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note, follow=not frozen) + details_script + search_script + '</body>\n</html>\n'
 
 # ---------------------------------------------------------------------------
 # Company pages
@@ -1193,7 +1211,7 @@ def figure_row(research, metric, context=None):
     citations = source_html(research, metric, evidence=context.get("citation_evidence"), checks=context.get("source_checks"))
     fact = context.get("finance_fact")
     original, _ = latest_source(research, metric)
-    if fact and fact.get("source_id") != (original or {}).get("id"):
+    if fact and not fact.get("leads_citation") and fact.get("source_id") != (original or {}).get("id"):
         origin = external_link(fact["source_url"], fact["source_title"])
         citations += f'<span class="sub">{escape(fact["claimant"])} · {origin}</span>'
     supplemental = context.get("supplemental_source")
@@ -1276,6 +1294,11 @@ def figures_html(research, company, figures, pending, others, profile_entry, fin
         if rid in figure_ids:
             contexts[rid] = {**(contexts.get(rid) or {}), "date": fact["display_date"], "scope": fact["scope"],
                              "display_label": fact["label"], "finance_fact": fact}
+            if fact.get("leads_citation"):
+                # The page that states the amount comes first. The claim's other sources stay listed after it.
+                cited = research.claims[fact["claim_ids"][0]]["source_ids"]
+                contexts[rid].update(citation_evidence=[research.sources[sid] for sid in sorted(cited, key=lambda sid: sid != fact["source_id"])],
+                                     note=fact.get("note"))
     sources = {source["id"]: source for source in (health or {}).get("sources", [])}
     observations = {row["id"]: row for row in (health or {}).get("observations", [])}
     checks = {row["source_id"]: row for row in (health or {}).get("source_checks", {}).get("entries", [])}
@@ -1388,6 +1411,12 @@ WORK_SOURCE_PURPOSES = {
 }
 
 
+def reread_listing(route):
+    """Whether the listing was read again on 25 December 2026. Only these listings have shortened source notes."""
+    history = (route.get("editorial_review") or {}).get("correction_history") or []
+    return any(clean(entry.get("id")).endswith(".source-review-2026-12-25") for entry in history)
+
+
 def work_action_name(label, route, employer):
     return f"{label} for {clean(route.get('role')) or 'Listing'}, {employer}"
 
@@ -1434,6 +1463,10 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
         grouped.setdefault(url, [])
     lines = []
     compact_profile = not detailed and not directory
+    # When one source of a re-read listing supports every field, its line says so once.
+    covered = {sid for sid, names in fields.items() if len(names) == len(WORK_FIELD_LABELS)} if reread_listing(route) else set()
+    # The directory then leaves out what each older source once supported. The company's own record keeps it.
+    reread = directory and bool(covered)
     for url, sources in grouped.items():
         first = sources[0] if sources else {}
         label = secondary.get(url) or clean(first.get("title") or first.get("publisher")) or ("Application checked" if url in applications else "Source")
@@ -1456,8 +1489,11 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
             if not displayed:
                 status = LINK_STATES[link_check["status"]].removeprefix("page ").capitalize()
                 observations.append(f'<small>{escape(status)} {escape(format_date(checked))}</small>')
+        # A later full reading of the same page replaces its older checks in the directory. The company's own record keeps them all.
+        full_reading = max((source.get("accessed_on") or "" for source in sources if reread and source.get("id") in covered), default="")
         for index, source in enumerate(sources):
             sid = source.get("id")
+            if source.get("accessed_on") and source["accessed_on"] < full_reading: continue
             published = next((source[k] for k in ("published_on", "source_publication_date", "published_at") if source.get(k) and source[k] != "undated"), None)
             published = published or (research.sources.get(sid) or {}).get("published_on")
             title = clean(source.get("title"))
@@ -1475,23 +1511,30 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 check.get("scope") == "field_review" and check.get("checked_on") == source.get("accessed_on")
                 for check in entry_receipts
             )
+            # A listing read again keeps its earlier reviews on the company page. They use the same short form.
+            earlier_review = compact_profile and sid in earlier_fields and reread_listing(route) and any(
+                check.get("scope") == "field_review" and check.get("checked_on") == source.get("accessed_on") for check in entry_receipts
+            )
             repeats_description = repeats_action and not index and purpose == "description" and label.lower().endswith("description")
-            if purpose and not terms_review and not repeats_description and not (compact_profile and purpose == "application" and url in secondary):
+            if purpose and not terms_review and not earlier_review and not (sid in covered and purpose == "terms") and not repeats_description and not (compact_profile and purpose == "application" and url in secondary):
                 details.append(WORK_SOURCE_PURPOSES.get(purpose) or readable(purpose))
             if recorded:
                 verb = "URL checked" if any(r.get("scope") == "retrieval" for r in entry_receipts) else "Recorded"
                 if not detailed and index and check_title: verb = "Listing checked"
                 details.append(verb + " " + recorded)
-            if sid in fields: details.append(("Terms fields reviewed: " if terms_review else "Source for ") + ", ".join(fields[sid]))
-            if sid in earlier_fields: details.append("Earlier source for " + ", ".join(dict.fromkeys(earlier_fields[sid])))
+            if sid in covered: details.append("Source for all terms")
+            elif sid in fields: details.append(("Terms fields reviewed: " if terms_review else "Source for ") + ", ".join(fields[sid]))
+            if sid in earlier_fields: details.append("Earlier source" if reread else "Earlier source for " + ", ".join(dict.fromkeys(earlier_fields[sid])))
             for check in entry_receipts:
                 reviewed = check.get("checked_on")
                 scope = check.get("scope")
                 # The source date and exact fields already describe this same terms review.
-                repeated_scope = terms_review and scope == "field_review" and reviewed == source.get("accessed_on")
+                # For a listing re-read in full, the directory gives the fields and date of each approved review once.
+                read_in_full = check.get("approved") and (sid in covered or reread and (sid in fields or sid in earlier_fields))
+                repeated_scope = reviewed == source.get("accessed_on") and ((terms_review or earlier_review) and scope == "field_review" or read_in_full)
                 summary = ["" if repeated_scope else WORK_SOURCE_PURPOSES.get(scope) or readable(scope),
                            format_date(reviewed) if reviewed and reviewed != source.get("accessed_on") else "",
-                           f'HTTP {check["http_status"]}' if check.get("http_status") else "",
+                           f'HTTP {check["http_status"]}' if check.get("http_status") and not (read_in_full and repeated_scope) else "",
                            readable(check.get("result")) if check.get("result") != "readable" else "",
                            clean(check.get("note") or check.get("limits")) if detailed else ""]
                 details.extend(p for p in summary if p and not any(d.startswith(p) for d in details if d))
@@ -1556,6 +1599,8 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
     if pay_note and not repeats_salary_unit and pay_note != work_pay_qualification(route) and pay_note not in availability_note:
         parts.append(f'<p>{escape(pay_note)}')
     reviews = {}
+    # In the directory, one date covers every term of a re-read listing. The company's own record keeps each date.
+    reread_on = str((work_approved_terms_receipt(route) or {}).get("checked_on") or "") if directory and reread_listing(route) else ""
     source_dates = {source.get("id"): source.get("accessed_on") for source in route.get("sources") or [] if is_web_url(source.get("url"))}
     for field, review in (route.get("field_reviews") or {}).items():
         if field not in WORK_FIELD_LABELS or review.get("state") not in WORK_FIELD_STATES: continue
@@ -1568,18 +1613,20 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
         text = WORK_FIELD_STATES[state]
         if reviewed_on:
             date_label = "Reviewed " + format_date(reviewed_on)
-            text = date_label if not detailed and state == "sourced" else date_label + " · " + text
+            if not detailed and state == "sourced": text = date_label
+            elif reviewed_on != reread_on: text = date_label + " · " + text
         note = clean(review.get("note"))
         if detailed and note and note not in (availability_note, pay_note) and state != "conflicting":
             text += ". " + note
         reviews.setdefault(text, []).append(label.lower())
     if reviews:
         parts.append('<ul>' + "".join(f'<li>{escape(f"{text} ({join_words(labels)})")}' for text, labels in reviews.items()) + '</ul>')
-    if route.get("as_of") and (detailed or route["as_of"] != "undated"):
+    if route.get("as_of") and (detailed or route["as_of"] != "undated") and not reread_on > str(route["as_of"]):
         parts.append('<p>Terms recorded · ' + escape(format_date(route["as_of"]) if route["as_of"] != "undated" else "date not stated"))
     parts.append(work_source_lines(research, route, employer, detailed, primary_action_url, directory=directory))
     disposition = (route.get("editorial_review") or {}).get("disposition") or {}
-    if detailed and disposition.get("note"): parts.append('<p>' + escape(clean(disposition["note"])))
+    closing_note = clean(disposition.get("note"))
+    if detailed and closing_note and not (closing_note == availability_note and reread_listing(route)): parts.append('<p>' + escape(closing_note))
     parts.append('</details>')
     return "".join(parts)
 
@@ -1864,12 +1911,15 @@ def company_headline_facts(research, company, figures, profile_entry, business_h
     headline = next((metric for metric in figures if metric.get("kind") in REVENUE_KINDS and not research.historical_year(metric)), None)
     if not cards and not supplement and headline:
         cards.append(company_metric_fact(research, headline, contexts.get(headline["id"])))
+    def revenue_gap():
+        label = "Research organization" if company.get("entity_type") == "adjacent_research" else "No recent revenue figure" if supplement else "No confirmed revenue figure"
+        return f'<div class="company-key-fact company-unreported"><span class="company-fact-label">Revenue</span><strong>{label}</strong><span class="company-fact-meta">' + ("Commercial revenue does not apply." if company.get("entity_type") == "adjacent_research" else "In the reviewed public sources.") + '</span></div>'
     if finance:
+        # A corrected funding total says nothing about revenue, so the profile still says that revenue is unknown.
+        if not cards and finance.get("states_revenue_gap"): cards.append(revenue_gap())
         if fact: cards.append(finance_fact_html(fact, headline=True))
         else: cards.append('<div class="company-key-fact company-unreported"><strong>Cumulative funding unverified</strong><a href="#financial-record">Read the seed and recruiting evidence</a></div>')
-    if not cards:
-        label = "Research organization" if company.get("entity_type") == "adjacent_research" else "No recent revenue figure" if supplement else "No confirmed revenue figure"
-        cards.append(f'<div class="company-key-fact company-unreported"><span class="company-fact-label">Revenue</span><strong>{label}</strong><span class="company-fact-meta">' + ("Commercial revenue does not apply." if company.get("entity_type") == "adjacent_research" else "In the reviewed public sources.") + '</span></div>')
+    if not cards: cards.append(revenue_gap())
     secondary = next((metric for kind in ("valuation", "funding_total_reported", "funding_total_calculated") for metric in figures if metric.get("kind") == kind and not research.historical_year(metric)), None)
     if secondary and not finance: cards.append(company_metric_fact(research, secondary, contexts.get(secondary["id"])))
     return '<section class="company-key-facts" aria-label="Reported facts">' + "".join(cards[:2]) + '</section>'
@@ -2059,34 +2109,58 @@ DIRECTORY_SUMMARIES = {
 }
 
 
-def render_index(research, companies, editorial_by_id, labels, work_count, modified, business_health=None, profile_by_id=None, current_entries=None, current_reviewed_on=""):
+def directory_card(cid, name, aliases, search_text, content, compare_link=""):
+    return (f'<li class="directory-company" data-company="{escape(cid)}" data-search="{escape(search_text)}" data-search-name="{escape(name)}" data-search-aliases="{escape(json.dumps(aliases, ensure_ascii=False))}">'
+            f'<div class="directory-company-heading"><h3><a href="{ORIGIN}/company/{escape(cid)}/">{escape(name)}{RIGHT_ARROW}</a></h3>{compare_link}</div>{content}</li>')
+
+
+def directory_section(slug, label, cards, columns=("Company", "What it does", "Evidence & sources"), note=""):
+    return (f'<section class="directory-section" data-group="{slug}"><div class="directory-section-heading"><h2 id="{slug}" tabindex="-1">{escape(label)}</h2><span>{plural(len(cards), "company", "companies")}</span></div>{note}'
+            f'<div class="directory-columns" aria-hidden="true">{"".join(f"<span>{escape(column)}</span>" for column in columns)}</div>'
+            f'<ul class="index-list directory-grid">{"".join(cards)}</ul></section>\n')
+
+
+def research_profile_card(row):
+    name, finding = clean(row["name"]), row["finding"]
+    content = f'<p class="directory-company-summary">{escape(finding)}</p>' if finding else ""
+    content += f'<div class="directory-company-evidence"><p class="company-research-snapshot">{plural(row["approved"], "approved finding")}</p></div>'
+    return directory_card(row["id"], name, row["aliases"], " ".join(filter(None, [name, finding, *row["aliases"]])), content)
+
+
+def render_index(research, companies, editorial_by_id, labels, work_count, modified, business_health=None, profile_by_id=None, current_entries=None, current_reviewed_on="", research_profiles=None):
     from presentation import company_search_aliases
 
-    current_entries = current_entries or []
+    current_entries, research_profiles = current_entries or [], research_profiles or []
     current_by_id = {row["entity_id"]: row for row in current_entries}
     sourced_companies = {source.get("company_id") for source in getattr(research, "sources", {}).values() if is_web_url(source.get("url"))}
     historical_count = len(companies)
-    companies = sorted([*companies, *[{"id": row["entity_id"], "name": row["name"]} for row in current_entries]], key=lambda c: (locale_key(clean(c["name"])), c["id"]))
+    by_name = lambda c: (locale_key(clean(c["name"])), c["id"])
+    companies = sorted([*companies, *[{"id": row["entity_id"], "name": row["name"]} for row in current_entries]], key=by_name)
+    listed = sorted([*companies, *research_profiles], key=by_name)
     editorial_by_id = {**editorial_by_id, **{row["entity_id"]: {"primary_offering": row["group"], "summary": row["wikipedia"]["description"]} for row in current_entries}}
-    canonical, count = f"{ORIGIN}/companies/", len(companies)
+    canonical, count = f"{ORIGIN}/companies/", len(listed)
     title = f"AI data companies: {count} sourced profiles{SUFFIX}"
-    description = f"Profiles of {count} AI data companies, grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
+    grouped = f"{len(companies)} of them grouped" if research_profiles else "grouped"
+    description = f"Profiles of {count} AI data companies, {grouped} by what they sell. Each figure links to its source and shows when we checked or recorded it."
     crumbs = [("Overview", f"{ORIGIN}/"), ("Companies", canonical)]
     groups = {}
     for c in companies: groups.setdefault((editorial_by_id.get(c["id"]) or {}).get("primary_offering") or "Other", []).append(c)
     order = group_order(groups)
+    sections = [(group_slug(g), labels.get(g, g), len(groups[g])) for g in order]
+    if research_profiles:
+        sections.append(("research-library", "Companies with research findings only", len(research_profiles)))
     nonprofit = len(groups.get("Nonprofit research", []))
     compiled = f" · {'historical ' if current_entries else ''}research compiled {format_date(research.as_of)}" if research.as_of else ""
     body = ['<link rel="stylesheet" href="/companies-page.css">', crumb_nav(crumbs, "directory-crumbs"),
             '<header class="directory-intro"><h1>AI data companies</h1></header>',
-            '<form class="directory-filters" id="company-filters" role="search" hidden><label>Search companies<input type="search" id="company-query" name="q" placeholder="Name, offering, or specialty" autocomplete="off"></label><label>Business group<select id="company-group" name="group"><option value="">All groups</option>' + ''.join(f'<option value="{group_slug(g)}">{escape(labels.get(g, g))}</option>' for g in order) + '</select></label><button type="reset">Clear</button></form>',
+            '<form class="directory-filters" id="company-filters" role="search" hidden><label>Search companies<input type="search" id="company-query" name="q" placeholder="Name, offering, or specialty" autocomplete="off"></label><label>Business group<select id="company-group" name="group"><option value="">All groups</option>' + ''.join(f'<option value="{slug}">{escape(label)}</option>' for slug, label, _ in sections) + '</select></label><button type="reset">Clear</button></form>',
             f'<div class="directory-results-bar"><p class="directory-result" id="company-count" role="status" aria-live="polite">{count} companies</p>'
             '<div class="actions"><a class="directory-compare" href="/explore/#compare">Compare companies</a>'
             '<a class="text-link" href="/explore/#business-health">Revenue &amp; growth</a></div></div>',
             '<div id="company-empty" class="directory-empty" hidden><p data-directory-empty-message>No companies match this search.</p> '
             '<button type="button" data-directory-all-groups hidden>Search all groups</button>'
             '<a data-full-guide-search href="/?search=#browse-guide">Search the full guide</a></div>',
-            '<nav class="directory-groups" aria-label="Business groups"><ul class="chips">' + "".join(f'<li><a href="#{group_slug(g)}">{escape(labels.get(g, g))} <span>{len(groups[g])}</span></a></li>' for g in order) + "</ul></nav>\n"]
+            '<nav class="directory-groups" aria-label="Business groups"><ul class="chips">' + "".join(f'<li><a href="#{slug}">{escape(label)} <span>{size}</span></a></li>' for slug, label, size in sections) + "</ul></nav>\n"]
     for g in order:
         items = []
         for c in groups[g]:
@@ -2105,7 +2179,6 @@ def render_index(research, companies, editorial_by_id, labels, work_count, modif
             if display_summary != summary: search_terms.append(display_summary)
             if current_entry: search_terms.extend(row["label"] for row in current_entry["offerings"])
             search_text = " ".join(search_terms)
-            matching = ' data-search-name="' + escape(name) + '" data-search-aliases="' + escape(json.dumps(aliases, ensure_ascii=False)) + '"'
             if current_entry:
                 from current_companies import current_company_html
                 content = current_company_html(current_entry, current_reviewed_on, compact=True)
@@ -2119,11 +2192,14 @@ def render_index(research, companies, editorial_by_id, labels, work_count, modif
                 if evidence:
                     content += f'<div class="directory-company-evidence">{evidence}</div>'
                 compare_link = f'<a class="directory-compare" href="/explore/#compare/{escape(cid)}" aria-label="Compare {escape(name)}">Compare</a>'
-            items.append(f'<li class="directory-company" data-company="{escape(cid)}" data-search="{escape(search_text)}"{matching}><div class="directory-company-heading"><h3><a href="{ORIGIN}/company/{escape(cid)}/">{escape(name)}{RIGHT_ARROW}</a></h3>{compare_link}</div>{content}</li>')
-        body.append(f'<section class="directory-section" data-group="{group_slug(g)}"><div class="directory-section-heading"><h2 id="{group_slug(g)}" tabindex="-1">{escape(labels.get(g, g))}</h2><span>{plural(len(groups[g]), "company", "companies")}</span></div>'
-                    '<div class="directory-columns" aria-hidden="true"><span>Company</span><span>What it does</span><span>Evidence &amp; sources</span></div>'
-                    f'<ul class="index-list directory-grid">{"".join(items)}</ul></section>\n')
-    missing = [name for name in NOT_YET_PROFILED if not any(name.casefold() in row["name"].casefold().split(" / ") for row in current_entries)]
+            items.append(directory_card(cid, name, aliases, search_text, content, compare_link))
+        body.append(directory_section(group_slug(g), labels.get(g, g), items))
+    if research_profiles:
+        slug, label, _ = sections[-1]
+        body.append(directory_section(slug, label, [research_profile_card(row) for row in research_profiles], ("Company", "Selected finding", "Approved findings"),
+                                      '<p class="directory-section-note">These profiles list approved research findings. They have no company description.</p>'))
+    listed_names = {part for row in listed for part in row["name"].casefold().split(" / ")}
+    missing = [name for name in NOT_YET_PROFILED if name.casefold() not in listed_names]
     remaining = f' Firms not yet listed in this directory include {escape(join_words(missing))}.' if missing else ''
     scope = f'<p>Choose up to three of {plural(historical_count, "historical profile")} in Compare.</p>'
     if current_entries:
@@ -2133,7 +2209,7 @@ def render_index(research, companies, editorial_by_id, labels, work_count, modif
     if work_count:
         body.append(f'<p class="actions directory-next"><a href="{ORIGIN}/work/">See {plural(work_count, "paid work route")}</a></p>')
     body.append('<script src="/companies-page.js" data-page-enhancement-script defer></script>')
-    structured = page_node("CollectionPage", title, description, canonical, modified, crumbs, mainEntity={"@type": "ItemList", "numberOfItems": count, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": clean(c["name"]), "url": f"{ORIGIN}/company/{c['id']}/"} for i, c in enumerate(companies)]})
+    structured = page_node("CollectionPage", title, description, canonical, modified, crumbs, mainEntity={"@type": "ItemList", "numberOfItems": count, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": clean(c["name"]), "url": f"{ORIGIN}/company/{c['id']}/"} for i, c in enumerate(listed)]})
     return document(research, title, description, canonical, "".join(body), structured, current="companies", note=f"<p>{LOGO_NOTE}</p>")
 
 
@@ -2292,6 +2368,15 @@ def institution_directory(groups):
     return ''.join(body)
 
 
+def publisher_profile():
+    """Say who publishes the guide, then link to Consulting and Contact."""
+    paragraphs = "".join(f"<p>{escape(text)}</p>" for text in PROFILE)
+    frameworks = "".join(f"<li>{escape(name)}</li>" for name in FRAMEWORKS)
+    return (f'<section class="method-profile" aria-labelledby="musa-ozdem"><div><h2 id="musa-ozdem">{escape(PUBLISHER_NAME)}</h2>{paragraphs}</div>'
+            f'<div class="method-frameworks"><p>My favorite frameworks to approach novel situations:</p><ul>{frameworks}</ul></div>'
+            '<div class="method-intro-links"><a href="/consulting/">Consulting services and fees</a> <a href="/contact/">Contact</a></div></section>\n')
+
+
 def render_method(research, sizes, modified, institution_groups=None):
     data, canonical = research.data, f"{ORIGIN}/method/"
     if institution_groups is None:
@@ -2315,6 +2400,7 @@ def render_method(research, sizes, modified, institution_groups=None):
             f'<div class="method-intro-links">{cta("/research/", "Read the research")}'
             '<a href="#investors">Browse the directory</a></div></div>'
             '<div class="method-cover" aria-hidden="true"><span></span></div></header>\n',
+            publisher_profile(),
             institution_directory(institution_groups),
             '<section class="method-reference" aria-labelledby="methods"><div class="method-section-heading">'
             '<h2 id="methods">Research methods</h2><p>How we check sources and what the data covers.</p></div>',
@@ -2401,8 +2487,10 @@ def render_consulting(research, root, name):
         template = template.replace("{{SERVICE_CONTACT}}", contact_template)
     body = template.replace("{{PROJECT_CONTACT}}", escape(contact)).replace("{{PROJECT_EMAIL}}", escape(CORRECTION_EMAIL))
     stylesheet = "/consulting-services.css"
+    fonts = ("instrument-serif-regular.woff2", "instrument-serif-italic.woff2")
     if name == "consulting/rlhf":
         stylesheet = "/consulting.css"
+        fonts = fonts[:1]  # this page sets no italic headline
         body = '<div class="consulting wide">' + body + "</div>"
     else:
         body += '<script src="/consulting-services.js" defer></script>\n'
@@ -2414,7 +2502,8 @@ def render_consulting(research, root, name):
     node = page_node("WebPage", title, description, canonical, modified, crumbs)
     document_title = title + SUFFIX if len(title + SUFFIX) <= TITLE_LIMIT else title
     return document(research, document_title, description, canonical, body, [node],
-                    current="consulting", state="page" if is_hub else "location", stylesheet=stylesheet)
+                    current="consulting", state="page" if is_hub else "location", stylesheet=stylesheet,
+                    fonts=fonts, share_image=CONSULTING_SHARE_IMAGE, share_alt=CONSULTING_SHARE_ALT)
 
 
 def postal_contacts():
@@ -2430,15 +2519,22 @@ def postal_contacts():
 
 def reader_information(research, modified):
     """Contact and privacy pages share the guide's correction and publication policies."""
+    def address(subject, attributes=""):
+        # Large text would push the unbroken address off a phone screen, so it may wrap.
+        return f'<a{attributes} style="overflow-wrap:anywhere" href="mailto:{CORRECTION_EMAIL}?subject={quote(subject)}">{CORRECTION_EMAIL}</a>'
+
+    project = address("ScienceToStartup project inquiry", ' class="cta"')
+    correction = address("ScienceToStartup correction")
     contact = (
-        '<h1>Contact ScienceToStartup</h1><p>Musa Ozdem publishes this guide. '
+        f'<h1>Contact ScienceToStartup</h1><p>{project}</p>'
+        '<p>Email Musa Ozdem with questions about a project, or see <a href="/consulting/">Consulting</a> for services and fees.</p>'
+        '<h2>Send evidence or a correction</h2>'
+        '<p>Musa Ozdem publishes this guide. '
         'To correct a figure, send the link to the page, the figure as printed, the change you propose and the original source. '
         'Include the reporting period and business unit when those affect the number.</p>'
-        '<h2>Send evidence or a correction</h2>'
         '<p>Use the <a href="https://github.com/tirtilaklak/sciencetostartup/issues/new/choose">public issue forms</a> '
         'to correct a record, review a research section or document reuse. Include the edition and claim or section ID when you have one. '
-        'GitHub issues are public. For a personal correction or removal request, use the '
-        '<a href="/method/#corrections">email contact on the methods page</a>.</p>'
+        f'GitHub issues are public. For a personal correction or removal request, email {correction}.</p>'
         '<p>We review correction requests within seven days. The <a href="/research/corrections/">research correction log</a> '
         'records accepted changes. The <a href="/review/">review page</a> explains what happens to submitted evidence and how contributors receive credit.</p>'
         + postal_contacts()
@@ -2458,12 +2554,12 @@ def reader_information(research, modified):
         'The <a href="/contact/">contact page</a> also lists the email route for correction requests.</p>'
     )
     pages = {}
-    for slug, label, description, body in (
-            ("contact", "Contact", "Send Musa Ozdem a source-backed correction, a review or a request about a public record.", contact),
-            ("privacy", "Privacy", "How the guide counts visits, publishes public-source records and handles correction submissions.", privacy)):
+    for slug, label, description, revised, body in (
+            ("contact", "Contact", "Email Musa Ozdem about a project, or send a source-backed correction, a review, or a request about a public record.", modified, contact),
+            ("privacy", "Privacy", "How the guide counts visits, publishes public-source records and handles correction submissions.", PRIVACY_REVISED, privacy)):
         canonical = f"{ORIGIN}/{slug}/"
         crumbs = [("Overview", ORIGIN + "/"), (label, canonical)]
-        node = page_node("ContactPage" if slug == "contact" else "WebPage", label, description, canonical, modified, crumbs)
+        node = page_node("ContactPage" if slug == "contact" else "WebPage", label, description, canonical, revised, crumbs)
         pages[slug] = document(research, label + SUFFIX, description, canonical, body, [node])
     return pages
 
@@ -2506,7 +2602,7 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8")) if Path(path).is_file() else None
 
 
-def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None, not_found_markdown=None):
+def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None, not_found_markdown=None, research_profiles=None):
     """Write /company/<id>/, /companies/, /work/, /method/, 404.html and sitemap.xml.
     `events` is the company events sidecar and `link_health` the link checks, both as the build validated them."""
     destination, root = Path(destination), Path(root)
@@ -2564,19 +2660,19 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     institutions = read_json(root / "data/about-institutions.json")
     method_modified = latest(research.as_of, SITE_REVISED, institutions["reviewed_on"]) or research.as_of
     sizes = {path.name: file_size(path.stat().st_size) for path in sorted(destination.iterdir()) if path.is_file() and (path.suffix == ".csv" or path.name in {d[0] for d in DOWNLOADS})}
-    pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
+    pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", ""), research_profiles), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
     for name in CONSULTING_PAGES:
         pages[name] = render_consulting(research, root, name)
         entries.append((f"{ORIGIN}/{name}/", CONSULTING_HUB_REVISED if name == "consulting" else CONSULTING_REVISED))
     if not_found_markdown:
         info_pages = reader_information(research, method_modified)
         pages.update(info_pages)
-        entries.extend((f"{ORIGIN}/{name}/", method_modified) for name in info_pages)
+        entries.extend((f"{ORIGIN}/{name}/", PRIVACY_REVISED if name == "privacy" else method_modified) for name in info_pages)
     for name, page in pages.items():
         (destination / name).mkdir(parents=True, exist_ok=True)
         (destination / name / "index.html").write_text(page, encoding="utf-8")
         written.append(destination / name / "index.html")
-    not_found = render_not_found(research, len(companies) + len((current_companies or {}).get("entries", [])), not_found_markdown)
+    not_found = render_not_found(research, len(companies) + len((current_companies or {}).get("entries", [])) + len(research_profiles or []), not_found_markdown)
     (destination / "404.html").write_text(not_found, encoding="utf-8")
     written.append(destination / "404.html")
     entries += [(f"{ORIGIN}/companies/", index_modified)] + company_entries + [(f"{ORIGIN}/work/", work_modified), (f"{ORIGIN}/method/", method_modified)]

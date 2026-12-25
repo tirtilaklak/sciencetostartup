@@ -1,6 +1,6 @@
 ---
 title: "StereoTales: A Multilingual Framework for Open-Ended Stereotype Discovery in LLMs"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "StereoTales: The human reference is a single-country English-language panel, 89.9% White, while generated stories span ten languages. LLM profile…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.10442/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.10442/"
 last-updated: "2026-11-11"

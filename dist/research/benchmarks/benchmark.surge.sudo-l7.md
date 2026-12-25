@@ -1,6 +1,6 @@
 ---
 title: "surge sudo-l7"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge sudo-l7: The sudo L7 creator article directs readers to request access to its benchmark set; it does not expose the complete private-production…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.sudo-l7/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.sudo-l7/"
 last-updated: "2026-11-12"

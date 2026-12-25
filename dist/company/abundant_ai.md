@@ -3,7 +3,7 @@ title: "Abundant"
 description: "Abundant builds simulated tasks and training data for AI programs that carry out work."
 canonical: "https://sciencetostartup.com/company/abundant_ai/"
 url: "https://sciencetostartup.com/company/abundant_ai/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Abundant
@@ -74,7 +74,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Research Fellow** Listed · eligibility variesPay: $7,500 monthly base salary. Where: San Francisco, onsite. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · FellowshipAt least 20 hours/week · 12 weeksResearch depth in CS/ML/NLP, production research and agent-system experience; posting also requires AI safety/governance policy experience.
+- **Research Fellow** Listed · eligibility variesPay: $7,500 monthly base salary. Where: San Francisco, onsite. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · FellowshipAt least 20 hours/week · 12 weeksResearch depth in CS/ML/NLP, production research and agent-system experience; posting also requires AI safety/governance policy experience.
 
   **Terms & sources**
 

@@ -1,6 +1,6 @@
 ---
 title: "WildChat"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WildChat collects human user conversations by offering free GPT-3.5 and GPT-4 access."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.wildchat/"
 url: "https://sciencetostartup.com/research/datasets/dataset.wildchat/"
 last-updated: "2026-11-10"

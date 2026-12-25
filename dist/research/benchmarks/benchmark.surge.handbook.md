@@ -1,6 +1,6 @@
 ---
 title: "surge handbook"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge handbook: HANDBOOK.md uses ten expert-written base handbooks adapted from industry practice, changes operative policies for each task, and has…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.handbook/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.handbook/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "Cross-Benchmark Generalization in Long-Horizon Agents (2608.00181v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Cross-Benchmark Generalization in Long-Horizon Agents (2608.00181v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.00181v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.00181v1/"
 ---

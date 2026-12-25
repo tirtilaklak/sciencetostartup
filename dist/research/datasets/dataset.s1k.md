@@ -1,6 +1,6 @@
 ---
 title: "s1K"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "s1K: The pinned s1K-1.1 card declares an MIT license label and links the original s1 paper and repository."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.s1k/"
 url: "https://sciencetostartup.com/research/datasets/dataset.s1k/"
 last-updated: "2026-11-12"

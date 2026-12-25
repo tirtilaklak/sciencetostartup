@@ -1,6 +1,6 @@
 ---
 title: "ProgramBench: Can Language Models Rebuild Programs From Scratch?"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ProgramBench construction uses mini-SWE-agent with Claude Sonnet 4.5 inside Ubuntu 22.04 containers to build reference executables, generate behavioral…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.03546/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.03546/"
 last-updated: "2026-11-12"

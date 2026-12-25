@@ -1,6 +1,6 @@
 ---
 title: "RECODE-H: A Benchmark for Research Code Development with Interactive Human Feedback (2510.06186v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RECODE-H (2510.06186v2): The seven-model study fixes generation temperature 0 and top-p 1, allows at most ten feedback rounds and three agent actions…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2510.06186v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2510.06186v2/"
 last-updated: "2026-11-10"

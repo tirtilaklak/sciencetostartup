@@ -1,6 +1,6 @@
 ---
 title: "OpenR1-Math documentation-bound manifestation @ e4e141ec9dea9f83"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: OpenR1-Math card metadata lists 225,129 all, 93,733 default and 131,396 extended training examples."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.openr1-math.docs-a41c12b39c25/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.openr1-math.docs-a41c12b39c25/"
 last-updated: "2026-11-10"

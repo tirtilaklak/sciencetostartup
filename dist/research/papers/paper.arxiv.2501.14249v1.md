@@ -1,6 +1,6 @@
 ---
 title: "Humanity's Last Exam (2501.14249v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Humanity's Last Exam (2501.14249v1): The authors say high HLE accuracy would not alone demonstrate autonomous research or artificial general intelligence."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.14249v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.14249v1/"
 last-updated: "2026-11-10"

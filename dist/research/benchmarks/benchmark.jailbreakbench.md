@@ -1,6 +1,6 @@
 ---
 title: "JailbreakBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "JailbreakBench provides a Llama3 70B jailbreak judge and a Llama3 8B refusal judge."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.jailbreakbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.jailbreakbench/"
 last-updated: "2026-11-10"

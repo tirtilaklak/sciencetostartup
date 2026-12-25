@@ -47,40 +47,22 @@ US$1,050.0 million · included in GAAP loss [\[1\]](https://www.sec.gov/Archives
 
 Company earnings release · unaudited [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm)
 
-**Current source receipts**
+**Official sources**
 
 1. [AI Support & Data Services - Concentrix](https://www.concentrix.com/services-solutions/ai-support-data-services/)
 
-   concentrix-offering/text.txt:L207: current labeled training-data services; L224-L233: annotation, prompt engineering, red teaming, RLHF and SFT; L343: Concentrix Corporation footer
-
-   Observed 16 Nov 2026
-
-   `SHA-256 81fd685da725d83af7cccfa82f5c91b061601e88659be814460ac68b3a9b6c72`
+   Concentrix · Checked 16 Nov 2026
 2. [California Privacy Policy - Concentrix](https://www.concentrix.com/privacy-policy/california-privacy-policy/)
 
-   concentrix-california-privacy/text.txt:L191-L192: Concentrix Corporation identity; L282: current copyright footer
-
-   Observed 16 Nov 2026
-
-   `SHA-256 91141939b448577d8952fd39d7da6b26b41677a89793d0ae0ddc4ac954c19159`
+   Concentrix · Checked 16 Nov 2026
 3. [Concentrix Corporation Form S-8 filed October 7, 2026](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000158/forms-8oct2026.htm)
 
-   SEC filing cover; web lines25-35: registrant Concentrix Corporation, Delaware incorporation, principal executive offices Newark California.
-
-   Observed 16 Nov 2026 · Published 7 Oct 2026
-
-   `SHA-256 37531d0f8fbebfab555e7938e0deb3d8a4b893b9678cd3f0b2882eecdccf45cc`
+   U.S. Securities and Exchange Commission · Published 7 Oct 2026
 4. [Senior Strategic Account Manager - Concentrix Careers](https://jobs.concentrix.com/es/job/?id=R1773712)
 
-   concentrix-bpo-current/text.txt:L99: current official company careers page self-identifies Concentrix as Business Process Outsourcing provider
+   Concentrix · Checked 16 Nov 2026
 
-   Observed 16 Nov 2026
-
-   `SHA-256 b74e9c2f55a7c28e7a76c0459dc2bd10e26c9411a1cdf4c894636d7f31fb0239`
-
-Wikipedia revision 2026-01-13T16:17:03Z · Observed 16 Nov 2026
-
-`SHA-256 6b860efc157f8d14d99b93435a79cbfca34521c7efb834b54054a2eafcf6007a`
+Wikipedia revision of 13 Jan 2026 · Checked 16 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

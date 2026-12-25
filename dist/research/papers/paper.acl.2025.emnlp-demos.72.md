@@ -1,6 +1,6 @@
 ---
 title: "CrowdAgent: Multi-Agent Managed Multi-Source Annotation System"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CrowdAgent: Table 1 reports CrowdAgent above the listed baselines on six multimodal classification tasks at fixed human annotation proportions: 5%…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2025.emnlp-demos.72/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2025.emnlp-demos.72/"
 last-updated: "2026-11-10"

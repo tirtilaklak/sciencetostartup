@@ -1,6 +1,6 @@
 ---
 title: "The Hitchhikers Guide to Rubric Quality Understanding and Enrichment (2604.01375v4)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: The Hitchhikers Guide to Rubric Quality Understanding and Enrichment (2604.01375v4)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.01375v4/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.01375v4/"
 ---

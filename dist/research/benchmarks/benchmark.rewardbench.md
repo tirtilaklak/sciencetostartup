@@ -1,6 +1,6 @@
 ---
 title: "RewardBench (additional family)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RewardBench (additional family): RewardBench declares ODC-BY aggregation while requiring users to follow the licenses of its components, including listed…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.rewardbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.rewardbench/"
 last-updated: "2026-11-10"

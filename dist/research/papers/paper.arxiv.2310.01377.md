@@ -1,6 +1,6 @@
 ---
 title: "UltraFeedback: Boosting Language Models with Scaled AI Feedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "UltraFeedback: The impact statement warns that AI feedback can favor answer position, response length or style, leading to inaccurate or unfair…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.01377/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.01377/"
 last-updated: "2026-11-10"

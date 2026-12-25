@@ -1,6 +1,6 @@
 ---
 title: "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "τ-Knowledge: The user simulator omits many characteristics of real human variation; latency depends on API serving, and unrestricted repeated search may…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2603.04370/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2603.04370/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2603.04370
 Permanent record ID: [mandatory2.claim.arxiv.2603.04370.limitation](https://sciencetostartup.com/research/data/assertions/8/#assertion-mandatory2.claim.arxiv.2603.04370.limitation)
 
 - Applies to the pinned primary version 2603.04370v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2603.04370
 Permanent record ID: [mandatory2.claim.arxiv.2603.04370.method](https://sciencetostartup.com/research/data/assertions/7/#assertion-mandatory2.claim.arxiv.2603.04370.method)
 
 - Applies to the pinned primary version 2603.04370v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2603.04370
 Permanent record ID: [mandatory2.claim.arxiv.2603.04370.provenance](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory2.claim.arxiv.2603.04370.provenance)
 
 - Applies to the pinned primary version 2603.04370v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2603.04370
 Permanent record ID: [mandatory2.claim.arxiv.2603.04370.result](https://sciencetostartup.com/research/data/assertions/8/#assertion-mandatory2.claim.arxiv.2603.04370.result)
 
 - Applies to the pinned primary version 2603.04370v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

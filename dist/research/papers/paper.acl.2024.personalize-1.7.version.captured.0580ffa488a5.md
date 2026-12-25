@@ -1,6 +1,6 @@
 ---
 title: "LLMs Simulate Big5 Personality Traits: Further Evidence (ACL-Anthology-2024.personalize-1.7-captured-2026-11-10)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: LLMs Simulate Big5 Personality Traits…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2024.personalize-1.7.version.captured.0580ffa488a5/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2024.personalize-1.7.version.captured.0580ffa488a5/"
 ---

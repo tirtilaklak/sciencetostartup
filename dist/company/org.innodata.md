@@ -12,7 +12,7 @@ Describes explaining response scores with details such as factual errors or logi
 
 [Read finding](https://sciencetostartup.com/company/org.innodata/#assertion-candidate.cohort3.innodata.explanatory-feedback)
 
-5 approved findings · 5 source records
+5 approved findings · 1 source
 
 [Website](https://innodata.com/)
 
@@ -57,33 +57,19 @@ Approx. US$153.7 million · 30 Sep 2026 · issuer presentation [\[2\]](https://w
 
 Consolidated company release · rounded amounts · unaudited interim reporting [\[2\]](https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm)
 
-**Current source receipts**
+**Official sources**
 
 1. [Human Preference Optimization: RLHF & DPO Services | Innodata](https://innodata.com/generative-ai/human-preference-optimization/)
 
-   Human Preference Optimization: Reinforcement Learning from Human Feedback + Direct Preference Optimization; expert humans-in-the-loop section.
-
-   Observed 16 Nov 2026
-
-   `SHA-256 0098a8aeb7fa2f885bebb2fe0a64e690bda471ff7c5a5a9b749433d65e2268a1`
+   Innodata · Checked 16 Nov 2026
 2. [Innodata Isogen, Inc. Announces Name Change to Innodata Inc.](https://investor.innodata.com/news/news-details/2012/Innodata-Isogen-Inc.-Announces-Name-Change-to-Innodata-Inc.-06-08-2012/default.aspx)
 
-   Name-change announcement, 8 June 2012; retained web-tool text excerpt. Raw HTTP retrieval returned 403.
-
-   Observed 16 Nov 2026 · Published 8 Jun 2012
-
-   `SHA-256 4a84e003ade73a34057cde009847c85d892fabba94aa224113a959eeb7edd4cc`
+   Innodata · Published 8 Jun 2012
 3. [Generative AI Data Solutions | Innodata](https://innodata.com/gen-ai/)
 
-   Generative AI services: Data Annotation, Model Safety/Evaluation and AI Benchmarks.
+   Innodata · Checked 16 Nov 2026
 
-   Observed 16 Nov 2026
-
-   `SHA-256 728075bbb64ba7997a815c1b535fecdf19543d808e52a2267afdd097514b1a02`
-
-Wikipedia revision 2026-09-11T08:11:05Z · Observed 16 Nov 2026
-
-`SHA-256 469f513d5cdfa30df729d043f89132b9d198f47b4e04674e332f90917f2dd9c8`
+Wikipedia revision of 11 Sep 2026 · Checked 16 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 
@@ -161,24 +147,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.innodata.explanatory-feedback](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.innodata.explanatory-feedback)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/5/#source-cohort3.source.innodata.preference.0c901dd782.c9dad989) Locator: Captured extracted text lines 32-39; Multi-faceted evaluation / explanatory feedback
+- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://innodata.com/generative-ai/human-preference-optimization/) Innodata · Checked 10 Nov 2026
 
   > explain each score
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.innodata.explanatory-feedback)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -190,24 +167,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.innodata.feedback-ratings](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort3.innodata.feedback-ratings)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/4/#source-cohort3.source.innodata.preference.9565690f81.2f768b7b) Locator: Captured extracted text lines 21-31; Precise feedback types
+- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://innodata.com/generative-ai/human-preference-optimization/) Innodata · Checked 10 Nov 2026
 
   > rating scales (0-N)
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort3.innodata.feedback-ratings)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -219,24 +187,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.innodata.human-preference-optimization](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort3.innodata.human-preference-optimization)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.innodata.preference.096bacefea.7d6c94f1) Locator: Captured extracted text lines 3-8; Human preference optimization service
+- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://innodata.com/generative-ai/human-preference-optimization/) Innodata · Checked 10 Nov 2026
 
   > expert humans-in-the-loop
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort3.innodata.human-preference-optimization)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -248,25 +207,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.innodata.multi-pass-assessment](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.innodata.multi-pass-assessment)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - The provider’s absolute quality language is not adopted as an independently measured quality guarantee.
 
-Source records
+Sources
 
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.innodata.preference.42b652f5c5.76e94c0c) Locator: Captured extracted text lines 44-45; Robust assessment methodology
+- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://innodata.com/generative-ai/human-preference-optimization/) Innodata · Checked 10 Nov 2026
 
   > multi-pass training process
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.innodata.multi-pass-assessment)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -278,31 +228,18 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.innodata.project-guidelines](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.innodata.project-guidelines)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/5/#source-cohort3.source.innodata.preference.23012fe6a0.ef51d86d) Locator: Captured extracted text lines 46-47; Tailored project guidelines
+- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://innodata.com/generative-ai/human-preference-optimization/) Innodata · Checked 10 Nov 2026
 
   > documented guidelines
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.innodata.project-guidelines)
 
 **Sources**
 
 ## Connected evidence
 
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.innodata.preference.096bacefea.7d6c94f1)
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/5/#source-cohort3.source.innodata.preference.0c901dd782.c9dad989)
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/5/#source-cohort3.source.innodata.preference.23012fe6a0.ef51d86d)
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/8/#source-cohort3.source.innodata.preference.42b652f5c5.76e94c0c)
-- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://sciencetostartup.com/research/data/sources/4/#source-cohort3.source.innodata.preference.9565690f81.2f768b7b)
+- [Human Preference Optimization: RLHF & DPO Services | Innodata](https://innodata.com/generative-ai/human-preference-optimization/) Innodata · Checked 10 Nov 2026

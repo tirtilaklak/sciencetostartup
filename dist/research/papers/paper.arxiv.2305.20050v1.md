@@ -1,6 +1,6 @@
 ---
 title: "Let's Verify Step by Step (arXiv 2305.20050v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The study evaluates reward models by best-of-N selection from a fixed generator and deliberately does not improve that generator…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.20050v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.20050v1/"
 last-updated: "2026-11-10"

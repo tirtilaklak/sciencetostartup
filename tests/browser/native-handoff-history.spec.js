@@ -224,9 +224,9 @@ const companyHandoffs = [
     href: 'https://sciencetostartup.com/company/mercor/', result: '.company-dossier',
   },
   {
-    name: 'full guide search without the native search shell', query: '  Humans in the Loop  ', source: '[data-full-guide-search]',
-    following: '.directory-scope summary', href: '/?search=++Humans+in+the+Loop++#browse-guide',
-    result: '[data-result-type=Company][href="/company/org.humans_in_the_loop/"]',
+    name: 'full guide search without the native search shell', query: '  Regulated Advice Bench  ', source: '[data-full-guide-search]',
+    following: '.directory-scope summary', href: '/?search=++Regulated+Advice+Bench++#browse-guide',
+    result: '[data-result-type=Benchmark][href="/research/benchmarks/benchmark.regulated-advice-bench/"]',
   },
 ];
 

@@ -1,6 +1,6 @@
 ---
 title: "GSM8K"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GSM8K: OpenAI’s pinned GSM8K card says Surge AI helped scale data collection after an initial Upwork-collected set."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.gsm8k/"
 url: "https://sciencetostartup.com/research/datasets/dataset.gsm8k/"
 last-updated: "2026-11-10"

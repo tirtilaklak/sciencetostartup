@@ -1,6 +1,6 @@
 ---
 title: "MedXpertQA"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MedXpertQA: The pinned creator README reports that official model releases from Google DeepMind, Meta Superintelligence Labs, ByteDance Seed and Alibaba…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.medxpertqa/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.medxpertqa/"
 last-updated: "2026-11-12"

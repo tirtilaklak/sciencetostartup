@@ -1,6 +1,6 @@
 ---
 title: "CoT Collection documentation-bound manifestation @ afce9fe8291b25b0"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: CoT Collection repository describes per-subset rationale augmentation scripts using OpenAI API keys and storing rationale outputs…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.cot-collection.docs-e12a159bfcae/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.cot-collection.docs-e12a159bfcae/"
 last-updated: "2026-11-10"

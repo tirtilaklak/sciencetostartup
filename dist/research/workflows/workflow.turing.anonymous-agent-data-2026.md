@@ -1,6 +1,6 @@
 ---
 title: "Turing unnamed lab agent-trajectory/preference workflow"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Workflow record awaiting review, with no approved finding yet: Turing unnamed lab agent-trajectory/preference workflow"
 canonical: "https://sciencetostartup.com/research/workflows/workflow.turing.anonymous-agent-data-2026/"
 url: "https://sciencetostartup.com/research/workflows/workflow.turing.anonymous-agent-data-2026/"
 ---

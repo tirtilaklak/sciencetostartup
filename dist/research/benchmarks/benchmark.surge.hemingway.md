@@ -1,6 +1,6 @@
 ---
 title: "surge hemingway"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge hemingway: Hemingway-bench’s creator article reports more than five thousand blind pairwise comparisons, scoring holistic writing quality and eight…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.hemingway/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.hemingway/"
 last-updated: "2026-11-12"

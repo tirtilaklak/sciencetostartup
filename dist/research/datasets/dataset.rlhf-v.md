@@ -1,6 +1,6 @@
 ---
 title: "RLHF-V"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RLHF-V collects fine-grained segment-level human corrections for visual description and question-answering instructions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.rlhf-v/"
 url: "https://sciencetostartup.com/research/datasets/dataset.rlhf-v/"
 last-updated: "2026-11-10"

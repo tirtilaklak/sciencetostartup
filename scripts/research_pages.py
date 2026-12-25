@@ -13,6 +13,7 @@ from pathlib import Path
 from datetime import date, datetime, timedelta, timezone
 from email.utils import format_datetime
 import hashlib
+from html import unescape
 from itertools import groupby
 import json
 import re
@@ -25,7 +26,7 @@ import static_pages as sp
 from research_citations import citation_formats, publication_metadata
 from research_corrections import correction_records as _correction_records
 from research_findings import executive_findings, finding_anchor, field_text, JUDGMENT_FIELDS, WITHHELD, paragraph_supported, WITHHELD_PARAGRAPH
-from research_operating_status import with_operating_status, operating_status_notice
+from research_operating_status import with_operating_status, operating_status_notice, next_edition_unset, NOTICE_ID
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT_PATH = "/research/state-of-ai-data-labs/"
@@ -49,6 +50,12 @@ BUYER_RECORDS = {
     'Common pilot record': 'buyer-common-pilot-record',
     'Proposed commercial acceptance record': 'buyer-commercial-acceptance-record',
 }
+# Paragraphs in the three longest chapters open with the name of their section, paper or family.
+LONG_CHAPTERS = {'technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices'}
+SECTION_LABEL = re.compile(r'\s*(.+?)(?:\n| — |[.:] |[.:]?$)')
+WORK_LABEL = re.compile(r'(?:Reviewed-work atlas — (?P<group>[^:]+): |Study [a-z ]+ — )(?P<name>.+?)\. ')
+FAMILY_LABEL = re.compile(r'(?P<kind>Dataset|Benchmark)-family atlas — (?P<name>.+?): [a-z][^.:]*\. ')
+BIBLIOGRAPHY_LABEL = re.compile(r'(?P<group>[A-Z][a-z]+-[a-z]+ bibliography) — (?P<name>.+?)(?:\. Source: | \[(?P<id>[^\]]+)\]\. )')
 OVERSIGHT_TITLE = 'Measuring Progress on Scalable Oversight for Large Language Models'
 PASSAGE_SHORTCUTS = {
     'technical-landscape': (
@@ -64,6 +71,56 @@ PASSAGE_SHORTCUTS = {
         ('commercial-review-calculation', 'Reproducible review calculation', 'Reproducible review calculation:', ''),
     ),
 }
+# A source title or publisher can carry a record key, a page or a capture note. None of them is its name.
+SOURCE_KEY = re.compile(r'[a-z0-9]+(?:[-.][a-z0-9]+)+(?: pinned README\.md)?')
+SOURCE_PLACE = re.compile(r' — (?:[a-z0-9][a-z0-9 _-]*|\S+/\S+)$| at immutable [0-9a-f]{40}$| \(https?://\S+\)$')
+SOURCE_CONTEXT = re.compile(r' primary (paper|dataset_card|provider_documentation|repository) context: .*$')
+PUBLISHER_NOTE = re.compile(r'(?:\s*\([^()]*\)|,? creator .*| and (?:named|primary-document) .*| / author-funder'
+                            r'|; (?:institutional PDF copy|HF card .*|.* creators))$')
+CHECKED_ON = re.compile(r' \(checked [^()]*\)$')
+# Words that a few stored titles, publishers and findings run together. The records keep their text.
+RUN_TOGETHER = {'andoffers': 'and offers', 'describes150': 'describes 150', 'CoT,forces': 'CoT, forces',
+                'Datatang2026H1': 'Datatang 2026 H1',
+                'WSDMCup2023': 'WSDM Cup 2023', 'CHI2021': 'CHI 2021',
+                'Translation22(1), Jan–Jun2010': 'Translation 22(1), Jan–Jun 2010'}
+# Pages recorded under a key alone, by the names the report uses for them.
+UNTITLED_PAGES = {
+    'https://api.github.com/repositories/1153976336/readme': 'SWE-Marathon README',
+    'https://claude.com/resources/articles/auto-mode-default-in-claude-code': 'article on auto mode in Claude Code',
+    'https://cognition.com/blog/frontier-code': 'FrontierCode post',
+    'https://elorian.ai/blog/decoycount': 'DecoyCount post',
+    'https://elorian.ai/blog/sciencevision': 'ScienceVision post',
+    'https://intelligence.crosby.ai/benchmark/': 'RedlineBench report',
+    'https://posttrain.com/': 'PostTrain Arena site',
+    'https://posttrain.com/docs/spec': 'PostTrain Arena specification',
+    'https://quesma.com/benchmarks/babaisbench/': 'BabaIsBench page',
+    'https://quesma.com/benchmarks/binaryaudit/': 'BinaryAudit page',
+    'https://quesma.com/blog/introducing-otel-bench/': 'OTelBench post',
+    'https://refresh.dev/blog/emr-bench': 'EMRBench post',
+    'https://refresh.dev/blog/pdf-bench': 'PDFBench post',
+    'https://surgehq.ai/blog/enterprisebench-corecraft': 'CoreCraft post',
+    'https://surgehq.ai/blog/gdp-pdf-can-100b-ai-models-master-the-documents-that-run-the-world': 'GDP.pdf post',
+    'https://surgehq.ai/blog/hemingway-bench-ai-writing-leaderboard': 'Hemingway-bench post',
+    'https://surgehq.ai/blog/introducing-antidote': 'Antidote post',
+    'https://surgehq.ai/blog/sudo-l7': 'sudo L7 post',
+    'https://www.hackerrank.com/bench/report': 'HackerRank Bench report',
+    'https://www.mercor.com/apex/methodology/': 'APEX methodology',
+}
+UNTITLED_FILES = (
+    (r'https://huggingface\.co/datasets/[^/]+/([^/]+)/(?:raw|resolve|blob)/[^/]+/README\.md', r'\1 dataset card'),
+    (r'https://api\.github\.com/repos/[^/]+/([^/]+)/readme', r'\1 README'),
+    (r'https://api\.github\.com/repos/[^/]+/([^/]+)/contents/(.+)', r'\1 \2'),
+    (r'https://(?:github\.com/[^/]+/([^/]+)/blob|raw\.githubusercontent\.com/[^/]+/([^/]+))/[^/]+/(.+)', r'\1\2 \3'),
+    (r'https://github\.com/[^/]+/([^/]+)', r'\1 repository'),
+    (r'https://arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{5}(?:v\d+)?)', r'arXiv paper \1'),
+    (r'https://www\.nexdata\.ai/datasets/[^/]+/(\d+)', r'product \1'),
+)
+COMPANY_SUFFIX = re.compile(r',? (?:Inc\.|PBC|Limited|Corporation|B\.V\.)$')
+# Status sentences in the edition's own text that its publication on the archive has overtaken.
+PRE_PUBLICATION_STATUS = ('archive not_published, DOI null', 'publication separately requires screening and all other gates',
+                          'The first actual edition may follow only after all existing gates pass',
+                          'does not assert that the expanded matching package, DOI, Zenodo archive',
+                          'the pending separate exact synthesis reviews')
 EARLY_READER_SHORTCUTS = {'technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices',
                           'commercial-evidence'}
 PROVIDER_BRANDS = {'Nexdata': 'org.nexdata', 'Clickworker': 'org.clickworker'}
@@ -510,7 +567,9 @@ def _edition_item(path, snapshot):
 def _hub(context, editions=()):
     report = context["report"]
     dates = " · ".join(filter(None, (_publication_label(context),
-                                     f'Evidence snapshot {_date(context["graph"].get("as_of"))}')))
+                                     f'Evidence snapshot {_date(context["graph"].get("as_of"))}',
+                                     _next_edition_link(context, 'Next edition date not set'))))
+    brief = _brief_link(context)
     chapters = "".join(f'<li>{_link(_reader_path(section), section["title"], disclosure_return=True)}</li>'
                        for section in report["sections"])
     archive_links = ('<section class="r-section"><h2>Published editions</h2><ul class="r-entity-list">'
@@ -523,7 +582,8 @@ def _hub(context, editions=()):
             '<p class="r-editorial-deck">See what AI data suppliers sell. Check which claims buyers can verify.</p>'
             '<div class="r-report-actions r-editorial-actions">'
             f'{_link(REPORT_PATH, "Read the report →")} '
-            f'{_link("/research/data/", "Data & sources")}</div>'
+            f'{_link("/research/data/", "Data & sources")}'
+            + (f' <p>{brief}</p>' if brief else '') + '</div>'
             '<details class="r-disclosure" id="chapters">'
             f'<summary>Report contents <span>{len(report["sections"])} chapters</span></summary>'
             f'<ol class="r-chapter-list" role="list">{chapters}</ol></details></header>'
@@ -625,6 +685,13 @@ def _claim_scope(assertion):
             + ''.join(rows) + '</dl></details>') if rows else ''
 
 
+def _scoped_statement(assertion):
+    prefix = "Scoped source statement: "
+    statements = [item[len(prefix):].strip() for item in assertion.get("qualifications", [])
+                  if isinstance(item, str) and item.startswith(prefix) and item[len(prefix):].strip()]
+    return statements[0] if len(statements) == 1 else ''
+
+
 def _claim_text(context, assertion):
     entities = _entities(context)
     subject = entities.get(assertion.get("subject_id"), {})
@@ -646,17 +713,22 @@ def _claim_text(context, assertion):
             value = 'Yes' if value else 'No'
         return f'{subject_html}{sp.escape(label)}: {sp.escape(value)}'
     if assertion.get("status") in {"approved", "historical"} and assertion.get("object_id"):
-        prefix = "Scoped source statement: "
-        statements = [item[len(prefix):].strip() for item in assertion.get("qualifications", [])
-                      if isinstance(item, str) and item.startswith(prefix) and item[len(prefix):].strip()]
-        if len(statements) == 1:
-            return sp.escape(statements[0])
+        if statement := _scoped_statement(assertion):
+            return sp.escape(statement)
     relation = str(assertion.get("predicate", "relationship")).replace("_", " ")
     object_html = _link(entity_url(obj, context), obj.get("name", "Unknown object")) if obj else "Unknown object"
     return f'{subject_html} {sp.escape(relation)} {object_html}.'
 
 
-def _source_evidence(context, assertion):
+def _source_excerpt(assertion, evidence, source):
+    if (assertion.get('status') == 'approved' and source.get('status') == 'captured'
+            and source.get('excerpt') and evidence.get('excerpt_sha256') == source.get('excerpt_sha256')):
+        return '<blockquote class="r-evidence-excerpt"><p>' + sp.escape(source['excerpt']) + '</p></blockquote>'
+    return ''
+
+
+def _source_evidence(context, assertion, *, originals=False):
+    """Pinned sources of one finding; originals links each title to its own address."""
     if assertion.get("status") not in {"approved", "historical"}:
         return ''
     sources = context.get('_render_sources')
@@ -665,16 +737,74 @@ def _source_evidence(context, assertion):
     rows = []
     for evidence in assertion.get("evidence", []):
         source = sources.get(evidence.get("source_id"), {})
-        excerpt = ''
-        if (assertion.get('status') == 'approved' and source.get('status') == 'captured'
-                and source.get('excerpt') and evidence.get('excerpt_sha256') == source.get('excerpt_sha256')):
-            excerpt = '<blockquote class="r-evidence-excerpt"><p>' + sp.escape(source['excerpt']) + '</p></blockquote>'
-        rows.append('<li>' + _link(_evidence_url("source", source.get("id", "")), source.get("title", evidence.get("source_id")))
+        excerpt = _source_excerpt(assertion, evidence, source)
+        record, title = _evidence_url("source", source.get("id", "")), source.get("title", evidence.get("source_id"))
+        links = _link(record, title)
+        if originals:
+            notice = _source_recheck_notice(context.get('_render_source_rechecks', {}).get(source.get('id')))
+            links = (_link(source.get('url'), title) + ' · ' + _link(record, 'Source record')
+                     + (f'<span class="r-source-locator">{notice}</span>' if notice else ''))
+        rows.append('<li>' + links
                     + f'<span class="r-source-locator">Locator: {sp.escape(evidence.get("locator", "Not recorded"))}</span>' + excerpt + '</li>')
     return ('<p class="r-meta">Source records</p><ul class="r-evidence-links">' + "".join(rows) + "</ul>") if rows else ''
 
 
-def _assertion(context, assertion, *, compact=False, correction='', focusable=False):
+def _cited_documents(context, evidence, assertion=None):
+    """Quotes by document, because one page or file can back several evidence pins."""
+    sources, rechecks, documents = _ledger_records(context)[2], context.get('_render_source_rechecks', {}), {}
+    for pin in evidence:
+        source_id = pin['source_id']
+        source = sources.get(source_id, {})
+        if source.get('_withheld'):
+            document = (_evidence_url('source', source_id), 'Source metadata withheld · ' + source_id, '', '')
+        else:
+            dated = ('Published ' + _date(source['published_on']) if source.get('published_on')
+                     else 'Checked ' + _date(source.get('captured_on')))
+            # A few recorded titles end with the address the link already carries, or with a working name for the passage.
+            title = SOURCE_PLACE.sub('', source.get('title', source_id))
+            document = (source.get('url'), title, f'{source.get("publisher")} · {dated}',
+                        _source_recheck_notice(rechecks.get(source_id)))
+        documents.setdefault(document, []).append(_source_excerpt(assertion, pin, source) if assertion else '')
+    return documents
+
+
+def _document_list(documents, *, disclosure_return=False):
+    return '<ul class="r-evidence-links">' + ''.join(
+        '<li>' + _link(url, title, disclosure_return=disclosure_return)
+        + (f'<span class="r-source-locator">{sp.escape(credit)}</span>' if credit else '')
+        + (f'<span class="r-source-locator">{notice}</span>' if notice else '')
+        + ''.join(dict.fromkeys(quotes)) + '</li>'
+        for (url, title, credit, notice), quotes in documents.items()) + '</ul>'
+
+
+# Notes stored before the separate source and adversarial checks had run.
+AUTHOR_STAGE_NOTES = (
+    'Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.',
+    'private author-only candidate, with no approved scientific independence',
+    'not independently replicated or approved',
+)
+
+
+def _later_checks(context, assertion, receipts):
+    """The passes that followed an author-stage note, or nothing when either is missing."""
+    if not context.get('_legacy_current_bookmarks') or assertion.get('status') != 'approved':
+        return ''
+    passed = {row.get('role'): row['reviewed_on'] for row in receipts
+              if row.get('verdict') == 'pass' and row.get('reviewed_on') and assertion['id'] in row.get('assertion_ids', [])}
+    if not {'source_verifier', 'adversarial'} <= passed.keys():
+        return ''
+    return (f' <strong>Later AI checks:</strong> source verification passed {_date(passed["source_verifier"])}; '
+            f'adversarial review passed {_date(passed["adversarial"])}.')
+
+
+def _qualification(text, later_checks):
+    overtaken = bool(later_checks) and any(note in text for note in AUTHOR_STAGE_NOTES)
+    labelled = overtaken or text.startswith(('Author-only candidate', 'Actual new author-only source-content proposal.'))
+    return ('<strong>Original author-stage note:</strong> ' if labelled else '') + sp.escape(text) + (later_checks if overtaken else '')
+
+
+def _assertion(context, assertion, *, compact=False, correction='', focusable=False, originals=False, profile=False):
+    """One finding. A profile names its sources and leaves pointers and receipts to the full record."""
     status = assertion.get("status")
     aid = assertion["id"]
     public_rows = context.get('_render_corrections')
@@ -693,40 +823,154 @@ def _assertion(context, assertion, *, compact=False, correction='', focusable=Fa
         body += '<p>Correction: ' + _link(_correction_url(row), row['summary']) + '</p>'
         if row.get('replacement_claim_id'):
             body += '<p>Approved replacement: ' + _link(_evidence_url('assertion', row['replacement_claim_id']), row['replacement_claim_id']) + '</p>'
-    body += f'<p class="r-record-id">Permanent record ID: {_link(_evidence_url("assertion", aid), aid)}</p>'
+    if not profile:
+        body += f'<p class="r-record-id">Permanent record ID: {_link(_evidence_url("assertion", aid), aid)}</p>'
     body += correction
-    if assertion.get("qualifications") and status in {"approved", "historical"}:
-        body += '<ul class="r-qualifications">' + "".join(
-            '<li>' + ('<strong>Original author-stage note:</strong> ' if q.startswith(('Author-only candidate', 'Actual new author-only source-content proposal.')) else '') + sp.escape(q) + '</li>'
-            for q in assertion["qualifications"]) + "</ul>"
-    if compact:
-        body += '<p class="r-meta">' + _link(_evidence_url("assertion", aid),
-                    "Inspect pinned sources, evidence and separate AI review receipts") + '</p>'
-        return f'<article class="r-assertion" data-status="{sp.escape(status)}" id="{sp.escape(_anchor("assertion", aid))}">{body}</article>'
-    body += _source_evidence(context, assertion)
     reviews = context.get('_render_reviews')
     if reviews is None:
         reviews = {row['id']: row for row in context['graph'].get('reviews', [])}
     receipts = [reviews[rid] for rid in assertion.get("review_ids", []) if rid in reviews]
-    if receipts:
+    if assertion.get("qualifications") and status in {"approved", "historical"}:
+        later_checks = _later_checks(context, assertion, receipts)
+        body += '<ul class="r-qualifications">' + "".join(
+            '<li>' + _qualification(q, later_checks) + '</li>' for q in assertion["qualifications"]) + "</ul>"
+    if compact:
+        body += '<p class="r-meta">' + _link(_evidence_url("assertion", aid),
+                    "Inspect pinned sources, evidence and separate AI review receipts") + '</p>'
+        return f'<article class="r-assertion" data-status="{sp.escape(status)}" id="{sp.escape(_anchor("assertion", aid))}">{body}</article>'
+    if profile:
+        body += '<p class="r-meta">Sources</p>' + _document_list(_cited_documents(context, assertion.get('evidence', []), assertion))
+    else:
+        body += _source_evidence(context, assertion, originals=originals)
+    if receipts and not profile:
         body += '<details class="r-receipts"><summary>AI review receipts</summary><ul>' + "".join(
             f'<li>{sp.escape(r.get("role", "").replace("_", " ").capitalize())}: {sp.escape(r.get("verdict"))} '
             f'· {_date(r.get("reviewed_on"))}<br><span class="r-record-id">{sp.escape(r.get("invocation_id"))}</span></li>'
             for r in sorted(receipts, key=lambda row: (row.get("role", ""), row["id"]))) + "</ul></details>"
-    elif status == "historical":
+    elif status == "historical" and not receipts:
         body += '<p class="r-meta">Inherited provenance; no fresh research review is claimed.</p>'
+    if profile:
+        body += '<p class="r-meta">' + _link(_evidence_url('assertion', aid), 'Full research record') + '</p>'
     target = ' tabindex="-1"' if focusable else ''
     return f'<article class="r-assertion" data-status="{sp.escape(status)}" id="{sp.escape(_anchor("assertion", aid))}"{target}>{body}</article>'
 
 
-def _paragraph(context, paragraph, *, anchor='', original_sources=()):
+def _source_title(source):
+    title = SOURCE_PLACE.sub('', str(source.get('title') or ''))
+    return SOURCE_CONTEXT.sub(lambda match: ' ' + match.group(1).replace('_', ' '), title)
+
+
+def _spaced(text):
+    for joined, words in RUN_TOGETHER.items():
+        text = text.replace(joined, words)
+    return text
+
+
+def _untitled_name(url):
+    """What a page or file recorded without a title is: its name in the report, or its kind and repository."""
+    if url in UNTITLED_PAGES:
+        return UNTITLED_PAGES[url]
+    for address, name in UNTITLED_FILES:
+        if match := re.fullmatch(address, url):
+            return match.expand(name).replace('README.md', 'README')
+    return re.sub(r'^https://(?:www\.)?|/[0-9a-f]{40}(?=/)|/$', '', url)
+
+
+def _source_name(source, titled):
+    """Publisher, title and date: when it was published or, with no recorded date, when we checked it.
+
+    A title that is only a record key gives way to another recorded title for the address, or to what the address holds.
+    """
+    checked_on = source.get('captured_on')
+    if SOURCE_KEY.fullmatch(_source_title(source)):
+        source = titled.get(source.get('url'), source)
+    title = _display_title(_spaced(_source_title(source)))
+    if SOURCE_KEY.fullmatch(title):
+        title = _untitled_name(str(source.get('url')))
+    publisher = PUBLISHER_NOTE.sub('', _spaced(str(source.get('publisher') or '')))
+    if re.search(r'\barXiv\b', publisher):
+        publisher = 'arXiv'
+    known = COMPANY_SUFFIX.sub('', publisher)
+    named = not known or re.search(r'(?<!\w)' + re.escape(known) + r'(?!\w)', title, re.IGNORECASE)
+    return (('' if named else publisher + ': ') + sp.truncate(title, 100).replace(' --…', '…')
+            + (f' ({_date(source["published_on"])})' if source.get('published_on')
+               else f' (checked {_date(checked_on)})' if checked_on else ''))
+
+
+def _source_names(context, ids):
+    """For each cited finding: the address and name of its first source, and the number of other sources."""
+    sources = {row['id']: row for row in context['graph'].get('sources', [])}
+    assertions = {row['id']: row for row in context['graph']['assertions']}
+    titled = {}
+    for row in sources.values():
+        if not SOURCE_KEY.fullmatch(_source_title(row)):
+            titled.setdefault(row.get('url'), row)
+    names = {}
+    for cid in ids:
+        cited = {}
+        for pin in assertions.get(cid, {}).get('evidence', []):
+            if source := sources.get(pin.get('source_id')):
+                name = _source_name(source, titled)
+                cited.setdefault(CHECKED_ON.sub('', name), (source.get('url'), name))
+        if cited:
+            names[cid] = *next(iter(cited.values())), len(cited) - 1
+    return names
+
+
+def _citations(ids, names, *, disclosure_return=False):
+    """Name each source once, then number its other findings.
+
+    The stylesheet adds data-cited to a numbered link's accessible name. An aria-label on each link would
+    lengthen the accessibility scan of the longest chapter by half, and that scan has a time limit.
+    """
+    groups, named = {}, {}
+    for cid in ids:
+        address, name, more = names.get(cid, (cid, cid, 0))
+        shared = CHECKED_ON.sub('', name)
+        # One script file holds several of a site's pages, so its address does not name the page.
+        source = shared if address.endswith('.js') else named.setdefault(address, shared)
+        groups.setdefault(source, []).append((cid, name, more))
+    number, sources = 0, []
+    for cited in groups.values():
+        links = []
+        for cid, name, more in cited:
+            number += 1
+            mark = f'[{number}]' if len(groups) < len(ids) else ''
+            full = sp.escape(name + (' and ' + sp.plural(more, 'more source') if more else ''))
+            links.append(f'<a href="{sp.escape(_evidence_url("assertion", cid))}"' + (' data-disclosure-return' if disclosure_return else '')
+                         + (f' data-cited="{full}">{mark}</a>' if links else f'>{full}{mark and " " + mark}</a>'))
+        sources.append(' '.join(links))
+    return ' · '.join(sources)
+
+
+def _next_edition_link(context, label, page=''):
+    return _link(page + '#' + NOTICE_ID, label) if next_edition_unset(context) else ''
+
+
+def _published_note(context, paragraph):
+    """Date a status sentence written before publication. The paragraph below keeps its published words."""
+    text = paragraph.get('text', '')
+    if not any(status in text for status in PRE_PUBLICATION_STATUS) or not paragraph_supported(context, paragraph):
+        return ''
+    release = publication_metadata(context)
+    if not release.get('doi') or not release.get('published_on'):
+        return ''
+    day = date.fromisoformat(release['published_on'])
+    unset = 'Monday 09:00' in text and _next_edition_link(context, 'The next edition date isn’t set', REPORT_PATH)
+    return (f'<p class="r-dated-note">This edition was published on <time datetime="{day}">{day.day} {day:%B %Y}</time> '
+            f'(DOI {_link("https://doi.org/" + release["doi"], release["doi"])}). '
+            'The paragraph below was written before publication.' + (f' {unset}.' if unset else '') + '</p>')
+
+
+def _paragraph(context, paragraph, *, anchor='', original_sources=(), names=None):
     ids = paragraph.get("claim_ids", [])
     kind = paragraph.get("kind")
     target = f' id="{sp.escape(anchor)}" tabindex="-1"' if anchor else ''
     if not paragraph_supported(context, paragraph):
         return '<div class="r-paragraph is-gap"' + target + '><span class="r-paragraph-kind">Research gap</span><p>' + WITHHELD_PARAGRAPH + '</p></div>'
     label = "Historical example" if paragraph.get("historical") else KIND_LABELS.get(kind, "Research note")
-    links = ('<p class="r-paragraph-citations">Evidence: ' + ", ".join(_link(_evidence_url("assertion", cid), cid) for cid in ids) + "</p>") if ids else ""
+    cited = ", ".join(_link(_evidence_url("assertion", cid), cid) for cid in ids) if names is None else _citations(ids, names)
+    links = '<p class="r-paragraph-citations">Evidence: ' + cited + "</p>" if ids else ""
     originals = ('<div class="r-paragraph-originals">Original sources: ' + ' · '.join(
         _link(url, title) for url, title in original_sources) + '</div>') if original_sources else ''
     return (f'<div class="r-paragraph' + (' is-gap' if kind == "research_gap" else '') + '"' + target + '>'
@@ -769,6 +1013,55 @@ def _chapter_outline(section, assertions):
                 yield rows[0][0], rows[-1][0] + 1, 'provider-' + stable_id, title
 
 
+def _long_chapter_outline(context, section):
+    """(start, anchor, title, group, heading) for each section and entry that a long chapter's own labels name.
+
+    Sections have no group. A bibliography entry is one paragraph, so it gets an anchor and no heading.
+    """
+    works = {row['name']: row['id'] for row in context['graph']['entities'] if row.get('kind') in {'paper', 'paper_work'}}
+    runs, current, labelled = Counter(), None, section['id'] == 'methods-and-appendices'
+    for index, paragraph in enumerate(section['paragraphs']):
+        text = paragraph['text']
+        # Chapters 4 and 6 open with unlabelled paragraphs that introduce the whole chapter.
+        labelled = labelled or ' — ' in text[:60]
+        if not labelled or not paragraph_supported(context, paragraph):
+            continue
+        work, family, source = (label.match(text) for label in (WORK_LABEL, FAMILY_LABEL, BIBLIOGRAPHY_LABEL))
+        if work:
+            name, group = work['name'], work['group'] or 'Other topics'
+            anchor = works.get(name) or 'paper-' + sp.group_slug(name)
+        elif family:
+            name, group = family['name'], family['kind'] + ' families'
+            anchor = family['kind'].lower() + '-' + sp.group_slug(name)
+        else:
+            name, group = source['group'] if source else SECTION_LABEL.match(text)[1], ''
+            anchor = 'section-' + sp.group_slug(sp.truncate(name, 80))
+        if name != current:
+            current = name
+            runs[anchor] += 1
+            # A name that returns later in the chapter gets its own heading and anchor.
+            part = f' part {runs[anchor]}' if runs[anchor] > 1 else ''
+            yield (index, anchor + part.replace(' ', '-'),
+                   sp.truncate(_display_title(name), 80 - len(part)) + (part and ',' + part), group, True)
+        if source:
+            entry = source['id'] or works.get(source['name']) or sp.group_slug(source['name'])
+            yield index, 'bibliography-' + entry, _display_title(source['name']), source['group'], False
+
+
+def _grouped_contents(entries):
+    """Contents of a long chapter, folded by group. Topics with a single paper share the last one."""
+    sizes = Counter(group for *_, group, _ in entries)
+    groups, other = {}, []
+    for _, anchor, title, group, _ in entries:
+        rows = other if sizes[group] == 1 or group == 'Other topics' else groups.setdefault(group, [])
+        rows.append((title, anchor))
+    sections = groups.pop('', [])
+    groups = {name: sorted(rows, key=lambda row: row[0].casefold()) for name, rows in (*groups.items(), ('Other topics', other))}
+    return ''.join(f'<details><summary>{sp.escape(name)} <span>{len(rows)}</span></summary><ol>'
+                   + ''.join('<li>' + _link('#' + anchor, title) + '</li>' for title, anchor in rows) + '</ol></details>'
+                   for name, rows in {'General sections': sections, **groups}.items() if rows)
+
+
 def _chapter_shortcuts(context, section, assertions):
     for anchor, label, lead_in, claim_id in PASSAGE_SHORTCUTS.get(section['id'], ()):
         if claim_id and assertions.get(claim_id, {}).get('status') != 'approved':
@@ -782,24 +1075,35 @@ def _chapter_shortcuts(context, section, assertions):
                 yield index, anchor, label
 
 
-def _chapter_content(context, section, outline, passages=()):
+def _chapter_content(context, section, outline, passages=(), *, entries=(), edition=False, order=None):
+    names = None if edition else _source_names(context, {cid for p in section['paragraphs'] for cid in p.get('claim_ids', [])})
     assertions = {row['id']: row for row in context['graph']['assertions']}
     sources = {row['id']: row for row in context['graph']['sources']}
     openings = {start: (anchor, title) for start, _, anchor, title in outline}
     ends = {end for _, end, _, _ in outline}
-    passage_anchors = {index: anchor for index, anchor, _ in passages}
+    headings = {index: (anchor, title, group) for index, anchor, title, group, heading in entries if heading}
+    passage_anchors = {index: anchor for index, anchor, _, _, heading in entries if not heading}
+    passage_anchors.update((index, anchor) for index, anchor, _ in passages)
     contents = ''
-    if outline:
-        entries = ''.join('<li>' + _link('#' + anchor, title) + '</li>' for _, _, anchor, title in outline)
+    if outline or entries:
+        rows = ('<ol>' + ''.join('<li>' + _link('#' + anchor, title) + '</li>' for _, _, anchor, title in outline) + '</ol>'
+                if outline else _grouped_contents(entries))
         contents = ('<details class="r-bulk-contents"><summary id="section-contents">Section contents</summary>'
-                    '<nav class="r-bulk-list" aria-label="Sections in this chapter"><ol>' + entries + '</ol></nav></details>')
-    blocks = []
-    for index, paragraph in enumerate(section['paragraphs']):
+                    '<nav class="r-bulk-list" aria-label="Sections in this chapter">' + rows + '</nav></details>')
+    blocks, grouped = [], False
+    for index in order or range(len(section['paragraphs'])):
+        paragraph = section['paragraphs'][index]
         if index in openings:
             anchor, title = openings[index]
             blocks.append(f'<section class="r-bulk-section" aria-labelledby="{sp.escape(anchor)}">'
                           f'<h2 class="r-bulk-target" id="{sp.escape(anchor)}" tabindex="-1">'
                           + _link('#' + anchor, title) + '</h2>')
+        if index in headings:
+            anchor, title, group = headings[index]
+            blocks.append(('</section>' if grouped else '') + '<section class="r-bulk-section">'
+                          f'<h2 class="r-bulk-target{" r-entry" if group else ""}" id="{sp.escape(anchor)}" tabindex="-1">'
+                          + _link('#' + anchor, title) + '</h2>')
+            grouped = True
         originals = {}
         prose = paragraph.get('text', '')
         if section['id'] == 'methods-and-appendices' and ' bibliography — ' in prose:
@@ -811,41 +1115,48 @@ def _chapter_content(context, section, outline, passages=()):
                     source = sources.get(pin.get('source_id'), {})
                     if (url := _safe_url(source.get('url'))) and re.search(re.escape(url) + r'(?=$|[\s;,.\)])', prose):
                         originals.setdefault(url, source.get('title') or url)
+        if not edition:
+            blocks.append(_published_note(context, paragraph))
         anchor = 'first-paragraph' if index == 0 else passage_anchors.get(index, '')
-        blocks.append(_paragraph(context, paragraph, anchor=anchor, original_sources=originals.items()))
+        blocks.append(_paragraph(context, paragraph, anchor=anchor, original_sources=originals.items(), names=names))
         if index + 1 in ends:
             blocks.append('</section>')
         if index == 0:
             blocks.append(contents)
-    return ''.join(blocks)
+    return ''.join(blocks) + ('</section>' if grouped else '')
 
 
-def _reader_shortcuts(outline=(), passages=(), *, chapter_count=0):
+def _reader_shortcuts(outline=(), passages=(), *, chapter_count=0, opening='First paragraph'):
     jumps = ''
     if passages:
         entries = ''.join('<li>' + _link('#' + anchor, label) + '</li>' for _, anchor, label in passages)
         jumps = '<div class="r-passage-shortcuts"><span>Jump to</span><ul>' + entries + '</ul></div>'
     return ('<nav class="r-bulk-shortcuts r-outline-early" aria-label="Reading shortcuts">'
-            + _link('#first-paragraph', 'First paragraph')
+            + _link('#first-paragraph', opening)
             + (_link('#contents', f'Browse {sp.plural(chapter_count, "chapter")}') if chapter_count else '')
             + (_link('#section-contents', 'Section contents') if outline else '') + jumps + '</nav>')
 
 
 def _findings(context, *, edition):
     findings, withheld = executive_findings(context)
+    names = None if edition else _source_names(context, {cid for finding in findings for cid in finding['claim_ids']})
     body = ''
     for finding in findings:
         title = finding['id'] if edition else finding['id'].replace('-', ' ').capitalize()
         body += (f'<article class="r-finding" id="{sp.escape(finding_anchor(finding))}">'
-                 '<p class="r-kicker">Analytical judgment</p><h3>'
+                 + ('<p class="r-kicker">Analytical judgment</p>' if edition else '') + '<h3>'
                  + _link('#' + finding_anchor(finding), title) + '</h3>'
                  + '<p>' + sp.escape(field_text(finding['text'])) + '</p><dl class="r-finding-fields">')
         for key, label in JUDGMENT_FIELDS:
             value = field_text(finding.get(key))
             if value:
                 body += f'<dt>{label}</dt><dd>{sp.escape(value)}</dd>'
-        body += '</dl><p class="r-paragraph-citations">Approved evidence: ' + ', '.join(
-            _link(_evidence_url('assertion', cid), cid) for cid in finding['claim_ids']) + '</p></article>'
+            if not edition and key == 'buyer_implication':
+                body += ('</dl><details class="r-disclosure"><summary>Analytical judgment '
+                         '<span>Confidence, limits, and evidence</span></summary><dl class="r-finding-fields">')
+        body += '</dl><p class="r-paragraph-citations">Approved evidence: ' + (', '.join(
+            _link(_evidence_url('assertion', cid), cid) for cid in finding['claim_ids']) if edition
+            else _citations(finding['claim_ids'], names, disclosure_return=True)) + '</p>' + ('' if edition else '</details>') + '</article>'
     if withheld:
         body += '<p class="r-callout">' + WITHHELD + '</p>'
     return body
@@ -907,6 +1218,16 @@ def _reader_downloads(context, *, edition=False):
     return '<p class="r-reader-downloads">' + prefix + links + note + '</p>' if links else ''
 
 
+def _brief_link(context):
+    """The archived brief calls its DOI unregistered, so the link says when it was prepared."""
+    url = '/publication/executive-brief.html'
+    if url[1:] not in context.get('publication_assets', []):
+        return ''
+    if _has_pre_registration_report(context['report'].get('archive', {})):
+        return _link(url, 'Read the archived executive brief') + '. Prepared before DOI registration.'
+    return _link(url, 'Read the executive brief')
+
+
 def _reader_navigation(context, section_id, base=REPORT_PATH):
     sections = context['report']['sections']
     index = next(i for i, section in enumerate(sections) if section['id'] == section_id)
@@ -937,11 +1258,19 @@ def _reader_citation(context, edition=False):
 def _report(context, edition=False, base=REPORT_PATH):
     report = context['report']
     section = report['sections'][0]
-    body = ('<section class="r-chapter" id="' + sp.escape(section['id']) + '" tabindex="-1"><h2>'
-            + sp.escape(section['title']) + '</h2>'
-            + _chapter_content(context, section, ())
-            + _findings(context, edition=edition) + '</section>'
-            + _reader_navigation(context, section['id'], base) + _reader_citation(context, edition))
+    findings = _findings(context, edition=edition)
+    opening = '<section class="r-chapter" id="' + sp.escape(section['id']) + '" tabindex="-1"><h2>' + sp.escape(section['title']) + '</h2>'
+    if edition:
+        body = opening + _chapter_content(context, section, (), edition=True) + findings
+    else:
+        # The findings open the page. The method paragraphs that open the chapter follow its analysis.
+        brief = _brief_link(context)
+        kinds = [paragraph.get('kind') for paragraph in section['paragraphs']]
+        method = next((index for index, kind in enumerate(kinds) if kind != 'method'), 0)
+        body = ('<section class="r-report-findings" aria-labelledby="findings"><h2 id="findings">Findings</h2>'
+                + (f'<p>{brief}</p>' if brief else '') + findings + '</section>' + operating_status_notice(context) + opening
+                + _chapter_content(context, section, (), order=(*range(method, len(kinds)), *range(method))))
+    body += '</section>' + _reader_navigation(context, section['id'], base) + _reader_citation(context, edition)
     if edition:
         header = ('<header class="r-page-head"><p class="r-kicker">Published edition</p>'
                   f'<h1>{sp.escape(report["title"])}</h1>' + _reader_shortcuts()
@@ -952,17 +1281,17 @@ def _report(context, edition=False, base=REPORT_PATH):
         return (header + '<div class="r-report-layout r-book-reader">'
                 + _reader_toc(context, section['id'], base, legacy_targets=True)
                 + '<div class="r-report-body">' + body + '</div></div>')
+    status = " · ".join(filter(None, (sp.escape(_status(context)), _next_edition_link(context, 'Next edition date not set'))))
     header = ('<header class="r-editorial-cover">'
-              f'<p class="r-kicker">{sp.escape(_status(context))}</p>'
+              f'<p class="r-kicker">{status}</p>'
               f'<h1>{sp.escape(report["title"])}</h1>'
               '<p class="r-editorial-deck">The report compares AI data suppliers by what buyers pay for.</p>'
-              + _reader_shortcuts(chapter_count=len(report['sections']))
+              + _reader_shortcuts(chapter_count=len(report['sections']), opening='About this report')
               + '<details class="r-editorial-edition"><summary>Edition details and downloads</summary>'
               + _meta(context) + f'<p>{sp.escape(report.get("subtitle"))}</p>'
               + f'<p>{sp.escape(report.get("summary"))}</p>'
               + f'<p>{sp.escape(report.get("review_statement"))}</p>'
-              + _reader_downloads(context) + '</details>'
-              + operating_status_notice(context) + '</header>')
+              + _reader_downloads(context) + '</details></header>')
     # Default open for script-free browsing and legacy chapter fragments. Close on
     # narrow initial visits, except when the location targets this chapter index.
     mobile_contents = (
@@ -982,7 +1311,8 @@ def _reader_chapter(context, section, base=REPORT_PATH, edition=False):
     outline = tuple(row for row in _chapter_outline(section, assertions)
                     if paragraph_supported(context, section['paragraphs'][row[0]]))
     passages = tuple(_chapter_shortcuts(context, section, assertions))
-    shortcuts = _reader_shortcuts(outline, passages)
+    entries = tuple(_long_chapter_outline(context, section)) if section['id'] in LONG_CHAPTERS and not edition else ()
+    shortcuts = _reader_shortcuts(outline or entries, passages)
     early_shortcuts = edition and (bool(outline or passages) or section['id'] in EARLY_READER_SHORTCUTS)
     head_class = 'r-page-head' if edition else 'r-page-head r-current-chapter-head'
     layout_class = 'r-report-layout r-book-reader'
@@ -1000,7 +1330,7 @@ def _reader_chapter(context, section, base=REPORT_PATH, edition=False):
               + '<h1 id="' + sp.escape(section['id']) + '" tabindex="-1">' + sp.escape(section['title']) + '</h1>'
               + ('' if early_shortcuts else shortcuts) + details + '</header>')
     body = ('<section class="r-chapter r-reader-chapter-content" aria-labelledby="' + sp.escape(section['id']) + '">'
-            + _chapter_content(context, section, outline, passages) + '</section>'
+            + _chapter_content(context, section, outline, passages, entries=entries, edition=edition) + '</section>'
             + _reader_navigation(context, section['id'], base) + _reader_citation(context, edition))
     return ((shortcuts if early_shortcuts else '') + header + f'<div class="{layout_class}">'
             + _reader_toc(context, section['id'], base, collapsible=not edition)
@@ -1229,11 +1559,22 @@ def _ledger_parts(kind, ids, current=None):
         for index, bucket in enumerate(LEDGER_BUCKETS)) + '</ol>'
 
 
+def _ledger_description(kind, part, names):
+    """Tell the parts apart: records are spread by a hash of their IDs, so no range describes one."""
+    held = Counter(name for name in names if name and len(name) <= 20 and ',' not in name)
+    leading = sorted(held, key=lambda name: (-held[name], name.casefold(), name))[:3]
+    detail, link = (('source records with original links and dates', 'from') if kind == 'source'
+                    else ('findings with their evidence', 'on'))
+    return _search_line(f'{kind.capitalize()} ledger, part {part} of {len(LEDGER_BUCKETS)}: {len(names)} {detail}'
+                        + (f', {link} {", ".join(leading)}, and others' if leading else '') + '.')
+
+
 def _ledger_pages(context, ledger_path='/research/data/'):
     """Thirty-two bounded static documents; no per-record pages or runtime API."""
     assertions, stubs, sources = _ledger_records(context)
     retired = _retired_assertions(context, assertions, stubs)
     rechecks = context.get('_render_source_rechecks', {}) if ledger_path == '/research/data/' else {}
+    entities = _entities(context)
     pages = []
     for kind, ids, label in (("assertion", sorted(assertions.keys() | stubs.keys() | retired), "Assertion"),
                              ("source", sorted(sources), "Source")):
@@ -1253,6 +1594,10 @@ def _ledger_pages(context, ledger_path='/research/data/'):
                               + str(compatibility) + ' earlier public identifiers. ')
             if kind == 'assertion' and (bookmarks := len(retired.intersection(selected))):
                 membership = f'{len(selected) - bookmarks} records and {sp.plural(bookmarks, "earlier bookmark")}. '
+            if ledger_path == '/research/data/':
+                description = _ledger_description(kind, index + 1, (
+                    [sources[sid]['publisher'] for sid in selected if not sources[sid].get('_withheld')] if kind == 'source' else
+                    [entities.get(assertions[aid]['subject_id'], {}).get('name') for aid in selected if aid in assertions]))
             body = ('<header class="r-page-head"><p class="r-kicker">' + _status(context) + '</p><h1>'
                     + title + '</h1><p class="r-lede">' + membership +
                     'Read source bindings and review scope, use find in page, or print this complete part.</p>'
@@ -1267,7 +1612,8 @@ def _ledger_pages(context, ledger_path='/research/data/'):
                 if kind == 'source':
                     body += _source(sources[stable_id], correction, rechecks.get(stable_id))
                 elif stable_id in assertions:
-                    body += _assertion(context, assertions[stable_id], correction=correction)
+                    body += _assertion(context, assertions[stable_id], correction=correction,
+                                       originals=ledger_path == '/research/data/')
                 elif stable_id in stubs:
                     body += _correction_stub(stable_id, stubs[stable_id], correction)
                 else:
@@ -1718,6 +2064,86 @@ def _index(context, category):
                + _link(REPORT_PATH, 'Read the evidence standard →', 'r-text-link') + '</section>'))
 
 
+# Small words that leave a shortened line hanging.
+HANGING_WORDS = re.compile(
+    r'(?:[ ,;:–-]+(?:(?:and|but|or) not?|a|an|and|are|as|at|between|but|by|each|for|from|if|in|including|into|is|it|its'
+    r'|of|on|or|over|per|rather|than|that|the|their|they|this|to|under|using|via|was|were|when|where|which|while|whose|with))+$', re.I)
+
+
+def _search_line(text):
+    """One line for search results, cut at a word that can end it."""
+    line = sp.truncate(text)
+    if not line.endswith('…'):
+        return line
+    line = HANGING_WORDS.sub('', line.removesuffix('…'))
+    if re.search(r' (?:not|no|only|state|versus)$', line):
+        # The words that complete this clause are gone, so the line ends before it.
+        line = HANGING_WORDS.sub('', re.sub(r'(?:[,;]| and )(?:(?![,;]| and ).)*$', '', line)).rstrip(' ,;:–-')
+    return line if line.endswith('.') else line + '…'
+
+
+def _short_name(name):
+    """A long title without its subtitle, keeping a version label such as (2304.12244v3)."""
+    title, mark, version = name.rpartition(' (') if name.endswith(')') else (name, '', '')
+    return re.split(r': |(?<=\?) ', title)[0] + mark + (version.split(';')[0].rstrip(')') + ')' if mark else '')
+
+
+def _finding_statement(assertion):
+    """A finding's own sentence, or '' when it only relates two records."""
+    if structured := _structured_claim_value(assertion):
+        return structured['statement']
+    value = assertion.get('value') or {}
+    return value['value'] if value.get('type') == 'text' else _scoped_statement(assertion)
+
+
+# A name that leaves the finding fewer characters than this gives way to it.
+FINDING_ROOM = 80
+
+
+def _record_description(context, entity):
+    """The record's name with its first approved finding; a record without one says so.
+
+    The first finding with a statement wins, because a bare relation such as
+    "A documents B." says little in a search result. When a long name would
+    leave little of the finding, the finding stands alone. The page title
+    already gives the name.
+    """
+    kind = entity['kind'].removesuffix('_work').removesuffix('_family').replace('_', ' ')
+    approved = _assertions(context, entity)
+    statement = next(filter(None, map(_finding_statement, approved)), '')
+    if approved and not statement:
+        statement = unescape(re.sub(r'<[^>]+>', '', _claim_text(context, approved[0])))
+        if statement.endswith(f' {entity["name"]}.'):
+            statement = statement.removesuffix(entity['name'] + '.') + f'this {kind}.'
+        if approved[0].get('predicate') == 'recruited_for':
+            # On another record, "Translated recruited for…" hides that Translated is a company.
+            company = '' if approved[0].get('subject_id') == entity['id'] else 'The company '
+            statement = company + statement.replace(' recruited for ', ' recruited people for ', 1)
+    statement = _spaced(statement)
+    arxiv = entity.get('identifiers', {}).get('arxiv') if entity['name'] == entity['id'] else None
+    name = f'arXiv {arxiv}' if arxiv else _display_title(entity['name'])
+
+    def line(name):
+        if not statement:
+            state = {'approved': 'with approved metadata and no approved finding of its own',
+                     'candidate': 'awaiting review, with no approved finding yet'}.get(entity.get('status'), 'with no approved finding')
+            return f'{kind.capitalize()} record {state}: {name}'
+        return statement if re.match(re.escape(name) + r'(?!\w)', statement, re.I) else f'{name}: {statement}'
+
+    if statement and re.search(r' @ \S*[0-9a-f]{4}', name):
+        # The page title gives the revision code; here it would only push the finding back.
+        return _search_line('This version: ' + statement)
+    full = line(name)
+    if len(full) <= sp.DESCRIPTION_LIMIT:
+        return _search_line(full)
+    named = line(_short_name(name))
+    text = _search_line(named)
+    if statement and text.endswith('…') and len(text) - 1 - len(named.removesuffix(statement)) < FINDING_ROOM:
+        version = entity['kind'].endswith(('_version', '_release'))
+        text = _search_line(('This version: ' if version else '') + statement)
+    return text
+
+
 def _company_highlight(context, entity, approved, sources):
     reviews = {row['id']: row for row in context['graph'].get('reviews', [])}
     for claim in approved:
@@ -1750,11 +2176,11 @@ def _company_highlight(context, entity, approved, sources):
 
 
 def _company_detail(context, entity):
-    """A compact company view over the complete, unchanged research records."""
+    """A company view of the research records; each finding links to its complete ledger entry."""
     approved, historical = _assertions(context, entity), _assertions(context, entity, ("historical",))
     linked = [a for a in context["graph"]["assertions"] if entity["id"] in {a.get("subject_id"), a.get("object_id")}]
     _, _, sources = _ledger_records(context)
-    source_ids = sorted({item["source_id"] for a in linked for item in a.get("evidence", [])})
+    documents = _cited_documents(context, sorted((item for a in linked for item in a.get("evidence", [])), key=lambda item: item["source_id"]))
     current = context.get('_render_company_websites', {}).get(entity['id'])
     identifiers = ''.join(
         f'<dt>Recorded website</dt><dd>{_link(value, value)}</dd>' if current and key == 'website'
@@ -1770,7 +2196,7 @@ def _company_detail(context, entity):
     body = ['<article class="company-dossier research-company-dossier"><header class="company-hero">'
             '<div class="company-name"><h1>' + sp.escape(entity["name"]) + '</h1></div>'
             + highlight + '<p class="company-research-snapshot">' + sp.plural(len(approved), "approved finding")
-            + ' · ' + sp.plural(len(source_ids), "source record") + '</p>'
+            + ' · ' + sp.plural(len(documents), "source") + '</p>'
             + ('<p class="company-actions">' + _link(website, website_label) + '</p>' if website else '')
             + '</header><div class="company-record">',
             '<details class="company-fold" id="company-scope"><summary>Company and review scope</summary>'
@@ -1787,22 +2213,17 @@ def _company_detail(context, entity):
             + _record_correction(context, entity['id'], entity_url(entity, context), entity['name']) + '</div></details>',
             '<details class="company-fold" id="approved-findings"><summary>Findings</summary>'
             '<div class="company-fold-body"><h2>Approved findings</h2>'
-            + ("".join(_assertion(context, a, focusable=True) for a in approved) if approved else
+            + ("".join(_assertion(context, a, focusable=True, profile=True) for a in approved) if approved else
                '<p class="r-callout">No approved assertions are available for this record. Source metadata and candidate proposals do not establish a finding.</p>')
             + '</div></details>']
     if historical:
         body.append('<details class="company-fold" id="company-history"><summary>Historical evidence</summary>'
                     '<div class="company-fold-body"><h2>Historical evidence</h2>'
-                    + "".join(_assertion(context, a) for a in historical) + '</div></details>')
-    source_links = []
-    for sid in source_ids:
-        source = sources.get(sid, {})
-        label = f'Source metadata withheld · {sid}' if source.get('_withheld') else source.get('title', sid)
-        source_links.append('<li>' + _link(_evidence_url('source', sid), label, disclosure_return=True) + '</li>')
+                    + "".join(_assertion(context, a, profile=True) for a in historical) + '</div></details>')
     body.append('<details class="company-fold" id="company-sources"><summary>Sources</summary>'
                 '<div class="company-fold-body"><h2>Connected evidence</h2>'
-                + ('<ul class="r-evidence-links">' + ''.join(source_links) + '</ul>'
-                   if source_links else '<p>No source records are attached yet.</p>')
+                + (_document_list(documents, disclosure_return=True)
+                   if documents else '<p>No source records are attached yet.</p>')
                 + '</div></details></div></article>')
     return "".join(body)
 
@@ -2212,11 +2633,11 @@ def write_research_pages(output, context):
         pages.append(("/research/" + slug + "/", label, description, _index(context, category), "CollectionPage", None))
         for entity in sorted(context["graph"]["entities"], key=lambda row: row["id"]):
             if entity.get("kind") in kinds:
-                pages.append((entity_url(entity, context), entity["name"], _label(entity) + ". Evidence, source metadata, review status, and limitations.",
+                pages.append((entity_url(entity, context), entity["name"], _record_description(context, entity),
                               _detail(context, entity), "WebPage", category))
     for entity in sorted(context["graph"]["entities"], key=lambda row: row["id"]):
         if _new_company(context, entity):
-            pages.append((entity_url(entity, context), entity["name"], "Approved public research evidence and its qualifications.", _detail(context, entity), "WebPage", None))
+            pages.append((entity_url(entity, context), entity["name"], _record_description(context, entity), _detail(context, entity), "WebPage", None))
     records = []
     for path, title, description, body, page_type, parent in pages:
         target = output / path.lstrip('/') / 'index.html'

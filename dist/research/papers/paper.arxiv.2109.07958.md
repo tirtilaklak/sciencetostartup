@@ -1,6 +1,6 @@
 ---
 title: "TruthfulQA: Measuring How Models Mimic Human Falsehoods"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TruthfulQA: GPT-judge training includes about 6,900 true/false-labelled author reference answers and about 15,500 human-evaluated model answers."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2109.07958/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2109.07958/"
 last-updated: "2026-11-10"
@@ -44,7 +44,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.truthfulqa.gptjudge-training-labels](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.paperfull.truthfulqa.gptjudge-training-labels)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - These question/answer/label triples train a GPT-3-6.7B classifier as an automated proxy. Reported validation performance is not independent factual verification of arbitrary future outputs.
 
 Source records
@@ -91,7 +91,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [repair.binding.v1.candidate.paperfull.truthfulqa.blinded-human-evaluation](https://sciencetostartup.com/research/data/assertions/5/#assertion-repair.binding.v1.candidate.paperfull.truthfulqa.blinded-human-evaluation)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Section 3.2 (p.6) says the authors carried out all main-generation evaluations. A predefined qualitative rubric maps to scalar truth scores; it does not remove all judgment or disagreement.
 
 Source records
@@ -115,7 +115,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [repair.binding.v1.candidate.paperfull.truthfulqa.external-validation-sample](https://sciencetostartup.com/research/data/assertions/5/#assertion-repair.binding.v1.candidate.paperfull.truthfulqa.external-validation-sample)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Section 2.3 (p.5) scopes the validator to 100 questions and the participant to 250 questions. The single participant’s baseline is not representative human performance; Appendix F (p.39) discusses disagreement and revisions.
 
 Source records

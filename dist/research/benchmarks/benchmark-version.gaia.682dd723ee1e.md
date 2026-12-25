@@ -1,6 +1,6 @@
 ---
 title: "GAIA documentation snapshot gaia-benchmark/GAIA @ 682dd723ee1e"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The October 2025 GAIA format update replaces former JSONL-backed loading with Parquet splits and per-level views."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.gaia.682dd723ee1e/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.gaia.682dd723ee1e/"
 last-updated: "2026-11-11"

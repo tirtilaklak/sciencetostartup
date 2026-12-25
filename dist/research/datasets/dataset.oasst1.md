@@ -1,6 +1,6 @@
 ---
 title: "OpenAssistant Conversations (OASST1 reviewed release)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenAssistant Conversations (OASST1 reviewed release): The ready-for-export subset has 88,838 messages in 10,364 trees and excludes spam/deleted…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.oasst1/"
 url: "https://sciencetostartup.com/research/datasets/dataset.oasst1/"
 last-updated: "2026-11-11"

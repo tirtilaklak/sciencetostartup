@@ -1,6 +1,6 @@
 ---
 title: "Sources of Disagreement in Data for LLM Instruction Tuning"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Sources of Disagreement in Data for LLM Instruction Tuning: On the full human dataset, quadratic-weighted kappa is 0.48 for SINGLE ratings and 0.43…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2025.comedi-1.3/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2025.comedi-1.3/"
 last-updated: "2026-11-10"

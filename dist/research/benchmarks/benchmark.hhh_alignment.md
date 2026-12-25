@@ -1,6 +1,6 @@
 ---
 title: "Helpful, Honest & Harmless alignment evaluation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Helpful, Honest & Harmless alignment evaluation: HHH examples were written by contributors and each evaluation received discussion and approval…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.hhh_alignment/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.hhh_alignment/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "AgentInstruct (AgentTuning)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AgentInstruct (AgentTuning): AgentTuning selects six held-in tasks from AgentBench and warns current AgentBench can diverge from the old evaluation code…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.agentinstruct/"
 url: "https://sciencetostartup.com/research/datasets/dataset.agentinstruct/"
 last-updated: "2026-11-10"

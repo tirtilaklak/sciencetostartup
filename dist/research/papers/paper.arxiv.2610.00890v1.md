@@ -1,6 +1,6 @@
 ---
 title: "Cross-Benchmark Transfer from RL on Agentic Coding Tasks (2610.00890v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Cross-Benchmark Transfer from RL on Agentic Coding Tasks (2610.00890v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.00890v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.00890v1/"
 ---

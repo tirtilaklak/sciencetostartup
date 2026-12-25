@@ -44,6 +44,7 @@ METHOD_CORRECTIONS = re.compile(r'<aside\b[^>]*\bid="corrections"[^>]*>.*?</asid
 ALLOWED = {
     # The publisher's public address for corrections and consulting inquiries.
     "musa@sciencetostartup.com": {"explore/index.html#about", "method/index.html#corrections",
+                                "contact/index.html", "contact.md",
                                 "consulting/capability-statement.pdf",
                                 "consulting/consulting-proposal-and-vendor-templates.zip",
                                 *(route.lstrip('/') + 'index.html' for route in CONSULTING_PAGES),

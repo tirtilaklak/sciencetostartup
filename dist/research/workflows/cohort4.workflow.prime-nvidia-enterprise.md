@@ -1,6 +1,6 @@
 ---
 title: "Prime Intellect and NVIDIA verified enterprise-task workflow for Nemotron 3.5 Super VL"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Prime Intellect and NVIDIA verified enterprise-task workflow for Nemotron 3.5 Super VL: Prime Intellect supplies data for this workflow."
 canonical: "https://sciencetostartup.com/research/workflows/cohort4.workflow.prime-nvidia-enterprise/"
 url: "https://sciencetostartup.com/research/workflows/cohort4.workflow.prime-nvidia-enterprise/"
 last-updated: "2026-11-10"

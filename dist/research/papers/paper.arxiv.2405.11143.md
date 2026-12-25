@@ -1,6 +1,6 @@
 ---
 title: "OpenRLHF: An Easy-to-use, Scalable and High-performance RLHF Framework"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenRLHF: The selected OpenRLHF paper limits its support scope to language models and states that vision-language or other multimodal architectures…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.11143/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.11143/"
 last-updated: "2026-11-10"

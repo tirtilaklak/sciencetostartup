@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer2"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer2: Human ratings cover helpfulness, correctness, coherence, complexity and verbosity on a 0-4 scale; dedicated preference labels…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.helpsteer2/"
 url: "https://sciencetostartup.com/research/datasets/dataset.helpsteer2/"
 last-updated: "2026-11-10"

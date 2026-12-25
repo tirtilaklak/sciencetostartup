@@ -1,8 +1,9 @@
 """Public rendering invariants; synthetic approval receipts stay inside tests."""
+from collections import Counter
 import copy
 import hashlib
 import json
-from html import escape
+from html import escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -91,6 +92,10 @@ class ReaderTree(HTMLParser):
         return [node for node in self.elements if name in node['attrs'].get('class', '').split()]
 
 
+# Working details that belong on a finding's full record, never on a company page.
+INTERNAL_NOTES = re.compile(r'Locator:|\b[0-9a-f]{64}\b|SHA-?256|\.(?:txt|html|json|js):L?\d|: pass\b|Permanent record ID|AI review receipts')
+
+
 def approved_new_org(context):
     """Promote one test-only source-bound assertion with honest fixture receipts."""
     original = next(a for a in context['graph']['assertions'] if a['subject_id'] == 'org.translated')
@@ -136,6 +141,13 @@ class ResearchPageTests(unittest.TestCase):
 
     def build(self):
         return rp.write_research_pages(self.output, self.context)
+
+    def live(self):
+        """The prepared context behind the current pages, without writing the whole site."""
+        return rp._render_context({**self.context, '_legacy_current_bookmarks': True,
+                                   '_render_source_rechecks': rp._source_rechecks(self.context),
+                                   '_render_source_anchor_ids': rp._source_anchor_ids(ROOT)},
+                                  rp._correction_records(self.context))
 
     def page(self, path):
         return (self.output / path.strip('/') / 'index.html').read_text()
@@ -458,8 +470,12 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         for index, section in enumerate(self.context['report']['sections']):
             path = rp.REPORT_PATH if index == 0 else rp.REPORT_PATH + 'chapters/' + section['id'] + '/'
             tree = ReaderTree(self.page(path))
-            paragraphs = tree.with_class('r-paragraph')
-            self.assertEqual(len(paragraphs), len(section['paragraphs']))
+            paragraphs, recorded = tree.with_class('r-paragraph'), section['paragraphs']
+            self.assertEqual(len(paragraphs), len(recorded))
+            if index == 0:
+                # The live report puts the method paragraphs that open this chapter after its analysis.
+                method = next(at for at, paragraph in enumerate(recorded) if paragraph['kind'] != 'method')
+                recorded = recorded[method:] + recorded[:method]
             if section['id'] == 'methods-and-appendices':
                 originals = {
                     child['attrs']['href'] for original in tree.with_class('r-paragraph-originals')
@@ -470,15 +486,6 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                     'https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/0d556e45afc54afeb2eb6b51a9bc1827b9961ff4.pdf',
                     originals)
                 self.assertIn('https://www.mercor.com/apex/', originals)
-            for actual, paragraph in zip(paragraphs, section['paragraphs']):
-                supported = rp.paragraph_supported(self.context, paragraph)
-                main = [child for child in actual['children'] if isinstance(child, dict)
-                        and child['tag'] == 'p' and not child['attrs'].get('class')]
-                self.assertEqual(len(main), 1)
-                observed_prose.append(ReaderTree.text(main[0]))
-                expected_prose.append(paragraph['text'] if supported else rp.WITHHELD_PARAGRAPH)
-                if supported:
-                    expected_evidence.extend(rp._evidence_url('assertion', cid) for cid in paragraph.get('claim_ids', []))
             rendered_findings = tree.with_class('r-finding')
             self.assertEqual([item['attrs']['id'] for item in rendered_findings],
                              [rp.finding_anchor(item) for item in findings] if index == 0 else [])
@@ -488,9 +495,20 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                     for key, _ in rp.JUDGMENT_FIELDS:
                         if rp.field_text(finding.get(key)):
                             self.assertIn(rp.field_text(finding[key]), ReaderTree.text(actual))
-                    expected_evidence.extend(rp._evidence_url('assertion', cid) for cid in finding['claim_ids'])
-            observed_evidence.extend(child['attrs']['href'] for node in tree.with_class('r-paragraph-citations')
-                                     for child in node['children'] if isinstance(child, dict) and child['tag'] == 'a')
+                    expected_evidence.append(sorted(rp._evidence_url('assertion', cid) for cid in finding['claim_ids']))
+            for actual, paragraph in zip(paragraphs, recorded):
+                supported = rp.paragraph_supported(self.context, paragraph)
+                main = [child for child in actual['children'] if isinstance(child, dict)
+                        and child['tag'] == 'p' and not child['attrs'].get('class')]
+                self.assertEqual(len(main), 1)
+                observed_prose.append(ReaderTree.text(main[0]))
+                expected_prose.append(paragraph['text'] if supported else rp.WITHHELD_PARAGRAPH)
+                if supported and paragraph.get('claim_ids'):
+                    expected_evidence.append(sorted(rp._evidence_url('assertion', cid) for cid in paragraph['claim_ids']))
+            # Each list of links stays with its paragraph or finding. Inside a list, one source's links stand together.
+            observed_evidence.extend(sorted(child['attrs']['href'] for child in node['children']
+                                            if isinstance(child, dict) and child['tag'] == 'a')
+                                     for node in tree.with_class('r-paragraph-citations'))
         self.assertEqual(observed_prose, expected_prose)
         self.assertEqual(observed_evidence, expected_evidence)
         self.assertEqual(self.context, before, 'Rendering must not mutate reviewed source context')
@@ -499,13 +517,19 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         candidate = copy.deepcopy(next(a for a in self.context['graph']['assertions'] if a['status'] == 'approved'))
         candidate.update(id='fixture.unreviewed-candidate', status='candidate', review_ids=[], object_id=None, value={'type': 'text', 'value': 'FORBIDDEN-CANDIDATE-FINDING'})
         candidate['qualifications'] = ['FORBIDDEN-CANDIDATE-QUALIFICATION']
-        self.context['graph']['assertions'].append(candidate)
+        reviewed = {row[side] for row in self.context['graph']['assertions'] for side in ('subject_id', 'object_id')}
+        unreviewed = next(e for e in self.context['graph']['entities'] if e['kind'] == 'paper_version' and e['id'] not in reviewed)
+        only = {**copy.deepcopy(candidate), 'id': 'fixture.unreviewed-only', 'subject_id': unreviewed['id']}
+        self.context['graph']['assertions'] += [candidate, only]
         next(e for e in self.context['graph']['entities'] if e['id'] == candidate['subject_id'])['assertion_ids'].append(candidate['id'])
+        unreviewed['assertion_ids'].append(only['id'])
         self.context['report']['sections'][0]['paragraphs'].append({
             'kind': 'sourced_fact', 'claim_ids': [candidate['id']], 'text': 'FORBIDDEN-CANDIDATE-PARAGRAPH'})
         self.build()
         for path in self.output.rglob('*.html'):
             self.assertNotIn('FORBIDDEN-CANDIDATE', path.read_text(), str(path))
+        self.assertIn('<meta name="description" content="Paper version record awaiting review, with no approved finding yet: ',
+                      self.page(rp.entity_url(unreviewed)))
         self.assertNotIn('FORBIDDEN-CANDIDATE', str(rp.research_search_entries(self.context)))
         self.assertIn('withheld because its evidence is not approved', self.page(rp.REPORT_PATH))
 
@@ -519,6 +543,67 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         self.assertIn('Inherited provenance; no fresh research review is claimed.', data)
         self.assertIn('/company/mercor/', self.page('/research/data/'))
 
+    def test_author_stage_notes_on_approved_findings_show_the_later_checks(self):
+        live, frozen = self.live(), rp._render_context(self.context, rp._correction_records(self.context))
+        label = '<strong>Original author-stage note:</strong> '
+        receipts = live['_render_reviews']
+
+        def later(finding):
+            day = {receipts[rid]['role']: rp._date(receipts[rid]['reviewed_on']) for rid in finding['review_ids']}
+            return (f' <strong>Later AI checks:</strong> source verification passed {day["source_verifier"]}; '
+                    f'adversarial review passed {day["adversarial"]}.')
+
+        findings = live['graph']['assertions']
+        for note, count in zip(rp.AUTHOR_STAGE_NOTES, (154, 81, 44), strict=True):
+            noted = [(finding, text) for finding in findings for text in finding.get('qualifications', []) if note in text]
+            self.assertEqual(len(noted), count, note)
+            for finding, text in noted:
+                self.assertEqual(finding['status'], 'approved')
+                stored = '<li>' + escape(text) + '</li>'
+                self.assertIn('<li>' + label + escape(text) + later(finding) + '</li>', rp._assertion(live, finding))
+                # Frozen editions keep the wording they were published with.
+                self.assertIn(stored, rp._assertion(frozen, finding))
+        # A new way of calling an approved finding pending or unapproved must be labelled too.
+        unsettled = re.compile(r'author[- ]only (?:candidate|source-content proposal)|candidate pending|reviews? (?:are|remain) pending|no approved|or approved', re.I)
+        for finding in (row for row in findings if row['status'] == 'approved'):
+            page = rp._assertion(live, finding)
+            for text in filter(unsettled.search, finding.get('qualifications', [])):
+                self.assertIn('<li>' + label + escape(text), page, finding['id'])
+        # Only this finding's own two passes support the line and the label.
+        finding, text = noted[0]
+        self.assertTrue(later(finding).endswith('source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.'))
+        unlabelled = [rp._assertion(live, {**finding, 'status': 'historical'})]
+        for role in ('source_verifier', 'adversarial'):
+            rid = next(rid for rid in finding['review_ids'] if receipts[rid]['role'] == role)
+            for gap in ({'role': 'author'}, {'verdict': 'fail'}, {'assertion_ids': []}):
+                unlabelled.append(rp._assertion({**live, '_render_reviews': {**receipts, rid: {**receipts[rid], **gap}}}, finding))
+        for page in unlabelled:
+            self.assertIn('<li>' + escape(text) + '</li>', page)
+            self.assertNotIn('Later AI checks', page)
+
+    def test_current_ledger_links_each_source_title_to_its_original(self):
+        live, frozen = self.live(), rp._render_context(self.context, rp._correction_records(self.context))
+        sources = live['_render_sources']
+        findings = [row for row in live['graph']['assertions'] if row['status'] in {'approved', 'historical'}]
+        pins = [(finding, pin) for finding in findings for pin in finding['evidence']]
+        current, archived = (''.join(body for path, _, _, body, _, _ in rp._ledger_pages(context, base) if '/assertions/' in path)
+                             for context, base in ((live, '/research/data/'), (frozen, '/research/editions/2026-11-12/data/')))
+        for _, pin in pins:
+            source = sources[pin['source_id']]
+            title, record = escape(source['title']), rp._evidence_url('source', source['id'])
+            locator = escape('Locator: ' + pin['locator'])
+            self.assertTrue(rp._safe_url(source['url']), source['id'])
+            linked = f'<li><a href="{escape(source["url"])}">{title}</a> · <a href="{record}">Source record</a>'
+            notice = '' if source['id'] not in live['_render_source_rechecks'] else (
+                f'<span class="r-source-locator">{rp._source_recheck_notice(live["_render_source_rechecks"][source["id"]])}</span>')
+            self.assertIn(f'{linked}{notice}<span class="r-source-locator">{locator}</span>', current)
+            self.assertIn(f'<li><a href="{record}">{title}</a><span class="r-source-locator">{locator}</span>', archived)
+        self.assertEqual(current.count('>Source record</a>'), len(pins))
+        self.assertNotIn('>Source record</a>', archived)
+        # The page writer must pass the later checks to the live ledger only.
+        self.assertEqual(current.count('Later AI checks'), 154 + 81 + 44)
+        self.assertNotIn('Later AI checks', archived)
+
     def test_approved_subject_creates_only_its_new_company_page_with_receipts(self):
         claim = approved_new_org(self.context)
         records = self.build()
@@ -529,11 +614,17 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         self.assertIn('Translated', page)
         self.assertIn('supplies data for', page)
         self.assertIn('Synthetic approval fixture only.', page)
-        self.assertIn(claim['evidence'][0]['locator'], page)
         source = next(s for s in self.context['graph']['sources'] if s['id'] == claim['evidence'][0]['source_id'])
         self.assertIn(source['excerpt'].replace("'", '&#x27;'), page)
-        for role in ('author', 'source_verifier', 'adversarial'):
-            self.assertIn('test-only-distinct-' + role, page)
+        self.assertIn(f'<a href="{escape(source["url"])}">{escape(source["title"])}</a>', page)
+        self.assertIn(escape(f'{source["publisher"]} · Checked {rp._date(source["captured_on"])}'), page)
+        # The linked full record holds the pointer and the three receipts.
+        record = rp._evidence_url('assertion', claim['id'])
+        self.assertIn(record, Facts(page).links)
+        full = self.page(urlsplit(record).path)
+        for detail in [claim['evidence'][0]['locator']] + ['test-only-distinct-' + role for role in ('author', 'source_verifier', 'adversarial')]:
+            self.assertIn(detail, full)
+            self.assertNotIn(detail, page)
         tree = ReaderTree(page)
         self.assertEqual(len(tree.with_class('research-company-dossier')), 1)
         self.assertTrue(all('open' not in node['attrs'] for node in tree.with_class('company-fold')))
@@ -541,15 +632,27 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         self.assertTrue(any(e['url'] == '/company/org.fixture_translated/' for e in rp.research_search_entries(self.context)))
 
     def test_new_company_dossiers_preserve_full_records_inside_closed_sections(self):
-        companies = [entity for entity in self.context['graph']['entities'] if rp._new_company(self.context, entity)]
-        self.assertTrue(companies)
+        context = self.live()
+        sources, reviews = context['_render_sources'], context['_render_reviews']
+
+        def credit(source):
+            dated = ('Published ' + rp._date(source['published_on']) if source.get('published_on')
+                     else 'Checked ' + rp._date(source['captured_on']))
+            return source['publisher'] + ' · ' + dated
+
+        def title(source):
+            # A few recorded titles end with the page's own address, which the link gives, or with a working name.
+            return re.sub(r' \(https?://\S+\)$| — (?:humanus-[a-z]+|official app-bundle article)$', '', source['title'])
+
+        companies = [entity for entity in context['graph']['entities'] if rp._new_company(context, entity)]
+        self.assertEqual(len(companies), 43)
         for entity in companies:
             with self.subTest(company=entity['id']):
-                text = rp._detail(self.context, entity)
+                text = rp._detail(context, entity)
                 tree = ReaderTree(text)
                 folds = tree.with_class('company-fold')
-                approved = rp._assertions(self.context, entity)
-                historical = rp._assertions(self.context, entity, ('historical',))
+                approved = rp._assertions(context, entity)
+                historical = rp._assertions(context, entity, ('historical',))
                 self.assertEqual(len(folds), 4 if historical else 3)
                 self.assertTrue(all('open' not in node['attrs'] for node in folds))
                 scope = next(node for node in folds if node['attrs']['id'] == 'company-scope')
@@ -557,20 +660,45 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                 for value in (entity['id'], entity['disposition_reason'], entity['disposition'],
                               entity['review_depth'].replace('_', ' '), *entity.get('identifiers', {}).values()):
                     self.assertIn(value, scope_text)
-                self.assertIn(rp._meta(self.context), text)
-                for assertion in approved:
-                    # Full records include source locators, qualifications and actual receipts.
-                    self.assertIn(rp._assertion(self.context, assertion, focusable=True), text)
-                for assertion in historical:
-                    self.assertIn(rp._assertion(self.context, assertion), text)
-                linked = [a for a in self.context['graph']['assertions']
+                self.assertIn(rp._meta(context), text)
+                shown = {node['attrs']['id']: node for node in tree.elements if node['tag'] == 'article' and 'id' in node['attrs']}
+                for assertion in approved + historical:
+                    finding = shown['assertion-' + assertion['id']]
+                    words, links = ReaderTree.text(finding), ReaderTree.links(finding)
+                    for part in (rp._claim_text(context, assertion), rp._claim_scope(assertion)):
+                        self.assertIn(part, text)
+                    self.assertIn('As of ' + rp._date(assertion['as_of']), words)
+                    for qualification in assertion.get('qualifications', []):
+                        self.assertIn(qualification, words)
+                    # The full record keeps every pointer and receipt that the page leaves out.
+                    self.assertIn(rp._evidence_url('assertion', assertion['id']), links)
+                    full = rp._assertion(context, assertion)
+                    for evidence in assertion['evidence']:
+                        source = sources[evidence['source_id']]
+                        self.assertIn(source['url'], links)
+                        self.assertIn(title(source) + credit(source), words)
+                        self.assertIn(escape('Locator: ' + evidence['locator']), full)
+                        self.assertNotIn(evidence['locator'], words)
+                    for review_id in assertion.get('review_ids', []):
+                        self.assertIn(escape(reviews[review_id]['invocation_id']), full)
+                        self.assertNotIn(reviews[review_id]['invocation_id'], words)
+                linked = [a for a in context['graph']['assertions']
                           if entity['id'] in {a.get('subject_id'), a.get('object_id')}]
-                source_ids = {evidence['source_id'] for assertion in linked for evidence in assertion.get('evidence', [])}
-                sources = next(node for node in folds if node['attrs']['id'] == 'company-sources')
-                for source_id in source_ids:
-                    self.assertIn(rp._evidence_url('source', source_id), ReaderTree.links(sources))
+                cited = [sources[evidence['source_id']] for assertion in linked for evidence in assertion.get('evidence', [])]
+                source_fold = next(node for node in folds if node['attrs']['id'] == 'company-sources')
+                for source in cited:
+                    self.assertIn(source['url'], ReaderTree.links(source_fold))
+                    self.assertIn(title(source) + credit(source), ReaderTree.text(source_fold))
+                self.assertNotIn('(https://', ReaderTree.text(source_fold))
+                # One page or file is listed once, and the opening line counts that list.
+                documents = {(source['url'], title(source), credit(source)) for source in cited}
+                items = [node for node in tree.with_class('r-evidence-links')[-1]['children'] if isinstance(node, dict)]
+                self.assertEqual(len(items), len(documents))
+                for fold in folds[1:]:
+                    self.assertNotRegex(ReaderTree.text(fold), INTERNAL_NOTES)
                 hero = ReaderTree.text(tree.with_class('company-hero')[0])
                 self.assertIn(f'{len(approved)} approved finding', hero)
+                self.assertIn(' · ' + rp.sp.plural(len(documents), 'source'), hero)
                 self.assertNotIn(entity['disposition_reason'], hero)
                 website = rp._safe_url(entity.get('identifiers', {}).get('website'))
                 if website:
@@ -789,7 +917,101 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
             self.assertEqual(set(entry), keys)
             self.assertIn(entry['url'], paths)
             self.assertLess(len(entry['summary']), 220)
+        # Search results, social cards and structured data describe each live page once, in the same words.
+        described = {}
+        for path in (path for path in paths if not path.startswith('/research/editions/')):
+            html = self.page(path)
+            copies = {unescape(text) for text in re.findall(r'<meta (?:name|property)="(?:og:|twitter:)?description" content="([^"]*)">', html)}
+            data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S).group(1))
+            node = next(node for node in data.get('@graph', [data]) if node['url'] == rp.sp.ORIGIN + path)
+            self.assertEqual(copies, {rp.sp.truncate(node['description'])}, path)
+            described.setdefault(copies.pop(), []).append(path)
+        self.assertEqual({text: shared for text, shared in described.items() if len(shared) > 1}, {})
         self.assertEqual((self.output / 'research.css').read_bytes(), (ROOT / 'web/research.css').read_bytes())
+
+    def test_current_research_descriptions_state_the_first_approved_finding(self):
+        live = self.live()
+        kinds = {kind for _, _, kinds, _ in rp.CATEGORIES for kind in kinds}
+        records = [row for row in live['graph']['entities'] if row.get('kind') in kinds or rp._new_company(live, row)]
+        self.assertEqual(len(records), 739 + 43)
+        described = {row['id']: rp._record_description(live, row) for row in records}
+        self.assertEqual(len(set(described.values())), len(described))
+        for row in records:
+            text, name = described[row['id']], rp._display_title(row['name'])
+            # At this length the page head and the structured data carry the same words.
+            self.assertEqual(rp.sp.truncate(text), text)
+            self.assertNotRegex(text, r'(?: (?:a|an|and|for|in|no|not|of|only|or|state|the|to|versus|with)|[ ,;:(–-])…$')
+            self.assertNotRegex(text, r' @ \S*[0-9a-f]{4}')
+            title = re.split(r': |\? | \(', name)[0].removeprefix('paper.arxiv.')
+            approved = rp._assertions(live, row)
+            if not approved:
+                state = (' record with approved metadata and no approved finding of its own: ' if row['status'] == 'approved'
+                         else ' record awaiting review, with no approved finding yet: ')
+                kept = text.partition(state)[2].removesuffix('…').removeprefix('arXiv ')
+                self.assertTrue(kept and (kept.startswith(title) or title.startswith(kept)), text)
+                continue
+            # A bare relation between two records serves only where no finding has a sentence of its own.
+            finding = next((claim for claim in approved if claim.get('value') or
+                            any(q.startswith('Scoped source statement: ') for q in claim['qualifications'])), approved[0])
+            shown = ' '.join(unescape(re.sub(r'<[^>]+>', '', rp._claim_text(live, finding))).split())
+            shown += '\n' + shown.replace(row['name'] + '.', f'this {row["kind"].split("_")[0]}.')
+            if finding['predicate'] == 'recruited_for':
+                shown = re.sub(r'(?m)^(.+?) recruited for ', r'The company \1 recruited people for ', shown)
+            for joined, words in rp.RUN_TOGETHER.items():
+                shown = shown.replace(joined, words)
+            # Only the name may stand before the words of that finding.
+            said = text.removesuffix('…')
+            starts = [0] + [mark.end() for mark in re.finditer(': ', said)]
+            lead = next((start for start in starts if said[start:] in shown), len(said))
+            self.assertLessEqual(lead, len(name) + 2, text)
+            if text.casefold().startswith(title.casefold()):
+                # The name never crowds the finding out.
+                self.assertTrue(not text.endswith('…') or len(said) - lead >= rp.FINDING_ROOM or not lead, text)
+            else:
+                self.assertIn(said[:lead], ('This version: ' if row['kind'].endswith(('_version', '_release')) else '',), text)
+                self.assertGreater(len(name), 40)
+        for rid, text in {
+            # The finding already opens with the name.
+            'dataset.openmathinstruct': 'OpenMathInstruct-1 problems come from the GSM8K and MATH training subsets.',
+            # A bare relation is the only finding.
+            'cohort4.workflow.g2i-multiswe-typescript': 'G2i Multi-SWE-bench TypeScript verification workflow: G2i annotated for this workflow.',
+            # The recruiter is named as a company, except on its own page.
+            'workflow.helpsteer3.preference-multilingual.2505.11475v2': 'HelpSteer3-Preference Multilingual annotator sourcing and management '
+                                                                        '(2505.11475v2): The company Translated recruited people for this workflow.',
+            'org.translated': 'Translated recruited people for HelpSteer3-Preference Multilingual annotator sourcing and management (2505.11475v2).',
+            # The stored finding runs two words together.
+            'dataset.nexdata.product1463': 'nexdata product1463: Nexdata’s product 1463 page labels the collection as a paid dataset licensed '
+                                           'for commercial use and offers sample/quote requests.',
+            # The title is too long to stand before the finding.
+            'paper.arxiv.2106.10328': 'The study was limited to U.S. English and selected prompt formats, and the authors warn that '
+                                      'underrepresented cultural contexts and other downstream…',
+            'dataset-release.openthoughts.bd093c3994fd': 'This version: The 114k card metadata lists 113,957 training examples in both '
+                                                         'default and metadata configurations.',
+        }.items():
+            self.assertEqual(described[rid], text)
+
+    def test_current_ledger_parts_describe_what_they_hold(self):
+        live, frozen = self.live(), rp._render_context(self.context, rp._correction_records(self.context))
+        with patch.object(rp, '_assertion', return_value=''), patch.object(rp, '_source', return_value=''):
+            current, archived = ([text for _, _, text, *_ in rp._ledger_pages(context, base)] for context, base in (
+                (live, '/research/data/'), (frozen, '/research/editions/2026-11-12/data/')))
+        findings = live['graph']['assertions']
+        names = {'assertion': {row['id']: live['_render_entities'][row['subject_id']]['name'] for row in findings},
+                 'source': {pin['source_id']: live['_render_sources'][pin['source_id']]['publisher'] for row in findings for pin in row['evidence']}}
+        parts = [(kind, part, bucket) for kind in names for part, bucket in enumerate('0123456789abcdef', 1)]
+        for (kind, part, bucket), text in zip(parts, current, strict=True):
+            held = [name for rid, name in names[kind].items() if hashlib.sha256(rid.encode()).hexdigest()[0] == bucket]
+            detail, link = {'assertion': ('findings with their evidence', 'on'),
+                            'source': ('source records with original links and dates', 'from')}[kind]
+            opening = f'{kind.capitalize()} ledger, part {part} of 16: {len(held)} {detail}, {link} '
+            self.assertTrue(text.startswith(opening) and text.endswith(', and others.'), text)
+            self.assertLessEqual(len(text), rp.sp.DESCRIPTION_LIMIT)
+            listed = text.removeprefix(opening).removesuffix(', and others.').split(', ')
+            self.assertEqual(len(listed), 3)
+            self.assertLessEqual(set(listed), set(held))
+        self.assertEqual(Counter(archived), {
+            'Complete assertion records, precise evidence bindings and original review scope for this part of the versioned ledger.': 16,
+            'Source records and retained traceability identifiers for this part of the versioned ledger.': 16})
 
     def test_full_ledger_is_partitioned_once_with_thin_legacy_fragment_hub(self):
         records = self.build()

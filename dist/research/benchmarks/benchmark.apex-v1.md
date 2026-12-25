@@ -1,6 +1,6 @@
 ---
 title: "APEX-v1"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "APEX-v1: For APEX-v1.0, Mercor sourced experienced professionals, interviewed them for 30-45 minutes, and paid selected experts to complete a 1-2 hour…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-v1/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-v1/"
 last-updated: "2026-11-12"

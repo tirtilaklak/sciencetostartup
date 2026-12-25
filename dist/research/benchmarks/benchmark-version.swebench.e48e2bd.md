@@ -1,6 +1,6 @@
 ---
 title: "Original SWE-bench pinned dataset"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Original SWE-bench pinned dataset: The original dataset tests repository issue resolution with 2,294 test issue/PR pairs from twelve Python repositories…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.swebench.e48e2bd/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.swebench.e48e2bd/"
 last-updated: "2026-11-10"

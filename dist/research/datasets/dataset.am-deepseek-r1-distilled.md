@@ -1,6 +1,6 @@
 ---
 title: "AM-DeepSeek-R1-Distilled"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AM-DeepSeek-R1-Distilled: The AM card describes two zstd-compressed JSONL components separated by response source and an additional random 1,000-item…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.am-deepseek-r1-distilled/"
 url: "https://sciencetostartup.com/research/datasets/dataset.am-deepseek-r1-distilled/"
 last-updated: "2026-11-12"

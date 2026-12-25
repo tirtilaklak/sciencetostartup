@@ -1,6 +1,6 @@
 ---
 title: "APEX-Agents"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "APEX-Agents: The original paper describes 256 professional contributors and expert-built workplace worlds; each task has an expert-authored prompt…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-agents/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-agents/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-agents.expert-world-construction](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory19.benchmark.apex-agents.expert-world-construction)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - These are creator-described professional roles and task-construction procedures, not independently checked credentials, company employees or paid supplier engagements.
 
 Source records
@@ -63,7 +63,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-agents.judge-calibration](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.benchmark.apex-agents.judge-calibration)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Calibration belongs to the original Gemini-judge setup; it does not establish universal judge accuracy or release-1.1 reliability. The paper acknowledges small score-difference and same-family judging concerns.
 
 Source records
@@ -90,7 +90,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-agents.metric-and-release-audits](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.mandatory19.benchmark.apex-agents.metric-and-release-audits)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Dense criterion credit, Pass@k and Pass^k have different meanings. Release changes and held-out judge-calibration subsets must not be pooled as one result.
 
 Source records
@@ -117,7 +117,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-agents.release-identity](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.benchmark.apex-agents.release-identity)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The named 1.1 release, task categories, worlds and Harbor/Hugging Face copies remain one logical family.
 
 Source records
@@ -144,7 +144,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-agents.restricted-use-card](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.mandatory19.benchmark.apex-agents.restricted-use-card)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - These coexisting statements are retained verbatim in the source context. The already pinned card was read; no further dataset crawl, payload acquisition or broad training-rights inference follows.
 
 Source records

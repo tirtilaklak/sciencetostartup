@@ -1,6 +1,6 @@
 ---
 title: "Datacurve DeepSWE"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Datacurve DeepSWE: The creator’s verifier comparison uses an LLM to assess 735 DeepSWE and 789 SWE-Bench Pro rollouts after excluding API errors…"
 canonical: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.deepswe/"
 url: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.deepswe/"
 last-updated: "2026-11-10"
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.deepswe.ai-analyzer-calibration-boundary](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory19.cohort4.benchmark.deepswe.ai-analyzer-calibration-boundary)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Its false-positive/negative figures are analyzer/verifier disagreements, not independently verified human ground truth or all-rollout error rates.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.deepswe.coverage-and-rights-limit](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.cohort4.benchmark.deepswe.coverage-and-rights-limit)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The corpus has an explicit no-training canary. No task execution, full payload audit or clearance of every upstream source license was performed.
 
 Source records
@@ -115,7 +115,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.deepswe.original-task.and-repository-units](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.cohort4.benchmark.deepswe.original-task.and-repository-units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Original reference patches and non-merging upstream reduce known-solution leakage routes but do not prove that models never encountered equivalent material.
 
 Source records
@@ -145,7 +145,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.deepswe.review-and-verifier-process](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory19.cohort4.benchmark.deepswe.review-and-verifier-process)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - These are documented QA procedures, not this author’s execution results or independent measurement of every verifier’s reliability.
 
 Source records
@@ -169,7 +169,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.deepswe.versioned-runtime](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.mandatory19.cohort4.benchmark.deepswe.versioned-runtime)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The fixed mini-swe-agent bash harness, network allowlists and native-harness pilot are configuration choices, not evidence that every harness is equally capable on all tasks.
 
 Source records

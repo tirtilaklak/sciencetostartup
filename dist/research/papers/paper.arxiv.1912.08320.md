@@ -1,6 +1,6 @@
 ---
 title: "Garbage In, Garbage Out? Do Machine Learning Application Papers in Social Computing Report Where Human-Labeled Training Data Comes From?"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Garbage In, Garbage Out?: The authors limit inference to what publications disclose, not the underlying work; Twitter classification and mostly arXiv…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1912.08320/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1912.08320/"
 last-updated: "2026-11-11"

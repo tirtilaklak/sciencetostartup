@@ -1,6 +1,6 @@
 ---
 title: "Program Synthesis with Large Language Models"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Program Synthesis with Large Language Models: The authors manually inspected, edited and pruned MBPP into a 426-question edited subset…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2108.07732/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2108.07732/"
 last-updated: "2026-11-10"

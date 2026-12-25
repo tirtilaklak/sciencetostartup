@@ -1,6 +1,6 @@
 ---
 title: "BenchMAX: A Comprehensive Multilingual Evaluation Suite for Large Language Models (2502.07346v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "BenchMAX (2502.07346v1): For IFEval, BenchMAX removes language-specific instructions and retains 429 samples."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.07346v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.07346v1/"
 last-updated: "2026-11-10"
