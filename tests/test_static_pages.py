@@ -370,6 +370,8 @@ class StaticPageTests(unittest.TestCase):
                 self.assertTrue(facts.headings[0].strip())
                 markdown = self.dist / (route.strip('/') + '.md')
                 self.assertIn(f'canonical: "{ORIGIN}{route}"', markdown.read_text())
+                for document in (page.read_text(), markdown.read_text()):
+                    self.assertEqual(document.count('You’ll get a reply within two business days.'), 1)
                 if route == CONSULTING_HUB:
                     for document in (page.read_text(), markdown.read_text()):
                         self.assertIn('AI Acceptance Review', document)

@@ -178,7 +178,7 @@ class ExperiencePresentationTests(unittest.TestCase):
                      '<a href="https://github.com/tirtilaklak/sciencetostartup/issues/new/choose">public issue forms</a>',
                      "<p>We review correction requests within seven days.", "100 N Howard St PMB 10894", "100 N Howard St Ste R"):
             self.assertIn(text, corrections)
-        # Seven days covers corrections only; no reply time is recorded for projects.
+        # Seven days covers corrections only. The consulting pages give the reply time for projects.
         self.assertNotRegex(opening, r"\bdays?\b|\bhours?\b")
         description = re.search(r'<meta name="description" content="([^"]*)"', page).group(1)
         self.assertEqual(description, "Email Musa Ozdem about a project, or send a source-backed correction, a review, or a request about a public record.")
