@@ -568,6 +568,10 @@
    script-free reading use the complete layout. Native find, focus and fragment
    navigation keep every paragraph reachable, including the final citation. */
 .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph>:last-child{margin-bottom:0}
+/* A jump down the page gives deferred paragraphs their full height one frame late.
+   Without section boxes, only the headings between them move. */
+.r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-bulk-section{display:contents}
+.r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-bulk-target{margin-top:44px}
 @supports(content-visibility:auto){
  @media screen{
   html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph{content-visibility:auto;contain-intrinsic-block-size:auto 32rem}

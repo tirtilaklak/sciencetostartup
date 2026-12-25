@@ -45,3 +45,18 @@ for (const chapter of ['technical-landscape', 'datasets-and-benchmarks', 'method
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
   });
 }
+
+test('a jump down the technical chapter moves only headings while deferred paragraphs load', async ({ page, browserName }) => {
+  test.skip(browserName !== 'chromium', 'Only Chromium reports layout shifts');
+  await page.goto(reportPath + 'chapters/technical-landscape/');
+  const moved = await page.evaluate(async () => {
+    const shifts = [];
+    new PerformanceObserver(list => shifts.push(...list.getEntries())).observe({ type: 'layout-shift' });
+    for (let part = 1; part < 12; part++) {
+      scrollTo(0, document.documentElement.scrollHeight * part / 12);
+      await new Promise(resolve => setTimeout(resolve, 150));
+    }
+    return shifts.flatMap(shift => shift.sources.map(({ node }) => node && `${node.nodeName} ${node.className}`));
+  });
+  expect(moved.filter(name => !/^H2 r-bulk-target/.test(name))).toEqual([]);
+});
