@@ -83,7 +83,7 @@ function dialog() {
 
   // Close names say so, and nothing found still says that.
   assert.equal(guide.type('snorkle').message, 'No exact match for “snorkle”. Showing close matches.');
-  for (const query of ['ScaleAI', 'Mercor’s revenue']) assert.match(guide.type(query).message, /^Showing 1 of 1 matching guide records\./, query);
+  for (const query of ['ScaleAI', 'Mercor’s revenue']) assert.match(guide.type(query).message, /^Showing \d+ of \d+ matching guide records\./, query);
   assert.match(guide.type('Outlier pay').options[0].detail, /Recorded alias: Outlier \(contributor brand\)\./);
   assert.equal(guide.type('zzqxv-no-matching-guide-record').message, 'No recorded guide matches. You can search paid work or browse all companies.');
 

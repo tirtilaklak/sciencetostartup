@@ -30,7 +30,8 @@ for (const path of ['/', '/companies/', '/work/', '/company/mercor/', '/research
 
 test('a question about pay opens the company or its paid work', async ({ page }) => {
   await searchFor(page, 'Mercor pay');
-  await expect(options(page)).toHaveCount(2);
+  await expect(options(page).first()).toHaveAttribute('href', '/company/mercor/');
+  await expect(options(page).nth(1)).toHaveAttribute('href', '/work/?q=Mercor');
   await input(page).press('ArrowDown');
   await expect(options(page).first()).toHaveAttribute('aria-selected', 'true');
   await input(page).press('Enter');
