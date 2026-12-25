@@ -99,7 +99,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  column-gap: clamp(8px, 2vw, 22px);
+  column-gap: clamp(6px, 2vw, 22px);
 }
 .hero-link-text > span { min-width: 0; max-width: 100%; }
 .hero-link-detail {

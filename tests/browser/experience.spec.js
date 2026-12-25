@@ -29,8 +29,8 @@ test('current discovery and historical downloads keep distinct identity and work
   expect(homeDataset.description).toContain('39 AI data companies');
   expect(homeDataset.distribution.map(item => item.contentUrl)).not.toContain('https://sciencetostartup.com/work-routes.json');
   const browse = page.getByRole('navigation', { name: 'Browse the guide' });
-  await expect(browse.getByRole('link')).toHaveCount(3);
-  for (const [name, href] of [['Companies', '/companies/'], ['Paid work', '/work/'], ['Research', '/research/']]) {
+  await expect(browse.getByRole('link')).toHaveCount(5);
+  for (const [name, href] of [['Companies', '/companies/'], ['Paid work', '/work/'], ['Research', '/research/'], ['Consulting', '/consulting/'], ['Daily scan', '/daily/']]) {
     await expect(browse.getByRole('link', { name, exact: true })).toHaveAttribute('href', href);
   }
   for (const icon of await browse.locator('svg').all()) {
