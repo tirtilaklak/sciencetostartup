@@ -176,7 +176,9 @@
       requestAnimationFrame(() => {
         const active = document.activeElement;
         // A bookmarked disclosure or role can receive native fragment focus on Back.
-        if (input.signal.aborted || (active !== document.body && active !== bookmark) || location.href !== saved.page) {
+        // A reader who already scrolls still gets the link to an outside source back, once.
+        if (input.signal.aborted && (!settling || aboutDisclosure) ||
+            (active !== document.body && active !== bookmark) || location.href !== saved.page) {
           input.abort();
           return;
         }
@@ -185,6 +187,7 @@
         if (terms) terms.open = true;
         restoreLink();
         if (settling) {
+          if (input.signal.aborted) return;
           // A cold return can finish native scroll/focus restoration later.
           const restoredScroll = scrollY;
           const recoverPlace = () => {
