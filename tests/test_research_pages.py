@@ -635,6 +635,10 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                      else 'Checked ' + rp._date(source['captured_on']))
             return source['publisher'] + ' · ' + dated
 
+        def title(source):
+            # Two recorded titles end with the page's own address, which the link already gives.
+            return source['title'].removesuffix(f' ({source["url"]})')
+
         companies = [entity for entity in context['graph']['entities'] if rp._new_company(context, entity)]
         self.assertEqual(len(companies), 43)
         for entity in companies:
@@ -667,7 +671,7 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                     for evidence in assertion['evidence']:
                         source = sources[evidence['source_id']]
                         self.assertIn(source['url'], links)
-                        self.assertIn(source['title'] + credit(source), words)
+                        self.assertIn(title(source) + credit(source), words)
                         self.assertIn(escape('Locator: ' + evidence['locator']), full)
                         self.assertNotIn(evidence['locator'], words)
                     for review_id in assertion.get('review_ids', []):
@@ -679,9 +683,10 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                 source_fold = next(node for node in folds if node['attrs']['id'] == 'company-sources')
                 for source in cited:
                     self.assertIn(source['url'], ReaderTree.links(source_fold))
-                    self.assertIn(source['title'] + credit(source), ReaderTree.text(source_fold))
+                    self.assertIn(title(source) + credit(source), ReaderTree.text(source_fold))
+                self.assertNotIn('(https://', ReaderTree.text(source_fold))
                 # One page or file is listed once, and the opening line counts that list.
-                documents = {(source['url'], source['title'], credit(source)) for source in cited}
+                documents = {(source['url'], title(source), credit(source)) for source in cited}
                 items = [node for node in tree.with_class('r-evidence-links')[-1]['children'] if isinstance(node, dict)]
                 self.assertEqual(len(items), len(documents))
                 for fold in folds[1:]:

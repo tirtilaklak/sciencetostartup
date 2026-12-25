@@ -720,7 +720,9 @@ def _cited_documents(context, evidence, assertion=None):
         else:
             dated = ('Published ' + _date(source['published_on']) if source.get('published_on')
                      else 'Checked ' + _date(source.get('captured_on')))
-            document = (source.get('url'), source.get('title', source_id), f'{source.get("publisher")} · {dated}',
+            # A few recorded titles end with the address the link already carries.
+            title = source.get('title', source_id).removesuffix(f' ({source.get("url")})')
+            document = (source.get('url'), title, f'{source.get("publisher")} · {dated}',
                         _source_recheck_notice(rechecks.get(source_id)))
         documents.setdefault(document, []).append(_source_excerpt(assertion, pin, source) if assertion else '')
     return documents
