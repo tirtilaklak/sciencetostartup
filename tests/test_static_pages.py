@@ -421,8 +421,9 @@ class StaticPageTests(unittest.TestCase):
                 self.assertEqual(rules['line-gap-override'], '0%', (name, face))
                 faces[name][face] = (rules['src'], scale)
         families = ('Instrument Georgia', 'Instrument Noto', 'Instrument Times')
-        self.assertEqual(set(faces['consulting-services.css']), {(family, style) for family in families for style in ('normal', 'italic')} | {('Instrument Georgia Wide', 'italic')})
-        self.assertEqual(faces['consulting.css'], {face: value for face, value in faces['consulting-services.css'].items() if face[1] == 'normal'})
+        single_headlines = {('Instrument Georgia Wide', 'italic'), ('Instrument Times Narrow', 'italic'), ('Instrument Times Readiness', 'normal'), ('Instrument Times Readiness', 'italic')}
+        self.assertEqual(set(faces['consulting-services.css']), {(family, style) for family in families for style in ('normal', 'italic')} | single_headlines)
+        self.assertEqual(faces['consulting.css'], {face: value for face, value in faces['consulting-services.css'].items() if face[1] == 'normal' and face not in single_headlines})
         sources = ' '.join(source for source, _ in faces['consulting-services.css'].values())
         for font in ('Georgia', 'Georgia Italic', 'Noto Serif', 'Noto Serif Italic', 'Times New Roman', 'Times New Roman Italic', 'Liberation Serif', 'Liberation Serif Italic'):
             self.assertIn(f'local("{font}")', sources)
