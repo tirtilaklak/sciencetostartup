@@ -232,7 +232,7 @@
 .consulting-company { border-left: 2px solid var(--consult-forest); padding-left: clamp(16px, 2.8vw, 36px); }
 .consulting-company .consulting-resource-links { display: grid; justify-items: start; gap: 0; }
 .consulting-company .consulting-resource-note { margin-block: 4px 12px; }
-.consulting-contact a { overflow-wrap: anywhere; }
+.consulting-contact a, #consulting-draft-help { overflow-wrap: anywhere; }
 .consulting-form {
   display: grid;
   justify-items: start;

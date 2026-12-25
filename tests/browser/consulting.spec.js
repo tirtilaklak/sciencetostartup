@@ -202,6 +202,16 @@ test('the RLHF draft points to copying when the email link is long', async ({ pa
   await expect(openDraft).toHaveAccessibleDescription(`${tooLong} ${noApp}`);
 });
 
+test('the RLHF draft fits a phone with text at twice its size', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const { project, prepare, openDraft } = await openInquiry(page);
+  await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+  await project.fill('Check a grader.');
+  await prepare.click();
+  await expect(openDraft).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
+
 test('the RLHF draft copies its message and address, and selects them when copying fails', async ({ page, browserName }) => {
   await page.addInitScript(() => {
     window.consultingClipboard = { denied: true, writes: [] };
