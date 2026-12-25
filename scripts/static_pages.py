@@ -1413,13 +1413,7 @@ WORK_SOURCE_PURPOSES = {
 
 # Recorded notes about fetching a page, as company profiles word them. The Work page and the data keep the originals.
 RETRIEVAL_TITLE = "Public source retrieval for editorial calibration"
-PROFILE_CHECK_NOTES = {
-    "Retrieval receipt only; it does not refresh any fact review date.": "",
-    "HTTP 200 returned a JavaScript shell. Chromium displayed “Oops! This URL might not be the one you were looking for.”":
-        "The page displayed “Oops! This URL might not be the one you were looking for.”",
-    "The expert program description is readable. Both linked Forte registration URLs displayed an error when rendered after HTTP 200.":
-        "The expert program description is readable. Both linked Forte registration URLs displayed an error.",
-}
+PROFILE_CHECK_NOTES = {"Retrieval receipt only; it does not refresh any fact review date.": ""}
 
 
 def check_note(note, directory):
