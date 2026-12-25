@@ -649,7 +649,7 @@
           "source_ids": [
             "mercor.work.expert-network.experts-page-2026-12-25"
           ],
-          "note": "A profile, skill assessments and an AI interview."
+          "note": "A profile, skill assessments, and an AI interview."
         }
       },
       "hours": "Flexible schedule; individual projects determine available work.",
@@ -1028,7 +1028,7 @@
       "as_of": "undated",
       "reviewed_on": "2026-10-15",
       "status": "program",
-      "geography": "Remote · US, Canada, Guatemala, India, Mexico, Puerto Rico, Spain and UK; some projects elsewhere",
+      "geography": "Remote · US, Canada, Guatemala, India, Mexico, Puerto Rico, Spain, and UK; some projects elsewhere",
       "eligibility": "US listing evidence",
       "url": "https://joinhandshake.com/ai/",
       "requirements": [
@@ -1389,7 +1389,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://www.micro1.ai/experts",
       "requirements": [
-        "Open to early-career professionals, PhDs and industry leaders."
+        "Open to early-career professionals, PhDs, and industry leaders."
       ],
       "claim_ids": [
         "micro1.claim.worker_opportunities"
@@ -1499,7 +1499,7 @@
           "note": "Official entry point linked or opened. Specific role availability, pay and application acceptance were not assessed in this check."
         }
       ],
-      "availability_note": "micro1’s FAQ names the countries and regions where it can’t hire, including China, Russia and Ukraine.",
+      "availability_note": "micro1’s FAQ names the countries and regions where it can’t hire, including China, Russia, and Ukraine.",
       "route_kind": "network_program",
       "engagement_type": "varies",
       "arrangements": [
@@ -5404,7 +5404,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://www.frontierswe.com/contribute",
       "requirements": [
-        "Researchers and engineers who want to contribute benchmark tasks, infrastructure, tooling or publications."
+        "Researchers and engineers who want to contribute benchmark tasks, infrastructure, tooling, or publications."
       ],
       "claim_ids": [
         "proximal.claim.worker_opportunities-0"
@@ -9757,7 +9757,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "pay_context": "The talent page advertises $75–$200/hour in one section; its FAQ gives $50–$200+ depending on experience, skill, location and project. General network ranges, not a role rate; checked 25 December 2026.",
+      "pay_context": "The talent page advertises $75–$200/hour in one section; its FAQ gives $50–$200+ depending on experience, skill, location, and project. General network ranges, not a role rate; checked 25 December 2026.",
       "availability_note": "Roster admission does not guarantee work.",
       "research_record": {
         "company_id": "g2i",
@@ -16668,7 +16668,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills. The listed expert roles are blocked in Kenya, Myanmar, Nigeria, Tanzania and Venezuela.",
+      "availability_note": "CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills. The listed expert roles are blocked in Kenya, Myanmar, Nigeria, Tanzania, and Venezuela.",
       "entry_point_reviewed_on": "2026-10-14",
       "entry_point_research": {
         "company_id": "appen",
@@ -16988,7 +16988,7 @@
           "source_ids": [
             "appen.work.crowdgen.page-2026-12-25"
           ],
-          "note": "Remote. Appen says pay depends on location. Its site blocks the listed expert roles in Kenya, Myanmar, Nigeria, Tanzania and Venezuela."
+          "note": "Remote. Appen says pay depends on location. Its site blocks the listed expert roles in Kenya, Myanmar, Nigeria, Tanzania, and Venezuela."
         },
         "requirements": {
           "state": "sourced",
@@ -18479,7 +18479,7 @@
           "date": "2026-12-25",
           "result": "readable",
           "retrieval_reason": "public_registration_rendered",
-          "rendered_observation": "The sign-up page displayed name, email and password fields and a register button in Japanese.",
+          "rendered_observation": "The sign-up page displayed name, email, and password fields and a register button in Japanese.",
           "rendered_checked_at": "2026-12-25T09:41:50Z",
           "rendered_snapshot_sha256": "18c988fbdb37de6c8d3ff0fc6f897ae02e33c21ef06dce5ca03f2945762cafb0",
           "note": "The Japanese sign-up form was open. No account was created."
@@ -25530,7 +25530,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://www.alignerr.com/",
       "requirements": [
-        "Senior engineers, PhDs, researchers and licensed professionals; clear written English."
+        "Senior engineers, PhDs, researchers, and licensed professionals; clear written English."
       ],
       "claim_ids": [],
       "source_ids": [],
@@ -25797,7 +25797,7 @@
           "source_ids": [
             "labelbox.work.expert-network.page-2026-12-25"
           ],
-          "note": "Senior engineers, PhDs, researchers and licensed professionals. Clear written English."
+          "note": "Senior engineers, PhDs, researchers, and licensed professionals. Clear written English."
         },
         "commitment": {
           "state": "sourced",
@@ -28641,7 +28641,7 @@
       "eligibility": "Check project / unverified",
       "url": "https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application",
       "requirements": [
-        "2–7 years building software or security systems; Python, Go or TypeScript; cloud experience.",
+        "2–7 years building software or security systems; Python, Go, or TypeScript; cloud experience.",
         "Experience building security tools and monitoring systems. Able to find vulnerabilities in code."
       ],
       "claim_ids": [
@@ -46147,5 +46147,5 @@
     "scope_note": "Every recorded route URL was requested. Content review and compensation checks cover selected listings only; earlier canonical statements remain historical evidence."
   },
   "editorial_release_id": "2026-12-25.1",
-  "editorial_note": "Additive editorial classification and field-review states. Original research and October verification dates are retained; new source reviews are separately receipted. Scoped corrections on 18 November 2026 preserve prior source/review history; five readable field reviews do not renew full-terms approvals. Turing country eligibility remains unverified after a blocked retrieval. The 22 November follow-up corrects Prolific participant eligibility and consolidates intake, schedule and expert requirements wording. The AfterQuery reconciliation checks all 45 records against the correct issuer scope. It corrects 11 annual pay periods, records the exact Security/Infrastructure relisting and archives the missing People Programs Lead pages. Terac again lists its Shopping Assistant evaluator role and links to its application start. Terac’s own ML Engineer, RL Scenarios description explicitly says it has closed. The original Ashby posting separately returned HTTP 404. A separate 22 November G2i listing records the worldwide remote AI training contract and its published regional restrictions. The earlier US listing keeps its original identifier and terms. On 25 December 2026 a source review re-read 24 overdue records in full, recorded five AfterQuery pages that blocked the check, and moved five closed, paused or offline records out of the open list."
+  "editorial_note": "Additive editorial classification and field-review states. Original research and October verification dates are retained; new source reviews are separately receipted. Scoped corrections on 18 November 2026 preserve prior source/review history; five readable field reviews do not renew full-terms approvals. Turing country eligibility remains unverified after a blocked retrieval. The 22 November follow-up corrects Prolific participant eligibility and consolidates intake, schedule and expert requirements wording. The AfterQuery reconciliation checks all 45 records against the correct issuer scope. It corrects 11 annual pay periods, records the exact Security/Infrastructure relisting and archives the missing People Programs Lead pages. Terac again lists its Shopping Assistant evaluator role and links to its application start. Terac’s own ML Engineer, RL Scenarios description explicitly says it has closed. The original Ashby posting separately returned HTTP 404. A separate 22 November G2i listing records the worldwide remote AI training contract and its published regional restrictions. The earlier US listing keeps its original identifier and terms. On 25 December 2026 a source review re-read 24 overdue records in full, recorded five AfterQuery pages that blocked the check, and moved five closed, paused, or offline records out of the open list."
 }
