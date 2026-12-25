@@ -159,10 +159,13 @@ class AgentDiscoveryTests(unittest.TestCase):
         self.assertNotIn("mailto:", (self.dist / "method.md").read_text())
 
     def test_contact_and_privacy_pages_and_data_catalog(self):
-        for slug in ("contact", "privacy"):
+        address = "[musa@sciencetostartup.com](mailto:musa@sciencetostartup.com?subject=ScienceToStartup%20"
+        for slug, routes in (("contact", (address + "project%20inquiry)", address + "correction)", "https://sciencetostartup.com/consulting/")),
+                             ("privacy", ("https://sciencetostartup.com/method/#corrections",))):
             doc = (self.dist / (slug + ".md")).read_text()
             self.assertGreater(len(doc.split("---\n")[-1]), 500)
-            self.assertIn("https://sciencetostartup.com/method/#corrections", doc)
+            for route in routes:
+                self.assertIn(route, doc)
         catalog = json.loads((self.dist / ".well-known/api-catalog").read_bytes())["linkset"]
         self.assertTrue(catalog)
         for item in catalog:

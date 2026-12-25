@@ -45,7 +45,9 @@ TITLE_LIMIT = 59
 METRIC_LIMIT = 8
 PRODUCT_LIMIT = 6
 # Bump by hand when page links, layout, copy or structured data change; it feeds sitemap <lastmod>.
-SITE_REVISED = "2026-12-04"
+SITE_REVISED = "2026-12-25"
+# The policy text sets this date, so a change elsewhere on the site doesn't make it look revised.
+PRIVACY_REVISED = "2026-12-04"
 CONSULTING_REVISED = "2026-12-15"
 CONSULTING_HUB_REVISED = "2026-12-17"
 CONSULTING_PAGES = {
@@ -118,6 +120,12 @@ DISCLOSURE = "The publisher is also proposing an AI research lab, described on t
 WORK_DISCLOSURE = "The publisher has applied for paid work at some profiled companies and is a member of A.Team's talent network."
 # Cloudflare Web Analytics is injected at the edge. Both About texts (web/index.html and /method/) say so in these words.
 VISITS_NOTE = "Visits are counted by Cloudflare Web Analytics, which sets no cookies."
+# The publisher's own words, in the first person. Keep the wording.
+PROFILE = (
+    "I build and evaluate AI systems. My current focus is agent reliability. My recent work includes coding-agent tasks, reproducible evaluation environments, and verifiers. I am interested in long-horizon reasoning, error recovery, and separating model failures from problems in the environment or grader.",
+    "I am also part of an AI Neolab: an independent effort to bring mathematical and engineering talent to the design of better training and evaluation environments.",
+)
+FRAMEWORKS = ("Game theory", "Bayesian reasoning", "Capability approach", "Exploration and exploitation", "Counterfactual analysis", "Cause prioritization", "Expected value")
 COVERAGE = "The guide covers selected companies."
 LOGO_NOTE = "Company names and logos belong to their owners and identify them here."
 NOT_YET_PROFILED = ("Uber AI Solutions",)
@@ -1101,15 +1109,15 @@ def site_footer(research, note="", *, follow=True):
              ("Research data", "/research/data/"),
              ("Corrections", "/method/#corrections"), ("Disclosures", "/method/#disclosures"))
     nav = "".join(f'<a href="{ORIGIN}{path}">{label}</a>' for label, path in links)
+    if follow:
+        nav += external_link(LINKEDIN_PAGE, "LinkedIn")
+        nav += f'<a href="{ORIGIN}/daily/feed.xml" aria-label="RSS feed for the Daily scan">RSS</a>'
     data = research.data
     version, snapshot = data.get("dataset_version"), data.get("meta", {}).get("as_of")
     release = getattr(research, "research_release_context", None) or {}
     parts = []
     if release.get("release_id"):
         parts.append("Research release " + str(release["release_id"]))
-    if follow:
-        nav += external_link(LINKEDIN_PAGE, "LinkedIn")
-        nav += f'<a href="{ORIGIN}/daily/feed.xml" aria-label="RSS feed for the Daily scan">RSS</a>'
     if release.get("evidence_as_of"):
         parts.append("Evidence as of " + format_date(release["evidence_as_of"]))
     if version:
@@ -2369,6 +2377,15 @@ def institution_directory(groups):
     return ''.join(body)
 
 
+def publisher_profile():
+    """Say who publishes the guide, then link to Consulting and Contact."""
+    paragraphs = "".join(f"<p>{escape(text)}</p>" for text in PROFILE)
+    frameworks = "".join(f"<li>{escape(name)}</li>" for name in FRAMEWORKS)
+    return (f'<section class="method-profile" aria-labelledby="musa-ozdem"><div><h2 id="musa-ozdem">{escape(PUBLISHER_NAME)}</h2>{paragraphs}</div>'
+            f'<div class="method-frameworks"><p>My favorite frameworks to approach novel situations:</p><ul>{frameworks}</ul></div>'
+            '<div class="method-intro-links"><a href="/consulting/">Consulting services and fees</a> <a href="/contact/">Contact</a></div></section>\n')
+
+
 def render_method(research, sizes, modified, institution_groups=None):
     data, canonical = research.data, f"{ORIGIN}/method/"
     if institution_groups is None:
@@ -2392,6 +2409,7 @@ def render_method(research, sizes, modified, institution_groups=None):
             f'<div class="method-intro-links">{cta("/research/", "Read the research")}'
             '<a href="#investors">Browse the directory</a></div></div>'
             '<div class="method-cover" aria-hidden="true"><span></span></div></header>\n',
+            publisher_profile(),
             institution_directory(institution_groups),
             '<section class="method-reference" aria-labelledby="methods"><div class="method-section-heading">'
             '<h2 id="methods">Research methods</h2><p>How we check sources and what the data covers.</p></div>',
@@ -2507,15 +2525,22 @@ def postal_contacts():
 
 def reader_information(research, modified):
     """Contact and privacy pages share the guide's correction and publication policies."""
+    def address(subject, attributes=""):
+        # Large text would push the unbroken address off a phone screen, so it may wrap.
+        return f'<a{attributes} style="overflow-wrap:anywhere" href="mailto:{CORRECTION_EMAIL}?subject={quote(subject)}">{CORRECTION_EMAIL}</a>'
+
+    project = address("ScienceToStartup project inquiry", ' class="cta"')
+    correction = address("ScienceToStartup correction")
     contact = (
-        '<h1>Contact ScienceToStartup</h1><p>Musa Ozdem publishes this guide. '
+        f'<h1>Contact ScienceToStartup</h1><p>{project}</p>'
+        '<p>Email Musa Ozdem with questions about a project, or see <a href="/consulting/">Consulting</a> for services and fees.</p>'
+        '<h2>Send evidence or a correction</h2>'
+        '<p>Musa Ozdem publishes this guide. '
         'To correct a figure, send the link to the page, the figure as printed, the change you propose and the original source. '
         'Include the reporting period and business unit when those affect the number.</p>'
-        '<h2>Send evidence or a correction</h2>'
         '<p>Use the <a href="https://github.com/tirtilaklak/sciencetostartup/issues/new/choose">public issue forms</a> '
         'to correct a record, review a research section or document reuse. Include the edition and claim or section ID when you have one. '
-        'GitHub issues are public. For a personal correction or removal request, use the '
-        '<a href="/method/#corrections">email contact on the methods page</a>.</p>'
+        f'GitHub issues are public. For a personal correction or removal request, email {correction}.</p>'
         '<p>We review correction requests within seven days. The <a href="/research/corrections/">research correction log</a> '
         'records accepted changes. The <a href="/review/">review page</a> explains what happens to submitted evidence and how contributors receive credit.</p>'
         + postal_contacts()
@@ -2535,12 +2560,12 @@ def reader_information(research, modified):
         'The <a href="/contact/">contact page</a> also lists the email route for correction requests.</p>'
     )
     pages = {}
-    for slug, label, description, body in (
-            ("contact", "Contact", "Send Musa Ozdem a source-backed correction, a review or a request about a public record.", contact),
-            ("privacy", "Privacy", "How the guide counts visits, publishes public-source records and handles correction submissions.", privacy)):
+    for slug, label, description, revised, body in (
+            ("contact", "Contact", "Email Musa Ozdem about a project, or send a source-backed correction, a review, or a request about a public record.", modified, contact),
+            ("privacy", "Privacy", "How the guide counts visits, publishes public-source records and handles correction submissions.", PRIVACY_REVISED, privacy)):
         canonical = f"{ORIGIN}/{slug}/"
         crumbs = [("Overview", ORIGIN + "/"), (label, canonical)]
-        node = page_node("ContactPage" if slug == "contact" else "WebPage", label, description, canonical, modified, crumbs)
+        node = page_node("ContactPage" if slug == "contact" else "WebPage", label, description, canonical, revised, crumbs)
         pages[slug] = document(research, label + SUFFIX, description, canonical, body, [node])
     return pages
 
@@ -2648,7 +2673,7 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     if not_found_markdown:
         info_pages = reader_information(research, method_modified)
         pages.update(info_pages)
-        entries.extend((f"{ORIGIN}/{name}/", method_modified) for name in info_pages)
+        entries.extend((f"{ORIGIN}/{name}/", PRIVACY_REVISED if name == "privacy" else method_modified) for name in info_pages)
     for name, page in pages.items():
         (destination / name).mkdir(parents=True, exist_ok=True)
         (destination / name / "index.html").write_text(page, encoding="utf-8")

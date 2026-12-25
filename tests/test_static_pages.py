@@ -344,8 +344,11 @@ class StaticPageTests(unittest.TestCase):
                     self.assertEqual(html.count('id="founder-experience"'), 1)
                     self.assertIn('>Team experience</h2>', html)
                     self.assertNotIn('>Founder experience</h2>', html)
-            elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/', ORIGIN + '/privacy/'):
+            elif loc in (ORIGIN + '/method/', ORIGIN + '/contact/'):
                 self.assertEqual(lastmod, max(sp.SITE_REVISED, self.data['meta']['as_of'], about_review))
+            elif loc == ORIGIN + '/privacy/':
+                self.assertEqual(lastmod, sp.PRIVACY_REVISED)
+                self.assertIn(f'"dateModified":"{lastmod}"', (self.dist / 'privacy/index.html').read_text())
             else:
                 self.assertLessEqual(lastmod, newest, loc)
         self.assertEqual(lastmods[ORIGIN + "/"], home_modified)
