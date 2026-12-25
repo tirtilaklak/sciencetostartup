@@ -94,3 +94,51 @@ for (const [profile, links] of [
       Math.abs(link.getBoundingClientRect().top - before), top)).toBeLessThan(3);
   });
 }
+
+test('Back returns to an outside source although the reader scrolls as the page appears', async ({ page, hasTouch }) => {
+  const profile = '/company/mercor/';
+  await page.addInitScript(path => {
+    if (location.pathname !== path) return;
+    addEventListener('unload', () => {});
+    addEventListener('pageshow', () => {
+      if (performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') return;
+      // Hold the first frame until the reader has scrolled or touched the page.
+      const frame = requestAnimationFrame.bind(window);
+      window.requestAnimationFrame = callback => frame(function wait(time) {
+        if (window.readerMoved) callback(time); else frame(wait);
+      });
+      window.pageIsBack = true;
+    });
+    for (const type of ['wheel', 'touchstart']) {
+      addEventListener(type, () => { window.readerMoved = true; }, { passive: true });
+    }
+  }, profile);
+
+  await page.goto(profile);
+  const source = page.locator('details:has(> summary[data-native-sources]) a.ext').nth(1);
+  const sources = source.locator('xpath=ancestor::details[1]');
+  await sources.locator('summary').first().press('Enter');
+  const href = await source.getAttribute('href');
+  await page.route(href, route => route.fulfill({ contentType: 'text/html; charset=utf-8', body: '<h1>Source</h1>' }));
+  await source.scrollIntoViewIfNeeded();
+  await source.press('Enter');
+  await expect(page.getByRole('heading', { name: 'Source', exact: true })).toBeVisible();
+
+  await page.goBack({ waitUntil: 'commit' });
+  await expect.poll(() => page.evaluate(() => window.pageIsBack)).toBe(true);
+  if (hasTouch) await page.touchscreen.tap(3, 400);
+  else { await page.mouse.move(200, 400); await page.mouse.wheel(0, 10); }
+  await expect(sources).toHaveJSProperty('open', true);
+  await expect(source).toBeInViewport();
+  // A tap beside the text takes the focus away again.
+  if (!hasTouch) await expect(source).toBeFocused();
+  // After that the page stays where the reader moves it.
+  const [before, moved] = await page.evaluate(() => {
+    const start = scrollY;
+    scrollBy({ top: -60, behavior: 'instant' });
+    return [start, scrollY];
+  });
+  expect(before - moved).toBeGreaterThan(50);
+  await page.waitForTimeout(300);
+  expect(Math.abs(await page.evaluate(() => scrollY) - moved)).toBeLessThan(15);
+});
