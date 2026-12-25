@@ -108,8 +108,6 @@
   }
 
   if (handoffs.length) {
-    let touched = false;
-    addEventListener('touchstart', () => { touched = true; }, { capture: true, passive: true, once: true });
     document.addEventListener('click', event => {
       const link = event.target.closest?.('a[href]');
       if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey ||
@@ -164,8 +162,6 @@
             { capture: true, passive: true, signal: input.signal });
         }
         addEventListener('pagehide', () => input.abort(), { once: true, signal: input.signal });
-        // A finger that is already down keeps moving the page without another touchstart.
-        if (touched && settling && !aboutDisclosure) input.abort();
       }
       const restoreLink = () => {
         link.focus({ preventScroll: true });
@@ -205,7 +201,13 @@
               input.abort();
               return;
             }
-            if (active === link && Math.abs(scrollY - restoredScroll) < 1) return;
+            const moved = Math.abs(scrollY - restoredScroll) >= 1;
+            if (active === link && !moved) return;
+            // WebKit's late move goes to the very top. Any other comes from the reader, by a scrollbar for example.
+            if (moved && scrollY >= 1 && !aboutDisclosure) {
+              input.abort();
+              return;
+            }
             // Native scroll and focus can settle in separate events within this window.
             restoreLink();
           };
