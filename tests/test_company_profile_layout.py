@@ -1,4 +1,5 @@
 """Native dossiers stay compact while retaining the source-backed records."""
+from html import unescape
 import json
 from html.parser import HTMLParser
 from pathlib import Path
@@ -89,6 +90,24 @@ class CompanyProfileLayoutTests(unittest.TestCase):
             if events:
                 self.assertIn('class="company-notice"', text, cid)
                 self.assertIn('href="#risks"', text, cid)
+
+    def test_sources_keep_check_dates_and_failures_without_fetch_receipts(self):
+        pages = {cid: unescape(text) for cid, text in self.pages.items()}
+        for cid, text in pages.items():
+            with self.subTest(company=cid):
+                for note in ("HTTP 200", "Retrieval receipt", "editorial calibration", "JavaScript shell", "Unreadable shell"):
+                    self.assertNotIn(note, text)
+        self.assertIn('<small data-work-source="snorkel_ai.work.expert-community.retrieval-2026-11-08">URL checked 8 Nov 2026</small>', pages["snorkel_ai"])
+        self.assertIn("· Snorkel AI · Recorded 28 Oct 2026", pages["snorkel_ai"])
+        self.assertIn("Turing · Program page · URL checked 22 Nov 2026 · Page text did not load", pages["turing"])
+        self.assertIn("The page displayed “Oops! This URL might not be the one you were looking for.”", pages["pareto"])
+        # A source that failed to open still says so, with its code.
+        failed = {(route["company_id"], check["http_status"]) for route in self.work["routes"]
+                  for check in (route.get("editorial_review") or {}).get("receipts", []) if check.get("http_status", 200) != 200}
+        self.assertGreater(len(failed), 10)
+        for cid, code in sorted(failed):
+            with self.subTest(company=cid, code=code):
+                self.assertIn(f"HTTP {code}", pages[cid])
 
     def test_reported_facts_keep_their_financial_scope_and_unknown_states(self):
         header = lambda cid: self.pages[cid].split('<article class="company-dossier">', 1)[1].split('<div class="company-record">', 1)[0]

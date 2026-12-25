@@ -1393,6 +1393,31 @@ WORK_SOURCE_PURPOSES = {
 }
 
 
+# Recorded notes about fetching a page, as company profiles word them. The Work page and the data keep the originals.
+RETRIEVAL_TITLE = "Public source retrieval for editorial calibration"
+PROFILE_CHECK_NOTES = {
+    "Retrieval receipt only; it does not refresh any fact review date.": "",
+    "HTTP 200 returned a JavaScript shell. Chromium displayed “Oops! This URL might not be the one you were looking for.”":
+        "The page displayed “Oops! This URL might not be the one you were looking for.”",
+    "The expert program description is readable. Both linked Forte registration URLs displayed an error when rendered after HTTP 200.":
+        "The expert program description is readable. Both linked Forte registration URLs displayed an error.",
+}
+
+
+def check_note(note, directory):
+    note = clean(note)
+    return note if directory else PROFILE_CHECK_NOTES.get(note, note)
+
+
+def check_outcome(check, directory):
+    """The fetch code and result of a check. A profile gives a code only for a page that failed to open."""
+    code, result = check.get("http_status"), readable(check.get("result"))
+    if not directory:
+        if code == 200: code = None
+        if check.get("result") == "unreadable_shell": result = "Page text did not load"
+    return f"HTTP {code}" if code else "", result
+
+
 def work_action_name(label, route, employer):
     return f"{label} for {clean(route.get('role')) or 'Listing'}, {employer}"
 
@@ -1469,8 +1494,11 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
             recorded = format_date(source.get("accessed_on"))
             short_title = re.sub(r"([A-Z][a-z]{2})[a-z]+(?= \d{4}$)", r"\1", title)
             check_title = bool(recorded) and short_title == "Official listing checked " + recorded
-            details = [title] if index and (detailed or directory and not source.get("purpose") and not check_title and title != label) else []
-            if detailed and source.get("publisher"): details.append(clean(source["publisher"]))
+            # A retrieval record only dates the check; its title and publisher do not describe the page.
+            retrieval = not directory and title == RETRIEVAL_TITLE
+            details = [title] if index and not retrieval and (detailed or directory and not source.get("purpose") and not check_title and title != label) else []
+            if detailed and not retrieval and source.get("publisher"):
+                details.append(employer if source["publisher"] == route.get("company_id") else clean(source["publisher"]))
             if published and published != "undated": details.append("Published " + format_date(published))
             purpose = source.get("purpose")
             if not index and url == route.get("url"):
@@ -1500,11 +1528,11 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 repeated_scope = reviewed == source.get("accessed_on") and (
                     terms_review and scope == "field_review"
                     or directory and check.get("approved") and (sid in fields or sid in earlier_fields))
+                code, result = check_outcome(check, directory)
                 summary = ["" if repeated_scope else WORK_SOURCE_PURPOSES.get(scope) or readable(scope),
                            format_date(reviewed) if reviewed and reviewed != source.get("accessed_on") else "",
-                           f'HTTP {check["http_status"]}' if check.get("http_status") and not (directory and repeated_scope) else "",
-                           readable(check.get("result")) if check.get("result") != "readable" else "",
-                           clean(check.get("note") or check.get("limits")) if detailed else ""]
+                           "" if directory and repeated_scope else code, result if check.get("result") != "readable" else "",
+                           check_note(check.get("note") or check.get("limits"), directory) if detailed else ""]
                 details.extend(p for p in summary if p and not any(d.startswith(p) for d in details if d))
             if details:
                 # Compact cards keep the sources and dates. The detailed record
@@ -1530,9 +1558,8 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
         for check in applications.get(url, []):
             if not detailed and check.get("result") == "readable" and sources:
                 continue
-            observation = " · ".join(p for p in (format_date(check.get("date") or check.get("checked_on")),
-                                                   f'HTTP {check["http_status"]}' if check.get("http_status") else "",
-                                                   readable(check.get("result")), clean(check.get("note")) if detailed else "") if p)
+            observation = " · ".join(p for p in (format_date(check.get("date") or check.get("checked_on")), *check_outcome(check, directory),
+                                                   check_note(check.get("note"), directory) if detailed else "") if p)
             observations.append(f'<small>Application check · {escape(observation)}</small>')
         if record_quote_html and not quote_source and url == quote_url:
             observations.append(record_quote_html)
@@ -1551,7 +1578,7 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
     if more_requirements:
         parts.append('<ul aria-label="Additional requirements">' + ''.join(f'<li>{escape(term)}' for term in more_requirements) + '</ul>')
     if detailed and route.get("summary"): parts.append('<p>' + escape(clean(route["summary"])))
-    availability_note = clean(route.get("availability_note"))
+    availability_note = check_note(route.get("availability_note"), directory)
     if not detailed:
         availability_note = {
             "Listed on the employer’s board. Selection and application acceptance are decided by the employer.": "",
