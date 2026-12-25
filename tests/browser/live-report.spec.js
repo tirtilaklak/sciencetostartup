@@ -60,3 +60,9 @@ test('a jump down the technical chapter moves only headings while deferred parag
   });
   expect(moved.filter(name => !/^H2 r-bulk-target/.test(name))).toEqual([]);
 });
+
+test('WebKit keeps the section boxes of the technical chapter', async ({ page, browserName }) => {
+  // Without them, going Back from a passage took WebKit about a second.
+  await page.goto(reportPath + 'chapters/technical-landscape/');
+  await expect(page.locator('.r-bulk-section').first()).toHaveCSS('display', browserName === 'webkit' ? 'block' : 'contents');
+});
