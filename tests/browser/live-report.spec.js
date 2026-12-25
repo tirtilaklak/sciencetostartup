@@ -46,6 +46,39 @@ for (const chapter of ['technical-landscape', 'datasets-and-benchmarks', 'method
   });
 }
 
+for (const origin of ['contents entry', 'heading link']) {
+  test(`Back and Forward keep a reader's place at a ${origin} of the technical chapter`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto(reportPath + 'chapters/technical-landscape/');
+    let link = page.locator('.r-bulk-target > a').nth(120);
+    if (origin === 'contents entry') {
+      await page.getByText('Section contents', { exact: true }).last().click();
+      const group = page.getByRole('navigation', { name: 'Sections in this chapter' }).locator('details').nth(7);
+      await group.locator('summary').click();
+      link = group.getByRole('link').first();
+    }
+    const target = await link.getAttribute('href');
+    const heading = page.locator(`[id="${target.slice(1)}"]`);
+    // Paragraphs that load above the link move it until they are all there.
+    await expect(async () => {
+      await link.scrollIntoViewIfNeeded();
+      const top = () => link.evaluate(element => element.getBoundingClientRect().top);
+      const before = await top();
+      await page.waitForTimeout(100);
+      expect(await top()).toBe(before);
+    }).toPass();
+    await link.click();
+    await expect(heading).toBeInViewport();
+    expect(new URL(page.url()).hash).toBe(target);
+    await page.goBack();
+    await expect(link).toBeFocused();
+    await expect(link).toBeInViewport();
+    await page.goForward();
+    await expect(heading).toBeFocused();
+    await expect(heading).toBeInViewport();
+  });
+}
+
 test('a jump down the technical chapter moves only headings while deferred paragraphs load', async ({ page, browserName }) => {
   test.skip(browserName !== 'chromium', 'Only Chromium reports layout shifts');
   await page.goto(reportPath + 'chapters/technical-landscape/');

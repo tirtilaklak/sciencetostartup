@@ -26,32 +26,38 @@
 
   const navigation = window.navigation;
   if (navigation && document.querySelector('.r-bulk-shortcuts')) {
+    const jumps = '.r-bulk-shortcuts a[href^="#"], ' +
+      '[aria-labelledby="technical-landscape"] :is(.r-bulk-list, .r-bulk-target) a[href^="#"]';
     const shortcutVisits = new Map();
     const passage = link => document.getElementById(link.hash.slice(1));
     const inView = bounds => bounds && bounds.bottom > 0 && bounds.top < innerHeight;
+    const topInView = element => {
+      const bounds = element?.getBoundingClientRect();
+      return inView(bounds) ? bounds.top : null;
+    };
     let activatedShortcut;
     document.addEventListener('click', event => {
       activatedShortcut = event.isTrusted && !event.defaultPrevented && event.button === 0 &&
         !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey ?
-        event.target.closest?.('.r-bulk-shortcuts a[href^="#"]') : null;
+        event.target.closest?.(jumps) : null;
     });
     navigation.addEventListener('navigate', event => {
       const link = activatedShortcut;
       activatedShortcut = null;
       if (event.navigationType === 'traverse') {
+        // Remember the position of a link or its passage only while the reader is still there.
         const visit = shortcutVisits.get(navigation.currentEntry.key);
-        if (visit?.from === event.destination.key) {
-          // Remember the passage position only while the reader is still there.
-          const bounds = passage(visit.link)?.getBoundingClientRect();
-          visit.passageTop = inView(bounds) ? bounds.top : null;
-        }
+        if (visit?.from === event.destination.key) visit.passageTop = topInView(passage(visit.link));
+        const next = shortcutVisits.get(event.destination.key);
+        if (next?.from === navigation.currentEntry.key) next.linkTop = topInView(next.link);
       }
       if (!link || event.sourceElement !== link || event.navigationType !== 'push' || !event.hashChange) return;
+      const linkTop = topInView(link);
       navigation.addEventListener('currententrychange', ({ from, navigationType }) => {
         if (navigationType !== 'push') return;
         const entry = navigation.currentEntry;
         const key = entry.key;
-        shortcutVisits.set(key, { from: from.key, link });
+        shortcutVisits.set(key, { from: from.key, link, linkTop });
         entry.addEventListener('dispose', () => shortcutVisits.delete(key), { once: true });
       }, { once: true, signal: event.signal });
     });
@@ -62,18 +68,20 @@
       const arrival = shortcutVisits.get(key);
       const goingBack = departure?.from === key;
       const target = goingBack ? departure.link : arrival?.from === from.key ? passage(arrival.link) : null;
-      if (!target || (!goingBack && arrival.passageTop === null)) return;
+      const top = goingBack ? departure.linkTop : arrival?.passageTop;
+      if (!target || (!goingBack && top === null)) return;
 
       // The browser restores scroll after currententrychange.
       requestAnimationFrame(() => {
-        if (navigation.currentEntry.key !== key) return;
-        let bounds = target.getBoundingClientRect();
-        // Some browsers can restore a different part of a long chapter on Forward.
-        if (!inView(bounds) && !goingBack && Number.isFinite(arrival.passageTop)) {
-          scrollBy({ top: bounds.top - arrival.passageTop, behavior: 'instant' });
-          bounds = target.getBoundingClientRect();
-        }
-        if (inView(bounds)) target.focus({ preventScroll: true });
+        if (navigation.currentEntry.key !== key || target.checkVisibility?.() === false) return;
+        const align = () => scrollBy({ top: target.getBoundingClientRect().top - top, behavior: 'instant' });
+        // Some browsers can restore a different part of a long chapter.
+        const misplaced = !inView(target.getBoundingClientRect()) && Number.isFinite(top);
+        if (misplaced) align();
+        if (!inView(target.getBoundingClientRect())) return;
+        target.focus({ preventScroll: true });
+        // Paragraphs that load nearby can move the target once more.
+        if (misplaced) requestAnimationFrame(() => { if (document.activeElement === target) align(); });
       });
     });
   }
