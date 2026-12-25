@@ -51,7 +51,7 @@ BUYER_RECORDS = {
 }
 # Paragraphs in the three longest chapters open with the name of their section, paper or family.
 LONG_CHAPTERS = {'technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices'}
-SECTION_LABEL = re.compile(r'(.+?)(?: — |[.:] )')
+SECTION_LABEL = re.compile(r'(.+?)(?: — |[.:] |[.:]?$)')
 WORK_LABEL = re.compile(r'(?:Reviewed-work atlas — (?P<group>[^:]+): |Study [a-z ]+ — )(?P<name>.+?)\. ')
 FAMILY_LABEL = re.compile(r'(?P<kind>Dataset|Benchmark)-family atlas — (?P<name>.+?): [a-z][^.:]*\. ')
 BIBLIOGRAPHY_LABEL = re.compile(r'(?P<group>[A-Z][a-z]+-[a-z]+ bibliography) — (?P<name>.+?)(?:\. Source: | \[(?P<id>[^\]]+)\]\. )')
@@ -877,45 +877,47 @@ def _long_chapter_outline(context, section):
     Sections have no group. A bibliography entry is one paragraph, so it gets an anchor and no heading.
     """
     works = {row['name']: row['id'] for row in context['graph']['entities'] if row.get('kind') in {'paper', 'paper_work'}}
-    labelled = section['id'] == 'methods-and-appendices'
-    runs, current = Counter(), None
+    runs, current, labelled = Counter(), None, section['id'] == 'methods-and-appendices'
     for index, paragraph in enumerate(section['paragraphs']):
         text = paragraph['text']
         # Chapters 4 and 6 open with unlabelled paragraphs that introduce the whole chapter.
         labelled = labelled or ' — ' in text[:60]
         if not labelled or not paragraph_supported(context, paragraph):
             continue
-        entry = WORK_LABEL.match(text) or FAMILY_LABEL.match(text)
-        source = BIBLIOGRAPHY_LABEL.match(text)
-        name = entry['name'] if entry else source['group'] if source else SECTION_LABEL.match(text)[1]
+        work, family, source = (label.match(text) for label in (WORK_LABEL, FAMILY_LABEL, BIBLIOGRAPHY_LABEL))
+        if work:
+            name, group = work['name'], work['group'] or 'Other topics'
+            anchor = works.get(name) or 'paper-' + sp.group_slug(name)
+        elif family:
+            name, group = family['name'], family['kind'] + ' families'
+            anchor = family['kind'].lower() + '-' + sp.group_slug(name)
+        else:
+            name, group = source['group'] if source else SECTION_LABEL.match(text)[1], ''
+            anchor = 'section-' + sp.group_slug(sp.truncate(name, 80))
         if name != current:
             current = name
-            if entry and entry.re is FAMILY_LABEL:
-                yield (index, f'{entry["kind"].lower()}-{sp.group_slug(name)}', name, f'{entry["kind"]} families', True)
-            elif entry:
-                yield index, works[name], sp.truncate(_display_title(name), 80), entry['group'], True
-            else:
-                runs[name] += 1
-                title = sp.truncate(name if runs[name] == 1 else f'{name}, part {runs[name]}', 80)
-                yield index, 'section-' + sp.group_slug(title), title, '', True
+            runs[anchor] += 1
+            # A name that returns later in the chapter gets its own heading and anchor.
+            part = f' part {runs[anchor]}' if runs[anchor] > 1 else ''
+            yield (index, anchor + part.replace(' ', '-'),
+                   sp.truncate(_display_title(name), 80 - len(part)) + (part and ',' + part), group, True)
         if source:
-            yield (index, 'bibliography-' + (source['id'] or works[source['name']]), _display_title(source['name']),
-                   source['group'], False)
+            entry = source['id'] or works.get(source['name']) or sp.group_slug(source['name'])
+            yield index, 'bibliography-' + entry, _display_title(source['name']), source['group'], False
 
 
 def _grouped_contents(entries):
-    """Contents of a long chapter, folded by group. Topics with a single paper share one group."""
-    groups = {'General sections': []}
+    """Contents of a long chapter, folded by group. Topics with a single paper share the last one."""
+    sizes = Counter(group for *_, group, _ in entries)
+    groups, other = {}, []
     for _, anchor, title, group, _ in entries:
-        groups.setdefault(group or 'General sections', []).append((title, anchor))
-    other = [row for rows in groups.values() if len(rows) == 1 for row in rows]
-    groups = {name: rows for name, rows in groups.items() if len(rows) > 1}
-    if other:
-        groups['Other topics'] = other
+        rows = other if sizes[group] == 1 or group == 'Other topics' else groups.setdefault(group, [])
+        rows.append((title, anchor))
+    sections = groups.pop('', [])
+    groups = {name: sorted(rows, key=lambda row: row[0].casefold()) for name, rows in (*groups.items(), ('Other topics', other))}
     return ''.join(f'<details><summary>{sp.escape(name)} <span>{len(rows)}</span></summary><ol>'
-                   + ''.join('<li>' + _link('#' + anchor, title) + '</li>' for title, anchor in
-                             (rows if name == 'General sections' else sorted(rows, key=lambda row: row[0].casefold())))
-                   + '</ol></details>' for name, rows in groups.items())
+                   + ''.join('<li>' + _link('#' + anchor, title) + '</li>' for title, anchor in rows) + '</ol></details>'
+                   for name, rows in {'General sections': sections, **groups}.items() if rows)
 
 
 def _chapter_shortcuts(context, section, assertions):
@@ -1112,19 +1114,19 @@ def _reader_citation(context, edition=False):
 def _report(context, edition=False, base=REPORT_PATH):
     report = context['report']
     section = report['sections'][0]
-    findings, order = _findings(context, edition=edition), None
-    if not edition:
-        # The findings open the page, and the method paragraphs that open the chapter follow its analysis.
+    findings = _findings(context, edition=edition)
+    opening = '<section class="r-chapter" id="' + sp.escape(section['id']) + '" tabindex="-1"><h2>' + sp.escape(section['title']) + '</h2>'
+    if edition:
+        body = opening + _chapter_content(context, section, (), edition=True) + findings
+    else:
+        # The findings open the page. The method paragraphs that open the chapter follow its analysis.
         brief = _brief_link(context)
-        findings = ('<section class="r-report-findings" aria-labelledby="findings"><h2 id="findings">Findings</h2>'
-                    + (f'<p>{brief}</p>' if brief else '') + findings + '</section>' + operating_status_notice(context))
-        count = len(section['paragraphs'])
-        analysis = next((i for i, paragraph in enumerate(section['paragraphs']) if paragraph.get('kind') != 'method'), 0)
-        order = (*range(analysis, count), *range(analysis))
-    chapter = ('<section class="r-chapter" id="' + sp.escape(section['id']) + '" tabindex="-1"><h2>'
-               + sp.escape(section['title']) + '</h2>' + _chapter_content(context, section, (), edition=edition, order=order))
-    body = ((chapter + findings + '</section>' if edition else findings + chapter + '</section>')
-            + _reader_navigation(context, section['id'], base) + _reader_citation(context, edition))
+        kinds = [paragraph.get('kind') for paragraph in section['paragraphs']]
+        method = next((index for index, kind in enumerate(kinds) if kind != 'method'), 0)
+        body = ('<section class="r-report-findings" aria-labelledby="findings"><h2 id="findings">Findings</h2>'
+                + (f'<p>{brief}</p>' if brief else '') + findings + '</section>' + operating_status_notice(context) + opening
+                + _chapter_content(context, section, (), order=(*range(method, len(kinds)), *range(method))))
+    body += '</section>' + _reader_navigation(context, section['id'], base) + _reader_citation(context, edition)
     if edition:
         header = ('<header class="r-page-head"><p class="r-kicker">Published edition</p>'
                   f'<h1>{sp.escape(report["title"])}</h1>' + _reader_shortcuts()
