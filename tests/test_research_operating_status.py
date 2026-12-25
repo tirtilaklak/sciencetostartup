@@ -295,7 +295,7 @@ class OperatingStatusTests(unittest.TestCase):
             "As of 25 December 2026, the next edition date isn’t set, and we have missed six Monday editions: "
             "16, 23, and 30 November, and 7, 14, and 21 December. "
             "The research review and source checks aren’t finished. "
-            "We have also paused publishing while we fix the tool that releases new pages."
+            "New editions are also on hold until we fix our publishing tool."
             "For individual papers and company news, see the Daily scan.")
         self.assertNotIn("details", parsed.tags)
         self.assertTrue(html.startswith('<section class="r-callout r-operating-status" id="next-edition" aria-label="Next edition">'))
@@ -310,10 +310,10 @@ class OperatingStatusTests(unittest.TestCase):
             return "".join(VisibleText(operating.operating_status_notice({operating.CONTEXT_KEY: status})).text)
         one = text(observed_on="2026-11-16T17:00:00Z", missed_edition_dates=MISSED[:1], reason_codes=["publishing_paused"])
         self.assertIn("As of 16 November 2026, the next edition date isn’t set, and we have missed one Monday edition: "
-                      "16 November. We have paused publishing while we fix the tool", one)
+                      "16 November. New editions are on hold until we fix our publishing tool.", one)
         two = text(observed_on="2026-11-23T17:00:00Z", missed_edition_dates=MISSED[:2], reason_codes=["research_review"])
         self.assertIn("missed two Monday editions: 16 and 23 November. The research review isn’t finished.For", two)
-        self.assertNotIn("paused", two)
+        self.assertNotIn("on hold", two)
         year = text(observed_on="2027-01-05T09:00:00Z", missed_edition_dates=[*MISSED, "2026-12-28", "2027-01-04"],
                     reason_codes=["technical_checks", "source_checks", "publication_preparation"])
         self.assertIn("missed eight Monday editions: 16, 23, and 30 November 2026; 7, 14, 21, and 28 December 2026; "

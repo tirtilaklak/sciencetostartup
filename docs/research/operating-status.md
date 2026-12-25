@@ -95,8 +95,8 @@ current edition date. A gap, an extra date, or a date still ahead is refused.
 `next_edition_date` must be null, and at least one known reason is required. The
 version 1 codes stay valid and are named in one sentence, such as “The research
 review and source checks aren’t finished.” Version 2 adds `publishing_paused`,
-which prints “We have paused publishing while we fix the tool that releases new
-pages.” After another reason, that sentence says “also paused.”
+which prints “New editions are on hold until we fix our publishing tool.” After
+another reason, that sentence says “also on hold.”
 
 The notice is open. It gives the observation date, says that the next edition
 date isn’t set, names the missed Mondays, and gives the reasons. While it is

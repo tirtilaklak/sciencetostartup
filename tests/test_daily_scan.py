@@ -325,7 +325,7 @@ class DailyScanTests(unittest.TestCase):
         self.assertEqual([row["date"] for row in archive["snapshots"]], ["2026-11-18", "2026-11-16"])
 
     def test_latest_page_explains_a_pause_until_a_newer_issue_exists(self):
-        notice = '<p class="scan-pause" role="note">The next date isn’t set. We have paused to fix the tool that releases new pages.</p>'
+        notice = '<p class="scan-pause" role="note">The next date isn’t set. New editions are on hold until we fix our publishing tool.</p>'
         for day in ("2026-11-16", "2026-11-18"):
             self.save(edition(day))
         unpaused = self.output()

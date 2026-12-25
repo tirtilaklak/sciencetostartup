@@ -263,7 +263,7 @@ def _unscheduled_notice(status):
     plural = len(work) > 1 or bool(work) and OPEN_WORK[work[0]].endswith("checks")
     reasons = [f"The {_series(OPEN_WORK[code] for code in work)} {'aren’t' if plural else 'isn’t'} finished."] if work else []
     if PAUSED in status.reason_codes:
-        reasons.append(f"We have {'also ' if work else ''}paused publishing while we fix the tool that releases new pages.")
+        reasons.append(f"New editions are {'also ' if work else ''}on hold until we fix our publishing tool.")
     return (f'<section class="r-callout r-operating-status" id="{NOTICE_ID}" aria-label="Next edition">'
             f'<p>As of <time datetime="{observed_iso}">{observed.day} {_MONTHS[observed.month]} {observed.year}</time>, '
             f'the next edition date isn’t set, and we have missed {editions}: '
