@@ -66,6 +66,8 @@ The existing weekly publisher remains responsible for archival editions.
 Coordinate shared deployment work using the established release lock/journal;
 do not overwrite another publisher's active work. A no-change or blocked run
 keeps the last passing scan live and records the precise reason.
+`data/daily-scan/pause.json` names the last issue before a pause in publishing.
+`/daily/` explains the pause until a newer issue exists; the file then needs no edit.
 
 The daily local Codex automation targets 08:00 America/Los_Angeles. It requires
 the Codex host to be available; delayed runs retain their actual selection date.
