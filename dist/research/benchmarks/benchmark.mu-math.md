@@ -1,6 +1,6 @@
 ---
 title: "µ-MATH"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "µ-MATH is a solution-judgment meta-evaluation dataset of 1,084 labeled samples drawn from 271 U-MATH problems, rather than another spelling of U-MATH’s…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.mu-math/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.mu-math/"
 last-updated: "2026-11-12"

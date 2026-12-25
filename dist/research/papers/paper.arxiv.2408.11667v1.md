@@ -1,6 +1,6 @@
 ---
 title: "The Problems with Proxies: Making Data Work Visible through Requester Practices (2408.11667v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Problems with Proxies (2408.11667v1): The authors distinguish proxies for worker identity/suitability from proxies for ability to produce desired…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2408.11667v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2408.11667v1/"
 last-updated: "2026-11-10"

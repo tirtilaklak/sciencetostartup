@@ -1,6 +1,6 @@
 ---
 title: "Voices of Freelance Professional Writers on AI: Limitations, Expectations, and Fears (2504.05008v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Voices of Freelance Professional Writers on AI (2504.05008v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.05008v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.05008v3/"
 ---

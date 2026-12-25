@@ -1,6 +1,6 @@
 ---
 title: "Code-Feedback documentation snapshot m-a-p/CodeFeedback-Filtered-Instruction @ a08c213a9748"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: CodeFeedback seed queries aggregate Magicoder-OSS-Instruct, Python ShareGPT, Magicoder-Evol-Instruct and Evol-Instruct-Code sources."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.code-feedback.a08c213a9748/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.code-feedback.a08c213a9748/"
 last-updated: "2026-11-10"

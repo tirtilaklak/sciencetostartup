@@ -1,6 +1,6 @@
 ---
 title: "aa-lcr"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AA-LCR’s creator describes undergraduate question writers using non-frontier models to screen difficulty, followed by human testing on the same document…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.aa-lcr/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.aa-lcr/"
 last-updated: "2026-11-12"

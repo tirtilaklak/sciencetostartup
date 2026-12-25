@@ -1,6 +1,6 @@
 ---
 title: "SWE Atlas"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE Atlas: The pinned Artificial Analysis card describes SWE-Atlas-QnA-AA as a modified grading release of Scale AI's same 124-task QnA set, using GPT-6…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.swe-atlas/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.swe-atlas/"
 last-updated: "2026-11-12"

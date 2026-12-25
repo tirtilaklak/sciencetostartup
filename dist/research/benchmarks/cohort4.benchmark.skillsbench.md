@@ -1,6 +1,6 @@
 ---
 title: "BenchFlow SkillsBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "BenchFlow SkillsBench: The paper acknowledges missing length-matched context controls, limited model/harness coverage, nondeterminism and contamination…"
 canonical: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.skillsbench/"
 url: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.skillsbench/"
 last-updated: "2026-11-10"
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.skillsbench.causal-and-generalization-limits](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory19.cohort4.benchmark.skillsbench.causal-and-generalization-limits)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Paired improvements on selected skill-dependent container tasks do not establish a universal causal benefit, transfer to GUI/multi-agent workflows or performance of every released skill.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.skillsbench.paired-skill-protocol](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.mandatory19.cohort4.benchmark.skillsbench.paired-skill-protocol)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The 7,308 valid trajectories include ordinary failures and timeouts but exclude infrastructure/runtime errors; self-generated skills were evaluated only for five of seven configurations.
 
 Source records
@@ -115,7 +115,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.skillsbench.roster-and-release-conflicts](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory19.cohort4.benchmark.skillsbench.roster-and-release-conflicts)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The original paper separately describes 86 accepted and 84 evaluated tasks. These are version/roster units within one family, not sums of tasks, contributors or independent releases.
 
 Source records
@@ -151,7 +151,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.skillsbench.runtime-and-license-boundary](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory19.cohort4.benchmark.skillsbench.runtime-and-license-boundary)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This runtime differs from the original Harbor-paper setup. A code/card license is not clearance for every bundled input, and excluded extra packages are outside the default roster.
 
 Source records
@@ -178,7 +178,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.skillsbench.task.review-and-oracle](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.cohort4.benchmark.skillsbench.task.review-and-oracle)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - GPTZero screening and documented review are creator procedures, not independent proof of human authorship or every task’s validity. Task payloads were not executed here.
 
 Source records

@@ -1,6 +1,6 @@
 ---
 title: "Findings of the WMT’22 Shared Task on Large-Scale Machine Translation Evaluation for African Languages (ACL-Anthology-2022.wmt-1.72-captured-2026-11-10)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Findings of the WMT’22 Shared Task on Large-Scale Machine Translation Evaluation…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2022.wmt-1.72.version.captured.ab329fcc933e/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2022.wmt-1.72.version.captured.ab329fcc933e/"
 ---

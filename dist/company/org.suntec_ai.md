@@ -1,6 +1,6 @@
 ---
 title: "SunTec.AI"
-description: "Approved public research evidence and its qualifications."
+description: "SunTec.AI: The service page describes human/automated tiered review, gold standards, inter-annotator agreement, consensus and project KPIs/SLAs."
 canonical: "https://sciencetostartup.com/company/org.suntec_ai/"
 url: "https://sciencetostartup.com/company/org.suntec_ai/"
 last-updated: "2026-11-10"
@@ -8,7 +8,7 @@ last-updated: "2026-11-10"
 
 # SunTec.AI
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://www.suntec.ai/)
 
@@ -60,128 +60,80 @@ Approved evidence · As of 10 Nov 2026
 
 [SunTec.AI](https://sciencetostartup.com/company/org.suntec_ai/) · has capability: The service page describes human/automated tiered review, gold standards, inter-annotator agreement, consensus and project KPIs/SLAs.
 
-Permanent record ID: [candidate.mandatory14.suntec_ai.annotation-qa](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.mandatory14.suntec_ai.annotation-qa)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - No numerical agreement result, security certificate or executed SLA was verified.
 
-Source records
+Sources
 
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.suntec_ai.annotation-qa) Locator: 626cd6577da98369.txt:L110-L121; complete paragraph/table context in private extraction manifest
+- [Data Annotation Services for AI & ML | SunTec.ai](https://www.suntec.ai/data-annotation-services.html) SunTec.AI · Checked 10 Nov 2026
 
   > inter-annotator agreement
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.mandatory14.suntec_ai.annotation-qa)
 
 Approved evidence · As of 10 Nov 2026
 
 [SunTec.AI](https://sciencetostartup.com/company/org.suntec_ai/) · access terms: Its FAQ describes following client retention policies, data destruction, standard/custom annotation formats and metadata/quality/audit information.
 
-Permanent record ID: [candidate.mandatory14.suntec_ai.delivery-and-retention](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.mandatory14.suntec_ai.delivery-and-retention)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - First-party terms summary, not a signed agreement or license for every input and output.
 
-Source records
+Sources
 
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.suntec_ai.delivery-and-retention) Locator: 626cd6577da98369.txt:L162-L176; complete paragraph/table context in private extraction manifest
+- [Data Annotation Services for AI & ML | SunTec.ai](https://www.suntec.ai/data-annotation-services.html) SunTec.AI · Checked 10 Nov 2026
 
   > full ownership and control
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.mandatory14.suntec_ai.delivery-and-retention)
 
 Approved evidence · As of 10 Nov 2026
 
 [SunTec.AI](https://sciencetostartup.com/company/org.suntec_ai/) · documents: A SunTec India-authored 2025 release identifies SunTec.ai as its AI/ML division.
 
-Permanent record ID: [candidate.mandatory14.suntec_ai.group-division-identity](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory14.suntec_ai.group-division-identity)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Company-authored release hosted by PRLog; SunTec India, SunTec Data and this division are not assumed independent suppliers. No additional parent entity is created.
 
-Source records
+Sources
 
-- [SunTec India Expands AI/ML Capabilities through Strategic Evolution of SunTec.ai Division -- SunTec India | PRLog](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.suntec_ai.group-division-identity) Locator: 86aecb2330afc410.txt:L52-L79; complete paragraph/table context in private extraction manifest
+- [SunTec India Expands AI/ML Capabilities through Strategic Evolution of SunTec.ai Division -- SunTec India | PRLog](https://www.prlog.org/13098736-suntec-india-expands-aiml-capabilities-through-strategic-evolution-of-suntecai-division.html) SunTec India · Checked 10 Nov 2026
 
   > dedicated AI/ML division
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory14.suntec_ai.group-division-identity)
 
 Approved evidence · As of 10 Nov 2026
 
 [SunTec.AI](https://sciencetostartup.com/company/org.suntec_ai/) · documents: A service-page case describes manual polygon annotation of historical waterbody maps with guidelines and digital restoration.
 
-Permanent record ID: [candidate.mandatory14.suntec_ai.historical-map-case](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.suntec_ai.historical-map-case)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Buyer is unnamed; no customer artifact, raw annotations or reported model improvement was independently checked.
 
-Source records
+Sources
 
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/6/#source-mandatory14.source.suntec_ai.historical-map-case) Locator: 626cd6577da98369.txt:L80-L95; complete paragraph/table context in private extraction manifest
+- [Data Annotation Services for AI & ML | SunTec.ai](https://www.suntec.ai/data-annotation-services.html) SunTec.AI · Checked 10 Nov 2026
 
   > manual polygon annotation
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory14.suntec_ai.historical-map-case)
 
 Approved evidence · As of 10 Nov 2026
 
 [SunTec.AI](https://sciencetostartup.com/company/org.suntec_ai/) · has capability: SunTec.ai offers labeled image, video, text, audio and 3D-sensor data using domain-trained teams and ML-assisted tools.
 
-Permanent record ID: [candidate.mandatory14.suntec_ai.multimodal-human-labeling](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory14.suntec_ai.multimodal-human-labeling)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Offered capability, not proof of a particular model contribution or the claimed accuracy rate.
 
-Source records
+Sources
 
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/5/#source-mandatory14.source.suntec_ai.multimodal-human-labeling) Locator: 626cd6577da98369.txt:L1-L28; complete paragraph/table context in private extraction manifest
+- [Data Annotation Services for AI & ML | SunTec.ai](https://www.suntec.ai/data-annotation-services.html) SunTec.AI · Checked 10 Nov 2026
 
   > domain-trained annotation teams
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory14.suntec_ai.multimodal-human-labeling)
 
 **Sources**
 
 ## Connected evidence
 
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.suntec_ai.annotation-qa)
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.suntec_ai.delivery-and-retention)
-- [SunTec India Expands AI/ML Capabilities through Strategic Evolution of SunTec.ai Division -- SunTec India | PRLog](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.suntec_ai.group-division-identity)
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/6/#source-mandatory14.source.suntec_ai.historical-map-case)
-- [Data Annotation Services for AI & ML | SunTec.ai](https://sciencetostartup.com/research/data/sources/5/#source-mandatory14.source.suntec_ai.multimodal-human-labeling)
+- [Data Annotation Services for AI & ML | SunTec.ai](https://www.suntec.ai/data-annotation-services.html) SunTec.AI · Checked 10 Nov 2026
+- [SunTec India Expands AI/ML Capabilities through Strategic Evolution of SunTec.ai Division -- SunTec India | PRLog](https://www.prlog.org/13098736-suntec-india-expands-aiml-capabilities-through-strategic-evolution-of-suntecai-division.html) SunTec India · Checked 10 Nov 2026

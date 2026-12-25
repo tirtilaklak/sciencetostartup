@@ -1,6 +1,6 @@
 ---
 title: "Regulated Advice Bench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Regulated Advice Bench: The card reports tax nominal alpha 0.628 on 318 doubly read items including 58 ties excluded from release, and legal alpha 0.714…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.regulated-advice-bench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.regulated-advice-bench/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.regulated-advice-bench.agreement-denominators](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.benchmark.regulated-advice-bench.agreement-denominators)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Agreement samples are different from the 338/332 released-item denominators; the stated intervals and raw agreement remain sample-specific.
 
 Source records
@@ -63,7 +63,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.regulated-advice-bench.card-license](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.benchmark.regulated-advice-bench.card-license)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - No general professional-advice validity, regulatory approval, supplier relationship or blanket upstream rights are inferred.
 
 Source records
@@ -87,7 +87,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.regulated-advice-bench.policy-and-translation-limits](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory19.benchmark.regulated-advice-bench.policy-and-translation-limits)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This scope does not establish global legal validity or full human translation review of every row.
 
 Source records
@@ -114,7 +114,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.regulated-advice-bench.synthetic-expert-label-process](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.benchmark.regulated-advice-bench.synthetic-expert-label-process)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Items without a verdict are excluded and translations inherit the English verdict. This is not nine independent human judgments per item or naturally collected legal advice.
 
 Source records
@@ -138,7 +138,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.regulated-advice-bench.translated-item-units](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory19.benchmark.regulated-advice-bench.translated-item-units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The card explicitly instructs resampling by item_id, because nine rows are one example rather than nine independent cases.
 
 Source records

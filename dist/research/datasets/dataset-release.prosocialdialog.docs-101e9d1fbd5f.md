@@ -1,6 +1,6 @@
 ---
 title: "ProsocialDialog documentation-bound manifestation @ d77d7ad3c624c510"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: ProsocialDialog reports 58K dialogues, 331K utterances, 160K unique rules of thumb and 497K safety labels with free-form rationales."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.prosocialdialog.docs-101e9d1fbd5f/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.prosocialdialog.docs-101e9d1fbd5f/"
 last-updated: "2026-11-10"

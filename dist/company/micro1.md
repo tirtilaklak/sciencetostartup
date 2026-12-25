@@ -3,7 +3,7 @@ title: "micro1"
 description: "micro1 uses specialist knowledge to create AI training data and realistic practice tasks. It also tests how AI performs those tasks."
 canonical: "https://sciencetostartup.com/company/micro1/"
 url: "https://sciencetostartup.com/company/micro1/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # micro1
@@ -119,34 +119,34 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Expert projects**Pay: Set by project. Where: Remote · country rules vary by project. Page checked 28 Oct 2026Expert network or program · Engagement varies
+- **Expert projects**Pay: Set by project. Where: Remote · worldwide except 21 listed countries and regions. Terms checked 25 Dec 2026Expert network or program · Engagement variesMost opportunities have flexible hoursOpen to early-career professionals, PhDs, and industry leaders. · AI interview when you apply for a role. You can also certify skills, which does not guarantee immediate placement.
 
   **Terms & sources**
 
   Remote AI projects across coding, finance, law and science.
 
-  Official expert page is readable and describes applying, certification and project matching. Rate and available work depend on individual engagements.
+  micro1’s FAQ names the countries and regions where it can’t hire, including China, Russia, and Ukraine.
 
-  - Reviewed 14 Oct 2026 · Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to open roles. (application destination)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no rate. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. micro1 hires worldwide except in 21 listed countries and regions. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Open to people from early career to PhD level. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Most opportunities have flexible hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. An AI interview when you apply for a role. You can also certify skills, which does not guarantee immediate placement. (assessment)
 
   Terms recorded · date not stated
 
-  - [Expert work](https://www.micro1.ai/experts)www.micro1.ai · Recorded 12 Oct 2026Expert projects · micro1 · Recorded 14 Oct 2026Official listing checked 28 October 2026 · micro1 · Recorded 28 Oct 2026 · Source for application destination, location[Robotics recordings](https://www.micro1.ai/experts/everyday-tasks)www.micro1.ai · Recorded 12 Oct 2026
+  - [Expert work](https://www.micro1.ai/experts)www.micro1.ai · Recorded 12 Oct 2026Expert projects · micro1 · Recorded 14 Oct 2026Official listing checked 28 October 2026 · micro1 · Recorded 28 Oct 2026 · Earlier source for application destination, locationExpert work · micro1 · Recorded 25 Dec 2026 · Source for all terms[Robotics recordings](https://www.micro1.ai/experts/everyday-tasks)www.micro1.ai · Recorded 12 Oct 2026
 
   [View program](https://www.micro1.ai/experts)
-- **At-home robotics recordings** Program · project intake variesPay: Approval-based. Where: At home · country rules not confirmed. Page checked 22 Nov 2026Payment requires approvalExpert network or program · Engagement varies
+- **At-home robotics recordings** Program · project intake variesPay: Approval-based. Where: At home · worldwide except 21 countries and regions. Terms checked 25 Dec 2026On 25 Dec 2026, one US role advertised $13–$15 per hour of recorded video. · Payment requires approvalExpert network or program · Engagement variesRecord everyday tasks from your own point of view. · An AI interview comes first.
 
   **Terms & sources**
 
   Record everyday activities to support robotics training.
 
-  The program lists distinct opportunities. The Data-Video Generalist example is US-based and has its own state, device and payment conditions.
+  Each role sets its own terms. One US role is open in 39 states to people who can work in the US. It needs a compatible phone and a head strap. After 20 hours of work, micro1 pays $20 as a signing bonus and head strap reimbursement.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded. Provider’s Everyday Tasks landing links distinct project opportunities. (application destination)Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (requirements, commitment, duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to separate recording roles. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. micro1 pays for approved recordings every two weeks. One US role shows $13–$15 per hour of recorded video. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. The page says it is open to everyone worldwide. micro1’s FAQ says it can’t hire residents of 21 countries and regions. (location)Reviewed 25 Dec 2026 · Source evidence recorded. You record everyday tasks from your own point of view. (requirements)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. An AI interview. (assessment)
 
   Terms recorded · date not stated
 
-  - [Expert work](https://www.micro1.ai/experts)www.micro1.ai · Recorded 12 Oct 2026[Robotics recordings](https://www.micro1.ai/experts/everyday-tasks)www.micro1.ai · Program page · Recorded 12 Oct 2026 · Source for pay, location · Earlier source for application destinationmicro1 Everyday Tasks program · micro1 · Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[US Data-Video Generalist example](https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149)micro1 · Description · URL checked 22 Nov 2026 · HTTP 200
+  - [Expert work](https://www.micro1.ai/experts)www.micro1.ai · Recorded 12 Oct 2026Expert work · micro1 · Recorded 25 Dec 2026 · Source for location · Specific fields reviewed · HTTP 200[Robotics recordings](https://www.micro1.ai/experts/everyday-tasks)www.micro1.ai · Program page · Recorded 12 Oct 2026 · Earlier source for application destination, pay, locationmicro1 Everyday Tasks program · micro1 · Program page · URL checked 22 Nov 2026 · Earlier source for application destination · HTTP 200 · Specific fields reviewedRobotics recordings · micro1 · Recorded 25 Dec 2026 · Source for all terms[US Data-Video Generalist example](https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149)micro1 · Description · URL checked 22 Nov 2026 · HTTP 200US Data-Video Generalist · separate example · micro1 · Recorded 25 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
   [View opportunities](https://www.micro1.ai/experts/everyday-tasks)
 

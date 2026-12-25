@@ -1,6 +1,6 @@
 ---
 title: "ReMax: A Simple, Effective, and Efficient Method for Aligning Large Language Models (2310.10505v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ReMax (2310.10505v1): The reported GPT-4 model comparison uses 300 LIMA test samples."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.10505v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.10505v1/"
 last-updated: "2026-11-10"

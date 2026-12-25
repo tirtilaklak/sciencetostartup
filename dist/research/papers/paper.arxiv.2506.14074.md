@@ -1,6 +1,6 @@
 ---
 title: "Comprehensive Verilog Design Problems: A Next-Generation Benchmark Dataset for Evaluating Large Language Models and Agents on RTL Design and Verification"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Comprehensive Verilog Design Problems: The v1 paper uses BLEU for RTL/testbench correspondence tasks and an o4-mini model judge for technical question…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.14074/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.14074/"
 last-updated: "2026-11-12"

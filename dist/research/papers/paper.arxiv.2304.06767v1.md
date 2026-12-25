@@ -1,6 +1,6 @@
 ---
 title: "RAFT: Reward rAnked FineTuning for Generative Foundation Model Alignment (2304.06767v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RAFT (2304.06767v1): RAFT selects the batch’s highest-reward fraction for supervised fine-tuning at each stage."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.06767v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.06767v1/"
 last-updated: "2026-11-10"

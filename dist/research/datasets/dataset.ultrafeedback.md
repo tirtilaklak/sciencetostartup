@@ -1,6 +1,6 @@
 ---
 title: "UltraFeedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "UltraFeedback: The repository documents a December 2023 correction of faulty overall-score values using fine-grained-score thresholds and re-annotation…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.ultrafeedback/"
 url: "https://sciencetostartup.com/research/datasets/dataset.ultrafeedback/"
 last-updated: "2026-11-10"

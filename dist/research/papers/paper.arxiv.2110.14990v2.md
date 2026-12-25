@@ -1,6 +1,6 @@
 ---
 title: "IMDB-WIKI-SbS: An Evaluation Dataset for Crowdsourced Pairwise Comparisons (2110.14990v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: IMDB-WIKI-SbS (2110.14990v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2110.14990v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2110.14990v2/"
 ---

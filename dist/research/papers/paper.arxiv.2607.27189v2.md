@@ -1,6 +1,6 @@
 ---
 title: "APEX-Accounting (2607.27189v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: APEX-Accounting (2607.27189v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.27189v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.27189v2/"
 ---

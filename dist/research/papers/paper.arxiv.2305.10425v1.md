@@ -1,6 +1,6 @@
 ---
 title: "SLiC-HF: Sequence Likelihood Calibration with Human Feedback (2305.10425v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SLiC-HF (2305.10425v1): The sample-rank experiments generate eight SFT-model decodes per example at temperature 0.7 and top-k 40."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.10425v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.10425v1/"
 last-updated: "2026-11-10"

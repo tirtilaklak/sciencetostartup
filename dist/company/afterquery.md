@@ -3,14 +3,14 @@ title: "AfterQuery"
 description: "AfterQuery turns professional expertise into AI training data and practice tasks. Annualized pace: more than $100M (9 Apr 2026)."
 canonical: "https://sciencetostartup.com/company/afterquery/"
 url: "https://sciencetostartup.com/company/afterquery/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # AfterQuery
 
 Turns professional expertise into AI training data and practice tasks.
 
-[Website](https://www.afterquery.com/)[Paid work 29](https://sciencetostartup.com/company/afterquery/#work)
+[Website](https://www.afterquery.com/)[Paid work 28](https://sciencetostartup.com/company/afterquery/#work)
 
 Annualized revenue pace
 
@@ -87,7 +87,7 @@ AI practice tasks, Professional expertise, Training from examples
 
 [Open risks and disputes in Explore](https://sciencetostartup.com/explore/#company/afterquery/risks)
 
-**Paid work29 listings and networks**
+**Paid work28 listings and networks**
 
 ## Paid work at AfterQuery
 
@@ -99,7 +99,7 @@ Open a role name to see its full Paid work record.
 
 ### Named listings
 
-- **[AI/ML Research Intern](https://sciencetostartup.com/work/#afterquery.work.ai-ml-research-intern)**Pay: $8,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Staff employment10–40 hours/week, depending on company needsEnrolled in a relevant undergraduate or master’s program.
+- **[AI/ML Research Intern](https://sciencetostartup.com/work/#afterquery.work.ai-ml-research-intern)**Pay: $8,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Staff employment10–40 hours/week, depending on company needsEnrolled in a relevant undergraduate or master’s program.
 
   **Terms & sources**
 
@@ -110,22 +110,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde)
-- **[Data Acquisition Lead](https://sciencetostartup.com/work/#afterquery.work.data-acquisition-lead)**Pay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience
-
-  **More requirements, terms & sources**
-
-  - Demonstrated track record personally negotiating and closing complex, high-value enterprise deals, ideally data-purchase agreements (seven figures or more)Deep understanding of data licensing structures, data rights/IP considerations, and data governance and compliance frameworks, or the ability to learn them quickly alongside Legal. Deal-making experience matters more than data experienceExperience designing a scalable outbound or sourcing motion to reach many potential counterparties, and pricing assets that have few public comparablesExcellent executive-level negotiation, communication, and relationship-building skillsHigh agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environmentsGenuine passion for AI and an entrepreneurial inclinationDemonstrated competitive success
-
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: application destination, pay · HTTP 200
-
-    > $200K – $350K • Offers Equity • Offers Bonus
-
-    Official role descriptionRecorded 22 Nov 2026
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b)
-- **[Machine Learning Engineer, Data Privacy & Anonymization](https://sciencetostartup.com/work/#afterquery.work.machine-learning-engineer-data-privacy-anonymization)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3-6 YOE with relevant experiences · Strong software engineering background with experience shipping production systems · Experience building data pipelines at production scale, handling large volumes of data
+- **[Machine Learning Engineer, Data Privacy & Anonymization](https://sciencetostartup.com/work/#afterquery.work.machine-learning-engineer-data-privacy-anonymization)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3-6 YOE with relevant experiences · Strong software engineering background with experience shipping production systems · Experience building data pipelines at production scale, handling large volumes of data
 
   **More requirements, terms & sources**
 
@@ -140,7 +125,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1)
-- **[Product Manager](https://sciencetostartup.com/work/#afterquery.work.product-manager)**Pay: $180,000–$300,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical fluency; prior experience in software engineering, ML, or data is a strong plus · High ownership and ability to operate independently in ambiguous environments · Strong product judgment and ability to identify the underlying problem behind user requests
+- **[Product Manager](https://sciencetostartup.com/work/#afterquery.work.product-manager)**Pay: $180,000–$300,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical fluency; prior experience in software engineering, ML, or data is a strong plus · High ownership and ability to operate independently in ambiguous environments · Strong product judgment and ability to identify the underlying problem behind user requests
 
   **More requirements, terms & sources**
 
@@ -155,7 +140,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/3e8161e3-52f1-403d-8742-a687fe1c1df8)
-- **[Research Fellow](https://sciencetostartup.com/work/#afterquery.work.research-fellow)**Pay: $16,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · FellowshipSchedule conflict. The requirements say full-time in San Francisco. The preferred qualifications list 20+ hours/week and prefer in-person work. · 12–16 weeksSignificant academic, clinical, legal, or industry research experience. · Clear technical communication and strong scientific writing skills.
+- **[Research Fellow](https://sciencetostartup.com/work/#afterquery.work.research-fellow)**Pay: $16,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · FellowshipSchedule conflict. The requirements say full-time in San Francisco. The preferred qualifications list 20+ hours/week and prefer in-person work. · 12–16 weeksSignificant academic, clinical, legal, or industry research experience. · Clear technical communication and strong scientific writing skills.
 
   **More requirements, terms & sources**
 
@@ -168,7 +153,7 @@ Open a role name to see its full Paid work record.
     > $16K per month
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800)
-- **[Research Scholar](https://sciencetostartup.com/work/#afterquery.work.research-scholar)**Pay: $1,000–$10,000 one-time awardPayable only if a jointly authored paper from the collaboration is accepted for publication.Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Engagement not establishedFull-time undergraduate/master/PhD student with an established publication record · Ability to participate in an ongoing research collaboration throughout the academic semester.
+- **[Research Scholar](https://sciencetostartup.com/work/#afterquery.work.research-scholar)**Pay: $1,000–$10,000 one-time awardPayable only if a jointly authored paper from the collaboration is accepted for publication.Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Engagement not establishedFull-time undergraduate/master/PhD student with an established publication record · Ability to participate in an ongoing research collaboration throughout the academic semester.
 
   **Terms & sources**
 
@@ -179,18 +164,20 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/68053d93-6d15-4b4a-8a04-65aa5646feb2)
-- **[Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/work/#afterquery.work.senior-software-engineer-security-infrastructure)** Listed againPay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Offered Equity · Offered BonusSpecific listing · Staff employmentFull-time
+- **[Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/work/#afterquery.work.senior-software-engineer-security-infrastructure)** Listed againPay: $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Terms checked 25 Dec 2026Offered Equity · Offered BonusSpecific listing · Staff employmentFull-time2–7 years building software or security systems; Python, Go, or TypeScript; cloud experience. · Experience building security tools and monitoring systems. Able to find vulnerabilities in code.
 
   **Terms & sources**
 
-  Both original URLs returned HTTP 404 on 8 November 2026. Ashby gives 9 November 2026 as the publication date for the same listing ID. The listing appears again on both AfterQuery boards. Earlier exact URL requests hit an environment proxy error. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
+  The application form was open on 25 December 2026.
 
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Terms fields reviewed: application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedURL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
+  - Reviewed 25 Dec 2026 · Not stated in the reviewed source (duration and assessment)
+
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Recorded 22 Nov 2026 · Earlier source for application destination · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationURL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedURL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Earlier source for application destination, pay, location, commitment · HTTP 200Recorded 25 Dec 2026 · Source for all terms
 
     > $200K – $350K • Offers Equity • Offers Bonus
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6)
-- **[Software Engineer - Applied AI](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-applied-ai)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeProficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS)
+- **[Software Engineer - Applied AI](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-applied-ai)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeProficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications · Experience with serverless architecture and cloud functions for implementing heavy data processing (GCP/AWS)
 
   **More requirements, terms & sources**
 
@@ -205,7 +192,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16)
-- **[Software Engineer - Marketplace](https://sciencetostartup.com/work/#afterquery.work.software-engineer-marketplace)**Pay: $250,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3–5 of professional software engineering experience, ideally building high-velocity product, growth, marketplace, or workflow software. · Strong full-stack engineering ability and a track record of shipping user-facing product from ambiguous requirements.
+- **[Software Engineer - Marketplace](https://sciencetostartup.com/work/#afterquery.work.software-engineer-marketplace)**Pay: $250,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3–5 of professional software engineering experience, ideally building high-velocity product, growth, marketplace, or workflow software. · Strong full-stack engineering ability and a track record of shipping user-facing product from ambiguous requirements.
 
   **More requirements, terms & sources**
 
@@ -220,7 +207,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/7df65be5-5338-4d54-bc0a-ac550633618b)
-- **[Software Engineer - Platform Infrastructure](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-infrastructure)**Pay: $250,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$0–$100,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeStrong experience building production distributed systems or platform infrastructure · Proficiency in Python and/or JavaScript (Node.js / Next.js) or similar backend technologies · Experience designing and operating systems in cloud environments (GCP or AWS)
+- **[Software Engineer - Platform Infrastructure](https://sciencetostartup.com/work/#afterquery.work.software-engineer-platform-infrastructure)**Pay: $250,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)$0–$100,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeStrong experience building production distributed systems or platform infrastructure · Proficiency in Python and/or JavaScript (Node.js / Next.js) or similar backend technologies · Experience designing and operating systems in cloud environments (GCP or AWS)
 
   **More requirements, terms & sources**
 
@@ -235,7 +222,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/c33f01ac-783a-4ab3-9efe-d29a060c4524)
-- **[Software Engineer - RL Environments](https://sciencetostartup.com/work/#afterquery.work.software-engineer-rl-environments)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeAbility to design lightweight experiments, move fast, and extract actionable insights from messy results · Experience with using Docker, or similar containerization tools, to design and monitor systems at scale
+- **[Software Engineer - RL Environments](https://sciencetostartup.com/work/#afterquery.work.software-engineer-rl-environments)**Pay: $260,000–$290,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)$200,000–$400,000 Separate advertised bonus band · Offered EquitySpecific listing · Staff employmentFull-timeAbility to design lightweight experiments, move fast, and extract actionable insights from messy results · Experience with using Docker, or similar containerization tools, to design and monitor systems at scale
 
   **More requirements, terms & sources**
 
@@ -250,7 +237,7 @@ Open a role name to see its full Paid work record.
     > $260K – $290K • Offers Equity • $200K – $400K Bonus
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/96bad96c-d7ad-4dca-9f9d-a8ae3e6f2794)
-- **[Software Engineering Intern](https://sciencetostartup.com/work/#afterquery.work.software-engineering-intern)**Pay: $10,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Staff employmentAble to take a gap semester off and join our team in person in San Francisco · Proficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications
+- **[Software Engineering Intern](https://sciencetostartup.com/work/#afterquery.work.software-engineering-intern)**Pay: $10,000 monthly salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Staff employmentAble to take a gap semester off and join our team in person in San Francisco · Proficiency in JavaScript (Next.js) and Python, with demonstrated experience building full-stack web applications
 
   **More requirements, terms & sources**
 
@@ -263,7 +250,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b)
-- **[Strategic Projects Associate - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-associate-coding)**Pay: $130,000 annual target cash. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedUp to $80,000 Performance-based bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical background: CS degree, engineering experience, or equivalent demonstrated ability to ship technical projects · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
+- **[Strategic Projects Associate - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-associate-coding)**Pay: $130,000 annual target cash. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Up to $80,000 Performance-based bonus · Offered EquitySpecific listing · Staff employmentFull-timeStrong technical background: CS degree, engineering experience, or equivalent demonstrated ability to ship technical projects · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
 
   **More requirements, terms & sources**
 
@@ -278,7 +265,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9bcf6c52-0906-485a-8b8d-95db564520d9)
-- **[Strategic Projects Lead](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier client-facing role (e.g., investment banking, consulting, private equity), as an ex-founder, or in the human-data industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
+- **[Strategic Projects Lead](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier client-facing role (e.g., investment banking, consulting, private equity), as an ex-founder, or in the human-data industry · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
 
   **More requirements, terms & sources**
 
@@ -293,7 +280,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74)
-- **[Strategic Projects Lead - AI Safety](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-ai-safety)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ years in AI safety, red teaming, trust & safety, adversarial ML, or security research; at a frontier AI lab, FAANG, top security firm, or equivalent.
+- **[Strategic Projects Lead - AI Safety](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-ai-safety)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ years in AI safety, red teaming, trust & safety, adversarial ML, or security research; at a frontier AI lab, FAANG, top security firm, or equivalent.
 
   **More requirements, terms & sources**
 
@@ -308,7 +295,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6ba4e31f-7df6-4109-992a-0c40fba806d8)
-- **[Strategic Projects Lead - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-coding)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier tech company (FAANG, frontier AI lab) or quantitative trading firm · Background in software engineering, ML engineering, AI research, or computer science · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
+- **[Strategic Projects Lead - Coding](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-coding)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time2+ YOE in a top-tier tech company (FAANG, frontier AI lab) or quantitative trading firm · Background in software engineering, ML engineering, AI research, or computer science · High agency, drive, and a strong work ethic; thrive in ambiguity and execute with minimal direction
 
   **More requirements, terms & sources**
 
@@ -323,7 +310,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/77022ff0-8e15-46e2-b94f-905d31ca1e8c)
-- **[Strategic Projects Lead - Consulting](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-consulting)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience at a top-tier management consulting firm (MBB or similar), Big 4 strategy practice, or corporate strategy team · Background in business strategy, case analysis, market research, or corporate operations
+- **[Strategic Projects Lead - Consulting](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-consulting)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience at a top-tier management consulting firm (MBB or similar), Big 4 strategy practice, or corporate strategy team · Background in business strategy, case analysis, market research, or corporate operations
 
   **More requirements, terms & sources**
 
@@ -338,7 +325,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/b15d8616-e4fc-4fc7-8e34-8d8afb9188a7)
-- **[Strategic Projects Lead - Engineering (MechE / EE / IE)](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-engineering)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeBachelor's degree or higher in Electrical Engineering, Computer Engineering, Mechanical Engineering, Industrial Engineering, Systems Engineering, or a closely related technical field.
+- **[Strategic Projects Lead - Engineering (MechE / EE / IE)](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-engineering)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timeBachelor's degree or higher in Electrical Engineering, Computer Engineering, Mechanical Engineering, Industrial Engineering, Systems Engineering, or a closely related technical field.
 
   **More requirements, terms & sources**
 
@@ -353,7 +340,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6e284af0-9eb3-49de-b92a-09d7bdc8d707)
-- **[Strategic Projects Lead - Healthcare](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-healthcare)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience in healthcare, medical research, health technology, a top-tier biopharma company, or another highly selective healthcare / medicine environment (having an MD is a plus)
+- **[Strategic Projects Lead - Healthcare](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-healthcare)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years of experience in healthcare, medical research, health technology, a top-tier biopharma company, or another highly selective healthcare / medicine environment (having an MD is a plus)
 
   **More requirements, terms & sources**
 
@@ -368,7 +355,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9e817329-5627-4595-b0f9-a7361955c02f)
-- **[Strategic Projects Lead - Legal](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-legal)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years practicing law at a leading firm, in-house at a sophisticated company, a government or regulatory body, or a legal AI startup.
+- **[Strategic Projects Lead - Legal](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-legal)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time3+ years practicing law at a leading firm, in-house at a sophisticated company, a government or regulatory body, or a legal AI startup.
 
   **More requirements, terms & sources**
 
@@ -383,7 +370,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/0d5998fb-652e-4105-a159-22dc2e01f059)
-- **[Strategic Projects Lead - STEM](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-stem)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedOffered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timePhD (completed or ABD) in biology, chemistry, mathematics, data analytics/statistics, or a related STEM field: or equivalent demonstrated excellence as an IOI, IMO, or USAPhO medalist, ICPC or USACO finalist, or Putnam top 500 finisher
+- **[Strategic Projects Lead - STEM](https://sciencetostartup.com/work/#afterquery.work.strategic-projects-lead-stem)**Pay: $150,000–$225,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-timePhD (completed or ABD) in biology, chemistry, mathematics, data analytics/statistics, or a related STEM field: or equivalent demonstrated excellence as an IOI, IMO, or USAPhO medalist, ICPC or USACO finalist, or Putnam top 500 finisher
 
   **More requirements, terms & sources**
 
@@ -398,7 +385,7 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/9f549938-e137-4b8c-8f29-6760ca938a7c)
-- **[Technical Content Writer (Contract)](https://sciencetostartup.com/work/#afterquery.work.technical-content-writer-contract)**Pay: $60 / hour. Where: Remote, US-based. Pay terms reviewed 19 Dec 2026 · Full terms review not recordedSpecific listing · Contract workSchedule conflict. The description lists part-time work at 10–15 hours/week initially, with potential expansion. Board metadata says full-time. · Six monthsExperience writing content for an AI, software, data infrastructure, or other technical organization · Working understanding of AI and machine learning, with the ability to research unfamiliar topics and explain technical concepts accurately
+- **[Technical Content Writer (Contract)](https://sciencetostartup.com/work/#afterquery.work.technical-content-writer-contract)**Pay: $60 / hour. Where: Remote, US-based. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Contract workSchedule conflict. The description lists part-time work at 10–15 hours/week initially, with potential expansion. Board metadata says full-time. · Six monthsExperience writing content for an AI, software, data infrastructure, or other technical organization · Working understanding of AI and machine learning, with the ability to research unfamiliar topics and explain technical concepts accurately
 
   **More requirements, terms & sources**
 
@@ -413,18 +400,18 @@ Open a role name to see its full Paid work record.
     > $60 per hour
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/6f90701a-f9b5-4599-a288-470fcd200640)
-- **[College Software Engineering Expert](https://sciencetostartup.com/work/#afterquery.work.college-swe)** Application access unconfirmedPay: Rate conflict. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)$50/hour Listing header · $40–$60/hour Listing bodySpecific listing · Contract work10 hours/week · Sidebar commitment; asynchronous · Ongoing labelCurrent student or recent graduate in CS/software engineering or related degree · Strong programming, algorithms and data structures · Clear analytical and written communicationPay sources conflict.
+- **[College Software Engineering Expert](https://sciencetostartup.com/work/#afterquery.work.college-swe)** Application access unconfirmedPay: Rate conflict. Where: Remote. Recheck blocked 25 Dec 2026 · Full terms review not recorded$50/hour Listing header · $40–$60/hour Listing bodySpecific listing · Contract work10 hours/week · Sidebar commitment; asynchronous · Ongoing labelCurrent student or recent graduate in CS/software engineering or related degree · Strong programming, algorithms and data structures · Clear analytical and written communicationPay sources conflict.
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
   - Sources conflict (pay)
 
-  - [College Software Engineering Expert](https://experts.afterquery.com/apply/collegeswe)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [College Software Engineering Expert](https://experts.afterquery.com/apply/collegeswe)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/collegeswe)
-- **[Research Scientist - Post Training](https://sciencetostartup.com/work/#afterquery.work.research-scientist-post-training)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-timeStrong familiarity with LLM training and evaluation methodologies. · Ability to design lightweight experiments, move fast, and extract actionable insights from messy results. · Comfort working across domains (you'll touch finance, software engineering, policy, and more).Pay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
+- **[Research Scientist - Post Training](https://sciencetostartup.com/work/#afterquery.work.research-scientist-post-training)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)$210,000–$450,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-timeStrong familiarity with LLM training and evaluation methodologies. · Ability to design lightweight experiments, move fast, and extract actionable insights from messy results. · Comfort working across domains (you'll touch finance, software engineering, policy, and more).Pay sources conflict. The employer also gives $250,000–$450,000 total compensation plus equity. The published ranges use different lower bounds. Clarify the package with the employer.
 
   **More requirements, terms & sources**
 
@@ -439,7 +426,7 @@ Open a role name to see its full Paid work record.
     > $210K – $450K • Offers Equity • Offers Bonus • $250k-450k total compensation + equity
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/41a7fe68-6892-4d98-bb0e-857d63bd721d)
-- **[Research Technical Program Manager](https://sciencetostartup.com/work/#afterquery.work.research-technical-program-manager)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded$140,000–$220,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-time2-4 years project/program management experience · Experience leading complex technical programs across research, machine learning, engineering, or data organizationsPay sources conflict. AfterQuery separately lists total compensation of $250,000–$450,000 plus equity. It does not explain how the two ranges fit together.
+- **[Research Technical Program Manager](https://sciencetostartup.com/work/#afterquery.work.research-technical-program-manager)** Pay details conflictPay: Rate conflict. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)$140,000–$220,000 Annual target cash · $250,000–$450,000 + equity Separate total compensation statementSpecific listing · Staff employmentFull-time2-4 years project/program management experience · Experience leading complex technical programs across research, machine learning, engineering, or data organizationsPay sources conflict. AfterQuery separately lists total compensation of $250,000–$450,000 plus equity. It does not explain how the two ranges fit together.
 
   **More requirements, terms & sources**
 
@@ -456,40 +443,40 @@ Open a role name to see its full Paid work record.
     Official role descriptionRecorded 22 Nov 2026
 
   [Read role details](https://jobs.ashbyhq.com/AfterQuery/7f03dc4a-748f-4611-ac21-ee02e0ded837)
-- **[Content Writer & AI Evaluation Specialist (UK/US)](https://sciencetostartup.com/work/#afterquery.work.content-writer-ai-evaluation-specialist-uk-us)** Application access unconfirmedPay: $35–$50 / hour. Where: UK/US remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work40 hours/week · Required commitment · 3–6 monthsRelated bachelor’s degree · 3+ years in English writing or copywriting · Strong LLM evaluation knowledge · Availability for 40 hours weekly
+- **[Content Writer & AI Evaluation Specialist (UK/US)](https://sciencetostartup.com/work/#afterquery.work.content-writer-ai-evaluation-specialist-uk-us)** Application access unconfirmedPay: $35–$50 / hour. Where: UK/US remote. Recheck blocked 25 Dec 2026 · Full terms review not recordedSpecific listing · Contract work40 hours/week · Required commitment · 3–6 monthsRelated bachelor’s degree · 3+ years in English writing or copywriting · Strong LLM evaluation knowledge · Availability for 40 hours weekly
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [Content Writer & AI Evaluation Specialist (UK/US)](https://experts.afterquery.com/apply/content-writing)Application checked · Recorded 14 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [Content Writer & AI Evaluation Specialist (UK/US)](https://experts.afterquery.com/apply/content-writing)Application checked · Recorded 14 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/content-writing)
-- **[ESL Teacher Expert](https://sciencetostartup.com/work/#afterquery.work.esl-expert)** Application access unconfirmedPay: $35–$70 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work10+ hours/week · Asynchronous; minimum weekly commitment · Ongoing project workTEFL/TESOL/CELTA certification or state ESL license · 2+ years teaching ESL · Lesson-planning and proficiency-assessment expertise · Clear written English
+- **[ESL Teacher Expert](https://sciencetostartup.com/work/#afterquery.work.esl-expert)** Application access unconfirmedPay: $35–$70 / hour. Where: Remote. Recheck blocked 25 Dec 2026 · Full terms review not recordedSpecific listing · Contract work10+ hours/week · Asynchronous; minimum weekly commitment · Ongoing project workTEFL/TESOL/CELTA certification or state ESL license · 2+ years teaching ESL · Lesson-planning and proficiency-assessment expertise · Clear written English
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [Esl](https://experts.afterquery.com/apply/esl-teacher-expert)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessmentApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [Esl](https://experts.afterquery.com/apply/esl-teacher-expert)Application checked · Recorded 14 Oct 2026 · Source for all termsApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/esl-teacher-expert)
-- **[Full-Stack Software Engineer - Testing & Evaluation](https://sciencetostartup.com/work/#afterquery.work.fullstack-evaluation)** Application access unconfirmedPay: $50–$100 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work20 hours/week · Sidebar commitment · Ongoing labelModern programming language proficiency · Experience maintaining multi-file projects · Hands-on Docker/containerization · Technical writing and documentation
+- **[Full-Stack Software Engineer - Testing & Evaluation](https://sciencetostartup.com/work/#afterquery.work.fullstack-evaluation)** Application access unconfirmedPay: $50–$100 / hour. Where: Remote. Recheck blocked 25 Dec 2026 · Full terms review not recordedSpecific listing · Contract work20 hours/week · Sidebar commitment · Ongoing labelModern programming language proficiency · Experience maintaining multi-file projects · Hands-on Docker/containerization · Technical writing and documentation
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [Fullstack](https://experts.afterquery.com/apply/swe-puzzle)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [Fullstack](https://experts.afterquery.com/apply/swe-puzzle)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/swe-puzzle)
-- **[World Models Machine Learning Expert](https://sciencetostartup.com/work/#afterquery.work.world-models)** Application access unconfirmedPay: $150–$200 / hour. Where: Remote. Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work10–20 hours/week · For accepted projects · Description says next 2–3 weeksPhD or ABD in ML, AI, CS or related quantitative field · At least one first-author peer-reviewed publication · World-model, generative-modeling or model-based RL expertise
+- **[World Models Machine Learning Expert](https://sciencetostartup.com/work/#afterquery.work.world-models)** Application access unconfirmedPay: $150–$200 / hour. Where: Remote. Recheck blocked 25 Dec 2026 · Full terms review not recordedSpecific listing · Contract work10–20 hours/week · For accepted projects · Description says next 2–3 weeksPhD or ABD in ML, AI, CS or related quantitative field · At least one first-author peer-reviewed publication · World-model, generative-modeling or model-based RL expertise
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [World Models Machine Learning Expert](https://experts.afterquery.com/apply/world-models-ml-experts)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [World Models Machine Learning Expert](https://experts.afterquery.com/apply/world-models-ml-experts)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   [View recorded application](https://experts.afterquery.com/apply/world-models-ml-experts)
 
@@ -640,6 +627,23 @@ Open a role name to see its full Paid work record.
     > $225K – $250K • Offers Equity • Offers Bonus
 
     Recorded 19 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/0ccdb8e8-3a8f-4757-85c8-fb02b762b48b)Published 31 Aug 2026 · Description · Recorded 22 Nov 2026URL checked 19 Dec 2026 · HTTP 404 · Not found
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+- **[Data Acquisition Lead](https://sciencetostartup.com/work/#afterquery.work.data-acquisition-lead)** Past listing · page unavailableHistorical pay · $200,000–$350,000 annual salary. Where: San Francisco, California, United States. Pay terms reviewed 19 Dec 2026Offered. Amount and eligibility unspecified. Bonus · Offered EquitySpecific listing · Staff employmentFull-time5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience
+
+  **More requirements, terms & sources**
+
+  - Demonstrated track record personally negotiating and closing complex, high-value enterprise deals, ideally data-purchase agreements (seven figures or more)Deep understanding of data licensing structures, data rights/IP considerations, and data governance and compliance frameworks, or the ability to learn them quickly alongside Legal. Deal-making experience matters more than data experienceExperience designing a scalable outbound or sourcing motion to reach many potential counterparties, and pricing assets that have few public comparablesExcellent executive-level negotiation, communication, and relationship-building skillsHigh agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environmentsGenuine passion for AI and an entrepreneurial inclinationDemonstrated competitive success
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
+
+  - CareersRecorded 14 Oct 2026Recorded 25 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Data Acquisition Lead: public application form](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200URL checked 25 Dec 2026 · HTTP 404 · Not found[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payRecorded 19 Dec 2026 · Terms fields reviewed: pay · Earlier source for application destination · HTTP 200
+
+    > $200K – $350K • Offers Equity • Offers Bonus
+
+    Recorded 25 Dec 2026 · Terms fields reviewed: application destination · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b)Description · Recorded 22 Nov 2026URL checked 25 Dec 2026 · HTTP 404 · Not found
 
   [Browse current company careers](https://www.afterquery.com/careers)
 - **[People Programs Lead](https://sciencetostartup.com/work/#afterquery.work.people-programs-lead)** Past listing · page unavailableHistorical pay · $160K–$230K salary band + equity. Where: San Francisco. Pay terms reviewed 28 Oct 2026Pay period not stated.Specific listing · Staff employment

@@ -1,6 +1,6 @@
 ---
 title: "BrowseComp"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "BrowseComp: The BrowseComp paper reports an initial 1,287-question set and removal of 21 questions with answer-format mismatches, ambiguous phrasing…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.browsecomp/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.browsecomp/"
 last-updated: "2026-11-12"

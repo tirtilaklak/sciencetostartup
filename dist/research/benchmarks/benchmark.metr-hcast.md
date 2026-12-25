@@ -1,6 +1,6 @@
 ---
 title: "HCAST"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HCAST baseliners commit work to a repository and record screens and spoken work through Loom; the authors manually review most successful baselines…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.metr-hcast/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.metr-hcast/"
 last-updated: "2026-11-12"

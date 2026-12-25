@@ -1,6 +1,6 @@
 ---
 title: "Self-Play Preference Optimization for Language Model Alignment"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Self-Play Preference Optimization for Language Model Alignment: The authors report that general leaderboard performance for DPO, IPO and SPPO declines…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.00675/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.00675/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "System Card: Claude Opus5"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: System Card: Claude Opus5"
 canonical: "https://sciencetostartup.com/research/papers/paper.report.anthropic.claude-opus-5-system-card/"
 url: "https://sciencetostartup.com/research/papers/paper.report.anthropic.claude-opus-5-system-card/"
 ---

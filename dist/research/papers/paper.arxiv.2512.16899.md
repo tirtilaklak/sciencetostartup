@@ -1,6 +1,6 @@
 ---
 title: "Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Multimodal RewardBench 2: The selected data exclude ambiguous or high-disagreement pairs and prioritize hard comparisons; the benchmark does not yet…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2512.16899/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2512.16899/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2512.16899
 Permanent record ID: [mandatory2.claim.arxiv.2512.16899.limitation](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory2.claim.arxiv.2512.16899.limitation)
 
 - Applies to the pinned primary version 2512.16899v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2512.16899
 Permanent record ID: [mandatory2.claim.arxiv.2512.16899.method](https://sciencetostartup.com/research/data/assertions/4/#assertion-mandatory2.claim.arxiv.2512.16899.method)
 
 - Applies to the pinned primary version 2512.16899v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2512.16899
 Permanent record ID: [mandatory2.claim.arxiv.2512.16899.provenance](https://sciencetostartup.com/research/data/assertions/c/#assertion-mandatory2.claim.arxiv.2512.16899.provenance)
 
 - Applies to the pinned primary version 2512.16899v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2512.16899
 Permanent record ID: [mandatory2.claim.arxiv.2512.16899.result](https://sciencetostartup.com/research/data/assertions/6/#assertion-mandatory2.claim.arxiv.2512.16899.result)
 
 - Applies to the pinned primary version 2512.16899v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

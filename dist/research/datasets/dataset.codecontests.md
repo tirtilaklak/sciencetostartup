@@ -1,6 +1,6 @@
 ---
 title: "CodeContests"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CodeContests draws programming problems from CodeNet, description2code and Codeforces, with correct and incorrect human solutions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.codecontests/"
 url: "https://sciencetostartup.com/research/datasets/dataset.codecontests/"
 last-updated: "2026-11-10"

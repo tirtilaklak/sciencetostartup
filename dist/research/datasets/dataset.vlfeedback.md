@@ -1,6 +1,6 @@
 ---
 title: "VLFeedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "VLFeedback preference annotations are produced by GPT-4V."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.vlfeedback/"
 url: "https://sciencetostartup.com/research/datasets/dataset.vlfeedback/"
 last-updated: "2026-11-10"

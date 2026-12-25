@@ -1,6 +1,6 @@
 ---
 title: "GPQA"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GPQA: The creator baseline code instructions distinguish closed-book prompting from Bing-based retrieval modes and expose a seed for shuffling answer…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.gpqa/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.gpqa/"
 last-updated: "2026-11-10"

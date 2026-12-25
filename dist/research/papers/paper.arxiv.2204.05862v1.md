@@ -1,6 +1,6 @@
 ---
 title: "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback (2204.05862v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: For RLHF training, the paper combines 137k prompts from the static human-feedback dataset with 369k model-generated prompts; the synthetic…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2204.05862v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2204.05862v1/"
 last-updated: "2026-11-10"

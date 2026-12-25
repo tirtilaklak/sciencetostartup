@@ -1,6 +1,6 @@
 ---
 title: "Beemo: Benchmark of Expert-edited Machine-generated Outputs"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Beemo: The study has no human detection baseline and does not evaluate commercial/API detectors; results can depend on editing prompts…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2411.04032/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2411.04032/"
 last-updated: "2026-11-11"

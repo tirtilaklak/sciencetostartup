@@ -1,6 +1,6 @@
 ---
 title: "Llama 2: Open Foundation and Fine-Tuned Chat Models (2307.09288v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Llama 2 (2307.09288v1): The authors state that their human evaluation prompt set contains no coding- or reasoning-related prompts."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.09288v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.09288v1/"
 last-updated: "2026-11-10"

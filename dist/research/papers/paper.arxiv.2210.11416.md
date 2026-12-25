@@ -1,6 +1,6 @@
 ---
 title: "Scaling Instruction-Finetuned Language Models"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Scaling Instruction-Finetuned Language Models: The CoT mixture reuses nine prior datasets with human-written reasoning annotations and manually composed…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2210.11416/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2210.11416/"
 last-updated: "2026-11-10"

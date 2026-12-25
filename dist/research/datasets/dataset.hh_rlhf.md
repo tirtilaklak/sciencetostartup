@@ -1,6 +1,6 @@
 ---
 title: "HH-RLHF"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HH-RLHF: Preference modeling artifacts contain chosen/rejected response pairs; helpfulness includes base, rejection-sampled and online tranches…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.hh_rlhf/"
 url: "https://sciencetostartup.com/research/datasets/dataset.hh_rlhf/"
 last-updated: "2026-11-10"

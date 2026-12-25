@@ -1,6 +1,6 @@
 ---
 title: "Kili Technology"
-description: "Approved public research evidence and its qualifications."
+description: "Kili Technology: Kili’s quality product supports specialist agreement checks, honeypot scoring and reviewer corrections."
 canonical: "https://sciencetostartup.com/company/org.kili_technology/"
 url: "https://sciencetostartup.com/company/org.kili_technology/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Kili’s quality product supports specialist agreement checks, honeypot scoring 
 
 [Read finding](https://sciencetostartup.com/company/org.kili_technology/#assertion-candidate.cohort6.kili_technology.consensus-honeypot-qa)
 
-6 approved findings · 6 source records
+6 approved findings · 4 sources
 
 [Website](https://kili-technology.com/)
 
@@ -78,25 +78,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.kili_technology.consensus-honeypot-qa](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.kili_technology.consensus-honeypot-qa)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Product controls are not audited project outcomes.
 
-Source records
+Sources
 
-- [Quality-First AI Evaluation and Post-Training | Kili](https://sciencetostartup.com/research/data/sources/7/#source-cohort6.source.kili_technology.consensus-honeypot-qa) Locator: text/kili_technology-04.txt:L44-L69; complete support span; concise quotation UTF-8 character offsets \[1600,1616)
+- [Quality-First AI Evaluation and Post-Training | Kili](https://kili-technology.com/product/quality) Kili Technology · Checked 10 Nov 2026
 
   > honeypot scoring
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.kili_technology.consensus-honeypot-qa)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -116,25 +107,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.kili_technology.expert-data-platform](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort6.kili_technology.expert-data-platform)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Customer experts are not automatically Kili employees or a Kili managed annotation workforce.
 
-Source records
+Sources
 
-- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://sciencetostartup.com/research/data/sources/0/#source-cohort6.source.kili_technology.expert-data-platform) Locator: text/kili_technology-01.txt:L188-L215; complete support span; concise quotation UTF-8 character offsets \[5209,5227)
+- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://kili-technology.com/) Kili Technology · Checked 10 Nov 2026
 
   > Post-Training Data
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort6.kili_technology.expert-data-platform)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -154,25 +136,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.kili_technology.license-deployment-modes](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort6.kili_technology.license-deployment-modes)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Published license categories do not show a specific customer’s signed terms or deployed architecture.
 
-Source records
+Sources
 
-- [Terms and Conditions](https://sciencetostartup.com/research/data/sources/1/#source-cohort6.source.kili_technology.license-deployment-modes) Locator: text/kili_technology-03.txt:L41-L60; complete support span; concise quotation UTF-8 character offsets \[1851,1881)
+- [Terms and Conditions](https://kili-technology.com/terms-and-conditions) Kili Technology · Checked 10 Nov 2026
 
   > On-Premise Enterprise Software
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort6.kili_technology.license-deployment-modes)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -192,25 +165,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.kili_technology.partner-boundary](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort6.kili_technology.partner-boundary)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - A partner introduction is distinct from Kili directly staffing or owning all data production.
 
-Source records
+Sources
 
-- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://sciencetostartup.com/research/data/sources/6/#source-cohort6.source.kili_technology.partner-boundary) Locator: text/kili_technology-01.txt:L239-L250; complete support span; concise quotation UTF-8 character offsets \[7246,7272)
+- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://kili-technology.com/) Kili Technology · Checked 10 Nov 2026
 
   > introduces you to partners
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort6.kili_technology.partner-boundary)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -230,25 +194,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.kili_technology.published-operator-name](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort6.kili_technology.published-operator-name)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - The same-date EULA names KILI-TECHNOLOGY SAS under that same registration number. The public name/address inconsistency is unresolved; no separate company is created.
 
-Source records
+Sources
 
-- [Privacy Policy](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.kili_technology.published-operator-name) Locator: text/kili_technology-02.txt:L35-L48; complete support span; concise quotation UTF-8 character offsets \[502,510)
+- [Privacy Policy](https://kili-technology.com/legal-notice) Kili Technology · Checked 10 Nov 2026
 
   > MYAI SAS
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort6.kili_technology.published-operator-name)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -268,32 +223,21 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.kili_technology.sam-image-labeling](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.kili_technology.sam-image-labeling)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://sciencetostartup.com/research/data/sources/5/#source-cohort6.source.kili_technology.sam-image-labeling) Locator: text/kili_technology-01.txt:L227-L232; complete support span; concise quotation UTF-8 character offsets \[6566,6576)
+- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://kili-technology.com/) Kili Technology · Checked 10 Nov 2026
 
   > Meta's SAM
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.kili_technology.sam-image-labeling)
 
 **Sources**
 
 ## Connected evidence
 
-- [Quality-First AI Evaluation and Post-Training | Kili](https://sciencetostartup.com/research/data/sources/7/#source-cohort6.source.kili_technology.consensus-honeypot-qa)
-- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://sciencetostartup.com/research/data/sources/0/#source-cohort6.source.kili_technology.expert-data-platform)
-- [Terms and Conditions](https://sciencetostartup.com/research/data/sources/1/#source-cohort6.source.kili_technology.license-deployment-modes)
-- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://sciencetostartup.com/research/data/sources/6/#source-cohort6.source.kili_technology.partner-boundary)
-- [Privacy Policy](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.kili_technology.published-operator-name)
-- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://sciencetostartup.com/research/data/sources/5/#source-cohort6.source.kili_technology.sam-image-labeling)
+- [Quality-First AI Evaluation and Post-Training | Kili](https://kili-technology.com/product/quality) Kili Technology · Checked 10 Nov 2026
+- [AI Evaluation, Post-Training and Data Annotation Platform | Kili](https://kili-technology.com/) Kili Technology · Checked 10 Nov 2026
+- [Terms and Conditions](https://kili-technology.com/terms-and-conditions) Kili Technology · Checked 10 Nov 2026
+- [Privacy Policy](https://kili-technology.com/legal-notice) Kili Technology · Checked 10 Nov 2026

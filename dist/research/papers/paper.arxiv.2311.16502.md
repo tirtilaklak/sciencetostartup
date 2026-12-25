@@ -1,6 +1,6 @@
 ---
 title: "MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MMMU: The MMMU study extracts answers using response-processing workflows; if no valid answer is found, it randomly selects an option for multiple-choice…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.16502/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.16502/"
 last-updated: "2026-11-10"

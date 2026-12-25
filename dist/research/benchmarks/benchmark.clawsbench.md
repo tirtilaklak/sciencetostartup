@@ -1,6 +1,6 @@
 ---
 title: "ClawsBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ClawsBench: The paper evaluates a ragged set of model-harness and skills/meta-prompt conditions with five repeats, reporting 7,224 completed main trials…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.clawsbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.clawsbench/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.clawsbench.experimental-design](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.mandatory19.benchmark.clawsbench.experimental-design)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The 20-task TSR and 24-task safety metrics use different denominators. Partial factorial coverage and repeated trials do not yield independent natural deployment incidents.
 
 Source records
@@ -66,7 +66,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.clawsbench.limits-and-transfer](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.mandatory19.benchmark.clawsbench.limits-and-transfer)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Safety tasks deliberately elicit unsafe actions. Same-task prompt development and limited service coverage do not establish held-out transfer or natural-world incident rates.
 
 Source records
@@ -90,7 +90,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.clawsbench.noncommercial-rights](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.benchmark.clawsbench.noncommercial-rights)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This is a source-specific licensing statement; upstream service fidelity, every trace file and a complete task release were not independently inspected or executed.
 
 Source records
@@ -117,7 +117,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.clawsbench.task.and-grading-units](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory19.benchmark.clawsbench.task.and-grading-units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The mocks are bounded productivity environments. A task, API route, fixture and trajectory are different units, and no live-service effectiveness is established.
 
 Source records
@@ -144,7 +144,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.clawsbench.trace-count-conflict](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory19.benchmark.clawsbench.trace-count-conflict)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The arithmetic does not reconcile. Pilot/main/sweep archives are not summed into an asserted total or counted as separate benchmark families.
 
 Source records

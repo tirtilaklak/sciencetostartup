@@ -1,6 +1,6 @@
 ---
 title: "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DeepSWE contains 113 tasks across 91 active public repositories in TypeScript, Go, Python, JavaScript and Rust; its repository-selection rules require…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.07946/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.07946/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "The Hitchhikers Guide to Rubric Quality Understanding and Enrichment"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Hitchhikers Guide to Rubric Quality Understanding and Enrichment: The controlled experiment injects one failure mode at a time and assesses absolute…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.01375/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.01375/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2604.01375
 Permanent record ID: [mandatory2.claim.arxiv.2604.01375.limitation](https://sciencetostartup.com/research/data/assertions/6/#assertion-mandatory2.claim.arxiv.2604.01375.limitation)
 
 - Applies to the pinned primary version 2604.01375v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2604.01375
 Permanent record ID: [mandatory2.claim.arxiv.2604.01375.method](https://sciencetostartup.com/research/data/assertions/6/#assertion-mandatory2.claim.arxiv.2604.01375.method)
 
 - Applies to the pinned primary version 2604.01375v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2604.01375
 Permanent record ID: [mandatory2.claim.arxiv.2604.01375.provenance](https://sciencetostartup.com/research/data/assertions/6/#assertion-mandatory2.claim.arxiv.2604.01375.provenance)
 
 - Applies to the pinned primary version 2604.01375v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2604.01375
 Permanent record ID: [mandatory2.claim.arxiv.2604.01375.result](https://sciencetostartup.com/research/data/assertions/1/#assertion-mandatory2.claim.arxiv.2604.01375.result)
 
 - Applies to the pinned primary version 2604.01375v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

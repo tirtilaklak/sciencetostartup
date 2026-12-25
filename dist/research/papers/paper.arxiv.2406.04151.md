@@ -1,6 +1,6 @@
 ---
 title: "AgentGym: Evolving Large Language Model-based Agents across Diverse Environments"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AgentGym: For its main evolution experiments, AgentGym converts rewards below one to zero and retains reward one as success, even when an environment…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.04151/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.04151/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "OASST1 2023-04-12 collection snapshot"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OASST1 2023-04-12 collection snapshot: The ready-for-export subset has 88,838 messages in 10,364 trees and excludes spam/deleted messages; the all export…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.oasst1.fdf72ae/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.oasst1.fdf72ae/"
 last-updated: "2026-11-11"

@@ -1,6 +1,6 @@
 ---
 title: "Refresh BlenderBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Refresh BlenderBench: The creator page presents BlenderBench evaluation through a contact route; the observed /blenderbench link resolves back…"
 canonical: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.blenderbench/"
 url: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.blenderbench/"
 last-updated: "2026-11-10"
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.blenderbench.access-and-read-scope](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory19.cohort4.benchmark.blenderbench.access-and-read-scope)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The inspected substantive article sections do not establish a separately licensed public task release or complete payload/verifier availability. Middle per-task numeric table ranges were not read, and no benchmark was run.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.blenderbench.artifact-and-hybrid-grading](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.cohort4.benchmark.blenderbench.artifact-and-hybrid-grading)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Mean reward on a 0–1 scale is not a binary pass rate, and automated visual judgments are not independently calibrated human correctness.
 
 Source records
@@ -115,7 +115,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.blenderbench.versioned-example-limit](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.mandatory19.cohort4.benchmark.blenderbench.versioned-example-limit)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The older example must not be pooled with the current comparison; specific observed scores do not establish general Blender production effectiveness.
 
 Source records
@@ -139,7 +139,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.blenderbench.workflow-family](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.cohort4.benchmark.blenderbench.workflow-family)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Scenes, workflow categories and per-model outputs are task/release components, not additional families or independent end-user studies.
 
 Source records

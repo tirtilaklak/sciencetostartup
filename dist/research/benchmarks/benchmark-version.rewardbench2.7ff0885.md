@@ -1,6 +1,6 @@
 ---
 title: "RewardBench 2"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RewardBench 2: V2 averages six categories; five compare one chosen response against three rejected responses while Ties uses a distinct…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.rewardbench2.7ff0885/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.rewardbench2.7ff0885/"
 last-updated: "2026-11-10"

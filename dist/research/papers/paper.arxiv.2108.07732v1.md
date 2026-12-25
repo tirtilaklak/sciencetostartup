@@ -1,6 +1,6 @@
 ---
 title: "Program Synthesis with Large Language Models (2108.07732v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Program Synthesis with Large Language Models (2108.07732v1): The authors manually inspected, edited and pruned MBPP into a 426-question edited subset…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2108.07732v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2108.07732v1/"
 last-updated: "2026-11-10"

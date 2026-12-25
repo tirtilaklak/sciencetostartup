@@ -1,6 +1,6 @@
 ---
 title: "DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Report"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DeepResearch Bench II: The DeepResearch Bench II batch-size ablation uses ten human-labeled model reports in PDF, DOCX, Markdown and HTML formats…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.08536/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.08536/"
 last-updated: "2026-11-12"

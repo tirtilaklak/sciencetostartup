@@ -1,6 +1,6 @@
 ---
 title: "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Terminal-Bench: During auditing, an author manually inspects the exploit agent trajectories regardless of pass or failure."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.11868/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.11868/"
 last-updated: "2026-11-10"

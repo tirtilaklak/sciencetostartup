@@ -1,6 +1,6 @@
 ---
 title: "ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ShieldAgent: At inference,the system extracts the invoked action and retrieves corresponding action-rule circuits for verification."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.22738/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.22738/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "PLE: Physical-Engineering’s Last Exam"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PLE: The hybrid score is s = 0.4 p + 0.6 G Oprime: a failed hard-constraint gate removes objective credit but does not generally zero…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.30537/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.30537/"
 last-updated: "2026-11-11"

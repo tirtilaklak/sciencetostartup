@@ -1,6 +1,6 @@
 ---
 title: "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment (2506.07982v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment (2506.07982v1): Telecom task success is evaluated only with assertion functions."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.07982v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.07982v1/"
 last-updated: "2026-11-10"

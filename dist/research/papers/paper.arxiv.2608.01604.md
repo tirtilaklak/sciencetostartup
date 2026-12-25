@@ -1,6 +1,6 @@
 ---
 title: "Post-Training on Office Work Improves Software Engineering: A Behavioral Account of Cross-Domain Transfer"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Post-Training on Office Work Improves Software Engineering: All results come from one model/training run. No task-demand ablation or equal-budget…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.01604/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.01604/"
 last-updated: "2026-11-11"

@@ -1,6 +1,6 @@
 ---
 title: "SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? (2410.03859v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE-bench Multimodal (2410.03859v1): The authors report an average of ten hours of manual environment construction per repository."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2410.03859v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2410.03859v1/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "Aya Dataset documentation snapshot CohereForAI/aya_dataset @ f9ea04583f02"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: Aya reports 138,844 original annotations and 65,270 re-annotations, totaling 204,114 prompt-completion instances."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.aya-dataset.f9ea04583f02/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.aya-dataset.f9ea04583f02/"
 last-updated: "2026-11-10"

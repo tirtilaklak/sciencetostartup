@@ -1,6 +1,6 @@
 ---
 title: "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering (2410.07095v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MLE-bench (2410.07095v1): The authors state that reuse of high-level solution strategies is difficult to detect."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2410.07095v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2410.07095v1/"
 last-updated: "2026-11-10"

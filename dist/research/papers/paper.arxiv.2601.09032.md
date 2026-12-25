@@ -1,6 +1,6 @@
 ---
 title: "The Hierarchy of Agentic Capabilities: Evaluating Frontier Models on Realistic RL Environments"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Hierarchy of Agentic Capabilities: The authors identify systematic quantitative failure-distribution analysis, task-category breakdowns, cross-domain…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.09032/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2601.09032/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2601.09032
 Permanent record ID: [mandatory2.claim.arxiv.2601.09032.limitation](https://sciencetostartup.com/research/data/assertions/9/#assertion-mandatory2.claim.arxiv.2601.09032.limitation)
 
 - Applies to the pinned primary version 2601.09032v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2601.09032
 Permanent record ID: [mandatory2.claim.arxiv.2601.09032.method](https://sciencetostartup.com/research/data/assertions/c/#assertion-mandatory2.claim.arxiv.2601.09032.method)
 
 - Applies to the pinned primary version 2601.09032v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2601.09032
 Permanent record ID: [mandatory2.claim.arxiv.2601.09032.provenance](https://sciencetostartup.com/research/data/assertions/c/#assertion-mandatory2.claim.arxiv.2601.09032.provenance)
 
 - Applies to the pinned primary version 2601.09032v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2601.09032
 Permanent record ID: [mandatory2.claim.arxiv.2601.09032.result](https://sciencetostartup.com/research/data/assertions/d/#assertion-mandatory2.claim.arxiv.2601.09032.result)
 
 - Applies to the pinned primary version 2601.09032v1 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

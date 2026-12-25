@@ -1,6 +1,6 @@
 ---
 title: "Enabling Large Language Models to Generate Text with Citations"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Enabling Large Language Models to Generate Text with Citations: The authors acknowledge that NLI errors limit citation evaluation and cannot reliably…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.14627/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.14627/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2305.14627
 Permanent record ID: [mandatory2.claim.arxiv.2305.14627.limitation](https://sciencetostartup.com/research/data/assertions/9/#assertion-mandatory2.claim.arxiv.2305.14627.limitation)
 
 - Applies to the pinned primary version 2305.14627v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2305.14627
 Permanent record ID: [mandatory2.claim.arxiv.2305.14627.method](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory2.claim.arxiv.2305.14627.method)
 
 - Applies to the pinned primary version 2305.14627v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2305.14627
 Permanent record ID: [mandatory2.claim.arxiv.2305.14627.provenance](https://sciencetostartup.com/research/data/assertions/d/#assertion-mandatory2.claim.arxiv.2305.14627.provenance)
 
 - Applies to the pinned primary version 2305.14627v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2305.14627
 Permanent record ID: [mandatory2.claim.arxiv.2305.14627.result](https://sciencetostartup.com/research/data/assertions/e/#assertion-mandatory2.claim.arxiv.2305.14627.result)
 
 - Applies to the pinned primary version 2305.14627v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

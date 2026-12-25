@@ -1,6 +1,6 @@
 ---
 title: "SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (arXiv 2310.06770v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE-bench (arXiv 2310.06770v3): The authors manually create per-release executable contexts by examining repository source and documentation."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.06770v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2310.06770v3/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.swebench.manual-execution-contexts](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.paperfull.swebench.manual-execution-contexts)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This manual configuration supports the automated collection/evaluation pipeline. It is not crowdsourced task annotation or an external supplier contribution.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.swebench.no-recruited-task-workers](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.paperfull.swebench.no-recruited-task-workers)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This is an author-reported method statement. Human repository contributions and authors’ manual environment setup remain part of provenance; the statement is not absence of human labor.
 
 Source records

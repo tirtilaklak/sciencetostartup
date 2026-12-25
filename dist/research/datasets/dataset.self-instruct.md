@@ -1,6 +1,6 @@
 ---
 title: "Self-Instruct"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Self-Instruct: The filtered GPT-3 davinci Self-Instruct corpus in this paper contains 52,445 instructions and 82,439 input/output instances."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.self-instruct/"
 url: "https://sciencetostartup.com/research/datasets/dataset.self-instruct/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "MBPP"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MBPP describes around 1,000 crowdsourced entry-level Python problems, each with task description, solution and three automated tests."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.mbpp/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.mbpp/"
 last-updated: "2026-11-10"

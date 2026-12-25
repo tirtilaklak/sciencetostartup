@@ -1,6 +1,6 @@
 ---
 title: "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains (2406.12045v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "τ-bench (2406.12045v1): τ-bench combines manually designed schemas, APIs and policies with GPT-4-generated data-sampling code, human code refinement…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.12045v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.12045v1/"
 last-updated: "2026-11-10"

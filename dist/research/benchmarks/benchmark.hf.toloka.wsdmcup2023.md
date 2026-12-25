@@ -1,6 +1,6 @@
 ---
 title: "Toloka Visual Question Answering / WSDMCup2023"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Toloka Visual Question Answering / WSDMCup2023: The paper describes crowd workers choosing interesting objects/images, composing English questions…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.hf.toloka.wsdmcup2023/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.hf.toloka.wsdmcup2023/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.crowd-construction](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.crowd-construction)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This is human question/box annotation, not expert professional work or synthetic question generation; self-reported English eligibility does not verify native proficiency.
 
 Source records
@@ -63,7 +63,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.iou-protocol-and-baseline](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.iou-protocol-and-baseline)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - IoU, a crowd baseline and agreement coefficients are different statistics, not a universal accuracy or commercial annotation-quality guarantee.
 
 Source records
@@ -87,7 +87,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.overlap-and-mirror-identity](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.overlap-and-mirror-identity)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The listed delivery hosts, benchmark and dataset manifestations remain one selected family; source COCO images do not become newly collected photos.
 
 Source records
@@ -111,7 +111,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.release-license-scope](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.release-license-scope)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This records the creator’s release statement. The image payloads, per-image provenance, permissions and all annotation files were not audited here.
 
 Source records
@@ -135,7 +135,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.split-and-instance-units](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory19.benchmark.hf.toloka.wsdmcup2023.split-and-instance-units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The card’s 1,000-example train_sample is a subset, not an additive split or another family. Counts describe instances, not workers.
 
 Source records

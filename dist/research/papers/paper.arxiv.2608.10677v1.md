@@ -1,6 +1,6 @@
 ---
 title: "Chartography: A Benchmark for Professional Chart Understanding (2608.10677v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Chartography: A Benchmark for Professional Chart Understanding (2608.10677v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.10677v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2608.10677v1/"
 ---

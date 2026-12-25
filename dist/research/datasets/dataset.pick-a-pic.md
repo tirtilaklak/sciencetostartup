@@ -1,6 +1,6 @@
 ---
 title: "Pick-a-Pic"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Pick-a-Pic reports user authentication, activity monitoring, bans and NSFW phrase filters as data-quality controls."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.pick-a-pic/"
 url: "https://sciencetostartup.com/research/datasets/dataset.pick-a-pic/"
 last-updated: "2026-11-10"

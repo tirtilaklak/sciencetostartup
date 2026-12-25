@@ -1,6 +1,6 @@
 ---
 title: "MuSiQue documentation-bound manifestation @ 922ac98f19a20199"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: MuSiQue README says its questions are composed from SQuAD, T-REx, Natural Questions, MLQA and Zero Shot RE seed questions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.musique.docs-0cf49c524868/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.musique.docs-0cf49c524868/"
 last-updated: "2026-11-10"

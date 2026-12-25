@@ -1,6 +1,6 @@
 ---
 title: "Capybara"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Capybara uses Amplify-Instruct to extend single-turn seeds into multi-turn synthetic conversations."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.capybara/"
 url: "https://sciencetostartup.com/research/datasets/dataset.capybara/"
 last-updated: "2026-11-11"

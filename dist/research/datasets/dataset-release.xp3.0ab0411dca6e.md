@@ -1,6 +1,6 @@
 ---
 title: "xP3 documentation snapshot bigscience/xP3 @ 0ab0411dca6e"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The xP3 card reports 78,883,588 samples in merged language JSONL files."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.xp3.0ab0411dca6e/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.xp3.0ab0411dca6e/"
 last-updated: "2026-11-10"

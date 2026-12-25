@@ -1,6 +1,6 @@
 ---
 title: "Reference-free Monolithic Preference Optimization with Odds Ratio"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The paper uses GPT-4 as judge in AlpacaEval1.0 and MT-Bench, and GPT-4-turbo in AlpacaEval2.0, with text-davinci-003 and GPT-4 references respectively…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2403.07691/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2403.07691/"
 last-updated: "2026-11-10"

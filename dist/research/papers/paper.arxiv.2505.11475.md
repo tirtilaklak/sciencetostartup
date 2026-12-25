@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages documents HelpSteer3."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.11475/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.11475/"
 last-updated: "2026-11-10"

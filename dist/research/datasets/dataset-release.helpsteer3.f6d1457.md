@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer3 pinned collection"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer3 pinned collection: The pinned collection contains Preference, Feedback, Edit, Edit-Quality and Principle configurations."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.helpsteer3.f6d1457/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.helpsteer3.f6d1457/"
 last-updated: "2026-11-10"

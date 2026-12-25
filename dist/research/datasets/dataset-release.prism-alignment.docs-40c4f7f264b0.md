@@ -1,6 +1,6 @@
 ---
 title: "PRISM Alignment Dataset documentation-bound manifestation @ 18ab5cfb37456f4e"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: PRISM participants complete a demographic/preference survey, then write prompts, rate LLM responses and give fine-grained conversational…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.prism-alignment.docs-40c4f7f264b0/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.prism-alignment.docs-40c4f7f264b0/"
 last-updated: "2026-11-10"

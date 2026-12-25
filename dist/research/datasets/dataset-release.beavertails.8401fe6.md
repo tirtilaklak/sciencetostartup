@@ -1,6 +1,6 @@
 ---
 title: "BeaverTails creator documentation at 8401fe6"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "BeaverTails creator documentation at 8401fe6: The captured BeaverTails card defines 14 harm categories."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.beavertails.8401fe6/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.beavertails.8401fe6/"
 last-updated: "2026-11-10"

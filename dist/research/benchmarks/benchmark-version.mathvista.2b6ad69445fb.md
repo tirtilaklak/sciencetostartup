@@ -1,6 +1,6 @@
 ---
 title: "MathVista documentation snapshot AI4Math/MathVista @ 2b6ad69445fb"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The MathVista card documents testmini with 1,000 development/validation examples and test with 5,141 standard-evaluation examples…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mathvista.2b6ad69445fb/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mathvista.2b6ad69445fb/"
 last-updated: "2026-11-10"

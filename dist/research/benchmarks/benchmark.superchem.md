@@ -1,6 +1,6 @@
 ---
 title: "SUPERChem"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SUPERChem pairs multimodal problems with manually prepared text-only counterparts; Appendix C describes general-image descriptions and organic-structure…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.superchem/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.superchem/"
 last-updated: "2026-11-12"

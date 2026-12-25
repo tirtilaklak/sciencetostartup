@@ -1,6 +1,6 @@
 ---
 title: "GPQA creator documentation at 56686c0"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GPQA creator documentation at 56686c0: The creator baseline code instructions distinguish closed-book prompting from Bing-based retrieval modes…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.gpqa.56686c0/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.gpqa.56686c0/"
 last-updated: "2026-11-10"

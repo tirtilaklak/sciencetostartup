@@ -1,6 +1,6 @@
 ---
 title: "Reinforcement Learning on Web Interfaces Using Workflow-Guided Exploration (1802.08802v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The Alaska flight-form experiment ports a web page into the MiniWoB framework, replaces its server backend with a JavaScript surrogate…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1802.08802v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1802.08802v1/"
 last-updated: "2026-11-11"

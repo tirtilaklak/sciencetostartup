@@ -24,40 +24,22 @@ From [Elastic (company) on Wikipedia](https://en.wikipedia.org/wiki/Elastic_%28c
 
 - Elasticsearch data frame analytics evaluation API (ML software) [\[1\]](https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-evaluate-data-frame)
 
-**Current source receipts**
+**Official sources**
 
 1. [Evaluate data frame analytics | Elasticsearch API docs (v9)](https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-evaluate-data-frame)
 
-   Evaluate data frame analytics, Elasticsearch API v 9, text 24-39: customer-facing POST /_ml/data_frame/_evaluate; ML metrics require ground-truth and analytics-result fields, with monitor_ml privilege. Classification/regression/outlier evaluation examples. Conventional ML software; no LLM or staffed-expert claim. Undated current API docs.
-
-   Observed 29 Nov 2026
-
-   `SHA-256 e8cece85fe3b4579e2ea008357c82ce796aa0299940f65ebaa3891288ca3c10a`
+   Elastic · Checked 29 Nov 2026
 2. [Overview of data frame analytics with Elastic machine learning | Elastic Docs](https://www.elastic.co/docs/explore-analyze/machine-learning/data-frame-analytics/ml-dfa-overview)
 
-   Overview of data frame analytics with Elastic machine learning: analyses and model inference; use evaluate API against a marked-up dataset. Current v 9.0+ docs and Get started free trial link.
-
-   Observed 29 Nov 2026
-
-   `SHA-256 7753aaf089b57967efa0c22865cb20c6fa7cbd05341426da672059f4819939bf`
+   Elastic · Checked 29 Nov 2026
 3. [Hi, we're Elastic | Elastic](https://www.elastic.co/about)
 
-   Hi, we are Elastic, text 158-161: company and platform identity. Footer 291 identifies elasticsearch B.V. as trademark owner; it is not used as an alias for the legal parent.
-
-   Observed 29 Nov 2026
-
-   `SHA-256 32ad60246e7d9730b7d0bdfad1e5d874a045996a72a4b3cef6cdad7c3ea4ebd2`
+   Elastic · Checked 29 Nov 2026
 4. [Elastic Reports Second Quarter Fiscal 2027 Financial Results](https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Reports-Second-Quarter-Fiscal-2027-Financial-Results/default.aspx)
 
-   Saved opened official release: web L7 gives 19 November 2026; L15 identifies Elastic (NYSE: ESTC); L84 and L127 identify Elastic N.V. Direct raw request received HTTP 403 and is retained separately. Hash identifies rendered excerpt bytes.
+   Elastic · Published 19 Nov 2026
 
-   Observed 29 Nov 2026 · Published 19 Nov 2026
-
-   `SHA-256 332060c2e5ea299b401845119a9713f4a6f7c157b7cfb950a89fe44ae2567d44`
-
-Wikipedia revision 2026-10-16T18:27:44Z · Observed 29 Nov 2026
-
-`SHA-256 e39a65cf7dd87f9c87aba9481e737bbc0eff006bf9caa5fc57395219e018aaf0`
+Wikipedia revision of 16 Oct 2026 · Checked 29 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

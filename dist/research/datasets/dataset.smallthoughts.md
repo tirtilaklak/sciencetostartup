@@ -1,6 +1,6 @@
 ---
 title: "SmallThoughts"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SmallThoughts: The SmallThoughts card declares the dataset released under Apache-2.0."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.smallthoughts/"
 url: "https://sciencetostartup.com/research/datasets/dataset.smallthoughts/"
 last-updated: "2026-11-12"

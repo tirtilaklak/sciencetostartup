@@ -1,6 +1,6 @@
 ---
 title: "Intel Orca DPO Pairs documentation snapshot Intel/orca_dpo_pairs @ 624952e3f420"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The Intel Orca DPO Pairs card declares Apache-2.0."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.intel-orca-dpo-pairs.624952e3f420/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.intel-orca-dpo-pairs.624952e3f420/"
 last-updated: "2026-11-10"

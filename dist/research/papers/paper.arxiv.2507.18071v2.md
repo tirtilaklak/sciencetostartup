@@ -1,6 +1,6 @@
 ---
 title: "Group Sequence Policy Optimization (2507.18071v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Group Sequence Policy Optimization (2507.18071v2): The authors propose using inference-engine sequence likelihoods directly as a possible way to avoid…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2507.18071v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2507.18071v2/"
 last-updated: "2026-11-10"

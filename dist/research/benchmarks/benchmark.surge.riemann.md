@@ -1,6 +1,6 @@
 ---
 title: "surge riemann"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge riemann: Riemann-Bench’s v3 paper permits coding and search tools with no token-budget/interaction-format constraints and describes one hundred…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.riemann/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.riemann/"
 last-updated: "2026-11-12"

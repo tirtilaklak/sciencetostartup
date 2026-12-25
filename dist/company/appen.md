@@ -3,7 +3,7 @@ title: "Appen"
 description: "Appen uses people to prepare and check AI training data. Its work includes speech data and AI programs that act in the physical world."
 canonical: "https://sciencetostartup.com/company/appen/"
 url: "https://sciencetostartup.com/company/appen/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # Appen
@@ -116,19 +116,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **CrowdGen project network** Program · project intake variesPay: Set by project. Where: Remote · country rules vary by project. Page checked 22 Nov 2026Expert network or program · Engagement varies
+- **CrowdGen project network** Program · project intake variesPay: Set by project. Where: Remote · country rules vary by project. Terms checked 25 Dec 2026On 25 Dec 2026, Appen advertised maximum rates from $90 to $450 an hour, depending on the field.Expert network or program · Engagement variesYou choose projects and set your paceDomain expertise; most projects need no technical skills. · Appen verifies applicants first. Most projects also have a qualification process.
 
   **Terms & sources**
 
-  Remote expert and general AI-data projects.
+  Remote AI projects matched to your field of expertise.
 
-  The former public network URL redirects to Appen Experts. Project selection and allocation vary.
+  CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded (application destination)Not researched (pay, requirements, commitment, duration and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. CrowdGen’s address now leads to Appen Experts, which takes sign-ups. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Maximum rates run from $90 to $450 an hour by field. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. Appen says pay depends on location. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Domain expertise. Most projects need no technical skills. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. You choose projects and set your pace. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. Appen verifies applicants first. Most projects also have a qualification process. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Former public network URL](https://crowdgen.com/)Appen · Program page · Recorded 12 Oct 2026CrowdGen project network · Appen · Recorded 14 Oct 2026 · Source for location · Earlier source for application destinationFormer public network URL · Appen · Historical observation · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[Explore Appen Experts](https://appenexperts.com/)Appen · Program page · Recorded 22 Nov 2026
+  - [Former public network URL](https://crowdgen.com/)Appen · Program page · Recorded 12 Oct 2026CrowdGen project network · Appen · Recorded 14 Oct 2026 · Earlier source for application destination, locationFormer public network URL · Appen · Historical observation · URL checked 22 Nov 2026 · Earlier source for application destination · HTTP 200 · Specific fields reviewedCrowdGen by Appen · Appen · Recorded 25 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Explore Appen Experts](https://appenexperts.com/)Appen · Program page · Recorded 22 Nov 2026Explore Appen Experts · Appen · Recorded 25 Dec 2026 · Source for all terms
 
   [Explore Appen Experts](https://appenexperts.com/)
 

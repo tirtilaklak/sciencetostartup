@@ -1,6 +1,6 @@
 ---
 title: "Findings of the WMT’22 Shared Task on Large-Scale Machine Translation Evaluation for African Languages"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Human-score averages cover a smaller annotator-available subset of the 100 evaluation pairs; the paper also notes that the previous year used…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2022.wmt-1.72/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2022.wmt-1.72/"
 last-updated: "2026-11-10"
@@ -63,7 +63,7 @@ paper.acl.2022.wmt-1.72
 Permanent record ID: [mandatory1.claim.acl.2022.wmt-1.72.limitation](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.acl.2022.wmt-1.72.limitation)
 
 - Applies to the pinned primary version ACL-Anthology-2022.wmt-1.72-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -105,7 +105,7 @@ paper.acl.2022.wmt-1.72
 Permanent record ID: [mandatory1.claim.acl.2022.wmt-1.72.method](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory1.claim.acl.2022.wmt-1.72.method)
 
 - Applies to the pinned primary version ACL-Anthology-2022.wmt-1.72-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -147,7 +147,7 @@ paper.acl.2022.wmt-1.72
 Permanent record ID: [mandatory1.claim.acl.2022.wmt-1.72.provenance](https://sciencetostartup.com/research/data/assertions/2/#assertion-mandatory1.claim.acl.2022.wmt-1.72.provenance)
 
 - Applies to the pinned primary version ACL-Anthology-2022.wmt-1.72-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -189,7 +189,7 @@ paper.acl.2022.wmt-1.72
 Permanent record ID: [mandatory1.claim.acl.2022.wmt-1.72.result](https://sciencetostartup.com/research/data/assertions/c/#assertion-mandatory1.claim.acl.2022.wmt-1.72.result)
 
 - Applies to the pinned primary version ACL-Anthology-2022.wmt-1.72-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

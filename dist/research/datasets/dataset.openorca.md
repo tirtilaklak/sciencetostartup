@@ -1,6 +1,6 @@
 ---
 title: "OpenOrca"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenOrca response fields contain GPT-3.5 or GPT-4 completions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.openorca/"
 url: "https://sciencetostartup.com/research/datasets/dataset.openorca/"
 last-updated: "2026-11-11"

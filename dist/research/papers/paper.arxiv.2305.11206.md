@@ -1,6 +1,6 @@
 ---
 title: "LIMA: Less Is More for Alignment"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "LIMA: The quality/diversity/quantity ablations fine-tune 7B models and use ChatGPT scores; the paper explicitly acknowledges possible confounding…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.11206/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2305.11206/"
 last-updated: "2026-11-10"

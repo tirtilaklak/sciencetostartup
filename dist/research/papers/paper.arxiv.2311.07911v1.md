@@ -1,6 +1,6 @@
 ---
 title: "Instruction-Following Evaluation for Large Language Models (2311.07911v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Instruction-Following Evaluation for Large Language Models (2311.07911v1): Table 3 reports GPT-4 prompt-level strict accuracy of 76.89%."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.07911v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.07911v1/"
 last-updated: "2026-11-10"

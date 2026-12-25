@@ -1,6 +1,6 @@
 ---
 title: "Objectways"
-description: "Approved public research evidence and its qualifications."
+description: "Objectways describes client review of sample outputs and feedback before finalizing annotation guidelines."
 canonical: "https://sciencetostartup.com/company/org.objectways/"
 url: "https://sciencetostartup.com/company/org.objectways/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Describes client review of sample outputs and feedback before finalizing annotat
 
 [Read finding](https://sciencetostartup.com/company/org.objectways/#assertion-candidate.cohort3.objectways.client-guideline-feedback)
 
-5 approved findings · 5 source records
+5 approved findings · 3 sources
 
 [Website](https://objectways.com/)
 
@@ -90,24 +90,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.objectways.client-guideline-feedback](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort3.objectways.client-guideline-feedback)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Data Annotation & Labeling Services for AI and ML Projects](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.objectways.annotation.curl.b01e04343a.a3aa87e5) Locator: Captured extracted text lines 65-68; Annotation process / client feedback
+- [Data Annotation & Labeling Services for AI and ML Projects](https://objectways.com/services/data-annotation/) Objectways · Checked 10 Nov 2026
 
   > finalize annotation guidelines
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort3.objectways.client-guideline-feedback)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -119,24 +110,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.objectways.human-labeling](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort3.objectways.human-labeling)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [AI Data Solutions | AI Data Services | Objectways](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.objectways.home.curl.b839affa56.9f5b6ceb) Locator: Captured extracted text lines 46-49; AI data expertise / data annotation
+- [AI Data Solutions | AI Data Services | Objectways](https://objectways.com/) Objectways · Checked 10 Nov 2026
 
   > expert human-in-the-loop data labeling
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort3.objectways.human-labeling)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -148,25 +130,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.objectways.nda-onboarding](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.cohort3.objectways.nda-onboarding)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - Provider-reported employee onboarding control; no independent implementation audit, contractor coverage or named-project compliance is established.
 
-Source records
+Sources
 
-- [Data Processing and Security | Objectways](https://sciencetostartup.com/research/data/sources/d/#source-cohort3.source.objectways.security.curl.9546b72522.da6e2bef) Locator: Captured extracted text lines 21-24; Employee security onboarding
+- [Data Processing and Security | Objectways](https://objectways.com/data-security/) Objectways · Checked 10 Nov 2026
 
   > Employees onboarded post-NDA
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.cohort3.objectways.nda-onboarding)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -178,24 +151,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.objectways.sample-run](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort3.objectways.sample-run)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Data Annotation & Labeling Services for AI and ML Projects](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.objectways.annotation.curl.8d9b0de4ee.8dc04ce1) Locator: Captured extracted text lines 60-64; Annotation process / sample run
+- [Data Annotation & Labeling Services for AI and ML Projects](https://objectways.com/services/data-annotation/) Objectways · Checked 10 Nov 2026
 
   > test annotation job
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort3.objectways.sample-run)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -207,32 +171,21 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.objectways.scalable-experts](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort3.objectways.scalable-experts)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - Availability language is not a paid-active workforce count or guaranteed individual assignment.
 
-Source records
+Sources
 
-- [Data Annotation & Labeling Services for AI and ML Projects](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.objectways.annotation.curl.38731a77d8.f18c2a46) Locator: Captured extracted text lines 12-13; Scalable human-in-the-loop workforce
+- [Data Annotation & Labeling Services for AI and ML Projects](https://objectways.com/services/data-annotation/) Objectways · Checked 10 Nov 2026
 
   > our experts scale with your project
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort3.objectways.scalable-experts)
 
 **Sources**
 
 ## Connected evidence
 
-- [Data Annotation & Labeling Services for AI and ML Projects](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.objectways.annotation.curl.38731a77d8.f18c2a46)
-- [Data Annotation & Labeling Services for AI and ML Projects](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.objectways.annotation.curl.8d9b0de4ee.8dc04ce1)
-- [Data Annotation & Labeling Services for AI and ML Projects](https://sciencetostartup.com/research/data/sources/f/#source-cohort3.source.objectways.annotation.curl.b01e04343a.a3aa87e5)
-- [AI Data Solutions | AI Data Services | Objectways](https://sciencetostartup.com/research/data/sources/3/#source-cohort3.source.objectways.home.curl.b839affa56.9f5b6ceb)
-- [Data Processing and Security | Objectways](https://sciencetostartup.com/research/data/sources/d/#source-cohort3.source.objectways.security.curl.9546b72522.da6e2bef)
+- [Data Annotation & Labeling Services for AI and ML Projects](https://objectways.com/services/data-annotation/) Objectways · Checked 10 Nov 2026
+- [AI Data Solutions | AI Data Services | Objectways](https://objectways.com/) Objectways · Checked 10 Nov 2026
+- [Data Processing and Security | Objectways](https://objectways.com/data-security/) Objectways · Checked 10 Nov 2026

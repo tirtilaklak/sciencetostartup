@@ -1,6 +1,6 @@
 ---
 title: "Nectar"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Nectar: The card describes Nectar response rankings as GPT-4-generated seven-way comparisons."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.nectar/"
 url: "https://sciencetostartup.com/research/datasets/dataset.nectar/"
 last-updated: "2026-11-10"

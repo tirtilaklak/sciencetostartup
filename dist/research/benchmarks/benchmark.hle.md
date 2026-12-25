@@ -1,6 +1,6 @@
 ---
 title: "Humanity’s Last Exam"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Humanity’s Last Exam: The pinned HLE repository contains an MIT license."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.hle/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.hle/"
 last-updated: "2026-11-10"

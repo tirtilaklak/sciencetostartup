@@ -1,6 +1,6 @@
 ---
 title: "iSoftStone"
-description: "Approved public research evidence and its qualifications."
+description: "iSoftStone lists search and advertising relevance as a managed service alongside in-person, remote and crowdsourced collection or labeling modes."
 canonical: "https://sciencetostartup.com/company/org.isoftstone/"
 url: "https://sciencetostartup.com/company/org.isoftstone/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Lists search and advertising relevance as a managed service alongside in-person,
 
 [Read finding](https://sciencetostartup.com/company/org.isoftstone/#assertion-candidate.cohort6.isoftstone.managed-relevance)
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://www.isoftstoneinc.com/)
 
@@ -78,24 +78,15 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.isoftstone.managed-relevance](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort6.isoftstone.managed-relevance)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/a/#source-cohort6.source.isoftstone.managed-relevance) Locator: text/isoftstone-02.txt:L134-L139; complete support span; concise quotation UTF-8 character offsets \[4352,4394)
+- [AI Data Services | iSoftStone](https://www.isoftstoneinc.com/ai-data-services/) iSoftStone · Checked 10 Nov 2026
 
   > Search and ads relevance (managed service)
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort6.isoftstone.managed-relevance)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -115,25 +106,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.isoftstone.qa-feedback-loop](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort6.isoftstone.qa-feedback-loop)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - A process description, not independent validation of accuracy, annual volumes or labor conditions.
 
-Source records
+Sources
 
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/5/#source-cohort6.source.isoftstone.qa-feedback-loop) Locator: text/isoftstone-02.txt:L163-L168; complete support span; concise quotation UTF-8 character offsets \[6579,6615)
+- [AI Data Services | iSoftStone](https://www.isoftstoneinc.com/ai-data-services/) iSoftStone · Checked 10 Nov 2026
 
   > early error detection and correction
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort6.isoftstone.qa-feedback-loop)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -153,24 +135,15 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.isoftstone.speech-data-services](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.cohort6.isoftstone.speech-data-services)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/f/#source-cohort6.source.isoftstone.speech-data-services) Locator: text/isoftstone-02.txt:L119-L122; complete support span; concise quotation UTF-8 character offsets \[3122,3143)
+- [AI Data Services | iSoftStone](https://www.isoftstoneinc.com/ai-data-services/) iSoftStone · Checked 10 Nov 2026
 
   > voice data collection
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.cohort6.isoftstone.speech-data-services)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -190,24 +163,15 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.isoftstone.vision-annotation](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort6.isoftstone.vision-annotation)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.isoftstone.vision-annotation) Locator: text/isoftstone-02.txt:L125-L130; complete support span; concise quotation UTF-8 character offsets \[3814,3838)
+- [AI Data Services | iSoftStone](https://www.isoftstoneinc.com/ai-data-services/) iSoftStone · Checked 10 Nov 2026
 
   > human gesture annotation
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort6.isoftstone.vision-annotation)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -227,32 +191,20 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.isoftstone.website-operator](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.isoftstone.website-operator)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - This identifies the website-scoped US entity. Current ultimate ownership and group-wide contracting responsibility remain unresolved.
 
-Source records
+Sources
 
-- [Privacy Policy | iSoftStone](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.isoftstone.website-operator) Locator: text/isoftstone-03.txt:L110-L110; complete support span; concise quotation UTF-8 character offsets \[2279,2295)
+- [Privacy Policy | iSoftStone](https://www.isoftstoneinc.com/privacy-policy/) iSoftStone · Checked 10 Nov 2026
 
   > iSoftStone, Inc.
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.isoftstone.website-operator)
 
 **Sources**
 
 ## Connected evidence
 
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/a/#source-cohort6.source.isoftstone.managed-relevance)
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/5/#source-cohort6.source.isoftstone.qa-feedback-loop)
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/f/#source-cohort6.source.isoftstone.speech-data-services)
-- [AI Data Services | iSoftStone](https://sciencetostartup.com/research/data/sources/d/#source-cohort6.source.isoftstone.vision-annotation)
-- [Privacy Policy | iSoftStone](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.isoftstone.website-operator)
+- [AI Data Services | iSoftStone](https://www.isoftstoneinc.com/ai-data-services/) iSoftStone · Checked 10 Nov 2026
+- [Privacy Policy | iSoftStone](https://www.isoftstoneinc.com/privacy-policy/) iSoftStone · Checked 10 Nov 2026

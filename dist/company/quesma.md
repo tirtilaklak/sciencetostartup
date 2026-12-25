@@ -3,7 +3,7 @@ title: "Quesma"
 description: "Quesma examines how AI writes code to explain costs and find failures."
 canonical: "https://sciencetostartup.com/company/quesma/"
 url: "https://sciencetostartup.com/company/quesma/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Quesma

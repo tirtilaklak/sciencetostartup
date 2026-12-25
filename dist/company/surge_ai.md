@@ -3,7 +3,7 @@ title: "Surge AI"
 description: "Surge AI uses expert work to train and test AI. It also builds practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/surge_ai/"
 url: "https://sciencetostartup.com/company/surge_ai/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # Surge AI
@@ -115,7 +115,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **SWE environment contractor**Pay: $100–150+ / hour. Where: Remote. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract work20–40+ hours/week advertised
+- **SWE environment contractor**Pay: $100–150+ / hour. Where: Remote. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Contract work20–40+ hours/week advertised
 
   **Terms & sources**
 
@@ -134,7 +134,7 @@ Pay and availability may have changed. Check the current terms on the company’
     [SWE application destination: generic signup form](https://app.surgehq.ai/worker_signup?projects=SWE_PROG)Surge AI · Recorded 12 Oct 2026
 
   [View role](https://surgehq.ai/swe)
-- **STEM Research Fellow**Pay: Hourly · rate unlisted. Location not listed. Recorded 12 Oct 2026 · Terms not rechecked · Full terms review not recorded (as of 19 Dec 2026)Specific listing · FellowshipFlexible · nonexclusivePhD-level STEM expertise.
+- **Research Fellow**Pay: Hourly · rate unlisted. Location not listed. Terms checked 25 Dec 2026Specific listing · FellowshipFlexible · nonexclusivePhD-level expertise; early work focuses on STEM.
 
   **Terms & sources**
 
@@ -142,11 +142,11 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Email a CV or relevant work samples using the address on the official fellowship page.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded (application destination)Source evidence recorded (pay, requirements and commitment)Reviewed 22 Nov 2026 · Not stated in the reviewed source. The official fellowship page does not state a workplace or work arrangement. (location)Not researched (duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Paid hourly. The page gives no rate. (pay)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The official fellowship page does not state a workplace or work arrangement. (location)Reviewed 25 Dec 2026 · Source evidence recorded. PhD-level experts across disciplines, with early work in STEM. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Fellows set their own schedules and can hold other work. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no length. (duration)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page describes no test or interview. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Surge AI Research Fellowship](https://surgehq.ai/fellowship)Surge AI · Description · Recorded 12 Oct 2026 · Source for pay, requirements, commitment · Earlier source for application destinationSurge AI fellowship application instructions · Surge AI · Specific fields reviewed · Recorded 22 Nov 2026 · Source for application destination, location · HTTP 200 · The review covers the published instructions and workplace wording. Application intake was not tested.Application destination · with a CV or any relevant work samples.
+  - [Surge AI Research Fellowship](https://surgehq.ai/fellowship)Surge AI · Description · Recorded 12 Oct 2026 · Earlier source for application destination, pay, requirements, commitmentSurge AI fellowship application instructions · Surge AI · Specific fields reviewed · Recorded 22 Nov 2026 · Earlier source for application destination, location · HTTP 200 · The review covers the published instructions and workplace wording. Application intake was not tested.Application destination · with a CV or any relevant work samples.Surge AI Research Fellowship · Surge AI · Recorded 25 Dec 2026 · Source for all terms
 
   [Read application instructions](https://surgehq.ai/fellowship)
 

@@ -3,7 +3,7 @@ title: "Refresh"
 description: "Refresh creates software practice tasks for AI, including Blender (software for making and animating three-dimensional scenes)."
 canonical: "https://sciencetostartup.com/company/refresh/"
 url: "https://sciencetostartup.com/company/refresh/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Refresh
@@ -65,17 +65,17 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Research Engineer, Benchmarking**Pay not listed. Where: San Francisco. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-timeSan Francisco; engineering and benchmark-building experience; resume required.
+- **Research Engineer, Benchmarking**Pay not listed. Where: San Francisco. Terms checked 25 Dec 2026Specific listing · Staff employmentFull-timeRésumé required; the page lists no experience requirements.
 
   **Terms & sources**
 
   Build research benchmarks and engineering infrastructure.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 14 Oct 2026 · Not stated in the reviewed source. No numeric rate was established in the recorded reviewed source. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and commitment)Not researched (duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page has an application form. (application destination)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no pay rate. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. San Francisco. (location)Reviewed 25 Dec 2026 · Source evidence recorded. The form requires a résumé. The page lists no experience requirements. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Full-time. The page gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no end date. (duration)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page describes no test or interview. (assessment)
 
   Terms recorded · date not stated
 
-  - [Research Engineer, Benchmarking](https://refresh.dev/careers/research-engineer-benchmarking)Refresh · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  - [Research Engineer, Benchmarking](https://refresh.dev/careers/research-engineer-benchmarking)Refresh · Recorded 14 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentResearch Engineer, Benchmarking · Refresh · Recorded 25 Dec 2026 · Source for all terms
 
   [View role](https://refresh.dev/careers/research-engineer-benchmarking)
 

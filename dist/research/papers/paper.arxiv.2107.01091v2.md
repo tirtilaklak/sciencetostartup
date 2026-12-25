@@ -1,6 +1,6 @@
 ---
 title: "CrowdSpeech and VoxDIY: Benchmark Datasets for Crowdsourced Audio Transcription (2107.01091v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: CrowdSpeech and VoxDIY (2107.01091v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.01091v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.01091v2/"
 ---

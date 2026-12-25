@@ -1,6 +1,6 @@
 ---
 title: "AdvancedIF: Rubric-Based Benchmarking and Reinforcement Learning for Advancing LLM Instruction Following (2511.10507v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: AdvancedIF (2511.10507v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2511.10507v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2511.10507v2/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "MMMU documentation snapshot MMMU-Benchmark/MMMU @ 268471d0d488"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: MMMU reports 11.5K multimodal questions collected from college exams, quizzes and textbooks across 30 subjects and 183 subfields."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mmmu.268471d0d488/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mmmu.268471d0d488/"
 last-updated: "2026-11-10"

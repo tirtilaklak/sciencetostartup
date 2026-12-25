@@ -1,6 +1,6 @@
 ---
 title: "MMLU-Pro"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MMLU-Pro: The paper describes expert answer/format review followed by Gemini-1.5-Pro flagging potentially valid distractors for human expert review…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.mmlu-pro/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.mmlu-pro/"
 last-updated: "2026-11-12"

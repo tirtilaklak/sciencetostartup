@@ -1,6 +1,6 @@
 ---
 title: "HealthBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HealthBench: The v1 paper describes HealthBench Consensus as 3,671 base examples with positive consensus criteria, drawn from 34 predefined criteria…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.healthbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.healthbench/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "GeneBench-Pro"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GeneBench-Pro: The reported task setup gives an agent an isolated workspace, staged files, a minimum viable prompt defining the scientific question…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.genebench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.genebench/"
 last-updated: "2026-11-12"

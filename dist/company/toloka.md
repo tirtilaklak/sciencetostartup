@@ -3,7 +3,7 @@ title: "Toloka"
 description: "Toloka uses specialist work to create training data and test AI. It also builds practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/toloka/"
 url: "https://sciencetostartup.com/company/toloka/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Toloka
@@ -118,36 +118,36 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Mindrift task contributor**Pay: Fixed reward per task. Where: Remote · geographic restrictions. Page checked 14 Oct 2026Payment requires acceptanceExpert network or program · Engagement variesFlexible availability; no guaranteed volumeGeneral tasks plus qualification-gated specialist projects; geographic restrictions apply
+- **Mindrift task contributor**Pay: Fixed reward per task. Where: Remote · geographic restrictions. Terms checked 25 Dec 2026On 25 Dec 2026, Mindrift advertised $15 to $100+ an hour, depending on the project and your expertise. · Payment requires acceptanceExpert network or program · Contract workFlexible availability; no guaranteed volumeGeneral tasks plus qualification-gated specialist projects; geographic restrictions apply
 
   **Terms & sources**
 
   Complete general and qualification-gated specialist tasks on Mindrift.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Source evidence recorded (pay, requirements and commitment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. Toloka’s annotator page now leads to Mindrift. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Mindrift shows a fixed reward before each task and pays twice a month for accepted work. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. Mindrift says people can join from any country. It also publishes geographic restrictions. (location)Reviewed 25 Dec 2026 · Source evidence recorded. General tasks are open to everyone. Specialist projects need a qualification. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. You pick tasks when you want. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. Short qualification tasks for specialist projects. (assessment)
 
   Terms recorded · date not stated
 
-  - [Toloka work now on Mindrift](https://toloka.ai/annotators/)Toloka · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  - [Toloka work now on Mindrift](https://toloka.ai/annotators/)Toloka · Recorded 14 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitmentToloka work now on Mindrift · Mindrift · Recorded 25 Dec 2026 · Source for all terms[Mindrift](https://mindrift.ai/)Mindrift · Recorded 25 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
   [View program](https://mindrift.ai/)
-- **Mindrift coding contributor** Coding domain quiet for nowPay: $32–90+ / hour equivalent. Where: Remote · country rules vary by project. Pay terms reviewed 28 Oct 2026Paid per completed taskExpert network or program · Contract work5–20 hours/week, demand-dependentSenior coding experience and assessments.
+- **Mindrift coding contributor** Coding domain quiet for nowPay: $32–90+ / hour equivalent. Where: Remote · country rules vary by project. Terms checked 25 Dec 2026Paid per completed taskExpert network or program · Contract work5–20 hours/week, demand-dependentFor working professionals with strong software engineering judgment. Most projects need Python; the senior Python profile asks for 5+ years. No AI experience needed. · CV and technical assessment, then an identity check.
 
   **Terms & sources**
 
   Review Python, bugs, tests and architecture for AI-training tasks.
 
-  Mindrift says “This domain is quiet for now.” Displayed hourly equivalents reflect fixed task rewards. Current coding-task allocation is unconfirmed.
+  Mindrift says “This domain is quiet for now.” You can start on its general tasks and qualify for the next coding project.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded. The coding program remains readable and describes its domain as quiet. (application destination)Reviewed 28 Oct 2026 · Source evidence recorded (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements, commitment and assessment)Not researched (duration)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. Mindrift says its coding work is “quiet for now.” You can register and qualify for the next project. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Mindrift sets a fixed rate for each task and pays for accepted work. It says contributors typically earn the equivalent of $32–$90+ an hour. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. (location)Reviewed 25 Dec 2026 · Source evidence recorded. For working professionals with strong software engineering judgment. Most projects need Python. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Most experts work 5–20 hours a week. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. A CV and a technical assessment, then an identity check. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Coding experts on Mindrift](https://mindrift.ai/project/code)Mindrift / Toloka · Program page · Recorded 12 Oct 2026Official listing checked 28 October 2026 · toloka · Recorded 28 Oct 2026 · Source for pay, location, requirements, commitment, assessment · Earlier source for application destinationPublic source retrieval for editorial calibration · toloka · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Mindrift coding program · Mindrift · Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed
+  - [Coding experts on Mindrift](https://mindrift.ai/project/code)Mindrift / Toloka · Program page · Recorded 12 Oct 2026Official listing checked 28 October 2026 · toloka · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, assessmentPublic source retrieval for editorial calibration · toloka · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Mindrift coding program · Mindrift · Program page · URL checked 22 Nov 2026 · Earlier source for application destination · HTTP 200 · Specific fields reviewedCoding experts on Mindrift · Mindrift · Recorded 25 Dec 2026 · Source for all terms
 
     > This domain is quiet for now
 
-    [Mindrift terms of use](https://mindrift.ai/legal/terms)Toloka · Published 17 Sep 2026 · Recorded 12 Oct 2026
+    [Mindrift terms of use](https://mindrift.ai/legal/terms)Toloka · Published 17 Sep 2026 · Recorded 12 Oct 2026Mindrift terms of use · Mindrift · Recorded 25 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
 
   [View coding program](https://mindrift.ai/project/code)
 

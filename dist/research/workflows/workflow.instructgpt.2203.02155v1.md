@@ -1,6 +1,6 @@
 ---
 title: "InstructGPT demonstration, ranking and evaluation contractor workflow (2203.02155v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "InstructGPT demonstration, ranking and evaluation contractor workflow (2203.02155v1): The company Scale AI recruited people for this workflow."
 canonical: "https://sciencetostartup.com/research/workflows/workflow.instructgpt.2203.02155v1/"
 url: "https://sciencetostartup.com/research/workflows/workflow.instructgpt.2203.02155v1/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.instructgpt.scale-recruitment-channel](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.paperfull.instructgpt.scale-recruitment-channel)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Scale AI is explicitly a source of some contractors for the InstructGPT demonstration/comparison/evaluation workflow; the source gives no attribution share, commercial delivery contract or vendor-specific performance.
 - Section 3.4 (PDF p.7) describes about 40 contractors in total across the two channels.
 
@@ -61,7 +61,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.instructgpt.upwork-recruitment-channel](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.paperfull.instructgpt.upwork-recruitment-channel)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Upwork is explicitly the channel through which some contractors were hired; this does not establish Upwork as the annotation employer, dataset producer or a managed annotation vendor.
 - Section 3.4 (PDF p.7) scopes participation to demonstrations, comparisons and main evaluations.
 

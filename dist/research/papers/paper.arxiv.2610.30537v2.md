@@ -1,6 +1,6 @@
 ---
 title: "PLE: Physical-Engineering’s Last Exam (2610.30537v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: PLE: Physical-Engineering’s Last Exam (2610.30537v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.30537v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.30537v2/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Humans in the Loop"
-description: "Approved public research evidence and its qualifications."
+description: "Humans in the Loop describes a two-hour annotation trial on sample data and instructions before final guideline and setup adjustments."
 canonical: "https://sciencetostartup.com/company/org.humans_in_the_loop/"
 url: "https://sciencetostartup.com/company/org.humans_in_the_loop/"
 last-updated: "2026-11-11"
@@ -12,7 +12,7 @@ Describes a two-hour annotation trial on sample data.[Original source](https://h
 
 [Read finding](https://sciencetostartup.com/company/org.humans_in_the_loop/#assertion-candidate.cohort3.humans_in_the_loop.annotation-trial)
 
-6 approved findings · 6 source records
+6 approved findings · 3 sources
 
 [Website](https://humansintheloop.org/)
 
@@ -94,25 +94,16 @@ first-party disclosure; execution not independently audited
 
 2
 
-Permanent record ID: [candidate.cohort3.humans_in_the_loop.annotation-trial](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort3.humans_in_the_loop.annotation-trial)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - The page calls the annotation-guideline stage “Fine Tuning”; it is not evidence of model fine-tuning services.
 
-Source records
+Sources
 
-- [How it works | Humans in the Loop | HITL](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.humansloop.operations.9c8ef60f93.44054a7a) Locator: Captured extracted text lines 6-9; Engagement process / trial and adjustment
+- [How it works | Humans in the Loop | HITL](https://humansintheloop.org/how-it-works/) Humans in the Loop · Checked 10 Nov 2026
 
   > free 2 hour annotation trial
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort3.humans_in_the_loop.annotation-trial)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -124,24 +115,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.humans_in_the_loop.batch-delivery](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort3.humans_in_the_loop.batch-delivery)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [How it works | Humans in the Loop | HITL](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.humansloop.operations.0085e938f5.236e9ea5) Locator: Captured extracted text lines 12-13; Data delivery process
+- [How it works | Humans in the Loop | HITL](https://humansintheloop.org/how-it-works/) Humans in the Loop · Checked 10 Nov 2026
 
   > send over the annotated data
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort3.humans_in_the_loop.batch-delivery)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -153,24 +135,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.humans_in_the_loop.managed-labeling](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.humans_in_the_loop.managed-labeling)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 
-Source records
+Sources
 
-- [Humans in the Loop | Ethical AI with 95% Data Accuracy](https://sciencetostartup.com/research/data/sources/6/#source-cohort3.source.humansloop.home.6e693bef92.4986a8f0) Locator: Captured extracted text lines 9-10; Expert data annotation / managed teams
+- [Humans in the Loop | Ethical AI with 95% Data Accuracy](https://humansintheloop.org/) Humans in the Loop · Checked 9 Nov 2026
 
   > managed teams
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort3.humans_in_the_loop.managed-labeling)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -182,25 +155,16 @@ The Fair Work Policy says annotators receive adequate training for every project
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.humans_in_the_loop.project-training](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort3.humans_in_the_loop.project-training)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - A written policy statement, not evidence that every worker completed the required training.
 
-Source records
+Sources
 
-- [Fair work policy | Humans in the Loop](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.humansloop.fairwork.ab55e143a7.829e6215) Locator: Captured extracted text lines 10-12; Fair-work policy / project preparation
+- [Fair work policy | Humans in the Loop](https://humansintheloop.org/impact/fair-work-policy/) Humans in the Loop · Checked 10 Nov 2026
 
   > adequate training for every project
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort3.humans_in_the_loop.project-training)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -212,25 +176,16 @@ The Fair Work Policy calculates payments from the project unit price and units d
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort3.humans_in_the_loop.unit-payment-basis](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort3.humans_in_the_loop.unit-payment-basis)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - Policy formula only; no individual wage amount, currency, paid-active window or measured effective hourly rate is established.
 
-Source records
+Sources
 
-- [Fair work policy | Humans in the Loop](https://sciencetostartup.com/research/data/sources/b/#source-cohort3.source.humansloop.fairwork.1b947709bf.97112852) Locator: Captured extracted text lines 14-17; Fair-work policy / payment calculation
+- [Fair work policy | Humans in the Loop](https://humansintheloop.org/impact/fair-work-policy/) Humans in the Loop · Checked 10 Nov 2026
 
   > units delivered on time and approved
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort3-adversarial-revision002-96bc42ec-d1f0-46e4-8df6-62571c4c235b
-- Author: pass · 10 Nov 2026
-  supplier-cohort3-author-revision002-a5f4b398-e5fd-467e-96f2-5979fffe81c4
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort3-source-verifier-revision002-23f65a2b-122e-4182-bc2a-66519c5e2993
+[Full research record](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort3.humans_in_the_loop.unit-payment-basis)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -242,33 +197,21 @@ Approved evidence · As of 10 Nov 2026
 
 first-party disclosure; execution not independently audited
 
-Permanent record ID: [repair20261111.claim.current-reference056](https://sciencetostartup.com/research/data/assertions/6/#assertion-repair20261111.claim.current-reference056)
-
 - This assertion originated as an author proposal based on first-party public disclosure; separate review receipts determine its current status. Operational execution and outcomes are not independently audited. Source review does not establish publication or a provider performance rating.
 - Policy scope, not a current worker-count, legal employment classification or independently verified compliance finding.
 
-Source records
+Sources
 
-- [Fair work policy | Humans in the Loop](https://sciencetostartup.com/research/data/sources/a/#source-repair20261111.source.current-reference056.1) Locator: html_textnodes_v1 LF lines160-163 inclusive; manifestation SHA-256 b86ff76c32bde7e01c8e87144c425842965076d7d40ea61421ed81ab90040ac6. Coordinates use exact LF splitting, no trimming; raw response SHA-256 8e79584334a9dbefc2f6354124bb950cb29eddd1d857b8312b9fdc2c3be077a4. Extraction recipe and complete support spans pinned in citation-repairs-finish-2026-11-11 manifestation sidecar.
+- [Fair work policy | Humans in the Loop](https://humansintheloop.org/impact/fair-work-policy/) Humans in the Loop · Checked 10 Nov 2026
 
   > not full-time or part-time employees
 
-**AI review receipts**
-
-- Adversarial: pass · 11 Nov 2026
-  /root/citation_repairs_blind_adversarial:blind-adversarial-2026-11-11-v1
-- Author: pass · 11 Nov 2026
-  /root/citation_repairs_finish_owner
-- Source verifier: pass · 11 Nov 2026
-  /root/citation_repairs_blind_verifier:citation-repairs-blind-verifier-2026-11-11
+[Full research record](https://sciencetostartup.com/research/data/assertions/6/#assertion-repair20261111.claim.current-reference056)
 
 **Sources**
 
 ## Connected evidence
 
-- [Fair work policy | Humans in the Loop](https://sciencetostartup.com/research/data/sources/b/#source-cohort3.source.humansloop.fairwork.1b947709bf.97112852)
-- [Fair work policy | Humans in the Loop](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.humansloop.fairwork.ab55e143a7.829e6215)
-- [Humans in the Loop | Ethical AI with 95% Data Accuracy](https://sciencetostartup.com/research/data/sources/6/#source-cohort3.source.humansloop.home.6e693bef92.4986a8f0)
-- [How it works | Humans in the Loop | HITL](https://sciencetostartup.com/research/data/sources/7/#source-cohort3.source.humansloop.operations.0085e938f5.236e9ea5)
-- [How it works | Humans in the Loop | HITL](https://sciencetostartup.com/research/data/sources/9/#source-cohort3.source.humansloop.operations.9c8ef60f93.44054a7a)
-- [Fair work policy | Humans in the Loop](https://sciencetostartup.com/research/data/sources/a/#source-repair20261111.source.current-reference056.1)
+- [Fair work policy | Humans in the Loop](https://humansintheloop.org/impact/fair-work-policy/) Humans in the Loop · Checked 10 Nov 2026
+- [Humans in the Loop | Ethical AI with 95% Data Accuracy](https://humansintheloop.org/) Humans in the Loop · Checked 9 Nov 2026
+- [How it works | Humans in the Loop | HITL](https://humansintheloop.org/how-it-works/) Humans in the Loop · Checked 10 Nov 2026

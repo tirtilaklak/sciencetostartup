@@ -1,6 +1,6 @@
 ---
 title: "Benchmarking Agents in Insurance Underwriting Environments (2602.00456v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Benchmarking Agents in Insurance Underwriting Environments (2602.00456v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.00456v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.00456v1/"
 ---

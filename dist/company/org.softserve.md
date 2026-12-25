@@ -24,40 +24,22 @@ From [SoftServe on Wikipedia](https://en.wikipedia.org/wiki/SoftServe) by [Wikip
 
 - Synthetic data for model training and testing [\[1\]](https://www.softserveinc.com/en-us/industries/manufacturing) [\[2\]](https://www.softserveinc.com/en-us/generative-ai)
 
-**Current source receipts**
+**Official sources**
 
 1. [Manufacturing Software Solutions | SoftServe](https://www.softserveinc.com/en-us/industries/manufacturing)
 
-   Manufacturing solutions, Synthetic Data Generation Platform; model-training/testing data and official platform-demo link.
-
-   Observed 24 Nov 2026
-
-   `SHA-256 a4ad2713a1db29172696ec49d052d02cfdfbb3188b0358d98f312ee70f7dd46c`
+   SoftServe · Checked 24 Nov 2026
 2. [Generative AI Solutions for Business | SoftServe](https://www.softserveinc.com/en-us/generative-ai)
 
-   Generative AI services; synthetic-data and robotics resources.
-
-   Observed 24 Nov 2026
-
-   `SHA-256 bebc46161736d6aefe228dfd6cf070a8938a3fa6dc7f518649860e43d2264f99`
+   SoftServe · Checked 24 Nov 2026
 3. [SoftServe pledges $1.2M for Ukraine during 30th anniversary](https://www.softserveinc.com/en-us/news/softserve-pledges-1-2m-toward-ambulance-ukraine)
 
-   30th-anniversary announcement, founding history: 1993; Lviv, Ukraine.
-
-   Observed 24 Nov 2026 · Published 30 Aug 2023
-
-   `SHA-256 d9212d06efad00b574cf20cd6ce0e3e6d5e4c9570fdfbb7f6a8c026fadacdf0d`
+   SoftServe · Published 30 Aug 2023
 4. [About SoftServe](https://www.softserveinc.com/en-us/about-us)
 
-   About SoftServe: company and official-domain identity; SoftServe Inc.
+   SoftServe · Checked 24 Nov 2026
 
-   Observed 24 Nov 2026
-
-   `SHA-256 0e06e67b2ba82f9d397b1830fea64f298cc602ec700dfdcdc0b51de9c9d15871`
-
-Wikipedia revision 2026-10-16T16:02:38Z · Observed 24 Nov 2026
-
-`SHA-256 b281aa19d426c26c75e259ca0745377a41a78edbaf610ac71f328022febb352d`
+Wikipedia revision of 16 Oct 2026 · Checked 24 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

@@ -1,6 +1,6 @@
 ---
 title: "Discovering Language Model Behaviors with Model-Written Evaluations (2212.09251v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Discovering Language Model Behaviors with Model-Written Evaluations (2212.09251v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.09251v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.09251v1/"
 ---

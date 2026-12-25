@@ -1,6 +1,6 @@
 ---
 title: "redlinebench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RedlineBench gives the agent a party-specific playbook, commercial context and a source contract: a clean template at Turn 1 and a previously redlined…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.redlinebench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.redlinebench/"
 last-updated: "2026-11-12"

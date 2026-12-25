@@ -1,6 +1,6 @@
 ---
 title: "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OSWorld tasks pair instructions with initial-state setup and manually crafted evaluation scripts; the paper reports nine computer-science student authors…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2404.07972/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2404.07972/"
 last-updated: "2026-11-10"

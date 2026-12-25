@@ -1,6 +1,6 @@
 ---
 title: "ProgramBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ProgramBench: The pinned usage guide specifies Linux amd64 containers, task_cleanroom_v6 inference images, task_v6 evaluation images and on-demand…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.programbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.programbench/"
 last-updated: "2026-11-12"

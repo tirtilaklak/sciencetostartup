@@ -1,6 +1,6 @@
 ---
 title: "AutoLibra: Agent Metric Induction from Open-Ended Human Feedback (2505.02820v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AutoLibra (2505.02820v3): The tested feedback protocol uses one feedback element per complete text-rendered agent trajectory; direct step-level/live…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.02820v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2505.02820v3/"
 last-updated: "2026-11-10"

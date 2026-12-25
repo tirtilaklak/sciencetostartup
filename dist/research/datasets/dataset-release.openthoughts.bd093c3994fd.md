@@ -1,6 +1,6 @@
 ---
 title: "OpenThoughts documentation snapshot open-thoughts/OpenThoughts-114k @ bd093c3994fd"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The 114k card metadata lists 113,957 training examples in both default and metadata configurations."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.openthoughts.bd093c3994fd/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.openthoughts.bd093c3994fd/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "APEX-Agents 1.1"
-description: "Approved metadata. Evidence, source metadata, review status, and limitations."
+description: "APEX-Agents 1.1: Mercor reports releasing APEX-Agents 1.1 with 80 tasks per professional domain, refined through three expert audits."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-agents.1-1/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-agents.1-1/"
 last-updated: "2026-11-09"

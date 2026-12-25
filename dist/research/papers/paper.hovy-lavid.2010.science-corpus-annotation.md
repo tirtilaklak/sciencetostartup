@@ -1,6 +1,6 @@
 ---
 title: "Towards a Science of Corpus Annotation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Towards a Science of Corpus Annotation: The authors propose keyboard-bound choices and simple annotation tasks, varying option order to reduce priming…"
 canonical: "https://sciencetostartup.com/research/papers/paper.hovy-lavid.2010.science-corpus-annotation/"
 url: "https://sciencetostartup.com/research/papers/paper.hovy-lavid.2010.science-corpus-annotation/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "Minority Reports: Balancing Cost and Quality in Ground Truth Data Annotation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Minority Reports: The pruning rule retains assignments involving unseen workers or tasks; otherwise it prunes when estimated minority-report probability…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.09341/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.09341/"
 last-updated: "2026-11-10"

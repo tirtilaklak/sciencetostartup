@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "For two systemic hacks,the study uses string-regex detections as retrospective ground truth for monitor evaluation."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.11926/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.11926/"
 last-updated: "2026-11-10"

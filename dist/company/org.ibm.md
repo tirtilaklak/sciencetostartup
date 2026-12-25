@@ -24,40 +24,22 @@ From [IBM on Wikipedia](https://en.wikipedia.org/wiki/IBM) by [Wikipedia contrib
 
 - watsonx.governance model and prompt evaluation [\[1\]](https://www.ibm.com/products/watsonx-governance/model-governance)
 
-**Current source receipts**
+**Official sources**
 
 1. [Model Governance - IBM watsonx.governance](https://www.ibm.com/products/watsonx-governance/model-governance)
 
-   Model evaluation and documentation, extracted text lines 37–40; third-party model support, lines 15–20; trial and purchasing links, lines 54–59. HTML publication-date metadata: 2024-04-02.
-
-   Observed 28 Nov 2026 · Published 2 Apr 2024
-
-   `SHA-256 0da937330a9165564a030e0d85c37d680dc1622c1e039e34f78db9c43ea63cf4`
+   IBM · Published 2 Apr 2024
 2. [About | IBM](https://www.ibm.com/about)
 
-   About IBM: employees across 175+ countries, extracted text line 13; company history, line 46. HTML publication-date metadata: 2025-01-16.
-
-   Observed 28 Nov 2026 · Published 16 Jan 2025
-
-   `SHA-256 755a969901b4de670fdac7559f5c9b5667072c3ba9305e2736b5abf91dd589ff`
+   IBM · Published 16 Jan 2025
 3. [IBM Corporation ISO 9001:2015 certificate (expiry 30 May 2028)](https://www.ibm.com/support/pages/system/files/inline-files/IBM%20ISO%209001%20Certificate%20exp%2030%20May%202028.pdf)
 
-   Physical page 8: IBM Corporation heading; Headquarters row, 1 North Castle Drive, Armonk, New York. Supports identity and headquarters only; no AI-model performance certification.
-
-   Observed 28 Nov 2026
-
-   `SHA-256 d16b9f45b1c5be1afc2c96499989d0d4fbf6dc4861b0e7751c324cbfc8f28ba0`
+   IBM · Checked 28 Nov 2026 · PDF page 8
 4. [IBM Supply Chain | IBM](https://www.ibm.com/case-studies/ibm-supply-chain)
 
-   About International Business Machines Corporation (IBM), extracted text lines 77–78: full company name and Armonk location. Undated case-study page; historical footer copyright 2022 is not assigned as a publication date.
+   IBM · Checked 28 Nov 2026
 
-   Observed 28 Nov 2026
-
-   `SHA-256 7fd23fcf1f1fecde515d72f4191b481e30c6c36d5462919b69dffb29f0874781`
-
-Wikipedia revision 2026-11-24T20:51:54Z · Observed 28 Nov 2026
-
-`SHA-256 eed0480eb40860057a66bf270e966bb51341e519a750c25c41a90bfd4db53a09`
+Wikipedia revision of 24 Nov 2026 · Checked 28 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

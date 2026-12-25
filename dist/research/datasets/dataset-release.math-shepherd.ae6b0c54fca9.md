@@ -1,6 +1,6 @@
 ---
 title: "Math-Shepherd documentation snapshot peiyi9979/Math-Shepherd @ ae6b0c54fca9"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: Math-Shepherd defines label as the problem and solution with automatic step labels."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.math-shepherd.ae6b0c54fca9/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.math-shepherd.ae6b0c54fca9/"
 last-updated: "2026-11-10"

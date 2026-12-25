@@ -1,6 +1,6 @@
 ---
 title: "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents (2504.12516v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "BrowseComp (2504.12516v1): The grading prompt instructs the judge to compare against the supplied answer rather than solve the question or argue…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.12516v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2504.12516v1/"
 last-updated: "2026-11-10"

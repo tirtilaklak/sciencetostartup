@@ -1,6 +1,6 @@
 ---
 title: "Gemini4Argon SafetyandSecurity Report"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: Gemini4Argon SafetyandSecurity Report"
 canonical: "https://sciencetostartup.com/research/papers/paper.report.google-deepmind.gemini-4-argon-safety-security/"
 url: "https://sciencetostartup.com/research/papers/paper.report.google-deepmind.gemini-4-argon-safety-security/"
 ---

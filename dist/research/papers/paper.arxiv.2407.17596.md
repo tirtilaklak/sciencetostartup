@@ -1,6 +1,6 @@
 ---
 title: "Quality Assured: Rethinking Annotation Strategies in Imaging AI"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Quality Assured: Three instruction conditions contain 168 words/seven slides, 446 words/ten slides and 961 words/16 slides with pictures. Company…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.17596/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.17596/"
 last-updated: "2026-11-10"

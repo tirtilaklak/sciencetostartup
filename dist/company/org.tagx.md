@@ -1,6 +1,6 @@
 ---
 title: "TagX"
-description: "Approved public research evidence and its qualifications."
+description: "TagX: Its privacy/data-ethics page restricts collection to public non-personal signals and excludes authenticated, paywalled, private and sensitive…"
 canonical: "https://sciencetostartup.com/company/org.tagx/"
 url: "https://sciencetostartup.com/company/org.tagx/"
 last-updated: "2026-11-10"
@@ -8,7 +8,7 @@ last-updated: "2026-11-10"
 
 # TagX
 
-4 approved findings · 5 source records
+4 approved findings · 3 sources
 
 [Website](https://www.tagxdata.com/)
 
@@ -60,107 +60,69 @@ Approved evidence · As of 10 Nov 2026
 
 [TagX](https://sciencetostartup.com/company/org.tagx/) · access terms: Its privacy/data-ethics page restricts collection to public non-personal signals and excludes authenticated, paywalled, private and sensitive personal content.
 
-Permanent record ID: [candidate.mandatory14.tagx.collection-limits](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory14.tagx.collection-limits)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - This is a provider collection policy, not a legal conclusion or verified downstream training-rights license.
 
-Source records
+Sources
 
-- [Privacy & Data Ethics | No Personal Data, No Login-Walled Data | TagX](https://sciencetostartup.com/research/data/sources/2/#source-mandatory14.source.tagx.collection-limits) Locator: 54ea8ed1ae4f002b.txt:L61-L79; complete paragraph/table context in private extraction manifest
+- [Privacy & Data Ethics | No Personal Data, No Login-Walled Data | TagX](https://www.tagxdata.com/privacy) TagX · Checked 10 Nov 2026
 
   > No login-walled data
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.mandatory14.tagx.collection-limits)
 
 Approved evidence · As of 10 Nov 2026
 
 [TagX](https://sciencetostartup.com/company/org.tagx/) · has capability: TagX describes schema-mapped public data delivered as JSON, CSV, XML, API or warehouse feeds.
 
-Permanent record ID: [candidate.mandatory14.tagx.delivery-formats](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.tagx.delivery-formats)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Offered delivery channels are not customer-specific proof; the homepage explicitly marks its demonstration feed illustrative.
 
-Source records
+Sources
 
-- [About TagX | Managed Web Data Provider](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.tagx.delivery-formats) Locator: 31c314872f769463.txt:L61-L78; complete paragraph/table context in private extraction manifest
+- [About TagX | Managed Web Data Provider](https://www.tagxdata.com/about) TagX · Checked 10 Nov 2026
 
   > schema-mapped data
-- [Data APIs & Web Scraping Solutions | Finance, Ecommerce, Travel, Search & Social - TagX](https://sciencetostartup.com/research/data/sources/1/#source-mandatory14.source.tagx.delivery-formats.context1) Locator: org.tagx.seed.txt:L74-L103; complete paragraph/table context in private extraction manifest
+- [Data APIs & Web Scraping Solutions | Finance, Ecommerce, Travel, Search & Social - TagX](https://www.tagxdata.com/) TagX · Checked 9 Nov 2026
 
   > Illustrative sample
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.mandatory14.tagx.delivery-formats)
 
 Approved evidence · As of 10 Nov 2026
 
 [TagX](https://sciencetostartup.com/company/org.tagx/) · documents: The TagX About footer names Inferentia L.L.C-FZ.
 
-Permanent record ID: [candidate.mandatory14.tagx.legal-footer-identity](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.tagx.legal-footer-identity)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Footer attribution is retained as a legal-identity lead; registration and exact controlling-entity relationship remain unverified, so no extra supplier is created.
 
-Source records
+Sources
 
-- [About TagX | Managed Web Data Provider](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.tagx.legal-footer-identity) Locator: 31c314872f769463.txt:L85-L97; complete paragraph/table context in private extraction manifest
+- [About TagX | Managed Web Data Provider](https://www.tagxdata.com/about) TagX · Checked 10 Nov 2026
 
   > Inferentia L.L.C-FZ
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.tagx.legal-footer-identity)
 
 Approved evidence · As of 10 Nov 2026
 
 [TagX](https://sciencetostartup.com/company/org.tagx/) · has capability: TagX offers managed collection, cleaning, validation and delivery of public web data, including for AI training.
 
-Permanent record ID: [candidate.mandatory14.tagx.managed-web-data-offer](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.tagx.managed-web-data-offer)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Current scope is web-data collection; no claim of specialized human preference annotation or model effectiveness is inferred.
 
-Source records
+Sources
 
-- [Data APIs & Web Scraping Solutions | Finance, Ecommerce, Travel, Search & Social - TagX](https://sciencetostartup.com/research/data/sources/0/#source-mandatory14.source.tagx.managed-web-data-offer) Locator: org.tagx.seed.txt:L61-L62; complete paragraph/table context in private extraction manifest
+- [Data APIs & Web Scraping Solutions | Finance, Ecommerce, Travel, Search & Social - TagX](https://www.tagxdata.com/) TagX · Checked 9 Nov 2026
 
   > AI training data
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.tagx.managed-web-data-offer)
 
 **Sources**
 
 ## Connected evidence
 
-- [Privacy & Data Ethics | No Personal Data, No Login-Walled Data | TagX](https://sciencetostartup.com/research/data/sources/2/#source-mandatory14.source.tagx.collection-limits)
-- [About TagX | Managed Web Data Provider](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.tagx.delivery-formats)
-- [Data APIs & Web Scraping Solutions | Finance, Ecommerce, Travel, Search & Social - TagX](https://sciencetostartup.com/research/data/sources/1/#source-mandatory14.source.tagx.delivery-formats.context1)
-- [About TagX | Managed Web Data Provider](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.tagx.legal-footer-identity)
-- [Data APIs & Web Scraping Solutions | Finance, Ecommerce, Travel, Search & Social - TagX](https://sciencetostartup.com/research/data/sources/0/#source-mandatory14.source.tagx.managed-web-data-offer)
+- [Privacy & Data Ethics | No Personal Data, No Login-Walled Data | TagX](https://www.tagxdata.com/privacy) TagX · Checked 10 Nov 2026
+- [About TagX | Managed Web Data Provider](https://www.tagxdata.com/about) TagX · Checked 10 Nov 2026
+- [Data APIs & Web Scraping Solutions | Finance, Ecommerce, Travel, Search & Social - TagX](https://www.tagxdata.com/) TagX · Checked 9 Nov 2026

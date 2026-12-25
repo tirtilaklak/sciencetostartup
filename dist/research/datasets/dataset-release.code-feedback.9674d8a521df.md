@@ -1,6 +1,6 @@
 ---
 title: "Code-Feedback documentation snapshot OpenCodeInterpreter/OpenCodeInterpreter @ 9674d8a521df"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The OpenCodeInterpreter repository describes Code-Feedback as 68K multi-turn interactions for dynamic code refinement."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.code-feedback.9674d8a521df/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.code-feedback.9674d8a521df/"
 last-updated: "2026-11-10"

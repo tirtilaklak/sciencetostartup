@@ -1,6 +1,6 @@
 ---
 title: "Human Preference Dataset (HPD/HPS)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Human Preference Dataset (HPD/HPS): HPD v2 reports about 798k pairwise comparisons over 430k images/107k prompts, including 645k training pairs and 153k…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.human-preference-dataset/"
 url: "https://sciencetostartup.com/research/datasets/dataset.human-preference-dataset/"
 last-updated: "2026-11-10"

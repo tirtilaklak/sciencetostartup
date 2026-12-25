@@ -1,6 +1,6 @@
 ---
 title: "quesma otelbench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "quesma otelbench: OTelBench’s creator methodology verifies span names, parent-child relationships, valid trace IDs and context propagation…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.otelbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.quesma.otelbench/"
 last-updated: "2026-11-12"

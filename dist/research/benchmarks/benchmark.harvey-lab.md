@@ -1,6 +1,6 @@
 ---
 title: "harvey-lab"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "harvey-lab: The pinned Harvey evaluation document scopes each rubric criterion to its declared output files and asks an LLM to judge semantic…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.harvey-lab/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.harvey-lab/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "surge antidote"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "surge antidote: Antidote’s creator article has experts judge in their own fields with time to inspect answers, check citations and run code, emphasizing…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.antidote/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.surge.antidote/"
 last-updated: "2026-11-12"

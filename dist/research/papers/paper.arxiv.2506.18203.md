@@ -1,6 +1,6 @@
 ---
 title: "Shrinking the Generation-Verification Gap with Weak Verifiers"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Shrinking the Generation-Verification Gap with Weak Verifiers: The aggregation model assumes conditional independence of verifier votes, and inference…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.18203/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.18203/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2506.18203
 Permanent record ID: [mandatory2.claim.arxiv.2506.18203.limitation](https://sciencetostartup.com/research/data/assertions/a/#assertion-mandatory2.claim.arxiv.2506.18203.limitation)
 
 - Applies to the pinned primary version 2506.18203v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2506.18203
 Permanent record ID: [mandatory2.claim.arxiv.2506.18203.method](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory2.claim.arxiv.2506.18203.method)
 
 - Applies to the pinned primary version 2506.18203v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2506.18203
 Permanent record ID: [mandatory2.claim.arxiv.2506.18203.provenance](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory2.claim.arxiv.2506.18203.provenance)
 
 - Applies to the pinned primary version 2506.18203v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2506.18203
 Permanent record ID: [mandatory2.claim.arxiv.2506.18203.result](https://sciencetostartup.com/research/data/assertions/3/#assertion-mandatory2.claim.arxiv.2506.18203.result)
 
 - Applies to the pinned primary version 2506.18203v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

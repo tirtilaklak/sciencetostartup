@@ -1,6 +1,6 @@
 ---
 title: "OpenCodeInstruct"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "OpenCodeInstruct: The OpenCodeInstruct card characterizes both data collection and labeling as automated/synthetic."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.opencodeinstruct/"
 url: "https://sciencetostartup.com/research/datasets/dataset.opencodeinstruct/"
 last-updated: "2026-11-10"

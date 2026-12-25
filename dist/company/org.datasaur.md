@@ -1,6 +1,6 @@
 ---
 title: "Datasaur"
-description: "Approved public research evidence and its qualifications."
+description: "Datasaur’s terms limit customer-data processing to providing the service, with an additional deidentified or aggregate improvement-use permission…"
 canonical: "https://sciencetostartup.com/company/org.datasaur/"
 url: "https://sciencetostartup.com/company/org.datasaur/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Datasaur’s terms limit customer-data processing to providing the service, with
 
 [Read finding](https://sciencetostartup.com/company/org.datasaur/#assertion-candidate.cohort6.datasaur.customer-data-use-scope)
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://datasaur.ai/)
 
@@ -78,25 +78,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.datasaur.customer-data-use-scope](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.datasaur.customer-data-use-scope)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - This records the published terms and free-access exception, not a claim about every customer’s negotiated agreement.
 
-Source records
+Sources
 
-- [Datasaur Terms of Service](https://sciencetostartup.com/research/data/sources/8/#source-cohort6.source.datasaur.customer-data-use-scope) Locator: text/datasaur-03.txt:L67-L72; complete support span; concise quotation UTF-8 character offsets \[9016,9040)
+- [Datasaur Terms of Service](https://datasaur.ai/terms-of-service) Datasaur · Checked 10 Nov 2026
 
   > Free Access Subscription
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.datasaur.customer-data-use-scope)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -116,25 +107,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.datasaur.data-studio-offer](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort6.datasaur.data-studio-offer)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - The main company homepage also advertises private AI deployments; Data Studio is retained as a product, not a separate supplier.
 
-Source records
+Sources
 
-- [About NLP Labeling | Datasaur](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.datasaur.data-studio-offer) Locator: text/datasaur-02.txt:L66-L80; complete support span; concise quotation UTF-8 character offsets \[813,838)
+- [About NLP Labeling | Datasaur](https://datasaur.ai/studio) Datasaur · Checked 10 Nov 2026
 
   > automated data annotation
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort6.datasaur.data-studio-offer)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -154,25 +136,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.datasaur.expert-facing-interface](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort6.datasaur.expert-facing-interface)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Intended users are not proof of an internally employed expert pool.
 
-Source records
+Sources
 
-- [About NLP Labeling | Datasaur](https://sciencetostartup.com/research/data/sources/b/#source-cohort6.source.datasaur.expert-facing-interface) Locator: text/datasaur-02.txt:L78-L80; complete support span; concise quotation UTF-8 character offsets \[1988,2030)
+- [About NLP Labeling | Datasaur](https://datasaur.ai/studio) Datasaur · Checked 10 Nov 2026
 
   > subject-matter experts and data scientists
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort6.datasaur.expert-facing-interface)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -192,25 +165,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.datasaur.human-machine-labeling](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.cohort6.datasaur.human-machine-labeling)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - No published accuracy percentage is adopted or independently tested.
 
-Source records
+Sources
 
-- [About NLP Labeling | Datasaur](https://sciencetostartup.com/research/data/sources/2/#source-cohort6.source.datasaur.human-machine-labeling) Locator: text/datasaur-02.txt:L72-L74; complete support span; concise quotation UTF-8 character offsets \[1311,1341)
+- [About NLP Labeling | Datasaur](https://datasaur.ai/studio) Datasaur · Checked 10 Nov 2026
 
   > human-in-the-loop verification
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/3/#assertion-candidate.cohort6.datasaur.human-machine-labeling)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -230,31 +194,19 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.datasaur.terms-operator](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort6.datasaur.terms-operator)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [Datasaur Terms of Service](https://sciencetostartup.com/research/data/sources/9/#source-cohort6.source.datasaur.terms-operator) Locator: text/datasaur-03.txt:L45-L50; complete support span; concise quotation UTF-8 character offsets \[1089,1103)
+- [Datasaur Terms of Service](https://datasaur.ai/terms-of-service) Datasaur · Checked 10 Nov 2026
 
   > Datasaur, Inc.
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort6.datasaur.terms-operator)
 
 **Sources**
 
 ## Connected evidence
 
-- [Datasaur Terms of Service](https://sciencetostartup.com/research/data/sources/8/#source-cohort6.source.datasaur.customer-data-use-scope)
-- [About NLP Labeling | Datasaur](https://sciencetostartup.com/research/data/sources/e/#source-cohort6.source.datasaur.data-studio-offer)
-- [About NLP Labeling | Datasaur](https://sciencetostartup.com/research/data/sources/b/#source-cohort6.source.datasaur.expert-facing-interface)
-- [About NLP Labeling | Datasaur](https://sciencetostartup.com/research/data/sources/2/#source-cohort6.source.datasaur.human-machine-labeling)
-- [Datasaur Terms of Service](https://sciencetostartup.com/research/data/sources/9/#source-cohort6.source.datasaur.terms-operator)
+- [Datasaur Terms of Service](https://datasaur.ai/terms-of-service) Datasaur · Checked 10 Nov 2026
+- [About NLP Labeling | Datasaur](https://datasaur.ai/studio) Datasaur · Checked 10 Nov 2026

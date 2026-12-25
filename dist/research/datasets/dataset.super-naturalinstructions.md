@@ -1,6 +1,6 @@
 ---
 title: "Super-NaturalInstructions"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Super-NaturalInstructions: Natural Instructions documents a community effort to create tasks and natural-language definitions/instructions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.super-naturalinstructions/"
 url: "https://sciencetostartup.com/research/datasets/dataset.super-naturalinstructions/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "MT-Bench creator documentation at 587d5cf"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MT-Bench creator documentation at 587d5cf: The pinned FastChat repository LICENSE is Apache License 2.0."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mtbench.587d5cf/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mtbench.587d5cf/"
 last-updated: "2026-11-10"

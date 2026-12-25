@@ -1,6 +1,6 @@
 ---
 title: "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "VisualWebArena: The VisualWebArena human evaluation uses seven college students familiar with commercial site analogues; participants who helped create…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2401.13649/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2401.13649/"
 last-updated: "2026-11-10"

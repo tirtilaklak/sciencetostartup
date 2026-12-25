@@ -1,6 +1,6 @@
 ---
 title: "Improving Task Instructions for Data Annotators: How Clear Rules and Higher Pay Increase Performance in Data Annotation in the AI Economy"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Improving Task Instructions for Data Annotators: The experiment uses a 2×3 between-subjects design crossing instruction type with presence of an incentive."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2312.14565/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2312.14565/"
 last-updated: "2026-11-10"

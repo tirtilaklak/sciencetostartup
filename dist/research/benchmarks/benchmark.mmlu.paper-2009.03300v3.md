@@ -1,6 +1,6 @@
 ---
 title: "MMLU benchmark as described in 2009.03300v3"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MMLU benchmark as described in 2009.03300v3: Graduate and undergraduate students manually collected the benchmark’s questions from freely available…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.mmlu.paper-2009.03300v3/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.mmlu.paper-2009.03300v3/"
 last-updated: "2026-11-11"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.mmlu.student-question-collection](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.paperfull.mmlu.student-question-collection)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Sources include examination practice questions and educational material; the paper does not identify a commercial annotation supplier for this collection.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [repair20261111.claim.current-reference133](https://sciencetostartup.com/research/data/assertions/0/#assertion-repair20261111.claim.current-reference133)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 11 Nov 2026; adversarial review passed 11 Nov 2026.
 - The discussion notes that images, audio and physical interaction convey important concepts outside this design. Test accuracy does not certify professional competence.
 
 Source records

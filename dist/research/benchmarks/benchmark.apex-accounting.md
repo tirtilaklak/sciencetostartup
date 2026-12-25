@@ -1,6 +1,6 @@
 ---
 title: "APEX-Accounting"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "APEX-Accounting: The primary paper describes 42 accounting contributors, median 11 and mean 12.6 years of experience, constructing month-end-close work…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-accounting/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-accounting/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-accounting.expert-construction](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory19.benchmark.apex-accounting.expert-construction)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Contributor experience is a creator report, not an employee count, professional credential audit or commercial supplier-delivery finding. Audit, tax, consolidation, multi-entity/currency and external reporting lie outside the measured task scope.
 
 Source records
@@ -63,7 +63,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-accounting.judge-and-reliability](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.mandatory19.benchmark.apex-accounting.judge-and-reliability)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The reported calibration is sample-specific; it does not validate every judgment. The ten-task Harbor sample instead defaults to Gemini-3-Flash with a different template.
 
 Source records
@@ -90,7 +90,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-accounting.public-dev-identity](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.benchmark.apex-accounting.public-dev-identity)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Harbor packaging, the original tabular sample and public images are manifestations of one family; development scores are explicitly unsuitable as full benchmark scores.
 
 Source records
@@ -114,7 +114,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-accounting.sample-rights-and-differences](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory19.benchmark.apex-accounting.sample-rights-and-differences)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The card concerns this hypothetical public sample and explicitly warns that its scores are not comparable to leaderboard scores; it does not grant rights to unreleased tasks or establish real client transactions.
 
 Source records
@@ -144,7 +144,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-accounting.selection-and-scope-limits](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory19.benchmark.apex-accounting.selection-and-scope-limits)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Selection depends on the filtering models and excludes refusal/clarification cases. This is a difficult accounting-workflow slice, not representative performance on all accounting work.
 
 Source records
@@ -168,7 +168,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.benchmark.apex-accounting.unresolved-version-counts](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory19.benchmark.apex-accounting.unresolved-version-counts)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - These conflicting source-version counts are preserved. The paper uses Mean Criteria@3 while the captured leaderboard calls k=4 canonical; no single reconciled count, metric or current leaderboard performance is asserted.
 
 Source records

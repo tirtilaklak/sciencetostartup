@@ -1,6 +1,6 @@
 ---
 title: "AlpaGasus: Training A Better Alpaca with Fewer Data"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AlpaGasus: The study evaluates on Koala, Vicuna, WizardLM and Self-Instruct prompts with an API LLM judge such as GPT-4, comparing both response orders…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.08701/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.08701/"
 last-updated: "2026-11-10"

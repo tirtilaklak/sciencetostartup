@@ -1,6 +1,6 @@
 ---
 title: "CoT Collection documentation-bound manifestation @ c9d352cdc119df4a"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: CoT Collection reports 1.84 million chain-of-thought rationales augmented across 1,060 tasks from FLAN."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.cot-collection.docs-0091dbe5ded0/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.cot-collection.docs-0091dbe5ded0/"
 last-updated: "2026-11-10"

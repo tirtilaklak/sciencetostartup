@@ -1,6 +1,6 @@
 ---
 title: "SuperAnnotate"
-description: "Approved public research evidence and its qualifications."
+description: "SuperAnnotate’s Databricks case attributes creation of golden datasets for benchmarking LLM judges to their partnership."
 canonical: "https://sciencetostartup.com/company/org.superannotate/"
 url: "https://sciencetostartup.com/company/org.superannotate/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ SuperAnnotate’s Databricks case attributes creation of golden datasets for ben
 
 [Read finding](https://sciencetostartup.com/company/org.superannotate/#assertion-candidate.cohort2.superannotate.databricks-delivery)
 
-6 approved findings · 6 source records
+6 approved findings · 2 sources
 
 [Website](https://www.superannotate.com/)
 
@@ -94,25 +94,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.superannotate.databricks-delivery](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort2.superannotate.databricks-delivery)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - The attribution is a provider-published customer quote and case narrative. It does not identify a public benchmark dataset release or a training contribution to a named foundation model.
 
-Source records
+Sources
 
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/a/#source-cohort2.source.superannotate.delivery.c38bdd3acc.ff18d0bc) Locator: Captured extracted text lines 7-10; Databricks account / golden datasets
+- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://www.superannotate.com/blog/databricks-case-study) SuperAnnotate · Checked 9 Nov 2026
 
   > creating the golden datasets
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/c/#assertion-candidate.cohort2.superannotate.databricks-delivery)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -124,24 +115,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.superannotate.evaluation-services](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort2.superannotate.evaluation-services)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.superannotate.delivery.75e14385cb.fbe1e549) Locator: Captured extracted text lines 17-26; Customized evaluation process / service team
+- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://www.superannotate.com/blog/databricks-case-study) SuperAnnotate · Checked 9 Nov 2026
 
   > service team proficiency
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort2.superannotate.evaluation-services)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -153,25 +135,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.superannotate.human-model-agreement](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort2.superannotate.human-model-agreement)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - No numerical accuracy or cost/speed result is adopted as an independent performance finding.
 
-Source records
+Sources
 
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/e/#source-cohort2.source.superannotate.delivery.51573bacf6.f13e8487) Locator: Captured extracted text lines 25-26; Feedback collection / agreement testing
+- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://www.superannotate.com/blog/databricks-case-study) SuperAnnotate · Checked 9 Nov 2026
 
   > agreement between human evaluators and the model
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/8/#assertion-candidate.cohort2.superannotate.human-model-agreement)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -183,24 +156,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.superannotate.rubric-qa](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort2.superannotate.rubric-qa)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/e/#source-cohort2.source.superannotate.delivery.e07b7ad6a5.cf9918c8) Locator: Captured extracted text lines 21-22; Standardizing evaluation / grading rubric
+- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://www.superannotate.com/blog/databricks-case-study) SuperAnnotate · Checked 9 Nov 2026
 
   > illustrative examples and dynamic annotation rules
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort2.superannotate.rubric-qa)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -212,25 +176,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.superannotate.subprocessor-disclosure](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort2.superannotate.subprocessor-disclosure)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - This scoped public list is not a labor-sourcing/subcontractor disclosure or evidence that no other subprocessor exists.
 
-Source records
+Sources
 
-- [Trust Center | SuperAnnotate](https://sciencetostartup.com/research/data/sources/b/#source-cohort2.source.superannotate.trust.6eb678e935.56e2fd0b) Locator: Captured extracted text lines 37-64; Subprocessors / platform support services
+- [Trust Center | SuperAnnotate](https://www.superannotate.com/trust-center) SuperAnnotate · Checked 9 Nov 2026
 
   > third-party services
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort2.superannotate.subprocessor-disclosure)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -242,33 +197,20 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.superannotate.trust-disclosure](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.superannotate.trust-disclosure)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Only the public provider disclosure was read; the restricted SOC report and certificate contents were not independently inspected.
 
-Source records
+Sources
 
-- [Trust Center | SuperAnnotate](https://sciencetostartup.com/research/data/sources/e/#source-cohort2.source.superannotate.trust.9c984e1cb3.250285ac) Locator: Captured extracted text lines 25-30; Trust Center / assurance disclosures
+- [Trust Center | SuperAnnotate](https://www.superannotate.com/trust-center) SuperAnnotate · Checked 9 Nov 2026
 
   > Type II independently audited controls
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.superannotate.trust-disclosure)
 
 **Sources**
 
 ## Connected evidence
 
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/e/#source-cohort2.source.superannotate.delivery.51573bacf6.f13e8487)
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.superannotate.delivery.75e14385cb.fbe1e549)
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/a/#source-cohort2.source.superannotate.delivery.c38bdd3acc.ff18d0bc)
-- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://sciencetostartup.com/research/data/sources/e/#source-cohort2.source.superannotate.delivery.e07b7ad6a5.cf9918c8)
-- [Trust Center | SuperAnnotate](https://sciencetostartup.com/research/data/sources/b/#source-cohort2.source.superannotate.trust.6eb678e935.56e2fd0b)
-- [Trust Center | SuperAnnotate](https://sciencetostartup.com/research/data/sources/e/#source-cohort2.source.superannotate.trust.9c984e1cb3.250285ac)
+- [Databricks optimizes model evaluation with SuperAnnotate's expertise](https://www.superannotate.com/blog/databricks-case-study) SuperAnnotate · Checked 9 Nov 2026
+- [Trust Center | SuperAnnotate](https://www.superannotate.com/trust-center) SuperAnnotate · Checked 9 Nov 2026

@@ -1,6 +1,6 @@
 ---
 title: "Nectar creator documentation at 3c6b4c4"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Nectar creator documentation at 3c6b4c4: The card describes Nectar response rankings as GPT-4-generated seven-way comparisons."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.nectar.3c6b4c4/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.nectar.3c6b4c4/"
 last-updated: "2026-11-10"

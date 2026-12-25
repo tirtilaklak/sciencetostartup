@@ -1,6 +1,6 @@
 ---
 title: "CrowdSpeech and VoxDIY: Benchmark Datasets for Crowdsourced Audio Transcription"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CrowdSpeech and VoxDIY: Speech synthesis can change the distribution of human transcription errors and limit transfer from VoxDIY; the stringent industry…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.01091/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.01091/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2107.01091
 Permanent record ID: [mandatory1.claim.arxiv.2107.01091.limitation](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.arxiv.2107.01091.limitation)
 
 - Applies to the pinned primary version 2107.01091v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2107.01091
 Permanent record ID: [mandatory1.claim.arxiv.2107.01091.method](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory1.claim.arxiv.2107.01091.method)
 
 - Applies to the pinned primary version 2107.01091v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2107.01091
 Permanent record ID: [mandatory1.claim.arxiv.2107.01091.provenance](https://sciencetostartup.com/research/data/assertions/e/#assertion-mandatory1.claim.arxiv.2107.01091.provenance)
 
 - Applies to the pinned primary version 2107.01091v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2107.01091
 Permanent record ID: [mandatory1.claim.arxiv.2107.01091.result](https://sciencetostartup.com/research/data/assertions/4/#assertion-mandatory1.claim.arxiv.2107.01091.result)
 
 - Applies to the pinned primary version 2107.01091v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

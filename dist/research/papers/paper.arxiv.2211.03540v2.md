@@ -1,6 +1,6 @@
 ---
 title: "Measuring Progress on Scalable Oversight for Large Language Models (2211.03540v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Measuring Progress on Scalable Oversight for Large Language Models (2211.03540v2)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2211.03540v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2211.03540v2/"
 ---

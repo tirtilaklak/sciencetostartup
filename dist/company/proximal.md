@@ -3,7 +3,7 @@ title: "Proximal"
 description: "Proximal turns records of human and AI work into training data. Its tests measure AI performance on demanding technical tasks."
 canonical: "https://sciencetostartup.com/company/proximal/"
 url: "https://sciencetostartup.com/company/proximal/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Proximal
@@ -84,19 +84,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **FrontierSWE Research Fellow**Pay: Stipend + compute. Location not listed. Pay terms reviewed 18 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · FellowshipA few weeks to multiple months; weekly hours not published · Weeks to monthsResearchers and engineers proposing benchmark tasks, infrastructure, tooling, or publication work; proposal discussion and possibly technical interview.
+- **FrontierSWE Research Fellow**Pay: Stipend + compute. Location not listed. Terms checked 25 Dec 2026Specific listing · FellowshipA few weeks to multiple monthsResearchers and engineers who want to contribute benchmark tasks, infrastructure, tooling, or publications. · Project proposal and call; a short technical interview may follow.
 
   **Terms & sources**
 
   Contribute to long-horizon software-engineering research.
 
-  Stipend amount and remote eligibility are not established.
+  The page gives no stipend amount.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Reviewed 18 Nov 2026 · Source evidence recorded. Stipend/resources stated; amount and payment frequency are not established. Duration is separate from pay period. (pay)Not researched (location)Source evidence recorded (requirements, commitment, duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page has an application form. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Fellows receive a stipend and the resources they need. The page gives no amount. (pay)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no location for fellows. (location)Reviewed 25 Dec 2026 · Source evidence recorded. For researchers and engineers who want to contribute. (requirements)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Source evidence recorded. A few weeks to multiple months. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. A project proposal and a call. A short technical interview may follow, depending on the project. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Help build FrontierSWE](https://www.frontierswe.com/contribute)Proximal · Recorded 12 Oct 2026FrontierSWE Research Fellow · Proximal · Recorded 14 Oct 2026 · Source for application destination, requirements, commitment, duration, assessmentFrontierSWE Research Fellow: scoped pay review · proximal · Recorded 18 Nov 2026 · Source for pay · Specific fields reviewed · HTTP 200 · Only the named field was reviewed. No application, individual eligibility, work allocation or payment was tested; full-terms review was not renewed.Pay · You will be compensated through a stipend
+  - [Help build FrontierSWE](https://www.frontierswe.com/contribute)Proximal · Recorded 12 Oct 2026FrontierSWE Research Fellow · Proximal · Recorded 14 Oct 2026 · Earlier source for application destination, requirements, commitment, duration, assessmentFrontierSWE Research Fellow: scoped pay review · proximal · Recorded 18 Nov 2026 · Earlier source for pay · Specific fields reviewed · HTTP 200 · Only the named field was reviewed. No application, individual eligibility, work allocation or payment was tested; full-terms review was not renewed.Pay · You will be compensated through a stipendHelp build FrontierSWE · FrontierSWE · Recorded 25 Dec 2026 · Source for all terms
 
   [View role](https://www.frontierswe.com/contribute)
 

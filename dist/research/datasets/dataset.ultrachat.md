@@ -1,6 +1,6 @@
 ---
 title: "UltraChat"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "UltraChat uses separate ChatGPT Turbo APIs for generated user queries and assistant responses."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.ultrachat/"
 url: "https://sciencetostartup.com/research/datasets/dataset.ultrachat/"
 last-updated: "2026-11-10"

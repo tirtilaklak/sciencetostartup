@@ -1,9 +1,9 @@
 ---
 title: "AI data companies"
-description: "Profiles of 95 AI data companies, grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
+description: "Profiles of 131 AI data companies, 95 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
 canonical: "https://sciencetostartup.com/companies/"
 url: "https://sciencetostartup.com/companies/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # AI data companies
@@ -125,3 +125,42 @@ Choose a company to read its figures, reporting dates and original sources.
 
 - [AIXI Labs](https://sciencetostartup.com/company/aixi/). Studies the mathematics behind AI decision-making and ways to reduce AI risks.
 - [Laude Institute / Terminal-Bench](https://sciencetostartup.com/company/laude/). Funds public computing research and helps develop Terminal-Bench, which tests AI on practical computer tasks.
+
+## Companies with research findings only
+
+- [Alegion / SanctifAI data services](https://sciencetostartup.com/company/org.alegion/). Alegion’s official page describes Alegion as a division of SanctifAI.
+- [Aya Data](https://sciencetostartup.com/company/org.aya_data/). Aya Data’s homepage describes measuring inter-annotator agreement on every delivery.
+- [BasicAI](https://sciencetostartup.com/company/org.basicai/). BasicAI’s security page requires every employee to sign a confidentiality agreement that survives employment.
+- [Centific](https://sciencetostartup.com/company/org.centific/). OneForma describes conflict-resolution and consensus review workflows supported by automated labeling-error checks.
+- [Clickworker](https://sciencetostartup.com/company/org.clickworker/). The terms index distinguishes client/worker agreements and jurisdiction-specific Clickworker and LXT entities.
+- [CloudFactory](https://sciencetostartup.com/company/org.cloudfactory/). Reports delivering a first training dataset for an unnamed global AgTech company’s computer-vision model.
+- [Cogito Tech](https://sciencetostartup.com/company/org.cogito_tech/). Cogito offers customized annotation workflows with project-specific quality checks, labeling schemes and reviewer trees.
+- [Dataloop](https://sciencetostartup.com/company/org.dataloop/). Lists AI Annotation Assistant, Consensus, Honeypot and JavaScript validations as annotation automation features.
+- [Dataocean AI / Speechocean](https://sciencetostartup.com/company/org.speechocean/). The DOTS platform description offers automated pre-labeling, interactive assisted annotation, automated quality control and assisted quality inspection.
+- [DataPure](https://sciencetostartup.com/company/org.datapure/). Offers AI-plus-human validation of model-flagged edge cases, LLM output checking and custom data gathering.
+- [Datasaur](https://sciencetostartup.com/company/org.datasaur/). Datasaur’s terms limit customer-data processing to providing the service, with an additional deidentified or aggregate improvement-use permission for free-access subscriptions.
+- [Datatang](https://sciencetostartup.com/company/org.datatang/). The issuer describes crowdsourced multilingual, multidomain, multimodal collection, annotation, proofreading and QA through its data-factory SaaS.
+- [Deepen AI](https://sciencetostartup.com/company/org.deepen_ai/). Deepen describes batch sampling with inter-annotator agreement, in-tool correction routing and geometry/taxonomy/consistency validation.
+- [Defined.ai](https://sciencetostartup.com/company/org.defined_ai/). The robotics case describes standardized calibration/collection documentation and weekly delivery reports as quality controls.
+- [Encord](https://sciencetostartup.com/company/org.encord/). Describes role-based platform permissions restricting team members to the information needed for their role.
+- [FutureBeeAI](https://sciencetostartup.com/company/org.futurebeeai/). About describes NDAs, project anonymity, trained contributors and multilayer quality assurance.
+- [Globose Technology Solutions](https://sciencetostartup.com/company/org.globose_technology_solutions/). GTS describes explaining collection purposes and data use, secure processing, access controls and encrypted transfer/storage.
+- [HabileData](https://sciencetostartup.com/company/org.habiledata/). A case for an unnamed German construction-technology company describes manual annotation, validation of automated tags, client-portal delivery and a two-step quality check.
+- [Humans in the Loop](https://sciencetostartup.com/company/org.humans_in_the_loop/). Describes a two-hour annotation trial on sample data.
+- [isahit](https://sciencetostartup.com/company/org.isahit/). States each project has a dedicated delivery manager supporting the workforce daily.
+- [iSoftStone](https://sciencetostartup.com/company/org.isoftstone/). Lists search and advertising relevance as a managed service alongside in-person, remote and crowdsourced collection or labeling modes.
+- [Keymakr](https://sciencetostartup.com/company/org.keymakr/). Offers human-in-the-loop review for specialized AI through verified industry professionals.
+- [Kili Technology](https://sciencetostartup.com/company/org.kili_technology/). Kili’s quality product supports specialist agreement checks, honeypot scoring and reviewer corrections.
+- [Label Your Data](https://sciencetostartup.com/company/org.label_your_data/). Describes tailored QA workflows in which specialists review outputs for accuracy, consistency and alignment with client requirements.
+- [LXT](https://sciencetostartup.com/company/org.lxt/). Describes gold-task calibration, reviewer overlap scoring, audit sampling and performance tracking in its RLHF process.
+- [Mindy Support](https://sciencetostartup.com/company/org.mindy_support/). Mindy’s FAQ offers image, text, speech-recognition, video and 3D point-cloud annotation services.
+- [Nexdata](https://sciencetostartup.com/company/org.nexdata/). The paid agent-trajectory listing describes OpenClaw-generated trajectories for deep search, data analysis and industry research in JSONL.
+- [Objectways](https://sciencetostartup.com/company/org.objectways/). Describes client review of sample outputs and feedback before finalizing annotation guidelines.
+- [Shaip](https://sciencetostartup.com/company/org.shaip/). Says experts calibrate on 100–200 items and enter production only after meeting its agreement threshold.
+- [SunTec.AI](https://sciencetostartup.com/company/org.suntec_ai/). The service page describes human/automated tiered review, gold standards, inter-annotator agreement, consensus and project KPIs/SLAs.
+- [SuperAnnotate](https://sciencetostartup.com/company/org.superannotate/). SuperAnnotate’s Databricks case attributes creation of golden datasets for benchmarking LLM judges to their partnership.
+- [TagX](https://sciencetostartup.com/company/org.tagx/). Its privacy/data-ethics page restricts collection to public non-personal signals and excludes authenticated, paywalled, private and sensitive personal content.
+- [TELUS Digital](https://sciencetostartup.com/company/org.telus_digital/). The brochure offers crowd-sourced digital data collection, on-site moderated projects and complex field operations.
+- [Trupp Global](https://sciencetostartup.com/company/org.trupp_global/). A March 2026 company announcement reports a third-party VAPT of internal network infrastructure with remediation within the assessment scope.
+- [TrustScale / e2f](https://sciencetostartup.com/company/org.e2f/). Humanus advertises text, audio, image, video and 3D labeling to specification with batch quality review.
+- [Welocalize / Welo Data](https://sciencetostartup.com/company/org.welocalize/). Welocalize’s December 2023 case reports Welo Data rewrote unacceptable LLM outputs and graded model responses for an unnamed foundational-model developer.

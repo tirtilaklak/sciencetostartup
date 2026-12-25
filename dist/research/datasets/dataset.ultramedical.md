@@ -1,6 +1,6 @@
 ---
 title: "UltraMedical"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "UltraMedical authors acknowledge hallucinations/GPT-4 bias and describe verifying factual accuracy as future research."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.ultramedical/"
 url: "https://sciencetostartup.com/research/datasets/dataset.ultramedical/"
 last-updated: "2026-11-10"

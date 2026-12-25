@@ -1,6 +1,6 @@
 ---
 title: "CrowdAgent: Multi-Agent Managed Multi-Source Annotation System (ACL-Anthology-2025.emnlp-demos.72-captured-copy)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CrowdAgent (ACL-Anthology-2025.emnlp-demos.72-captured-copy): Table 1 reports CrowdAgent above the listed baselines on six multimodal classification…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2025.emnlp-demos.72.anthology-capture-20261110/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2025.emnlp-demos.72.anthology-capture-20261110/"
 last-updated: "2026-11-10"

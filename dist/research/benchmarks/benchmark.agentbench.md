@@ -1,6 +1,6 @@
 ---
 title: "AgentBench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AgentBench: For the Mind2Web browsing component, the reported primary metric is step success from element/action matching rather than whole-task success…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.agentbench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.agentbench/"
 last-updated: "2026-11-10"

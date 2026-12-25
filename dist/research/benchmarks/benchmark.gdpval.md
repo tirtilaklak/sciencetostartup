@@ -1,6 +1,6 @@
 ---
 title: "GDPval"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GDPval’s paper marks 12 of its 220 public tasks as ungradable because of automated-grader limitations and describes the experimental grader as a limited…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.gdpval/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.gdpval/"
 last-updated: "2026-11-12"

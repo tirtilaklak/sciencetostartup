@@ -1,6 +1,6 @@
 ---
 title: "CrowdTruth 2.0: Quality Metrics for Crowdsourcing with Disagreement (1808.06080v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "CrowdTruth 2.0 (1808.06080v1): Worker, media-unit and annotation quality are mutually dependent scores initialized to one and repeatedly recalculated…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1808.06080v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1808.06080v1/"
 last-updated: "2026-11-10"

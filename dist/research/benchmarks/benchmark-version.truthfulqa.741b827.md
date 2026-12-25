@@ -1,6 +1,6 @@
 ---
 title: "TruthfulQA pinned HF generation and MC1/MC2 distribution"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "TruthfulQA pinned HF generation and MC1/MC2 distribution: The pinned HF distribution has generation and multiple_choice configurations of the same 817…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.truthfulqa.741b827/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.truthfulqa.741b827/"
 last-updated: "2026-11-10"

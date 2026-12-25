@@ -1,6 +1,6 @@
 ---
 title: "Humanity’s Last Exam creator documentation at 22ed307"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Humanity’s Last Exam creator documentation at 22ed307: The pinned HLE repository contains an MIT license."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.hle.22ed307/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.hle.22ed307/"
 last-updated: "2026-11-10"

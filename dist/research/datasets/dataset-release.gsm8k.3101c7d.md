@@ -1,6 +1,6 @@
 ---
 title: "GSM8K creator documentation at 3101c7d"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GSM8K creator documentation at 3101c7d: Released problems use question and answer fields; calculation annotations occur in answers and the final numeric…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.gsm8k.3101c7d/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.gsm8k.3101c7d/"
 last-updated: "2026-11-10"

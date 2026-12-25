@@ -1,6 +1,6 @@
 ---
 title: "Experts Rise Where LLMs Disagree: Using Cross-Model Disagreement to Target Expert Effort in LLM Codebook Revision for Large-Scale Annotation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Experts Rise Where LLMs Disagree: The workflow computes normalized vote entropy from six LLM predictions and a vote-weighted mean per label to prioritize…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2609.26926/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2609.26926/"
 last-updated: "2026-11-10"

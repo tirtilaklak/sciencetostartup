@@ -1,6 +1,6 @@
 ---
 title: "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science (ACL-Q18-1041-published-2018)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The proposed Annotator Demographic field includes relevant training of annotators and guideline developers."
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.Q18-1041.version.ba3130005282/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.Q18-1041.version.ba3130005282/"
 last-updated: "2026-11-10"

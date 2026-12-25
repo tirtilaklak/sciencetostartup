@@ -1,6 +1,6 @@
 ---
 title: "JEEM: Vision-Language Understanding in Four Arabic Dialects (2503.21910v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: JEEM: Vision-Language Understanding in Four Arabic Dialects (2503.21910v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.21910v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.21910v1/"
 ---

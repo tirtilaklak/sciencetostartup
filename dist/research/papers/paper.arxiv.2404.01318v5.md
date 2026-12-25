@@ -1,6 +1,6 @@
 ---
 title: "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models (2404.01318v5)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "JailbreakBench (2404.01318v5): The JailbreakBench paper states that proper test-time-defense evaluation should use attacks adapted to the defense…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2404.01318v5/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2404.01318v5/"
 last-updated: "2026-11-10"

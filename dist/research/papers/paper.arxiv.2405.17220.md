@@ -1,6 +1,6 @@
 ---
 title: "RLAIF-V: Aligning MLLMs through Open-Source AI Feedback for Super GPT-4V Trustworthiness"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RLAIF-V generates candidate responses with the same model/distribution, decomposes factual response content into atomic claims, queries an open-source…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.17220/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2405.17220/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "Stanford Human Preferences (SHP)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Stanford Human Preferences (SHP): SHP uses naturally occurring human-written Reddit posts/comments and collectively inferred preference labels…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.shp/"
 url: "https://sciencetostartup.com/research/datasets/dataset.shp/"
 last-updated: "2026-11-10"

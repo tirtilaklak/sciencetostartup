@@ -1,6 +1,6 @@
 ---
 title: "HotpotQA"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HotpotQA creators ask MTurk workers to write questions requiring reasoning over introductions of two Wikipedia articles."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.hotpotqa/"
 url: "https://sciencetostartup.com/research/datasets/dataset.hotpotqa/"
 last-updated: "2026-11-10"

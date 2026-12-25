@@ -1,6 +1,6 @@
 ---
 title: "Original full SWE-bench as described in 2310.06770v3"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Original full SWE-bench as described in 2310.06770v3: Candidate task instances must include at least one test changing from fail before the reference…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.swebench.paper-2310.06770v3/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.swebench.paper-2310.06770v3/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.swebench.execution-filter](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.paperfull.swebench.execution-filter)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The pipeline also removes installation/runtime failures; tests come from the corresponding merged PR. This is execution-based benchmark filtering, not fresh human preference labels.
 
 Source records
@@ -64,7 +64,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.swebench.original-full-construction](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.paperfull.swebench.original-full-construction)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - This is the full benchmark described in the pinned paper. The 300-instance Lite subset, disjoint training corpus and later releases are separate artifacts.
 
 Source records
@@ -88,7 +88,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.swebench.python-scope](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.paperfull.swebench.python-scope)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - The authors propose future language/domain expansion and explicitly treat retrieval baselines as a starting point, not a constraint on future agent or tool methods.
 
 Source records
@@ -112,7 +112,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.swebench.regression-test-scoring](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.paperfull.swebench.regression-test-scoring)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Missing tests or non-pass statuses count as failures. Section 7 (p.10) warns test passing does not guarantee solution comprehensiveness, efficiency or readability.
 
 Source records

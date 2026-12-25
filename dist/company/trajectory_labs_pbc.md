@@ -3,14 +3,14 @@ title: "Trajectory Labs, PBC"
 description: "Trajectory Labs, PBC builds tests that look for harmful AI behavior. It also creates practice tasks for AI training."
 canonical: "https://sciencetostartup.com/company/trajectory_labs_pbc/"
 url: "https://sciencetostartup.com/company/trajectory_labs_pbc/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Trajectory Labs, PBC
 
 Builds tests that look for harmful AI behavior.
 
-[Website](https://www.trajectorylabs.com/)[Paid work 2](https://sciencetostartup.com/company/trajectory_labs_pbc/#work)
+[Website](https://www.trajectorylabs.com/)[Paid work](https://sciencetostartup.com/company/trajectory_labs_pbc/#work)
 
 Revenue**No confirmed revenue figure**In the reviewed public sources.
 
@@ -57,46 +57,13 @@ It also creates practice tasks for AI training.
 
 [Open risks and disputes in Explore](https://sciencetostartup.com/explore/#company/trajectory_labs_pbc/risks)
 
-**Paid work2 listings and networks**
+**Paid workNo confirmed listing**
 
 ## Paid work at Trajectory Labs, PBC
 
-Pay and availability may have changed. Check the current terms on the company’s website.
+No confirmed paid listing. Career pages and past records appear below.
 
 **Before you apply.** Never pay to get work. Use the employer’s official site or a form it links to. [How to spot a job scam](https://consumer.ftc.gov/articles/job-scams)
-
-### Named listings
-
-- **AI Cyber Red Teamer** Application access unconfirmedPay not listed. Where: Remote. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract workRemote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · Paid work test; rolling applications.
-
-  **Terms & sources**
-
-  Evaluate AI systems through adversarial cyber testing.
-
-  The employer’s description is readable. The linked application returned HTTP 403 in the review environment.
-
-  - Reviewed 22 Nov 2026 · Source evidence recorded. Readable role description links to the exact recorded application. Access to that step is unconfirmed. (application destination)Reviewed 14 Oct 2026 · Not stated in the reviewed source. No numeric rate was established in the recorded reviewed source. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and assessment)Not researched (commitment and duration)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Trajectory Labs · Recorded 12 Oct 2026[AI Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-red-teamer)Trajectory Labs · Recorded 12 Oct 2026[AI Cyber Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)Trajectory Labs · Description · Recorded 12 Oct 2026AI Cyber Red Teamer · Trajectory Labs, PBC · Recorded 14 Oct 2026 · Source for pay, location, requirements, assessment · Earlier source for application destinationOfficial role description · Trajectory Labs · Description · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[Application access unconfirmed](https://terminal.trajectorylabs.net/apply/ai-cyber-red-teamer)Trajectory Labs · Application checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication check · 22 Nov 2026 · HTTP 403 · Blocked · Linked application returned HTTP 403 with a provider denial during this check.
-
-  [Read role details](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)
-- **AI Red Teamer** Application access unconfirmedPay not listed. Where: Remote. Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Contract workRemote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · Paid work test; rolling applications.
-
-  **Terms & sources**
-
-  Find and document AI safety failures.
-
-  The employer’s description is readable. The linked application returned HTTP 403 in the review environment.
-
-  - Reviewed 22 Nov 2026 · Source evidence recorded. Readable role description links to the exact recorded application. Access to that step is unconfirmed. (application destination)Reviewed 14 Oct 2026 · Not stated in the reviewed source. No numeric rate was established in the recorded reviewed source. (pay)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements and assessment)Not researched (commitment and duration)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Trajectory Labs · Recorded 12 Oct 2026[AI Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-red-teamer)Trajectory Labs · Description · Recorded 12 Oct 2026AI Red Teamer · Trajectory Labs, PBC · Recorded 14 Oct 2026 · Source for pay, location, requirements, assessment · Earlier source for application destinationOfficial role description · Trajectory Labs · Description · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[AI Cyber Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)Trajectory Labs · Recorded 12 Oct 2026[Application access unconfirmed](https://terminal.trajectorylabs.net/apply/ai-red-teamer)Trajectory Labs · Application checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication check · 22 Nov 2026 · HTTP 403 · Blocked · Linked application returned HTTP 403 with a provider denial during this check.
-
-  [Read role details](https://www.trajectorylabs.com/careers/ai-red-teamer)
 
 ### Career pages
 
@@ -113,6 +80,39 @@ Pay and availability may have changed. Check the current terms on the company’
   - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Trajectory Labs · Recorded 12 Oct 2026[Core safety roles](https://www.trajectorylabs.com/#careers)Trajectory Labs, PBC · Recorded 14 Oct 2026 · Source for application destination, location, requirements, commitment
 
   [View career page](https://www.trajectorylabs.com/#careers)
+
+### Past and other records
+
+- **AI Cyber Red Teamer** Applications pausedWhere: Remote. Terms checked 25 Dec 2026Specific listing · Contract workRemote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow.
+
+  **Terms & sources**
+
+  Evaluate AI systems through adversarial cyber testing.
+
+  Trajectory Labs has paused applications for this role. You can join its waitlist from the role page.
+
+  - Reviewed 25 Dec 2026 · Source evidence recorded. Applications are paused. You can join a waitlist. (application destination)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no pay rate. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. The careers page says remote. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Successful jailbreaks of frontier models and self-directed work. (requirements)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow. (assessment)
+
+  Terms recorded · 12 Oct 2026
+
+  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Trajectory Labs · Recorded 12 Oct 2026[AI Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-red-teamer)Trajectory Labs · Recorded 12 Oct 2026[AI Cyber Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)Trajectory Labs · Description · Recorded 12 Oct 2026AI Cyber Red Teamer · Trajectory Labs, PBC · Recorded 14 Oct 2026 · Earlier source for application destination, pay, location, requirements, assessmentOfficial role description · Trajectory Labs · Description · URL checked 22 Nov 2026 · Earlier source for application destination · HTTP 200 · Specific fields reviewedAI Cyber Red Teamer (Contract) · Trajectory Labs · Description · Recorded 25 Dec 2026 · Source for all terms[Exact linked application](https://terminal.trajectorylabs.net/apply/ai-cyber-red-teamer)Trajectory Labs · Application checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[Trajectory Labs careers](https://www.trajectorylabs.com/careers)Trajectory Labs · Recorded 25 Dec 2026 · Source for location · Specific fields reviewed · HTTP 200
+
+  [Read role details](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)
+- **AI Red Teamer** Applications pausedWhere: Remote. Terms checked 25 Dec 2026Specific listing · Contract workRemote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow.
+
+  **Terms & sources**
+
+  Find and document AI safety failures.
+
+  Trajectory Labs has paused applications for this role. You can join its waitlist from the role page.
+
+  - Reviewed 25 Dec 2026 · Source evidence recorded. Applications are paused. You can join a waitlist. (application destination)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no pay rate. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. The careers page says remote. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Successful jailbreaks of frontier models and self-directed work. (requirements)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no weekly hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow. (assessment)
+
+  Terms recorded · 12 Oct 2026
+
+  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Trajectory Labs · Recorded 12 Oct 2026[AI Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-red-teamer)Trajectory Labs · Description · Recorded 12 Oct 2026AI Red Teamer · Trajectory Labs, PBC · Recorded 14 Oct 2026 · Earlier source for application destination, pay, location, requirements, assessmentOfficial role description · Trajectory Labs · Description · URL checked 22 Nov 2026 · Earlier source for application destination · HTTP 200 · Specific fields reviewedAI Red Teamer (Contract) · Trajectory Labs · Description · Recorded 25 Dec 2026 · Source for all terms[AI Cyber Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)Trajectory Labs · Recorded 12 Oct 2026[Exact linked application](https://terminal.trajectorylabs.net/apply/ai-red-teamer)Trajectory Labs · Application checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[Trajectory Labs careers](https://www.trajectorylabs.com/careers)Trajectory Labs · Recorded 25 Dec 2026 · Source for location · Specific fields reviewed · HTTP 200
+
+  [Read role details](https://www.trajectorylabs.com/careers/ai-red-teamer)
 
 **Sources & data15 sources**
 

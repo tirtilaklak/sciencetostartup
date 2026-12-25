@@ -1,6 +1,6 @@
 ---
 title: "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge (2603.04370v1)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: τ-Knowledge (2603.04370v1)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2603.04370v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2603.04370v1/"
 ---

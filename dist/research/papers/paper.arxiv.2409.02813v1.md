@@ -1,6 +1,6 @@
 ---
 title: "MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark (2409.02813v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MMMU-Pro (2409.02813v1): GPT-4o (0513) scores 51.9 overall, averaging 54.0 in ten-option standard form and 49.7 in vision form."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2409.02813v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2409.02813v1/"
 last-updated: "2026-11-10"

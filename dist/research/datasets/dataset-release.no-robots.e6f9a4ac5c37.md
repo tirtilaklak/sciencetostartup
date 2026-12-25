@@ -1,6 +1,6 @@
 ---
 title: "No Robots documentation snapshot HuggingFaceH4/no_robots @ e6f9a4ac5c37"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: No Robots leaves the annotation-process and annotator-identity sections as More Information Needed."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.no-robots.e6f9a4ac5c37/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.no-robots.e6f9a4ac5c37/"
 last-updated: "2026-11-10"

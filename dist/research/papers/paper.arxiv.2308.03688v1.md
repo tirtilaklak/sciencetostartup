@@ -1,6 +1,6 @@
 ---
 title: "AgentBench: Evaluating LLMs as Agents (arXiv 2308.03688v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AgentBench (arXiv 2308.03688v1): AgentBench's overall score averages heterogeneous task metrics after weighting each by the reciprocal of its mean across…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2308.03688v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2308.03688v1/"
 last-updated: "2026-11-10"

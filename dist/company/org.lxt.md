@@ -1,6 +1,6 @@
 ---
 title: "LXT"
-description: "Approved public research evidence and its qualifications."
+description: "LXT describes gold-task calibration, reviewer overlap scoring, audit sampling and performance tracking in its RLHF process."
 canonical: "https://sciencetostartup.com/company/org.lxt/"
 url: "https://sciencetostartup.com/company/org.lxt/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Describes gold-task calibration, reviewer overlap scoring, audit sampling and pe
 
 [Read finding](https://sciencetostartup.com/company/org.lxt/#assertion-candidate.cohort2.lxt.calibration-qa)
 
-6 approved findings · 6 source records
+6 approved findings · 3 sources
 
 [Website](https://www.lxt.ai/)
 
@@ -94,24 +94,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.lxt.calibration-qa](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort2.lxt.calibration-qa)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://sciencetostartup.com/research/data/sources/f/#source-cohort2.source.lxt.rlhf.5531131006.09b71bc6) Locator: Captured extracted text lines 55-59; RLHF project process / calibration and monitoring
+- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://www.lxt.ai/services/rlhf-services/) LXT · Checked 9 Nov 2026
 
   > gold tasks and test runs
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort2.lxt.calibration-qa)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -123,25 +114,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.lxt.llm-delivery](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.lxt.llm-delivery)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Client/model identity and public dataset release remain unspecified. These tasks do not establish that LXT trained the client’s model itself.
 
-Source records
+Sources
 
-- [Enhancing foundational Large Language Models for a global technology leader | High-Quality AI Data to Power Innovation | LXT](https://sciencetostartup.com/research/data/sources/4/#source-cohort2.source.lxt.delivery.025ec7bf49.1548d237) Locator: Captured extracted text lines 23-38; Solution / contributor task stages
+- [Enhancing foundational Large Language Models for a global technology leader | High-Quality AI Data to Power Innovation | LXT](https://www.lxt.ai/case-studies/enhancing-foundational-large-language-models-for-a-global-technology-leader/) LXT · Checked 9 Nov 2026
 
   > contributors ranked multiple model responses
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.lxt.llm-delivery)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -153,25 +135,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.lxt.processor-scope](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.lxt.processor-scope)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - The policy’s effective date is 19 April 2020; a newer update date is not stated. This is a captured current page, not proof of current legal compliance.
 
-Source records
+Sources
 
-- [Privacy Policy: High-Quality AI Data | LXT](https://sciencetostartup.com/research/data/sources/5/#source-cohort2.source.lxt.privacy.759ca77e49.a63c3e0e) Locator: Captured extracted text lines 13-15; Controller and processor roles / client Files
+- [Privacy Policy: High-Quality AI Data | LXT](https://www.lxt.ai/privacy-policy) LXT · Checked 9 Nov 2026
 
   > instructions provided by the respective client
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort2.lxt.processor-scope)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -207,25 +180,16 @@ one week
 
 4,000
 
-Permanent record ID: [candidate.cohort2.lxt.project-onboarding](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort2.lxt.project-onboarding)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - This is historical project recruitment/onboarding, not a current paid-active workforce, paid assignments, or a calendar-defined reporting period.
 
-Source records
+Sources
 
-- [Enhancing foundational Large Language Models for a global technology leader | High-Quality AI Data to Power Innovation | LXT](https://sciencetostartup.com/research/data/sources/c/#source-cohort2.source.lxt.delivery.e5f906fb02.7465c859) Locator: Captured extracted text lines 39-40; Results / project onboarding
+- [Enhancing foundational Large Language Models for a global technology leader | High-Quality AI Data to Power Innovation | LXT](https://www.lxt.ai/case-studies/enhancing-foundational-large-language-models-for-a-global-technology-leader/) LXT · Checked 9 Nov 2026
 
   > qualifying and onboarding 4000 contributors
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.cohort2.lxt.project-onboarding)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -237,24 +201,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.lxt.rlhf-offering](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort2.lxt.rlhf-offering)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://sciencetostartup.com/research/data/sources/f/#source-cohort2.source.lxt.rlhf.81655030bb.0ff52668) Locator: Captured extracted text lines 25-38; RLHF service task types
+- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://www.lxt.ai/services/rlhf-services/) LXT · Checked 9 Nov 2026
 
   > Pairwise output ranking
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort2.lxt.rlhf-offering)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -266,33 +221,21 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.lxt.security-options](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort2.lxt.security-options)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - This is provider-reported security practice; independent certificate/report scope and deployment for the named case were not inspected.
 
-Source records
+Sources
 
-- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://sciencetostartup.com/research/data/sources/8/#source-cohort2.source.lxt.rlhf.1c52ed741b.92d74419) Locator: Captured extracted text lines 62-67; Secure services / access and delivery options
+- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://www.lxt.ai/services/rlhf-services/) LXT · Checked 9 Nov 2026
 
   > mutual NDAs with role-based access
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/f/#assertion-candidate.cohort2.lxt.security-options)
 
 **Sources**
 
 ## Connected evidence
 
-- [Enhancing foundational Large Language Models for a global technology leader | High-Quality AI Data to Power Innovation | LXT](https://sciencetostartup.com/research/data/sources/4/#source-cohort2.source.lxt.delivery.025ec7bf49.1548d237)
-- [Enhancing foundational Large Language Models for a global technology leader | High-Quality AI Data to Power Innovation | LXT](https://sciencetostartup.com/research/data/sources/c/#source-cohort2.source.lxt.delivery.e5f906fb02.7465c859)
-- [Privacy Policy: High-Quality AI Data | LXT](https://sciencetostartup.com/research/data/sources/5/#source-cohort2.source.lxt.privacy.759ca77e49.a63c3e0e)
-- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://sciencetostartup.com/research/data/sources/8/#source-cohort2.source.lxt.rlhf.1c52ed741b.92d74419)
-- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://sciencetostartup.com/research/data/sources/f/#source-cohort2.source.lxt.rlhf.5531131006.09b71bc6)
-- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://sciencetostartup.com/research/data/sources/f/#source-cohort2.source.lxt.rlhf.81655030bb.0ff52668)
+- [Enhancing foundational Large Language Models for a global technology leader | High-Quality AI Data to Power Innovation | LXT](https://www.lxt.ai/case-studies/enhancing-foundational-large-language-models-for-a-global-technology-leader/) LXT · Checked 9 Nov 2026
+- [Privacy Policy: High-Quality AI Data | LXT](https://www.lxt.ai/privacy-policy) LXT · Checked 9 Nov 2026
+- [RLHF Services for AI: Scalable Human Feedback for Alignment](https://www.lxt.ai/services/rlhf-services/) LXT · Checked 9 Nov 2026

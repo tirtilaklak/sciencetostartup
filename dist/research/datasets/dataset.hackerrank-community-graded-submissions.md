@@ -1,6 +1,6 @@
 ---
 title: "hackerrank-community-graded-submissions"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "hackerrank-community-graded-submissions: HackerRank describes each community submission as linked to a problem statement, constraints, reference…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.hackerrank-community-graded-submissions/"
 url: "https://sciencetostartup.com/research/datasets/dataset.hackerrank-community-graded-submissions/"
 last-updated: "2026-11-12"

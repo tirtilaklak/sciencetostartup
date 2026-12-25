@@ -1,6 +1,6 @@
 ---
 title: "swe-marathon"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "swe-marathon: The SWE-Marathon creator README declares Apache 2.0 but describes its roughly 800 GB trajectory bucket as public while also asking users…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.swe-marathon/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.swe-marathon/"
 last-updated: "2026-11-12"

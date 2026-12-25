@@ -1,6 +1,6 @@
 ---
 title: "Consent in Crisis: The Rapid Decline of the AI Data Commons (2407.14933v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Consent in Crisis: The Rapid Decline of the AI Data Commons (2407.14933v1): The audited corpus sources are C4, RefinedWeb and Dolma."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.14933v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.14933v1/"
 last-updated: "2026-11-10"

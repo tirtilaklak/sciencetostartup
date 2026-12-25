@@ -1,6 +1,6 @@
 ---
 title: "Daily scan"
-description: "12 sourced selections for 21 Dec 2026: RLHF, data, evaluation and AI company news. Original source dates and limits retained."
+description: "Research and company news on AI training, linked to the original sources. The latest Daily scan is dated 21 Dec 2026."
 canonical: "https://sciencetostartup.com/daily/"
 url: "https://sciencetostartup.com/daily/"
 last-updated: "2026-12-21"
@@ -13,6 +13,8 @@ last-updated: "2026-12-21"
 
 
 Research and company news on AI training.
+
+The next scan date isn’t set. New scans are on hold until we fix our publishing tool.
 
 [Previous snapshot · 20 Dec 2026](https://sciencetostartup.com/daily/2026-12-20/)
 

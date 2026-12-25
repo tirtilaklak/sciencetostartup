@@ -1,6 +1,6 @@
 ---
 title: "elorian sciencevision"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "elorian sciencevision: ScienceVision compares native-file source access, source access plus MCP inspection tools, and a fixed six-rendered-view control…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.sciencevision/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.sciencevision/"
 last-updated: "2026-11-12"

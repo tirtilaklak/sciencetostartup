@@ -25,26 +25,16 @@ From [Infosys BPM on Wikipedia](https://en.wikipedia.org/wiki/Infosys_BPM) by [W
 - Human-in-the-loop training-data annotation [\[1\]](https://www.infosysbpm.com/services/annotation-services-for-ai-ml.html)
 - Training and evaluation datasets [\[1\]](https://www.infosysbpm.com/services/annotation-services-for-ai-ml.html)
 
-**Current source receipts**
+**Official sources**
 
 1. [Data Annotation Services for AI & ML | Infosys BPM](https://www.infosysbpm.com/services/annotation-services-for-ai-ml.html)
 
-   Scale your models with a dedicated annotation service; annotation capabilities. Retained literal web-tool excerpt.
-
-   Observed 17 Nov 2026
-
-   `SHA-256 40408bd182cd5f14c06a066813b005e2cf85a4676de7452dfa2f720b868620f8`
+   Infosys BPM · Checked 17 Nov 2026
 2. [The History of Infosys BPM: Milestones and Achievements](https://www.infosysbpm.com/about/history.html)
 
-   Our story; 2017, 2006, 2002 timeline. Retained literal web-tool excerpt.
+   Infosys BPM · Checked 17 Nov 2026
 
-   Observed 17 Nov 2026
-
-   `SHA-256 6a36ce9d20432639535e9efe96cd019165b5e9c317dd433f50f41259173dd01b`
-
-Wikipedia revision 2026-11-02T11:43:33Z · Observed 17 Nov 2026
-
-`SHA-256 2ed85a4cc3a86f9be3461feb6f323624bdfe7a1c831d0ac23802181042cb9ba0`
+Wikipedia revision of 2 Nov 2026 · Checked 17 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

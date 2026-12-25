@@ -1,6 +1,6 @@
 ---
 title: "Human Feedback is not Gold Standard"
-description: "Approved metadata. Evidence, source metadata, review status, and limitations."
+description: "Human Feedback is not Gold Standard: A researcher-authored Prolific case identifies Prolific as participant provider for the Hosking/Cohere…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2309.16349/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2309.16349/"
 last-updated: "2026-11-09"

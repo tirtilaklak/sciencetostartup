@@ -3,7 +3,7 @@ title: "Datacurve"
 description: "Datacurve recruits experienced developers to create coding data and test AI coding tools."
 canonical: "https://sciencetostartup.com/company/datacurve/"
 url: "https://sciencetostartup.com/company/datacurve/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Datacurve
@@ -71,19 +71,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Shipd contributor signup**Pay: Per approved submission. Where: Global network · country rules vary. Page checked 14 Oct 2026Payment requires approvalExpert network or program · Contribution bountyNo public minimum verifiedAt least 18, legal capacity to contract, and one active account; project access depends on skills and invitation.
+- **Shipd contributor signup**Pay: Per approved submission. Where: Global network · country rules vary. Terms checked 25 Dec 2026Payment requires approvalExpert network or program · Contribution bountyAt least 18, legal capacity to contract, and one active account; project access depends on skills and invitation. · Shipd may check your identity before it pays.
 
   **Terms & sources**
 
   Complete technical bounty projects through Shipd.
 
-  Project access and acceptance govern earnings; no general hourly rate is established.
+  Shipd posts its rates on the platform or sends them to you. For each project, it invites top contributors to join.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Source evidence recorded (pay, requirements and duration)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (commitment and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. Sign-up is open. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Shipd pays for each approved submission at the rate it posts or sends you. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Open to people in many countries. US sanctions rules exclude some. (location)Reviewed 25 Dec 2026 · Source evidence recorded. At least 18, with one active account. (requirements)Reviewed 25 Dec 2026 · Not stated in the reviewed source. Shipd’s pages give no minimum hours. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. Shipd’s pages give no minimum length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. Shipd may check your identity before it pays. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Shipd Privacy Policy](https://router.shipd.ai/privacy)Datacurve AI, Inc. · Published 1 Jun 2026 · Recorded 12 Oct 2026[Strategic Project Lead: Growth & Operations](https://jobs.ashbyhq.com/datacurve/ce95a1ce-957e-4482-805e-964c4690ba9a)Unavailable 22 Nov 2026Datacurve · Recorded 12 Oct 2026[Shipd contributor signup](https://shipd.ai/sign-up)Datacurve · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, duration[Shipd contributor signup](https://shipd.ai/terms)Datacurve · Recorded 14 Oct 2026[Shipd contributor signup](https://shipd.ai/)Datacurve · Recorded 14 Oct 2026
+  - [Shipd Privacy Policy](https://router.shipd.ai/privacy)Datacurve AI, Inc. · Published 1 Jun 2026 · Recorded 12 Oct 2026[Strategic Project Lead: Growth & Operations](https://jobs.ashbyhq.com/datacurve/ce95a1ce-957e-4482-805e-964c4690ba9a)Unavailable 22 Nov 2026Datacurve · Recorded 12 Oct 2026[Shipd contributor signup](https://shipd.ai/sign-up)Datacurve · Recorded 14 Oct 2026 · Earlier source for application destination, pay, location, requirements, durationShipd contributor signup · Datacurve · Recorded 25 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200[Shipd contributor signup](https://shipd.ai/terms)Datacurve · Recorded 14 Oct 2026Shipd contributor terms · Datacurve · Recorded 25 Dec 2026 · Source for all terms[Shipd contributor signup](https://shipd.ai/)Datacurve · Recorded 14 Oct 2026Shipd contributor signup · Datacurve · Recorded 25 Dec 2026 · Source for location · Specific fields reviewed · HTTP 200
 
   [View program](https://shipd.ai/sign-up)
 

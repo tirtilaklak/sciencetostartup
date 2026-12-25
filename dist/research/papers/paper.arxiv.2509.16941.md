@@ -1,6 +1,6 @@
 ---
 title: "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWE-Bench Pro: Human augmentation adds task requirements grounded in original sources and gold-patch/test expectations."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2509.16941/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2509.16941/"
 last-updated: "2026-11-10"

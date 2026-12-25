@@ -1,6 +1,6 @@
 ---
 title: "U-MATH"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "U-MATH: The pinned Toloka U-MATH creator card states that all U-MATH dataset contents are available under the MIT license."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.u-math/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.u-math/"
 last-updated: "2026-11-12"

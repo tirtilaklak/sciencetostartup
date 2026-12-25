@@ -1,6 +1,6 @@
 ---
 title: "MedInstruct"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MedInstruct describes 52,000 synthetic instruction/response pairs and a separate set of 217 clinical free-form evaluation tasks."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.medinstruct/"
 url: "https://sciencetostartup.com/research/datasets/dataset.medinstruct/"
 last-updated: "2026-11-10"

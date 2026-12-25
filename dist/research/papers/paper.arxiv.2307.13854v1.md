@@ -1,6 +1,6 @@
 ---
 title: "WebArena: A Realistic Web Environment for Building Autonomous Agents (arXiv 2307.13854v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WebArena (arXiv 2307.13854v1): Information-seeking evaluation uses exact-match, required-key-concept and GPT-3.5-turbo-0613 fuzzy-match functions…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.13854v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.13854v1/"
 last-updated: "2026-11-10"

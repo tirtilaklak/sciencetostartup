@@ -1,6 +1,6 @@
 ---
 title: "Magpie"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Magpie generates queries and responses from aligned LLM pre-query templates without seed questions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.magpie/"
 url: "https://sciencetostartup.com/research/datasets/dataset.magpie/"
 last-updated: "2026-11-11"

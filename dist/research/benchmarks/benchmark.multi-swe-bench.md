@@ -1,6 +1,6 @@
 ---
 title: "Multi-SWE-bench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Multi-SWE-bench: The Multi-SWE-bench paper reports 68 outsourced annotators screened for at least two years of target-language experience and a relevant…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.multi-swe-bench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.multi-swe-bench/"
 last-updated: "2026-11-12"

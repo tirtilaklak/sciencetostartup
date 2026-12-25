@@ -1,6 +1,6 @@
 ---
 title: "Evaluating Large Language Models Trained on Code"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Evaluating Large Language Models Trained on Code: The paper finds overlapping BLEU-score distributions for unit-test-correct and incorrect HumanEval…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.03374/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.03374/"
 last-updated: "2026-11-10"

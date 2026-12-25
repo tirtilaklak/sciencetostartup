@@ -1,6 +1,6 @@
 ---
 title: "Clickworker"
-description: "Approved public research evidence and its qualifications."
+description: "Clickworker: The terms index distinguishes client/worker agreements and jurisdiction-specific Clickworker and LXT entities."
 canonical: "https://sciencetostartup.com/company/org.clickworker/"
 url: "https://sciencetostartup.com/company/org.clickworker/"
 last-updated: "2026-11-10"
@@ -8,7 +8,7 @@ last-updated: "2026-11-10"
 
 # Clickworker
 
-5 approved findings · 6 source records
+5 approved findings · 5 sources
 
 [Website](https://www.clickworker.com/)
 
@@ -64,132 +64,86 @@ Approved evidence · As of 10 Nov 2026
 
 [Clickworker](https://sciencetostartup.com/company/org.clickworker/) · access terms: The terms index distinguishes client/worker agreements and jurisdiction-specific Clickworker and LXT entities.
 
-Permanent record ID: [candidate.mandatory14.clickworker.contract-entity-boundary](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory14.clickworker.contract-entity-boundary)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Linked individual agreements were not inspected; no ownership, reuse, consent or downstream training rights grant is inferred from this index.
 
-Source records
+Sources
 
-- [Terms & Privacy Policy at clickworker.com](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.clickworker.contract-entity-boundary) Locator: cc02e4448819e418.txt:L40-L57; complete paragraph/table context in private extraction manifest
+- [Terms & Privacy Policy at clickworker.com](https://www.clickworker.com/terms-privacy-policy/) Clickworker · Checked 10 Nov 2026
 
   > contractual relationship
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory14.clickworker.contract-entity-boundary)
 
 Approved evidence · As of 10 Nov 2026
 
 [Clickworker](https://sciencetostartup.com/company/org.clickworker/) · has capability: Clickworker offers custom image, video, audio and text training datasets with human labeling, annotation and validation in cooperation with LXT.
 
-Permanent record ID: [candidate.mandatory14.clickworker.custom-human-training-data](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory14.clickworker.custom-human-training-data)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Provider capability, not independently audited model effectiveness or a particular lab contribution.
 
-Source records
+Sources
 
-- [Data Services by clickworker](https://sciencetostartup.com/research/data/sources/7/#source-mandatory14.source.clickworker.custom-human-training-data) Locator: org.clickworker.seed.txt:L47-L60; complete paragraph/table context in private extraction manifest
+- [Data Services by clickworker](https://www.clickworker.com/) Clickworker · Checked 9 Nov 2026
 
   > human-powered labeling
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory14.clickworker.custom-human-training-data)
 
 Approved evidence · As of 10 Nov 2026
 
 [Clickworker](https://sciencetostartup.com/company/org.clickworker/) · has capability: The crowd page describes registered freelance users paid a fixed fee for completed jobs, with profile filtering, general tests and project tests/training.
 
-Permanent record ID: [candidate.mandatory14.clickworker.freelance-pool-recruitment](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory14.clickworker.freelance-pool-recruitment)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - This is registered-pool and process evidence. Eight-million versus ten-million page figures are retained as a source discrepancy, not active people or employees.
 
-Source records
+Sources
 
-- [Our Clickworker community - Information about the crowd](https://sciencetostartup.com/research/data/sources/4/#source-mandatory14.source.clickworker.freelance-pool-recruitment) Locator: 9410040685fe7b12.txt:L40-L62; complete paragraph/table context in private extraction manifest
+- [Our Clickworker community - Information about the crowd](https://www.clickworker.com/clickworker-crowd/) Clickworker · Checked 10 Nov 2026
 
   > registered Clickworkers
-- [About clickworker - Your Data and Content Provider](https://sciencetostartup.com/research/data/sources/c/#source-mandatory14.source.clickworker.freelance-pool-recruitment.context1) Locator: 8f8a99f7562f6566.txt:L40-L47; complete paragraph/table context in private extraction manifest
+- [About clickworker - Your Data and Content Provider](https://www.clickworker.com/about-us/) Clickworker · Checked 10 Nov 2026
 
   > over ten million Clickworkers
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory14.clickworker.freelance-pool-recruitment)
 
 Approved evidence · As of 10 Nov 2026
 
 [Clickworker](https://sciencetostartup.com/company/org.clickworker/) · documents: Clickworker explicitly identifies itself as a subsidiary of LXT.ai and member of the LXT Group.
 
-Permanent record ID: [candidate.mandatory14.clickworker.lxt-brand-group](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory14.clickworker.lxt-brand-group)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - LXT already qualifies in the pinned supplier roster. Retain the Clickworker identity without adding an independent supplier-group count.
 
-Source records
+Sources
 
-- [About clickworker - Your Data and Content Provider](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.clickworker.lxt-brand-group) Locator: 8f8a99f7562f6566.txt:L40-L48; complete paragraph/table context in private extraction manifest
+- [About clickworker - Your Data and Content Provider](https://www.clickworker.com/about-us/) Clickworker · Checked 10 Nov 2026
 
   > A subsidiary of LXT.ai
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory14.clickworker.lxt-brand-group)
 
 Approved evidence · As of 10 Nov 2026
 
 [Clickworker](https://sciencetostartup.com/company/org.clickworker/) · documents: A first-party case describes crowd-submitted photo/video sets for an unnamed international software buyer, checked by the quality team and transferred by API.
 
-Permanent record ID: [candidate.mandatory14.clickworker.photo-case-delivery](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory14.clickworker.photo-case-delivery)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Buyer is anonymous. Submission eligibility, actual contributors and delivered items are distinct; no current volume or face-recognition accuracy is independently validated.
 
-Source records
+Sources
 
-- [Photo Data Sets - Online - Face recognition - Training](https://sciencetostartup.com/research/data/sources/4/#source-mandatory14.source.clickworker.photo-case-delivery) Locator: 2718c045bd5f3cf9.txt:L54-L59; complete paragraph/table context in private extraction manifest
+- [Photo Data Sets - Online - Face recognition - Training](https://www.clickworker.com/case-studies/photo-data-sets-face-recognition-training/) Clickworker · Checked 10 Nov 2026
 
   > transferred to the customer
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory14.clickworker.photo-case-delivery)
 
 **Sources**
 
 ## Connected evidence
 
-- [Terms & Privacy Policy at clickworker.com](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.clickworker.contract-entity-boundary)
-- [Data Services by clickworker](https://sciencetostartup.com/research/data/sources/7/#source-mandatory14.source.clickworker.custom-human-training-data)
-- [Our Clickworker community - Information about the crowd](https://sciencetostartup.com/research/data/sources/4/#source-mandatory14.source.clickworker.freelance-pool-recruitment)
-- [About clickworker - Your Data and Content Provider](https://sciencetostartup.com/research/data/sources/c/#source-mandatory14.source.clickworker.freelance-pool-recruitment.context1)
-- [About clickworker - Your Data and Content Provider](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.clickworker.lxt-brand-group)
-- [Photo Data Sets - Online - Face recognition - Training](https://sciencetostartup.com/research/data/sources/4/#source-mandatory14.source.clickworker.photo-case-delivery)
+- [Terms & Privacy Policy at clickworker.com](https://www.clickworker.com/terms-privacy-policy/) Clickworker · Checked 10 Nov 2026
+- [Data Services by clickworker](https://www.clickworker.com/) Clickworker · Checked 9 Nov 2026
+- [Our Clickworker community - Information about the crowd](https://www.clickworker.com/clickworker-crowd/) Clickworker · Checked 10 Nov 2026
+- [About clickworker - Your Data and Content Provider](https://www.clickworker.com/about-us/) Clickworker · Checked 10 Nov 2026
+- [Photo Data Sets - Online - Face recognition - Training](https://www.clickworker.com/case-studies/photo-data-sets-face-recognition-training/) Clickworker · Checked 10 Nov 2026

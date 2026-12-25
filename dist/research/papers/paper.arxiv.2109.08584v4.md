@@ -1,6 +1,6 @@
 ---
 title: "Learning from Crowds with Crowd-Kit (2109.08584v4)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Learning from Crowds with Crowd-Kit (2109.08584v4)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2109.08584v4/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2109.08584v4/"
 ---

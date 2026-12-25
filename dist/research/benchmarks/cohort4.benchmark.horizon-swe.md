@@ -1,6 +1,6 @@
 ---
 title: "Polymath Horizon-SWE"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Polymath Horizon-SWE: The creator distinguishes Horizon-SWE-PF (pass/fail), requiring complete feature and deployment checks, from Horizon-SWE-PC…"
 canonical: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.horizon-swe/"
 url: "https://sciencetostartup.com/research/benchmarks/cohort4.benchmark.horizon-swe/"
 last-updated: "2026-11-10"
@@ -40,7 +40,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.horizon-swe.two-score-views](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.cohort4.benchmark.horizon-swe.two-score-views)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The weighted partial-credit score and strict solved rate are different views of one family; LLM engineering-quality judgment is excluded from the strict solved metric.
 
 Source records
@@ -67,7 +67,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.cohort4.benchmark.horizon-swe.verification-boundary](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.mandatory19.cohort4.benchmark.horizon-swe.verification-boundary)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Only the complete creator article was read. Task payloads, judge calibration, licensing and independent production effects are not established in that inspected scope.
 
 Source records
@@ -91,7 +91,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.revision001.horizon-swe.running-application](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory19.revision001.horizon-swe.running-application)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Repository human commit counts describe code history, not worker headcount or task/example counts; synthetic traffic does not become naturally observed user data.
 
 Source records

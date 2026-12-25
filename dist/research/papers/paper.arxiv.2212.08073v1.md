@@ -1,6 +1,6 @@
 ---
 title: "Constitutional AI: Harmlessness from AI Feedback (arXiv 2212.08073v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Constitutional AI (arXiv 2212.08073v1): For the current comparison tests, workers were instructed to prefer nuanced, transparent and thoughtful responses…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.08073v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.08073v1/"
 last-updated: "2026-11-10"

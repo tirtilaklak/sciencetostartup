@@ -1,6 +1,6 @@
 ---
 title: "MedInstruct documentation snapshot XZhang97666/AlpaCare @ b469c41bcd7d"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The AlpaCare repository schema names text-davinci-003 for output, while its response-generation section names GPT-3.5-turbo."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.medinstruct.b469c41bcd7d/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.medinstruct.b469c41bcd7d/"
 last-updated: "2026-11-10"

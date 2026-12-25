@@ -1,6 +1,6 @@
 ---
 title: "ImageRewardDB documentation-bound manifestation @ c493721e19e296eb"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: All ImageRewardDB images are collected from DiffusionDB and grouped by their shared prompt."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.image-reward-db.docs-013d35bddc48/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.image-reward-db.docs-013d35bddc48/"
 last-updated: "2026-11-11"

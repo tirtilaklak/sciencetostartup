@@ -1,6 +1,6 @@
 ---
 title: "Gauntlet"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Gauntlet: Refresh describes Gauntlet 4K-RLVR as a curated 4,000-task subset of Gauntlet packaged with prompts, tests and preconfigured Docker…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.refresh.gauntlet/"
 url: "https://sciencetostartup.com/research/datasets/dataset.refresh.gauntlet/"
 last-updated: "2026-11-12"

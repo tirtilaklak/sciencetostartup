@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer3-Preference Multilingual annotator sourcing and management (2505.11475v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer3-Preference Multilingual annotator sourcing and management (2505.11475v2): The company Translated recruited people for this workflow."
 canonical: "https://sciencetostartup.com/research/workflows/workflow.helpsteer3.preference-multilingual.2505.11475v2/"
 url: "https://sciencetostartup.com/research/workflows/workflow.helpsteer3.preference-multilingual.2505.11475v2/"
 last-updated: "2026-11-10"
@@ -36,7 +36,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.helpsteer3.translated-subset-recruitment](https://sciencetostartup.com/research/data/assertions/9/#assertion-candidate.paperfull.helpsteer3.translated-subset-recruitment)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - Translated is explicitly named for sourcing and management of annotators for the Multilingual subset only in this Preference release.
 - This stage-specific assertion does not establish translation of prompts, response generation, all-family delivery, contractual terms or causal vendor-level performance.
 

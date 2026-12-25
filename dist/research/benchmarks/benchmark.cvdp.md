@@ -1,6 +1,6 @@
 ---
 title: "Comprehensive Verilog Design Problems (CVDP)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Comprehensive Verilog Design Problems (CVDP): The pinned dataset license distinguishes non-code material under CC BY 4.0 from original code under Apache…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.cvdp/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.cvdp/"
 last-updated: "2026-11-12"

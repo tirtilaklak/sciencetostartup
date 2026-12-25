@@ -1,6 +1,6 @@
 ---
 title: "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SkillsBench: The authors say observed skill gains may partly reflect added context and call for length-matched controls."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.12670/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2602.12670/"
 last-updated: "2026-11-10"

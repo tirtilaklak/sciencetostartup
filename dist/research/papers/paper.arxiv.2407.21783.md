@@ -1,6 +1,6 @@
 ---
 title: "The Llama 3 Herd of Models"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Llama 3 Herd of Models: The Llama 3 DPO recipe masks header and termination tokens from both chosen and rejected response losses to stabilize training."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.21783/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.21783/"
 last-updated: "2026-11-10"

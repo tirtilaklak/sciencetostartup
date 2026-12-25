@@ -1,6 +1,6 @@
 ---
 title: "Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Aya Dataset: The source’s Aya Dataset table reports 204,114 prompt/completion instances, comprising 138,844 original annotations and 65,270…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.06619/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.06619/"
 last-updated: "2026-11-10"

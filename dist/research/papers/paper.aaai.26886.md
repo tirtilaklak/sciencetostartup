@@ -1,6 +1,6 @@
 ---
 title: "Data Labeling for Machine Learning Engineers: Project-Based Curriculum and Data-Centric Competitions"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Data Labeling for Machine Learning Engineers: The course requires programming and ML/deep-learning preparation; confidential business algorithms…"
 canonical: "https://sciencetostartup.com/research/papers/paper.aaai.26886/"
 url: "https://sciencetostartup.com/research/papers/paper.aaai.26886/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.aaai.26886
 Permanent record ID: [mandatory1.claim.aaai.26886.limitation](https://sciencetostartup.com/research/data/assertions/7/#assertion-mandatory1.claim.aaai.26886.limitation)
 
 - Applies to the pinned primary version AAAI-37-13-26886-26658-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.aaai.26886
 Permanent record ID: [mandatory1.claim.aaai.26886.method](https://sciencetostartup.com/research/data/assertions/5/#assertion-mandatory1.claim.aaai.26886.method)
 
 - Applies to the pinned primary version AAAI-37-13-26886-26658-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.aaai.26886
 Permanent record ID: [mandatory1.claim.aaai.26886.provenance](https://sciencetostartup.com/research/data/assertions/5/#assertion-mandatory1.claim.aaai.26886.provenance)
 
 - Applies to the pinned primary version AAAI-37-13-26886-26658-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.aaai.26886
 Permanent record ID: [mandatory1.claim.aaai.26886.result](https://sciencetostartup.com/research/data/assertions/3/#assertion-mandatory1.claim.aaai.26886.result)
 
 - Applies to the pinned primary version AAAI-37-13-26886-26658-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

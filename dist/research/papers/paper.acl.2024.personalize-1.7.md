@@ -1,6 +1,6 @@
 ---
 title: "LLMs Simulate Big5 Personality Traits: Further Evidence"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "LLMs Simulate Big5 Personality Traits: The authors call the study a particular empirical case study, say generalization is difficult…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2024.personalize-1.7/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2024.personalize-1.7/"
 last-updated: "2026-11-10"
@@ -63,7 +63,7 @@ paper.acl.2024.personalize-1.7
 Permanent record ID: [mandatory1.claim.acl.2024.personalize-1.7.limitation](https://sciencetostartup.com/research/data/assertions/0/#assertion-mandatory1.claim.acl.2024.personalize-1.7.limitation)
 
 - Applies to the pinned primary version ACL-Anthology-2024.personalize-1.7-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -105,7 +105,7 @@ paper.acl.2024.personalize-1.7
 Permanent record ID: [mandatory1.claim.acl.2024.personalize-1.7.method](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.acl.2024.personalize-1.7.method)
 
 - Applies to the pinned primary version ACL-Anthology-2024.personalize-1.7-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -147,7 +147,7 @@ paper.acl.2024.personalize-1.7
 Permanent record ID: [mandatory1.claim.acl.2024.personalize-1.7.provenance](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.acl.2024.personalize-1.7.provenance)
 
 - Applies to the pinned primary version ACL-Anthology-2024.personalize-1.7-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -189,7 +189,7 @@ paper.acl.2024.personalize-1.7
 Permanent record ID: [mandatory1.claim.acl.2024.personalize-1.7.result](https://sciencetostartup.com/research/data/assertions/d/#assertion-mandatory1.claim.acl.2024.personalize-1.7.result)
 
 - Applies to the pinned primary version ACL-Anthology-2024.personalize-1.7-captured-2026-11-10 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

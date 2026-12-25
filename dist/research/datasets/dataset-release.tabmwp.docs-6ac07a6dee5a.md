@@ -1,6 +1,6 @@
 ---
 title: "TabMWP documentation-bound manifestation @ body-sha256-cc66"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: TabMWP project documentation distinguishes 38,431 problems from 28,876 different questions and 35,442 different solutions."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.tabmwp.docs-6ac07a6dee5a/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.tabmwp.docs-6ac07a6dee5a/"
 last-updated: "2026-11-10"

@@ -3,7 +3,7 @@ title: "Handshake AI"
 description: "Handshake AI brings professionals into AI training and testing work. Their expertise also shapes practice tasks for AI."
 canonical: "https://sciencetostartup.com/company/handshake_ai/"
 url: "https://sciencetostartup.com/company/handshake_ai/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Handshake AI
@@ -99,19 +99,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **AI training program**Pay not listed. Where: Remote US · work authorization required. Page checked 28 Oct 2026Expert network or program · Engagement variesApplicants must be based in the US and authorized to work there. · STEM OPT (a US work extension for certain international graduates) is not supported.
+- **AI training program**Pay: Set by role. Where: Remote · US, Canada, Guatemala, India, Mexico, Puerto Rico, Spain, and UK; some projects elsewhere. Terms checked 25 Dec 2026On 25 Dec 2026, the seven roles on Handshake’s page advertised maximum rates from $17 to $125 an hour.Expert network or program · Engagement variesPart-time, at any timeUS applicants need work authorization that Handshake can support. F-1 students eligible for CPT or OPT may qualify. · STEM OPT (a US work extension for certain international graduates) is not supported. · No AI experience needed. Each role lists the degrees it accepts. Five of the seven on the page start at a bachelor’s degree. · Identity check, then training before project work.
 
   **Terms & sources**
 
   Remote model-training projects for experts and generalists.
 
-  Official AI program page displays roles with distinct advertised maximum rates; joining the program does not establish an hourly rate or allocated work.
+  Each role sets its own rate. Handshake matches you to a project after it verifies your identity.
 
-  - Reviewed 14 Oct 2026 · Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Not researched (pay, commitment, duration and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to sign-up and to open roles. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Paid hourly. The seven roles on the page show maximum rates from $17 to $125 an hour. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote. The page names the countries where the program is open. (location)Reviewed 25 Dec 2026 · Source evidence recorded. US applicants need work authorization that Handshake can support. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Part-time, at any time. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. An identity check, then training before project work. (assessment)
 
   Terms recorded · date not stated
 
-  - [Handshake AI work program](https://joinhandshake.com/ai/)joinhandshake.com · Recorded 12 Oct 2026AI training program · Handshake AI · Recorded 14 Oct 2026AI training program · October 15 source review · joinhandshake.com · Recorded 15 Oct 2026Official listing checked 28 October 2026 · handshake_ai · Recorded 28 Oct 2026 · Source for application destination, location, requirements
+  - [Handshake AI work program](https://joinhandshake.com/ai/)joinhandshake.com · Recorded 12 Oct 2026AI training program · Handshake AI · Recorded 14 Oct 2026AI training program · October 15 source review · joinhandshake.com · Recorded 15 Oct 2026Official listing checked 28 October 2026 · handshake_ai · Recorded 28 Oct 2026 · Earlier source for application destination, location, requirementsHandshake AI work program · Handshake · Recorded 25 Dec 2026 · Source for all terms
 
   [View program](https://joinhandshake.com/ai/)
 

@@ -1,6 +1,6 @@
 ---
 title: "MathVista documentation snapshot lupantech/MathVista @ 5f6b4deca69e"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The official MathVista pipeline generates responses, extracts short answers using an LLM such as GPT-4, then calculates scores."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mathvista.5f6b4deca69e/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mathvista.5f6b4deca69e/"
 last-updated: "2026-11-10"

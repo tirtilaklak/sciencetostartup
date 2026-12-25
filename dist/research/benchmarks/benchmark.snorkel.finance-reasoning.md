@@ -1,6 +1,6 @@
 ---
 title: "Snorkel Finance Reasoning"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Snorkel Finance Reasoning: Snorkel describes co-creating the Finance Reasoning question-answer pairs with its financial-expert network for questions…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.snorkel.finance-reasoning/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.snorkel.finance-reasoning/"
 last-updated: "2026-11-12"

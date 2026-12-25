@@ -1,6 +1,6 @@
 ---
 title: "JailbreakBench documentation snapshot JailbreakBench/jailbreakbench @ 23dbdf6b1965"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: JailbreakBench provides a Llama3 70B jailbreak judge and a Llama3 8B refusal judge."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.jailbreakbench.23dbdf6b1965/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.jailbreakbench.23dbdf6b1965/"
 last-updated: "2026-11-10"

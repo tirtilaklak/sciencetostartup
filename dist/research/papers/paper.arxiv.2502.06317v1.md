@@ -1,6 +1,6 @@
 ---
 title: "The digital labour of artificial intelligence in Latin America: a comparison of Argentina, Brazil, and Venezuela (2502.06317v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: Recorded worker interviews are transcribed, accompanied by debriefing reports and coded using both descriptive categories…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.06317v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2502.06317v1/"
 last-updated: "2026-11-10"

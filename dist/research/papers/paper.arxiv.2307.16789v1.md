@@ -1,6 +1,6 @@
 ---
 title: "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs (2307.16789v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ToolLLM (2307.16789v1): ToolEval measures pass rate through completion and exclusion rules and win rate through ChatGPT path comparisons…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.16789v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2307.16789v1/"
 last-updated: "2026-11-10"

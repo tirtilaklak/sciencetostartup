@@ -1,6 +1,6 @@
 ---
 title: "FineWeb-Edu"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Dataset release record with approved metadata and no approved finding of its own: FineWeb-Edu"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.fineweb-edu/"
 url: "https://sciencetostartup.com/research/datasets/dataset.fineweb-edu/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "UltraInteract creator documentation at 3692843"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "UltraInteract creator documentation at 3692843: The pairwise card declares an MIT license."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.ultrainteract.3692843/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.ultrainteract.3692843/"
 last-updated: "2026-11-10"

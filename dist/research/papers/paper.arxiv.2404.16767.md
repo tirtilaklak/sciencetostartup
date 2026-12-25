@@ -1,6 +1,6 @@
 ---
 title: "REBEL: Reinforcement Learning via Regressing Relative Rewards"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "REBEL permits its base response distribution to be either a fixed offline dataset or the current policy."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2404.16767/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2404.16767/"
 last-updated: "2026-11-10"

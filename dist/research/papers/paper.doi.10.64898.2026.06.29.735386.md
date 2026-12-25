@@ -1,6 +1,6 @@
 ---
 title: "GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, and Translational Biomedicine"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GeneBench-Pro: The paper states that AI systems assisted problem design and review and manuscript editing, while the authors reviewed and approved…"
 canonical: "https://sciencetostartup.com/research/papers/paper.doi.10.64898.2026.06.29.735386/"
 url: "https://sciencetostartup.com/research/papers/paper.doi.10.64898.2026.06.29.735386/"
 last-updated: "2026-11-12"

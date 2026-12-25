@@ -1,6 +1,6 @@
 ---
 title: "Tülu 3 SFT Mixture creator documentation at b14afda"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Tülu 3 SFT Mixture creator documentation at b14afda: The collection declares ODC-BY-1.0, with different subset licenses, some non-commercial portions…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.tulu3.b14afda/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.tulu3.b14afda/"
 last-updated: "2026-11-10"

@@ -1,6 +1,6 @@
 ---
 title: "ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ClawsBench: Scaffolding was iteratively refined on the evaluated task set, so the authors treat its measured lift as an upper bound on unseen-task…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.05172/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2604.05172/"
 last-updated: "2026-11-11"

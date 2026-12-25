@@ -1,6 +1,6 @@
 ---
 title: "HotpotQA documentation-bound manifestation @ body-sha256-8786"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: HotpotQA creators ask MTurk workers to write questions requiring reasoning over introductions of two Wikipedia articles."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.hotpotqa.docs-d05520bf1cac/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.hotpotqa.docs-d05520bf1cac/"
 last-updated: "2026-11-10"

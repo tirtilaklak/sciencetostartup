@@ -3,7 +3,7 @@ title: "A.Team"
 description: "A.Team places experienced engineering teams inside businesses to build and run AI systems that carry out work."
 canonical: "https://sciencetostartup.com/company/a-team/"
 url: "https://sciencetostartup.com/company/a-team/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # A.Team
@@ -82,7 +82,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Apply to A.Team**Pay: Set by engagement. Where: Remote. Page checked 28 Oct 2026Company-reported US builder booked rates: $115/hour median, middle 50% $90–130/hour.Expert network or program · Contract workPart-time to full-time; overlap agreed by missionSenior production experience; portfolio review, interview, and additional AI evaluation for AI roles · Senior experience; project review and 30–45 minute AI evaluation.
+- **Apply to A.Team**Pay: Set by engagement. Where: Remote · some missions limit location. Terms checked 25 Dec 2026Company-reported US builder booked rates: $115/hour median, middle 50% $90–130/hour.Expert network or program · Contract workPart-time to full-time; overlap agreed by mission · Most missions run 12 to 18 monthsSenior production experience; portfolio review, interview, and additional AI evaluation for AI roles · Senior experience; project review and 30–45 minute AI evaluation.
 
   **Terms & sources**
 
@@ -90,11 +90,11 @@ Pay and availability may have changed. Check the current terms on the company’
 
   Published example missions are anonymized examples; matching and workload are not guaranteed.
 
-  - Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Source evidence recorded (pay, requirements, commitment and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (duration)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to an application. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. A.Team says its US builders booked a median of $115 an hour over the last two years. You set your rate inside the client’s range. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Almost always remote. Some missions limit location. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Senior experience with systems that run in production. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. Part-time to full-time. (commitment)Reviewed 25 Dec 2026 · Source evidence recorded. Most missions run 12 to 18 months. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. A call. AI roles add a 30- to 45-minute evaluation that can include a coding challenge or case study. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Join A.Team: Contract Work for Senior Engineers & AI Builders](https://www.a.team/join)A.Team · Recorded 12 Oct 2026Apply to A.Team · A.Team · Recorded 14 Oct 2026Official listing checked 28 October 2026 · a-team · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment, assessment[AI Engineer, Architect & PM Jobs](https://www.a.team/ai-jobs)A.Team · Recorded 12 Oct 2026
+  - [Join A.Team: Contract Work for Senior Engineers & AI Builders](https://www.a.team/join)A.Team · Recorded 12 Oct 2026Apply to A.Team · A.Team · Recorded 14 Oct 2026Official listing checked 28 October 2026 · a-team · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirements, commitment, assessmentJoin A.Team: Contract Work for Senior Engineers & AI Builders · A.Team · Recorded 25 Dec 2026 · Source for all terms[AI Engineer, Architect & PM Jobs](https://www.a.team/ai-jobs)A.Team · Recorded 12 Oct 2026AI Engineer, Architect & PM Jobs · A.Team · Recorded 25 Dec 2026 · Source for assessment · Specific fields reviewed · HTTP 200
 
   [View program](https://www.a.team/join)
 

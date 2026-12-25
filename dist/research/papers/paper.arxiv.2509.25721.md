@@ -1,6 +1,6 @@
 ---
 title: "The AI Productivity Index (APEX)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The AI Productivity Index (APEX): APEX-v1.0 grades each rubric criterion with three judges: o3 with thinking Low, Gemini 2.5 Pro with thinking Off…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2509.25721/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2509.25721/"
 last-updated: "2026-11-12"

@@ -12,7 +12,7 @@ Darwin offers AI-assisted labeling with Auto-Annotate and SAM2, video tracking a
 
 [Read finding](https://sciencetostartup.com/company/org.v7/#assertion-candidate.cohort6.v7.assisted-labeling)
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://www.v7labs.com/)
 
@@ -27,47 +27,25 @@ From [V7 (company) on Wikipedia](https://en.wikipedia.org/wiki/V7_%28company%29)
 - Darwin: AI-assisted data annotation and review [\[1\]](https://www.v7darwin.com/) [\[2\]](https://www.v7labs.com/terms/msa-darwin)
 - Darwin: training dataset management [\[1\]](https://www.v7darwin.com/) [\[2\]](https://www.v7labs.com/terms/msa-darwin)
 
-**Current source receipts**
+**Official sources**
 
 1. [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://www.v7darwin.com/)
 
-   v7-darwin/text.txt:L94-L115: expert labelers, data labeling services and AI-assisted annotation; L463-L480: current labeling tools and model comparison; L519-L520: multistage review workflows
-
-   Observed 16 Nov 2026
-
-   `SHA-256 2f20b45d011729f66df22aa79f735c409ab27ce324b4897a2e671a7af6ab8ac1`
+   V7 / Darwin · Checked 16 Nov 2026
 2. [Master Service Agreement (MSA) - Darwin - V7](https://www.v7labs.com/terms/msa-darwin)
 
-   v7-darwin-msa/text.txt:L20: V7 Ltd.; L50: Darwin platform definition; L64: current contracted service scope
-
-   Observed 16 Nov 2026
-
-   `SHA-256 7dc6c938e250fd0cdc5254b5319a719e0ac3b1772031b135cc695373563d475f`
+   V7 / Darwin · Checked 16 Nov 2026
 3. [Document Processing—Intelligent Tools from V7](https://www.v7labs.com/document-automation)
 
-   v7-document-automation/text.txt:L416-L418: explicitly distinguishes Darwin visual data annotation from Go work automation
-
-   Observed 16 Nov 2026
-
-   `SHA-256 3c7627ae8aac310794161e7cb526c9fbffc2b4bf0a945a06882fd1bec4e29651`
+   V7 / Darwin · Checked 16 Nov 2026
 4. [Data Privacy Statement for www.v7labs.com - V7](https://www.v7labs.com/terms/dps)
 
-   v7-dps/text.txt:L21: V7 Ltd website identity and London office
-
-   Observed 16 Nov 2026
-
-   `SHA-256 7ae54fd5b746f9f7cb2aff8ef17c6cd5bcd86e995005b26099e68f09cc5fb99d`
+   V7 / Darwin · Checked 16 Nov 2026
 5. [V7 and Affinity Announce Integration Partnership for Deal Documents](https://www.v7labs.com/news/v7-affinity-integration-partnership)
 
-   v7-current-company/text.txt:L26: September 16, 2026 release; L71: London-based AI company specializing in document intelligence/workflow automation
+   V7 / Darwin · Published 16 Sep 2026
 
-   Observed 16 Nov 2026 · Published 16 Sep 2026
-
-   `SHA-256 5bba16111b3de0d396e203338ee4dfc80faed1d9c597c8548f21dfc14488c747`
-
-Wikipedia revision 2025-12-19T19:11:31Z · Observed 16 Nov 2026
-
-`SHA-256 5a5e4cbe293b886ef16cb13937358f80c5d87c6b12ca55af04cc23fed89c479d`
+Wikipedia revision of 19 Dec 2025 · Checked 16 Nov 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 
@@ -133,25 +111,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.v7.assisted-labeling](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.v7.assisted-labeling)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Advertised features; comparative speed and accuracy numbers are omitted.
 
-Source records
+Sources
 
-- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://sciencetostartup.com/research/data/sources/8/#source-cohort6.source.v7.assisted-labeling) Locator: text/v7-02.txt:L464-L480; complete support span; concise quotation UTF-8 character offsets \[4557,4579)
+- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://www.v7darwin.com/) V7 / Darwin · Checked 10 Nov 2026
 
   > Auto-Annotate and SAM2
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.v7.assisted-labeling)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -171,25 +140,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.v7.darwin-operator-platform](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.v7.darwin-operator-platform)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Darwin is a V7 product and is not a separate organization.
 
-Source records
+Sources
 
-- [Master Service Agreement (MSA) - Darwin - V7](https://sciencetostartup.com/research/data/sources/3/#source-cohort6.source.v7.darwin-operator-platform) Locator: text/v7-03.txt:L18-L59; complete support span; concise quotation UTF-8 character offsets \[431,438)
+- [Master Service Agreement (MSA) - Darwin - V7](https://www.v7labs.com/terms/msa-darwin) V7 / Darwin · Checked 10 Nov 2026
 
   > V7 Ltd.
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.v7.darwin-operator-platform)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -209,25 +169,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.v7.reseller-delivery-boundary](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort6.v7.reseller-delivery-boundary)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - This clause concerns add-on services, not a blanket statement that every V7 service is resold.
 
-Source records
+Sources
 
-- [Master Service Agreement (MSA) - Darwin - V7](https://sciencetostartup.com/research/data/sources/b/#source-cohort6.source.v7.reseller-delivery-boundary) Locator: text/v7-03.txt:L74-L80; complete support span; concise quotation UTF-8 character offsets \[11243,11263)
+- [Master Service Agreement (MSA) - Darwin - V7](https://www.v7labs.com/terms/msa-darwin) V7 / Darwin · Checked 10 Nov 2026
 
   > acting as a reseller
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.cohort6.v7.reseller-delivery-boundary)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -247,24 +198,15 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.v7.review-workflows](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort6.v7.review-workflows)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://sciencetostartup.com/research/data/sources/7/#source-cohort6.source.v7.review-workflows) Locator: text/v7-02.txt:L519-L520; complete support span; concise quotation UTF-8 character offsets \[7972,8000)
+- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://www.v7darwin.com/) V7 / Darwin · Checked 10 Nov 2026
 
   > multi-stage review workflows
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.cohort6.v7.review-workflows)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -284,32 +226,20 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.v7.specialist-labeling-access](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.v7.specialist-labeling-access)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - The page is not proof that V7 directly employs those specialists or completed a named client data delivery.
 
-Source records
+Sources
 
-- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.v7.specialist-labeling-access) Locator: text/v7-02.txt:L945-L964; complete support span; concise quotation UTF-8 character offsets \[9899,9935)
+- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://www.v7darwin.com/) V7 / Darwin · Checked 10 Nov 2026
 
   > language experts and native speakers
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/a/#assertion-candidate.cohort6.v7.specialist-labeling-access)
 
 **Sources**
 
 ## Connected evidence
 
-- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://sciencetostartup.com/research/data/sources/8/#source-cohort6.source.v7.assisted-labeling)
-- [Master Service Agreement (MSA) - Darwin - V7](https://sciencetostartup.com/research/data/sources/3/#source-cohort6.source.v7.darwin-operator-platform)
-- [Master Service Agreement (MSA) - Darwin - V7](https://sciencetostartup.com/research/data/sources/b/#source-cohort6.source.v7.reseller-delivery-boundary)
-- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://sciencetostartup.com/research/data/sources/7/#source-cohort6.source.v7.review-workflows)
-- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.v7.specialist-labeling-access)
+- [V7 Darwin | AI Data Labeling & ML Training Data Platform](https://www.v7darwin.com/) V7 / Darwin · Checked 10 Nov 2026
+- [Master Service Agreement (MSA) - Darwin - V7](https://www.v7labs.com/terms/msa-darwin) V7 / Darwin · Checked 10 Nov 2026

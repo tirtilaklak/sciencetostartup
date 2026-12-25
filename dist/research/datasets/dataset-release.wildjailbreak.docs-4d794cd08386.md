@@ -1,6 +1,6 @@
 ---
 title: "WildJailbreak documentation-bound manifestation @ 5ddc12a7894f842b"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: WildJailbreak transforms vanilla harmful prompts with 2–7 mined tactics using Mixtral-8×7B/GPT-4, filters low-risk/off-topic results…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.wildjailbreak.docs-4d794cd08386/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.wildjailbreak.docs-4d794cd08386/"
 last-updated: "2026-11-11"

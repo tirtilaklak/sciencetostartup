@@ -1,6 +1,6 @@
 ---
 title: "Learning from Crowds with Crowd-Kit"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Learning from Crowds with Crowd-Kit: The library lacks distributed-cluster execution; M-MSR did not process D_Product in reasonable time…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2109.08584/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2109.08584/"
 last-updated: "2026-11-10"
@@ -63,7 +63,7 @@ paper.arxiv.2109.08584
 Permanent record ID: [mandatory1.claim.arxiv.2109.08584.limitation](https://sciencetostartup.com/research/data/assertions/6/#assertion-mandatory1.claim.arxiv.2109.08584.limitation)
 
 - Applies to the pinned primary version 2109.08584v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -105,7 +105,7 @@ paper.arxiv.2109.08584
 Permanent record ID: [mandatory1.claim.arxiv.2109.08584.method](https://sciencetostartup.com/research/data/assertions/9/#assertion-mandatory1.claim.arxiv.2109.08584.method)
 
 - Applies to the pinned primary version 2109.08584v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -147,7 +147,7 @@ paper.arxiv.2109.08584
 Permanent record ID: [mandatory1.claim.arxiv.2109.08584.provenance](https://sciencetostartup.com/research/data/assertions/1/#assertion-mandatory1.claim.arxiv.2109.08584.provenance)
 
 - Applies to the pinned primary version 2109.08584v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -189,7 +189,7 @@ paper.arxiv.2109.08584
 Permanent record ID: [mandatory1.claim.arxiv.2109.08584.result](https://sciencetostartup.com/research/data/assertions/4/#assertion-mandatory1.claim.arxiv.2109.08584.result)
 
 - Applies to the pinned primary version 2109.08584v4 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

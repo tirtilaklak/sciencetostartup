@@ -1,6 +1,6 @@
 ---
 title: "Deduplicating Training Data Makes Language Models Better"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Deduplicating Training Data Makes Language Models Better: The analysis did not distinguish harmful from innocuous or desirable memorization…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.06499/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2107.06499/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2107.06499
 Permanent record ID: [mandatory1.claim.arxiv.2107.06499.limitation](https://sciencetostartup.com/research/data/assertions/0/#assertion-mandatory1.claim.arxiv.2107.06499.limitation)
 
 - Applies to the pinned primary version 2107.06499v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2107.06499
 Permanent record ID: [mandatory1.claim.arxiv.2107.06499.method](https://sciencetostartup.com/research/data/assertions/5/#assertion-mandatory1.claim.arxiv.2107.06499.method)
 
 - Applies to the pinned primary version 2107.06499v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2107.06499
 Permanent record ID: [mandatory1.claim.arxiv.2107.06499.provenance](https://sciencetostartup.com/research/data/assertions/d/#assertion-mandatory1.claim.arxiv.2107.06499.provenance)
 
 - Applies to the pinned primary version 2107.06499v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -185,7 +185,7 @@ paper.arxiv.2107.06499
 Permanent record ID: [mandatory1.claim.arxiv.2107.06499.result](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.arxiv.2107.06499.result)
 
 - Applies to the pinned primary version 2107.06499v2 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

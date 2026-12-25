@@ -1,6 +1,6 @@
 ---
 title: "Chatbot Arena Conversations"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Chatbot Arena Conversations contains cleaned conversations with pairwise human preferences."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.chatbot-arena-conversations/"
 url: "https://sciencetostartup.com/research/datasets/dataset.chatbot-arena-conversations/"
 last-updated: "2026-11-10"
@@ -137,7 +137,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.chatbot-arena-conversations.consent-and-content-limits](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.mandatory19.dataset.chatbot-arena-conversations.consent-and-content-limits)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Moderation tags do not establish safety or complete de-identification; users agree not to re-identify participants.
 
 Source records
@@ -164,7 +164,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.chatbot-arena-conversations.crowd-versus-model-roles](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory19.dataset.chatbot-arena-conversations.crowd-versus-model-roles)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Human prompts/votes and model-generated responses are different origins. The paper’s graduate-student expert annotators belong to MT-bench, not the Arena user population.
 
 Source records
@@ -194,7 +194,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.chatbot-arena-conversations.judge-evidence-boundary](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.mandatory19.dataset.chatbot-arena-conversations.judge-evidence-boundary)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - Agreement above 80% in selected comparisons is not validation of every Arena vote. Helpfulness is emphasized and safety largely omitted; the dataset’s independence from LMSYS-Chat-1M remains unresolved in the preserved baseline.
 
 Source records
@@ -224,7 +224,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.chatbot-arena-conversations.release-units](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.mandatory19.dataset.chatbot-arena-conversations.release-units)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - The 13K unique-IP description is not independently verified unique people. The paper’s earlier 30K-vote snapshot and separate MT-bench expert set must not be substituted for this release.
 
 Source records
@@ -251,7 +251,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.mandatory19.dataset.chatbot-arena-conversations.split-rights](https://sciencetostartup.com/research/data/assertions/b/#assertion-candidate.mandatory19.dataset.chatbot-arena-conversations.split-rights)
 
-- Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit.
+- **Original author-stage note:** Source-version-bound creator disclosure; private author-only candidate, with no approved scientific independence, new family coverage or supplier-relationship credit. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 - This mixed licensing cannot be flattened into unrestricted corpus-wide training rights. No corpus download, overlap audit or new family-independence credit was performed.
 
 Source records

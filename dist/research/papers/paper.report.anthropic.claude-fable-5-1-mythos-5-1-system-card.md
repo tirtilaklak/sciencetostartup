@@ -1,6 +1,6 @@
 ---
 title: "System Card: Claude Fable5.1andClaude Mythos5.1"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: System Card: Claude Fable5.1andClaude Mythos5.1"
 canonical: "https://sciencetostartup.com/research/papers/paper.report.anthropic.claude-fable-5-1-mythos-5-1-system-card/"
 url: "https://sciencetostartup.com/research/papers/paper.report.anthropic.claude-fable-5-1-mythos-5-1-system-card/"
 ---

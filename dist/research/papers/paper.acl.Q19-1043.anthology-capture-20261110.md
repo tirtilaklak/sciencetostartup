@@ -1,6 +1,6 @@
 ---
 title: "Inherent Disagreements in Human Textual Inferences (ACL-Anthology-Q19-1043-captured-copy)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: After removing specified outlier/sparse workers, does-not-make-sense responses and pairs with fewer than 15 remaining judgments…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.Q19-1043.anthology-capture-20261110/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.Q19-1043.anthology-capture-20261110/"
 last-updated: "2026-11-10"

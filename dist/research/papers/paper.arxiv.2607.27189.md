@@ -1,6 +1,6 @@
 ---
 title: "APEX-Accounting"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "APEX-Accounting: World/task difficulty was selected using low scores from three model families; clarification/human-in-the-loop tasks were excluded."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.27189/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.27189/"
 last-updated: "2026-11-11"

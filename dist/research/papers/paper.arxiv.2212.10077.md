@@ -1,6 +1,6 @@
 ---
 title: "DOC: Improving Long Story Coherence With Detailed Outline Control"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DOC is specialized for English stories, expensive human evaluation limits detailed ablations, and factual consistency was not a focus; inconsistent names…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.10077/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.10077/"
 last-updated: "2026-11-10"
@@ -59,7 +59,7 @@ paper.arxiv.2212.10077
 Permanent record ID: [mandatory1.claim.arxiv.2212.10077.limitation](https://sciencetostartup.com/research/data/assertions/7/#assertion-mandatory1.claim.arxiv.2212.10077.limitation)
 
 - Applies to the pinned primary version 2212.10077v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -101,7 +101,7 @@ paper.arxiv.2212.10077
 Permanent record ID: [mandatory1.claim.arxiv.2212.10077.method](https://sciencetostartup.com/research/data/assertions/1/#assertion-mandatory1.claim.arxiv.2212.10077.method)
 
 - Applies to the pinned primary version 2212.10077v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -143,7 +143,7 @@ paper.arxiv.2212.10077
 Permanent record ID: [mandatory1.claim.arxiv.2212.10077.provenance](https://sciencetostartup.com/research/data/assertions/2/#assertion-mandatory1.claim.arxiv.2212.10077.provenance)
 
 - Applies to the pinned primary version 2212.10077v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

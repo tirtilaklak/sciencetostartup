@@ -1,6 +1,6 @@
 ---
 title: "Dataloop"
-description: "Approved public research evidence and its qualifications."
+description: "Dataloop lists AI Annotation Assistant, Consensus, Honeypot and JavaScript validations as annotation automation features."
 canonical: "https://sciencetostartup.com/company/org.dataloop/"
 url: "https://sciencetostartup.com/company/org.dataloop/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Lists AI Annotation Assistant, Consensus, Honeypot and JavaScript validations as
 
 [Read finding](https://sciencetostartup.com/company/org.dataloop/#assertion-candidate.cohort6.dataloop.annotation-quality-tools)
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://dataloop.ai/)
 
@@ -78,25 +78,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.dataloop.annotation-quality-tools](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort6.dataloop.annotation-quality-tools)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Available controls do not establish project-level annotation accuracy.
 
-Source records
+Sources
 
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/f/#source-cohort6.source.dataloop.annotation-quality-tools) Locator: text/dataloop-02.txt:L145-L150; complete support span; concise quotation UTF-8 character offsets \[2628,2647)
+- [Human Feedback | Dataloop](https://dataloop.ai/platform/human-feedback/) Dataloop · Checked 10 Nov 2026
 
   > Consensus, Honeypot
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort6.dataloop.annotation-quality-tools)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -116,24 +107,15 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.dataloop.data-operations](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.dataloop.data-operations)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/6/#source-cohort6.source.dataloop.data-operations) Locator: text/dataloop-02.txt:L155-L169; complete support span; concise quotation UTF-8 character offsets \[3335,3365)
+- [Human Feedback | Dataloop](https://dataloop.ai/platform/human-feedback/) Dataloop · Checked 10 Nov 2026
 
   > curation, cleaning, versioning
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/d/#assertion-candidate.cohort6.dataloop.data-operations)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -153,25 +135,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.dataloop.feedback-platform](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort6.dataloop.feedback-platform)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - This establishes platform functionality, not a managed human workforce.
 
-Source records
+Sources
 
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/0/#source-cohort6.source.dataloop.feedback-platform) Locator: text/dataloop-02.txt:L133-L144; complete support span; concise quotation UTF-8 character offsets \[1713,1727)
+- [Human Feedback | Dataloop](https://dataloop.ai/platform/human-feedback/) Dataloop · Checked 10 Nov 2026
 
   > human feedback
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort6.dataloop.feedback-platform)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -191,25 +164,16 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.dataloop.privacy-operator](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort6.dataloop.privacy-operator)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 - Website/platform privacy scope does not replace a customer’s signed service agreement.
 
-Source records
+Sources
 
-- [Privacy Notice | Dataloop](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.dataloop.privacy-operator) Locator: text/dataloop-03.txt:L133-L155; complete support span; concise quotation UTF-8 character offsets \[1703,1716)
+- [Privacy Notice | Dataloop](https://dataloop.ai/privacy-policy/) Dataloop · Checked 10 Nov 2026
 
   > Dataloop Ltd.
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort6.dataloop.privacy-operator)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -229,31 +193,19 @@ No
 
 first-party public disclosure
 
-Permanent record ID: [candidate.cohort6.dataloop.rlhf-rlaif-workflows](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort6.dataloop.rlhf-rlaif-workflows)
-
 - Source-specific first-party disclosure; actual operations and customer outcomes were not independently audited.
 
-Source records
+Sources
 
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/4/#source-cohort6.source.dataloop.rlhf-rlaif-workflows) Locator: text/dataloop-02.txt:L151-L166; complete support span; concise quotation UTF-8 character offsets \[3130,3157)
+- [Human Feedback | Dataloop](https://dataloop.ai/platform/human-feedback/) Dataloop · Checked 10 Nov 2026
 
   > human and AI feedback nodes
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  supplier-cohort6-adversarial-a64108aa-3867-47f3-9652-c482028afb7c
-- Author: pass · 10 Nov 2026
-  supplier-cohort6-author-9491aa17-3ed0-4f82-aa35-47b5e8767a8c
-- Source verifier: pass · 10 Nov 2026
-  supplier-cohort6-source-verifier-b5dc7464-b810-4ae1-82d2-e9f6d1e5f548
+[Full research record](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.cohort6.dataloop.rlhf-rlaif-workflows)
 
 **Sources**
 
 ## Connected evidence
 
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/f/#source-cohort6.source.dataloop.annotation-quality-tools)
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/6/#source-cohort6.source.dataloop.data-operations)
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/0/#source-cohort6.source.dataloop.feedback-platform)
-- [Privacy Notice | Dataloop](https://sciencetostartup.com/research/data/sources/c/#source-cohort6.source.dataloop.privacy-operator)
-- [Human Feedback | Dataloop](https://sciencetostartup.com/research/data/sources/4/#source-cohort6.source.dataloop.rlhf-rlaif-workflows)
+- [Human Feedback | Dataloop](https://dataloop.ai/platform/human-feedback/) Dataloop · Checked 10 Nov 2026
+- [Privacy Notice | Dataloop](https://dataloop.ai/privacy-policy/) Dataloop · Checked 10 Nov 2026

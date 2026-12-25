@@ -1,6 +1,6 @@
 ---
 title: "advancedif"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "advancedif: The AdvancedIF v2 benchmark evaluation uses o3-mini to check rubric criteria and labels a response correct only if all criteria pass…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.advancedif/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.advancedif/"
 last-updated: "2026-11-12"

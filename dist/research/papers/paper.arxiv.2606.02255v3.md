@@ -1,6 +1,6 @@
 ---
 title: "Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025 (2606.02255v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Who Annotates in NLP? (2606.02255v3): For the human gold standard, two independent task annotations are compared, disagreements are discussed…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.02255v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.02255v3/"
 last-updated: "2026-11-10"

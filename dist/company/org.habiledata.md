@@ -1,6 +1,6 @@
 ---
 title: "HabileData"
-description: "Approved public research evidence and its qualifications."
+description: "HabileData: A case for an unnamed German construction-technology company describes manual annotation, validation of automated tags, client-portal…"
 canonical: "https://sciencetostartup.com/company/org.habiledata/"
 url: "https://sciencetostartup.com/company/org.habiledata/"
 last-updated: "2026-11-10"
@@ -8,7 +8,7 @@ last-updated: "2026-11-10"
 
 # HabileData
 
-5 approved findings · 5 source records
+5 approved findings · 3 sources
 
 [Website](https://www.habiledata.com/)
 
@@ -60,128 +60,81 @@ Approved evidence · As of 10 Nov 2026
 
 [HabileData](https://sciencetostartup.com/company/org.habiledata/) · documents: A case for an unnamed German construction-technology company describes manual annotation, validation of automated tags, client-portal delivery and a two-step quality check.
 
-Permanent record ID: [candidate.mandatory14.habiledata.construction-text-case](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory14.habiledata.construction-text-case)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Customer-specific first-party case, with no independent buyer artifact; claimed savings and model gains are not validated.
 
-Source records
+Sources
 
-- [Text Annotation of News Articles for AI Models](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.habiledata.construction-text-case) Locator: a952fd73b0117a67.txt:L73-L99; complete paragraph/table context in private extraction manifest
+- [Text Annotation of News Articles for AI Models](https://www.habiledata.com/case-studies/text-annotation-of-news-articles.php) HabileData · Checked 10 Nov 2026
 
   > German Construction Technology Company
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/0/#assertion-candidate.mandatory14.habiledata.construction-text-case)
 
 Approved evidence · As of 10 Nov 2026
 
 [HabileData](https://sciencetostartup.com/company/org.habiledata/) · has capability: Its AI-service FAQ describes annotation reviews, expert audits, automated checks, statistical sampling, inter-annotator agreement and QA loops.
 
-Permanent record ID: [candidate.mandatory14.habiledata.qa-methods](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory14.habiledata.qa-methods)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Documented procedure; not an independently measured agreement statistic or quality result.
 
-Source records
+Sources
 
-- [AI Data Preparation Services for AI Model Training](https://sciencetostartup.com/research/data/sources/f/#source-mandatory14.source.habiledata.qa-methods) Locator: 3b5115075a728676.txt:L150-L159; complete paragraph/table context in private extraction manifest
+- [AI Data Preparation Services for AI Model Training](https://www.habiledata.com/ai-data-services.php) HabileData · Checked 10 Nov 2026
 
   > inter-annotator agreement
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/6/#assertion-candidate.mandatory14.habiledata.qa-methods)
 
 Approved evidence · As of 10 Nov 2026
 
 [HabileData](https://sciencetostartup.com/company/org.habiledata/) · access terms: Its security page describes agreed retention timelines, encrypted delivery, data destruction on request and customer ownership/control.
 
-Permanent record ID: [candidate.mandatory14.habiledata.retention-and-ownership](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.habiledata.retention-and-ownership)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - Provider policy language is not an executed agreement, transferred third-party IP right or clearance for specific source data.
 
-Source records
+Sources
 
-- [Your Data Security & Confidentiality Matters | HabileData](https://sciencetostartup.com/research/data/sources/7/#source-mandatory14.source.habiledata.retention-and-ownership) Locator: 9c381207e7c43443.txt:L124-L173; complete paragraph/table context in private extraction manifest
+- [Your Data Security & Confidentiality Matters | HabileData](https://www.habiledata.com/data-security-confidentiality.php) HabileData · Checked 10 Nov 2026
 
   > ownership and control
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.habiledata.retention-and-ownership)
 
 Approved evidence · As of 10 Nov 2026
 
 [HabileData](https://sciencetostartup.com/company/org.habiledata/) · documents: HabileData states it uses encryption, role-based access, MFA, logged access and engagement NDAs.
 
-Permanent record ID: [candidate.mandatory14.habiledata.security-controls](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.mandatory14.habiledata.security-controls)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - No certificate scope, signed contract or deployment audit was inspected.
 
-Source records
+Sources
 
-- [Your Data Security & Confidentiality Matters | HabileData](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.habiledata.security-controls) Locator: 9c381207e7c43443.txt:L94-L104; complete paragraph/table context in private extraction manifest
+- [Your Data Security & Confidentiality Matters | HabileData](https://www.habiledata.com/data-security-confidentiality.php) HabileData · Checked 10 Nov 2026
 
   > role-based access controls
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/1/#assertion-candidate.mandatory14.habiledata.security-controls)
 
 Approved evidence · As of 10 Nov 2026
 
 [HabileData](https://sciencetostartup.com/company/org.habiledata/) · has capability: HabileData offers sourcing, cleansing, enrichment, annotation, validation and synthetic generation for AI training.
 
-Permanent record ID: [candidate.mandatory14.habiledata.training-data-preparation](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.habiledata.training-data-preparation)
-
 - Source-specific first-party disclosure; actual operations, customer outcomes and rights are not independently audited.
 - First-party capability only; no generic improvement or accuracy claims are endorsed.
 
-Source records
+Sources
 
-- [AI Data Preparation Services for AI Model Training](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.habiledata.training-data-preparation) Locator: 3b5115075a728676.txt:L95-L116; complete paragraph/table context in private extraction manifest
+- [AI Data Preparation Services for AI Model Training](https://www.habiledata.com/ai-data-services.php) HabileData · Checked 10 Nov 2026
 
   > AI Data Preparation
 
-**AI review receipts**
-
-- Adversarial: pass · 10 Nov 2026
-  mandatory14-independent-adversarial-2026-11-10-mandatory_supplier_cohort_adversarial
-- Author: pass · 10 Nov 2026
-  /root/mandatory_supplier_cohort_author:2026-11-10
-- Source verifier: pass · 10 Nov 2026
-  mandatory14-independent-source-verifier-2026-11-10-current-package-independent-verifier-fresh-role
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.mandatory14.habiledata.training-data-preparation)
 
 **Sources**
 
 ## Connected evidence
 
-- [Text Annotation of News Articles for AI Models](https://sciencetostartup.com/research/data/sources/9/#source-mandatory14.source.habiledata.construction-text-case)
-- [AI Data Preparation Services for AI Model Training](https://sciencetostartup.com/research/data/sources/f/#source-mandatory14.source.habiledata.qa-methods)
-- [Your Data Security & Confidentiality Matters | HabileData](https://sciencetostartup.com/research/data/sources/7/#source-mandatory14.source.habiledata.retention-and-ownership)
-- [Your Data Security & Confidentiality Matters | HabileData](https://sciencetostartup.com/research/data/sources/e/#source-mandatory14.source.habiledata.security-controls)
-- [AI Data Preparation Services for AI Model Training](https://sciencetostartup.com/research/data/sources/8/#source-mandatory14.source.habiledata.training-data-preparation)
+- [Text Annotation of News Articles for AI Models](https://www.habiledata.com/case-studies/text-annotation-of-news-articles.php) HabileData · Checked 10 Nov 2026
+- [AI Data Preparation Services for AI Model Training](https://www.habiledata.com/ai-data-services.php) HabileData · Checked 10 Nov 2026
+- [Your Data Security & Confidentiality Matters | HabileData](https://www.habiledata.com/data-security-confidentiality.php) HabileData · Checked 10 Nov 2026

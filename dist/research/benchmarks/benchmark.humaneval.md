@@ -1,6 +1,6 @@
 ---
 title: "HumanEval"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HumanEval: The pinned HumanEval repository contains an MIT license."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.humaneval/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.humaneval/"
 last-updated: "2026-11-11"

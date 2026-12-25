@@ -3,7 +3,7 @@ title: "Prime Intellect"
 description: "Prime Intellect provides computing resources and tools for teams that train and run their own AI systems. Annualized pace: more than $100M (8 Jul 2026)."
 canonical: "https://sciencetostartup.com/company/prime_intellect/"
 url: "https://sciencetostartup.com/company/prime_intellect/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Prime Intellect
@@ -16,7 +16,7 @@ Annualized revenue pace
 
 **more than $100M**Reported 8 Jul 2026 · USD · Whole company · Gross/net not disclosed[www.primeintellect.ai](https://www.primeintellect.ai/blog/series-a) · Company-reported
 
-Valuation**$1B**8 Jul 2026 · Whole company[www.primeintellect.ai](https://www.primeintellect.ai/blog/series-a) · Company-reported
+Valuation**$1B**Announced 8 Jul 2026 · Whole company · Prime Intellect’s own post gives no valuation.Cooley, counsel to Prime Intellect · [Transaction counsel confirmation](https://www.cooley.com/news/coverage/2026/2026-07-08-prime-intellect-raises-$130-million-series-a)Source checked 12 Oct 2026
 
 **Updates checked 16 Nov 2026**
 
@@ -49,7 +49,7 @@ Company-reported run rate, not realized annual revenue. The issuer says over $10
 | Figure | Value | Date | Grade | Source |
 | --- | --- | --- | --- | --- |
 | Annualized paceWhole company · gross or net not stated | more than $100M | 8 Jul 2026 | B | [Prime Intellect Series A announcement](https://www.primeintellect.ai/blog/series-a)www.primeintellect.ai · Published 8 Jul 2026 · Checked 14 Oct 2026 |
-| ValuationWhole company | $1B | 8 Jul 2026 | B | [Series A and operations](https://www.primeintellect.ai/blog/series-a)www.primeintellect.ai · Published 8 Jul 2026 · Checked 12 Oct 2026 **1 more source** - [Transaction counsel confirmation](https://www.cooley.com/news/coverage/2026/2026-07-08-prime-intellect-raises-$130-million-series-a)www.cooley.com · Published 8 Jul 2026 · Checked 12 Oct 2026 |
+| ValuationWhole companyPrime Intellect’s own post gives no valuation. | $1B | Announced 8 Jul 2026 | B | [Transaction counsel confirmation](https://www.cooley.com/news/coverage/2026/2026-07-08-prime-intellect-raises-$130-million-series-a)www.cooley.com · Published 8 Jul 2026 · Checked 12 Oct 2026 **1 more source** - [Series A and operations](https://www.primeintellect.ai/blog/series-a)www.primeintellect.ai · Published 8 Jul 2026 · Checked 12 Oct 2026 |
 | Total funding reportedWhole company | more than $150M | 8 Jul 2026 | B | [Transaction counsel confirmation](https://www.cooley.com/news/coverage/2026/2026-07-08-prime-intellect-raises-$130-million-series-a)www.cooley.com · Published 8 Jul 2026 · Checked 12 Oct 2026 |
 | Sum of disclosed funding roundsWhole company | $150.5M | 8 Jul 2026 | C | [Series A and operations](https://www.primeintellect.ai/blog/series-a)www.primeintellect.ai · Published 8 Jul 2026 · Checked 12 Oct 2026 **3 more sources** - [Seed and founders](https://www.prnewswire.com/news-releases/prime-intellect-secures-5-5m-in-seed-funding-co-led-by-distributed-global-and-coinfund-to-advance-its-decentralized-and-collaborative-ai-ecosystem-302124585.html)www.prnewswire.com · Published 23 Apr 2024 · Checked 12 Oct 2026 - [Funding announcement](https://www.primeintellect.ai/blog/fundraise)www.primeintellect.ai · Published 28 Feb 2025 · Checked 12 Oct 2026 - [Transaction counsel confirmation](https://www.cooley.com/news/coverage/2026/2026-07-08-prime-intellect-raises-$130-million-series-a)www.cooley.com · Published 8 Jul 2026 · Checked 12 Oct 2026 |
 | CustomersWhole company | at least 6,000 | 8 Jul 2026 | B | [Prime Intellect Series A announcement](https://www.primeintellect.ai/blog/series-a)www.primeintellect.ai · Published 8 Jul 2026 · Checked 14 Oct 2026 |

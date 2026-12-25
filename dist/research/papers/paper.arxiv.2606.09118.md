@@ -1,6 +1,6 @@
 ---
 title: "ComplexConstraints and Beyond: Expert Rubrics for RLVR"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "ComplexConstraints and Beyond: The instruction-following result is one training seed, and the authors have not quantified seed-to-seed variance."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.09118/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.09118/"
 last-updated: "2026-11-11"

@@ -1,6 +1,6 @@
 ---
 title: "RRHF: Rank Responses to Align Language Models with Human Feedback without tears (2304.05302v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RRHF (2304.05302v1): The experiments use the HH preference corpus with the Dahoas/gptj-rm-static proxy reward model."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.05302v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2304.05302v1/"
 last-updated: "2026-11-10"

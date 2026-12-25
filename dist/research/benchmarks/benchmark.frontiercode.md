@@ -1,6 +1,6 @@
 ---
 title: "frontiercode"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "frontiercode: Cognition’s creator article keeps FrontierCode tasks private to limit contamination while offering evaluation to model creators."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.frontiercode/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.frontiercode/"
 last-updated: "2026-11-12"

@@ -1,6 +1,6 @@
 ---
 title: "elorian brickvision"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "elorian brickvision: BrickVision scenes are procedurally generated isometric renders restyled into photographs; the pinned creator card describes…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.brickvision/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.brickvision/"
 last-updated: "2026-11-12"

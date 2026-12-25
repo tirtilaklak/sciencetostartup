@@ -1,6 +1,6 @@
 ---
 title: "Source ledger · Part 15"
-description: "Source records and retained traceability identifiers for this part of the versioned ledger."
+description: "Source ledger, part 15 of 16: 199 source records with original links and dates, from arXiv, Elorian, Surge AI, and others."
 canonical: "https://sciencetostartup.com/research/data/sources/e/"
 url: "https://sciencetostartup.com/research/data/sources/e/"
 last-updated: "2026-11-12"

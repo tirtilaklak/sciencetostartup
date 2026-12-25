@@ -1,6 +1,6 @@
 ---
 title: "MedMosaic"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MedMosaic: The MedMosaic card documents multiple-choice, free-form and multi-turn answer layouts."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.medmosaic/"
 url: "https://sciencetostartup.com/research/datasets/dataset.medmosaic/"
 last-updated: "2026-11-12"

@@ -3,7 +3,7 @@ title: "Snorkel AI"
 description: "Snorkel AI builds specialist training data and tools to test AI. It also creates practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/snorkel_ai/"
 url: "https://sciencetostartup.com/company/snorkel_ai/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # Snorkel AI
@@ -113,19 +113,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **Expert community**Pay: Set by project. Where: Remote · country rules vary by project. Page checked 28 Oct 2026Expert network or program · Contract workTypically an advanced degree; country and US-state restrictions can apply.
+- **Expert community**Pay: Set by project. Where: Remote · country rules vary by project. Terms checked 25 Dec 2026Expert network or program · Contract workYou choose when and how much you work · One-off projects to multi-week engagementsTypically an advanced degree; country and US-state restrictions can apply. · A short screening or assessment comes first.
 
   **Terms & sources**
 
   Project-based expert work to develop and evaluate AI systems.
 
-  Official community page describes project-based payments, quality review, and expertise-based rates; it does not establish a universal hourly wage. No application or payment was tested.
+  Snorkel sets the rate by expertise and complexity. It aims to pay within two weeks of accepting the work.
 
-  - Reviewed 14 Oct 2026 · Source evidence recorded. Recorded official/source destination; intake and application acceptance are not established by reachability. (application destination)Source evidence recorded (pay and requirements)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Not researched (commitment, duration and assessment)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. The page links to sign-up. (application destination)Reviewed 25 Dec 2026 · Source evidence recorded. Snorkel pays by project. The rate depends on expertise and complexity. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. Remote, in selected locations. (location)Reviewed 25 Dec 2026 · Source evidence recorded. Projects typically need an advanced degree. Some states and countries are excluded. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. You choose when and how much you work. (commitment)Reviewed 25 Dec 2026 · Source evidence recorded. From small one-off projects to several weeks. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. A short screening or assessment. (assessment)
 
   Terms recorded · date not stated
 
-  - [Expert work](https://snorkel.ai/expert-community/)snorkel.ai · Recorded 12 Oct 2026Expert community · Snorkel AI · Recorded 14 Oct 2026Official listing checked 28 October 2026 · snorkel_ai · Recorded 28 Oct 2026 · Source for application destination, pay, location, requirementsPublic source retrieval for editorial calibration · snorkel_ai · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.
+  - [Expert work](https://snorkel.ai/expert-community/)snorkel.ai · Recorded 12 Oct 2026Expert community · Snorkel AI · Recorded 14 Oct 2026Official listing checked 28 October 2026 · snorkel_ai · Recorded 28 Oct 2026 · Earlier source for application destination, pay, location, requirementsPublic source retrieval for editorial calibration · snorkel_ai · URL checked 8 Nov 2026 · HTTP 200 · Retrieval receipt only; it does not refresh any fact review date.Expert work · Snorkel AI · Recorded 25 Dec 2026 · Source for all terms
 
   [View program](https://snorkel.ai/expert-community/)
 

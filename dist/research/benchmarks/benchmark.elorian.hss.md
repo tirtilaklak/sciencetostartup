@@ -1,6 +1,6 @@
 ---
 title: "elorian hss"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "elorian hss: The HSS creator card states that trained annotators authored 3,466 candidate tasks and that 522 were admitted after unanimous approval…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.hss/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.elorian.hss/"
 last-updated: "2026-11-12"

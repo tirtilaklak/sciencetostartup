@@ -3,7 +3,7 @@ title: "Application modernization and cloud engineering"
 description: "Move an existing application in stages. Identify the dependencies and verify each change before shifting production traffic."
 canonical: "https://sciencetostartup.com/consulting/cloud-modernization/"
 url: "https://sciencetostartup.com/consulting/cloud-modernization/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # Application modernization and *cloud engineering*

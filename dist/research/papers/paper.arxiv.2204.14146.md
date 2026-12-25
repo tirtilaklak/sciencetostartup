@@ -1,6 +1,6 @@
 ---
 title: "Learning from Natural Language Feedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Learning from Natural Language Feedback: Two authors wrote feedback on initial summaries while seeing the title, post and initial summary."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2204.14146/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2204.14146/"
 last-updated: "2026-11-10"

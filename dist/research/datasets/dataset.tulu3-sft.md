@@ -1,6 +1,6 @@
 ---
 title: "Tülu 3 SFT Mixture"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Tülu 3 SFT Mixture: The collection declares ODC-BY-1.0, with different subset licenses, some non-commercial portions, and separate terms for third-party…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset.tulu3-sft/"
 url: "https://sciencetostartup.com/research/datasets/dataset.tulu3-sft/"
 last-updated: "2026-11-10"

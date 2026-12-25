@@ -1,6 +1,6 @@
 ---
 title: "Learning Whom to Trust with MACE (ACL-Anthology-N13-1132-captured-2026-11-10)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Learning Whom to Trust with MACE (ACL-Anthology-N13-1132-captured-2026-11-10)"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.N13-1132.version.captured.7e1d2a30a1a5/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.N13-1132.version.captured.7e1d2a30a1a5/"
 ---

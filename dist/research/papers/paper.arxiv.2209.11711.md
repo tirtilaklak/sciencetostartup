@@ -1,6 +1,6 @@
 ---
 title: "Best Prompts for Text-to-Image Models and How to Find Them"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Best Prompts for Text-to-Image Models and How to Find Them: The authors cannot conclude the discovered set is optimal because genetic search can converge…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.11711/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.11711/"
 last-updated: "2026-11-10"
@@ -63,7 +63,7 @@ paper.arxiv.2209.11711
 Permanent record ID: [mandatory1.claim.arxiv.2209.11711.limitation](https://sciencetostartup.com/research/data/assertions/a/#assertion-mandatory1.claim.arxiv.2209.11711.limitation)
 
 - Applies to the pinned primary version 2209.11711v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -105,7 +105,7 @@ paper.arxiv.2209.11711
 Permanent record ID: [mandatory1.claim.arxiv.2209.11711.method](https://sciencetostartup.com/research/data/assertions/f/#assertion-mandatory1.claim.arxiv.2209.11711.method)
 
 - Applies to the pinned primary version 2209.11711v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -147,7 +147,7 @@ paper.arxiv.2209.11711
 Permanent record ID: [mandatory1.claim.arxiv.2209.11711.provenance](https://sciencetostartup.com/research/data/assertions/9/#assertion-mandatory1.claim.arxiv.2209.11711.provenance)
 
 - Applies to the pinned primary version 2209.11711v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -189,7 +189,7 @@ paper.arxiv.2209.11711
 Permanent record ID: [mandatory1.claim.arxiv.2209.11711.result](https://sciencetostartup.com/research/data/assertions/d/#assertion-mandatory1.claim.arxiv.2209.11711.result)
 
 - Applies to the pinned primary version 2209.11711v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

@@ -1,6 +1,6 @@
 ---
 title: "Constitutional AI: Harmlessness from AI Feedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Constitutional AI: For the current comparison tests, workers were instructed to prefer nuanced, transparent and thoughtful responses over evasive ones…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.08073/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2212.08073/"
 last-updated: "2026-11-10"

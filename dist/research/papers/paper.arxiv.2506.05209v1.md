@@ -1,6 +1,6 @@
 ---
 title: "The Common Pile v0.1: An 8TB Dataset of Public Domain and Openly Licensed Text (2506.05209v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Common Pile v0.1 (2506.05209v1): Common Pile v0.1 is described as an 8 TB text corpus curated from 30 sources."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.05209v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2506.05209v1/"
 last-updated: "2026-11-10"

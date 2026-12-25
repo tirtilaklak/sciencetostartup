@@ -1,6 +1,6 @@
 ---
 title: "HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HANDBOOK.md: The study uses fictional company environments, expert-mutated policies, mock services and one common OpenHands harness under explicit…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.25398/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2607.25398/"
 last-updated: "2026-11-11"

@@ -1,6 +1,6 @@
 ---
 title: "Measuring AI Ability to Complete Long Software Tasks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Measuring AI Ability to Complete Long Software Tasks: The paper reports approximately eight attempts per agent/task pair and uses general agent scaffolds…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.14499/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2503.14499/"
 last-updated: "2026-11-12"

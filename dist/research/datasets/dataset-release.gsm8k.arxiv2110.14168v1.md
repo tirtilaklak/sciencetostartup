@@ -1,6 +1,6 @@
 ---
 title: "GSM8K as described in arXiv 2110.14168v1"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GSM8K as described in arXiv 2110.14168v1: The initial thousand GSM8K problems and solutions were collected through freelance contractors on Upwork…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.gsm8k.arxiv2110.14168v1/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.gsm8k.arxiv2110.14168v1/"
 last-updated: "2026-11-10"

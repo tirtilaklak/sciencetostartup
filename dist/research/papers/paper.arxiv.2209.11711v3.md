@@ -1,6 +1,6 @@
 ---
 title: "Best Prompts for Text-to-Image Models and How to Find Them (2209.11711v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Best Prompts for Text-to-Image Models and How to Find Them (2209.11711v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.11711v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.11711v3/"
 ---

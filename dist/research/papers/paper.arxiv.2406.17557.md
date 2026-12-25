@@ -1,6 +1,6 @@
 ---
 title: "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale: The paper’s controlled data ablation models have 1.71 billion parameters."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.17557/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.17557/"
 last-updated: "2026-11-10"
@@ -44,7 +44,7 @@ Approved evidence · As of 10 Nov 2026
 
 Permanent record ID: [candidate.paperfull.fineweb.ablation-scale](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.paperfull.fineweb.ablation-scale)
 
-- Author-reported, version-specific full-source finding; not independently replicated or approved.
+- **Original author-stage note:** Author-reported, version-specific full-source finding; not independently replicated or approved. **Later AI checks:** source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.
 - They are trained on equal token budgets, commonly 28B or 350B, and compared on selected academic benchmarks. The conclusion (p.10) notes scale and unaligned benchmark-only evaluation limitations.
 
 Source records

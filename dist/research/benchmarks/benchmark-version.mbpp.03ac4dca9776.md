@@ -1,6 +1,6 @@
 ---
 title: "MBPP documentation snapshot google-research/google-research @ 03ac4dca9776"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: MBPP describes around 1,000 crowdsourced entry-level Python problems, each with task description, solution and three automated tests."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mbpp.03ac4dca9776/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.mbpp.03ac4dca9776/"
 last-updated: "2026-11-10"

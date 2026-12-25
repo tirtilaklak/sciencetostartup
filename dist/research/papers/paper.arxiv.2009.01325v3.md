@@ -1,6 +1,6 @@
 ---
 title: "Learning to summarize from human feedback (2009.01325v3)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Learning to summarize from human feedback (2009.01325v3): The authors report about 320 GPU-days for 6.7B RL fine-tuning and thousands of labeler hours…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2009.01325v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2009.01325v3/"
 last-updated: "2026-11-10"

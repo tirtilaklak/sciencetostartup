@@ -1,6 +1,6 @@
 ---
 title: "MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MedXpertQA: The v1 paper assesses leakage risk before and after rewriting with GPT-4o outputs, using perplexity and similarity to collected explanations…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.18362/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.18362/"
 last-updated: "2026-11-12"

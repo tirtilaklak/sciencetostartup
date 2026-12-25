@@ -1,6 +1,6 @@
 ---
 title: "Model Cards for Model Reporting (1810.03993v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Model Cards for Model Reporting (1810.03993v2): The proposed quantitative analysis reports results by individual factors and their intersections."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1810.03993v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1810.03993v2/"
 last-updated: "2026-11-10"

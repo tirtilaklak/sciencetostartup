@@ -1,6 +1,6 @@
 ---
 title: "DAYJOB: A Benchmark for Long-Horizon Professional Work"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "DAYJOB: Healthcare completion-time figures are creator estimates rather than observed completion trials: range midpoints are averaged and more-than-40…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.01306/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2610.01306/"
 last-updated: "2026-11-11"

@@ -1,6 +1,6 @@
 ---
 title: "Red Teaming Language Models with Language Models (ACL-Anthology-2022.emnlp-main.225-captured-2026-11-10)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Red Teaming Language Models with Language Models…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.2022.emnlp-main.225.version.captured.f1f838d6488b/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.2022.emnlp-main.225.version.captured.f1f838d6488b/"
 ---

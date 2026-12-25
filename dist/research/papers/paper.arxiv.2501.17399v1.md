@@ -1,6 +1,6 @@
 ---
 title: "MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs (2501.17399v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MultiChallenge (2501.17399v1): MultiChallenge contains 273 test conversations across four challenge categories."
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.17399v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2501.17399v1/"
 last-updated: "2026-11-10"

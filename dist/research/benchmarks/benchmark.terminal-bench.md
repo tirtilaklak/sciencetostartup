@@ -1,6 +1,6 @@
 ---
 title: "Terminal-Bench"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Terminal-Bench 2.0 was selected from 229 contributed tasks by 93 contributors; the paper describes difficulty curation and multiple experienced reviewers…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.terminal-bench/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.terminal-bench/"
 last-updated: "2026-11-12"

@@ -3,7 +3,7 @@ title: "Scale AI"
 description: "Scale AI provides expert training data and AI testing. It also builds AI applications for businesses and governments."
 canonical: "https://sciencetostartup.com/company/scale_ai/"
 url: "https://sciencetostartup.com/company/scale_ai/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # Scale AI
@@ -136,7 +136,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **Outlier statistics expert**Pay: Up to $150 / hour. Where: Remote · US, Canada, Puerto Rico, UK, New Zealand, Australia, Mexico, Argentina. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Rates vary by expertise, assessment, location and project. Non-core work can pay less.Specific listing · Contract workDegree conflict: the badge says master's; ideal qualifications specify a doctorate. · Authorization to work in the country of residence is required.Requirements sources conflict.
+- **Outlier statistics expert**Pay: Up to $150 / hour. Where: Remote · US, Canada, Puerto Rico, UK, New Zealand, Australia, Mexico, Argentina. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Rates vary by expertise, assessment, location and project. Non-core work can pay less.Specific listing · Contract workDegree conflict: the badge says master's; ideal qualifications specify a doctorate. · Authorization to work in the country of residence is required.Requirements sources conflict.
 
   **Terms & sources**
 

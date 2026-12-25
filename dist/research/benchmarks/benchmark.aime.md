@@ -1,6 +1,6 @@
 ---
 title: "aime"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "aime: The captured Mercor AIME 2025 protocol names Gemini 3.5 Flash as an LLM judge for the integer-answer responses."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.aime/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.aime/"
 last-updated: "2026-11-12"

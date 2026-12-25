@@ -1,6 +1,6 @@
 ---
 title: "A Data-Driven Analysis of Workers' Earnings on Amazon Mechanical Turk (1712.05796v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: The authors caution that plugin users may be selected, elapsed work intervals need not equal active effort, script use and worker…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.1712.05796v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.1712.05796v2/"
 last-updated: "2026-11-10"

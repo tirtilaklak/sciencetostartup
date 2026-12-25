@@ -1,6 +1,6 @@
 ---
 title: "Welocalize / Welo Data"
-description: "Approved public research evidence and its qualifications."
+description: "Welocalize / Welo Data: Welocalize’s December 2023 case reports Welo Data rewrote unacceptable LLM outputs and graded model responses for an unnamed…"
 canonical: "https://sciencetostartup.com/company/org.welocalize/"
 url: "https://sciencetostartup.com/company/org.welocalize/"
 last-updated: "2026-11-11"
@@ -12,7 +12,7 @@ Welocalize’s December 2023 case reports Welo Data rewrote unacceptable LLM out
 
 [Read finding](https://sciencetostartup.com/company/org.welocalize/#assertion-candidate.cohort2.welocalize.llm-delivery)
 
-6 approved findings · 7 source records
+6 approved findings · 3 sources
 
 [Website](https://welodata.ai/)
 
@@ -94,25 +94,16 @@ Welocalize’s December 2023 case reports Welo Data rewrote unacceptable LLM out
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.welocalize.llm-delivery](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort2.welocalize.llm-delivery)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Historical 2023 engagement, not a current customer or a named model/dataset attribution.
 
-Source records
+Sources
 
-- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.welocalize.delivery.5495d7b57c.bca828b4) Locator: Captured extracted text lines 23-34; Solution / output drafting and evaluation
+- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://www.welocalize.com/insights/case-study-accelerating-llm-development-fine-tuning/) Welocalize / Welo Global · Published 11 Dec 2023
 
   > Rewriting and enhancing LLM outputs
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort2.welocalize.llm-delivery)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -124,25 +115,16 @@ Welo Data describes continuous session monitoring through NIMO and tracking inte
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.welocalize.quality-monitoring](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.quality-monitoring)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Provider process statement; numerical quality and growth claims are not adopted as performance ratings.
 
-Source records
+Sources
 
-- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://sciencetostartup.com/research/data/sources/a/#source-cohort2.source.welodata.home.e77a3557a2.e726fd43) Locator: Captured extracted text lines 76-94; Contributor quality and execution
+- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://welodata.ai/) Welo Data · Checked 9 Nov 2026
 
   > Inter-annotator agreement tracked continuously
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.quality-monitoring)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -154,25 +136,16 @@ Welocalize’s information-security policy requires security/privacy training fo
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.welocalize.security-training](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.security-training)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - The Welo Global page explicitly names Welocalize. This policy obligation is not operational compliance certification or proof of contributor compensation.
 
-Source records
+Sources
 
-- [Information Security Policy | Welo Global](https://sciencetostartup.com/research/data/sources/f/#source-cohort2.source.welocalize.security.97ce1da2fa.aee0619f) Locator: Captured extracted text lines 54-59; Training and awareness / policy compliance
+- [Information Security Policy | Welo Global](https://www.weloglobal.com/information-security-policy/) Welocalize / Welo Global · Checked 9 Nov 2026
 
   > mandatory for all employees and contractors
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.security-training)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -184,25 +157,16 @@ The 2023 case says workers were informed about sensitive content and their conse
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.welocalize.sensitive-content-consent](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.sensitive-content-consent)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - A project-specific provider representation, not an independently verified absence of harm or a universal present-day safeguard. Premium pay is mentioned without amounts or currency.
 
-Source records
+Sources
 
-- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.welocalize.delivery.03d5f06f23.e596c372) Locator: Captured extracted text lines 35-39; Worker well-being / sensitive material
+- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://www.welocalize.com/insights/case-study-accelerating-llm-development-fine-tuning/) Welocalize / Welo Global · Published 11 Dec 2023
 
   > gained their consent before exposing them
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.sensitive-content-consent)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -214,27 +178,17 @@ Welo Data offers expert-authored instruction-response pairs for supervised fine-
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.welocalize.sft-offering](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.sft-offering)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://sciencetostartup.com/research/data/sources/7/#source-cohort2.source.welodata.home.816600bab2.957e0c77) Locator: Captured extracted text lines 108-109; Text and NLP / instruction tuning
+- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://welodata.ai/) Welo Data · Checked 9 Nov 2026
 
   > prompt-response pairs written by domain experts
-- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://sciencetostartup.com/research/data/sources/8/#source-cohort2.source.welodata.home.d71180c5a8.b25ddcdf) Locator: Captured extracted text lines 138-142; RLHF and alignment / pairwise preference ranking
 
   > Pairwise preference ranking
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/2/#assertion-candidate.cohort2.welocalize.sft-offering)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -266,34 +220,21 @@ first-party public disclosure; execution not independently audited
 
 9,500
 
-Permanent record ID: [repair20261111.claim.current-reference181](https://sciencetostartup.com/research/data/assertions/6/#assertion-repair20261111.claim.current-reference181)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Mobilization is not a current paid-active count, annual employment headcount or paid-assignment total. The case has no paid-active reporting window.
 
-Source records
+Sources
 
-- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://sciencetostartup.com/research/data/sources/1/#source-repair20261111.source.current-reference181.1) Locator: html_textnodes_v1 LF lines45-54 inclusive; manifestation SHA-256 4b20284829a409ad41e495a7cf781b7c5eabb2801bf0f25c38c09b3db665da09; html_textnodes_v1 LF lines81-83 inclusive; manifestation SHA-256 4b20284829a409ad41e495a7cf781b7c5eabb2801bf0f25c38c09b3db665da09. Coordinates use exact LF splitting, no trimming; raw response SHA-256 88aab62743399d78b8798281e5874427ad31326ec8f2cf1d9252fa7011839928. Extraction recipe and complete support spans pinned in citation-repairs-finish-2026-11-11 manifestation sidecar.
+- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://www.welocalize.com/insights/case-study-accelerating-llm-development-fine-tuning/) Welocalize / Welo Global · Published 11 Dec 2023
 
   > Over 9,500 remote workers
 
-**AI review receipts**
-
-- Adversarial: pass · 11 Nov 2026
-  /root/citation_repairs_blind_adversarial:blind-adversarial-2026-11-11-v1
-- Author: pass · 11 Nov 2026
-  /root/citation_repairs_finish_owner
-- Source verifier: pass · 11 Nov 2026
-  /root/citation_repairs_blind_verifier:citation-repairs-blind-verifier-2026-11-11
+[Full research record](https://sciencetostartup.com/research/data/assertions/6/#assertion-repair20261111.claim.current-reference181)
 
 **Sources**
 
 ## Connected evidence
 
-- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.welocalize.delivery.03d5f06f23.e596c372)
-- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.welocalize.delivery.5495d7b57c.bca828b4)
-- [Information Security Policy | Welo Global](https://sciencetostartup.com/research/data/sources/f/#source-cohort2.source.welocalize.security.97ce1da2fa.aee0619f)
-- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://sciencetostartup.com/research/data/sources/7/#source-cohort2.source.welodata.home.816600bab2.957e0c77)
-- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://sciencetostartup.com/research/data/sources/8/#source-cohort2.source.welodata.home.d71180c5a8.b25ddcdf)
-- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://sciencetostartup.com/research/data/sources/a/#source-cohort2.source.welodata.home.e77a3557a2.e726fd43)
-- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://sciencetostartup.com/research/data/sources/1/#source-repair20261111.source.current-reference181.1)
+- [CASE STUDY: Accelerating LLM Development & Fine-Tuning - Welocalize](https://www.welocalize.com/insights/case-study-accelerating-llm-development-fine-tuning/) Welocalize / Welo Global · Published 11 Dec 2023
+- [Information Security Policy | Welo Global](https://www.weloglobal.com/information-security-policy/) Welocalize / Welo Global · Checked 9 Nov 2026
+- [Enterprise AI Training Data & Human-in-the-Loop Evaluation | Welo Data](https://welodata.ai/) Welo Data · Checked 9 Nov 2026

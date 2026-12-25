@@ -1,6 +1,6 @@
 ---
 title: "Clustering Without Knowing How To: Application and Evaluation"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Clustering Without Knowing How To: Style clustering lacks one uniquely correct gold grouping, so the evaluation measures consistency with other workers’…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.10267/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.10267/"
 last-updated: "2026-11-10"
@@ -63,7 +63,7 @@ paper.arxiv.2209.10267
 Permanent record ID: [mandatory1.claim.arxiv.2209.10267.limitation](https://sciencetostartup.com/research/data/assertions/6/#assertion-mandatory1.claim.arxiv.2209.10267.limitation)
 
 - Applies to the pinned primary version 2209.10267v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -105,7 +105,7 @@ paper.arxiv.2209.10267
 Permanent record ID: [mandatory1.claim.arxiv.2209.10267.method](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.arxiv.2209.10267.method)
 
 - Applies to the pinned primary version 2209.10267v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -147,7 +147,7 @@ paper.arxiv.2209.10267
 Permanent record ID: [mandatory1.claim.arxiv.2209.10267.provenance](https://sciencetostartup.com/research/data/assertions/4/#assertion-mandatory1.claim.arxiv.2209.10267.provenance)
 
 - Applies to the pinned primary version 2209.10267v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 
@@ -189,7 +189,7 @@ paper.arxiv.2209.10267
 Permanent record ID: [mandatory1.claim.arxiv.2209.10267.result](https://sciencetostartup.com/research/data/assertions/b/#assertion-mandatory1.claim.arxiv.2209.10267.result)
 
 - Applies to the pinned primary version 2209.10267v3 and the stated experimental conditions.
-- Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.
+- **Original author-stage note:** Bounded source-content author review only; candidate pending separate source-verifier and adversarial review. **Later AI checks:** source verification passed 10 Nov 2026; adversarial review passed 10 Nov 2026.
 
 Source records
 

@@ -1,6 +1,6 @@
 ---
 title: "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "MMLU-Pro: The reported MMLU-Pro evaluation generally uses five-shot chain-of-thought; the model table specifies zero-shot for Gemini-1.5-Pro…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.01574/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2406.01574/"
 last-updated: "2026-11-12"

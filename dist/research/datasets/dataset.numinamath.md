@@ -1,6 +1,6 @@
 ---
 title: "NuminaMath"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "NuminaMath-CoT collects problems and reference solutions from exam PDFs and mathematics forums before OCR, translation and CoT processing."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.numinamath/"
 url: "https://sciencetostartup.com/research/datasets/dataset.numinamath/"
 last-updated: "2026-11-10"

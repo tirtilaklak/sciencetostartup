@@ -1,6 +1,6 @@
 ---
 title: "Stanford Alpaca"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Stanford Alpaca: The Alpaca datasheet reports 52,002 instances and defines instruction, optional input, and text-davinci-003 output fields."
 canonical: "https://sciencetostartup.com/research/datasets/dataset.stanford-alpaca/"
 url: "https://sciencetostartup.com/research/datasets/dataset.stanford-alpaca/"
 last-updated: "2026-11-10"

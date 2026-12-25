@@ -1,6 +1,6 @@
 ---
 title: "RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "RLAIF: In this v1 summarization study, PaLM2 Large generates preference labels and PaLM2 Extra-Small initializes the models; RL uses modified A2C…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2309.00267/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2309.00267/"
 last-updated: "2026-11-10"

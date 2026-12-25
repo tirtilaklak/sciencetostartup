@@ -1,6 +1,6 @@
 ---
 title: "WebArena"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "WebArena: Authors contribute intents; authors and an external annotator curate information-seeking answers with two annotations and a third annotator…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.webarena/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.webarena/"
 last-updated: "2026-11-11"

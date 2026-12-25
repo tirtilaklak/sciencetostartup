@@ -1,6 +1,6 @@
 ---
 title: "Cheap and Fast – But is it Good? Evaluating Non-Expert Annotations for Natural Language Tasks"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Cheap and Fast – But is it Good?: For a simple unigram affect/valence predictor trained on 100 SemEval headlines and tested on the remaining 900, Table 4…"
 canonical: "https://sciencetostartup.com/research/papers/paper.acl.D08-1027/"
 url: "https://sciencetostartup.com/research/papers/paper.acl.D08-1027/"
 last-updated: "2026-11-11"

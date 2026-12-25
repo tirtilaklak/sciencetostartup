@@ -1,6 +1,6 @@
 ---
 title: "Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets (2106.10328v2)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2106.10328v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2106.10328v2/"
 ---

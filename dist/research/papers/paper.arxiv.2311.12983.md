@@ -1,6 +1,6 @@
 ---
 title: "GAIA: A Benchmark for General AI Assistants"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "GAIA is designed for zero-shot concise factoid answers and grades final answers using type-dependent normalization followed by quasi-exact match…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.12983/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2311.12983/"
 last-updated: "2026-11-10"

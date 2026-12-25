@@ -1,9 +1,9 @@
 ---
 title: "Paid work in AI training"
-description: "48 named listings and 21 expert networks and programs at 28 AI data companies, with published pay, requirements, sources and separate review dates."
+description: "44 named listings and 20 expert networks and programs at 26 AI data companies, with published pay, requirements, sources and separate review dates."
 canonical: "https://sciencetostartup.com/work/"
 url: "https://sciencetostartup.com/work/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-25"
 ---
 
 # Paid work in AI training
@@ -14,21 +14,21 @@ Filters need JavaScript. Use your browser’s Find command to search the full li
 
 **Jump to section**
 
-48 named listings · 21 networks and programs · 28 companies
+44 named listings · 20 networks and programs · 26 companies
 
-- [Named listings 48](https://sciencetostartup.com/work/#named)
-- [Networks and programs 21](https://sciencetostartup.com/work/#programs)
+- [Named listings 44](https://sciencetostartup.com/work/#named)
+- [Networks and programs 20](https://sciencetostartup.com/work/#programs)
 - [Career pages 22](https://sciencetostartup.com/work/#boards)
 - [Non-training jobs 8](https://sciencetostartup.com/work/#outside)
-- [Past & reference 37](https://sciencetostartup.com/work/#closed)
+- [Past & reference 42](https://sciencetostartup.com/work/#closed)
 
 **Before you apply**
 
-Check the employer’s page for current openings and pay. The employer sets eligibility. The most recent individual link check was on 19 Dec 2026. See each card for available dates.
+Check the employer’s page for current openings and pay. The employer sets eligibility. The most recent individual link check was on 25 Dec 2026. See each card for available dates.
 
 Never pay to get work. Use the employer’s official site or a form it links to. [How to spot a job scam](https://consumer.ftc.gov/articles/job-scams)
 
-## Named listings 48
+## Named listings 44
 
 Filters need JavaScript.
 
@@ -70,7 +70,7 @@ Filters need JavaScript.
 
   Remote, US-based
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Contract work
 
@@ -98,7 +98,7 @@ Filters need JavaScript.
 
   Remote US
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Contract work
 
@@ -124,7 +124,7 @@ Filters need JavaScript.
 
   Remote US
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Contract work
 
@@ -150,7 +150,7 @@ Filters need JavaScript.
 
   Remote · US, Canada, Puerto Rico, UK, New Zealand, Australia, Mexico, Argentina
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Contract work
 
@@ -180,7 +180,7 @@ Filters need JavaScript.
 
   Remote
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Contract work
 
@@ -200,6 +200,188 @@ Filters need JavaScript.
 
     [SWE application destination: generic signup form](https://app.surgehq.ai/worker_signup?projects=SWE_PROG)Recorded 12 Oct 2026
 
+  AfterQueryListed again
+
+  ### [Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/company/afterquery/#afterquery.work.senior-software-engineer-security-infrastructure)
+
+  **$200,000–$350,000 annual salary**Offered Equity · Offered Bonus
+
+  San Francisco, California, United States
+
+  Terms checked 25 Dec 2026
+
+  Staff employment
+
+  Full-time
+
+  2–7 years building software or security systems; Python, Go, or TypeScript; cloud experience. · Experience building security tools and monitoring systems. Able to find vulnerabilities in code.
+
+  [Read role details](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6)
+
+  **Terms & sources**
+
+  The application form was open on 25 December 2026.
+
+  - Not stated in the reviewed source (duration and assessment)
+
+  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Earlier source[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier sourceOfficial posting destination recheck 2026-11-08 · URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedApplication checked · URL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 25 Dec 2026 · Source for all terms
+
+    > $200K – $350K • Offers Equity • Offers Bonus
+
+  Polymath
+
+  ### [Member of Technical Staff: Engineering](https://sciencetostartup.com/company/polymath_ai_labs/#polymath_ai_labs.work.member-of-technical-staff-engineering)
+
+  **$150,000–300,000/year**
+
+  San Francisco · US citizen / visa
+
+  Terms checked 25 Dec 2026
+
+  Staff employment
+
+  Full-time; weekly hours not specified
+
+  San Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
+
+  [View role](https://www.ycombinator.com/companies/polymath/jobs/t8l6gRt-member-of-technical-staff-engineering)
+
+  **Terms & sources**
+
+  - Not stated in the reviewed source (duration and assessment)
+
+  - Member of Technical Staff: EngineeringRecorded 25 Dec 2026 · Source for all terms
+
+    > $150K - $300K
+
+    [Polymath job board](https://jobs.ashbyhq.com/polymath)Recorded 25 Dec 2026 · Source for location
+
+  Polymath
+
+  ### [Member of Technical Staff: Research](https://sciencetostartup.com/company/polymath_ai_labs/#polymath_ai_labs.work.member-of-technical-staff-research)
+
+  **$150,000–300,000/year**
+
+  San Francisco · US citizen / visa
+
+  Terms checked 25 Dec 2026
+
+  Staff employment
+
+  Full-time; weekly hours not specified
+
+  San Francisco; US citizen/visa only; post-training and publication experience requested.
+
+  [View role](https://www.ycombinator.com/companies/polymath/jobs/N7ZQQxs-member-of-technical-staff-research)
+
+  **Terms & sources**
+
+  - Not stated in the reviewed source (duration and assessment)
+
+  - Member of Technical Staff: ResearchRecorded 25 Dec 2026 · Source for all terms
+
+    > $150K - $300K
+
+    [Polymath job board](https://jobs.ashbyhq.com/polymath)Recorded 25 Dec 2026 · Source for location
+
+  Polymath
+
+  ### [Software Engineer contractor](https://sciencetostartup.com/company/polymath_ai_labs/#polymath_ai_labs.work.software-engineer)
+
+  **Pay not listed**
+
+  Remote · San Francisco, US
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Strong engineering fundamentals. You should enjoy open-ended problems.
+
+  [View role](https://jobs.ashbyhq.com/polymath/44812b4a-b41c-4288-8232-e0131da6eefe)
+
+  **Terms & sources**
+
+  - Not stated in the reviewed source (pay, commitment, duration and assessment)
+
+  - Software EngineerRecorded 25 Dec 2026 · Source for all terms
+
+  Proximal
+
+  ### [FrontierSWE Research Fellow](https://sciencetostartup.com/company/proximal/#proximal.work.frontierswe-fellowship)
+
+  **Stipend + compute**
+
+  Location not listed
+
+  Terms checked 25 Dec 2026
+
+  Fellowship
+
+  A few weeks to multiple months
+
+  Researchers and engineers who want to contribute benchmark tasks, infrastructure, tooling, or publications. · Project proposal and call; a short technical interview may follow.
+
+  [View role](https://www.frontierswe.com/contribute)
+
+  **Terms & sources**
+
+  The page gives no stipend amount.
+
+  - Not stated in the reviewed source (location and commitment)
+
+  - Help build FrontierSWERecorded 25 Dec 2026 · Source for all terms
+
+  Refresh
+
+  ### [Research Engineer, Benchmarking](https://sciencetostartup.com/company/refresh/#refresh.work.research-engineer-benchmarking)
+
+  **Pay not listed**
+
+  San Francisco
+
+  Terms checked 25 Dec 2026
+
+  Staff employment
+
+  Full-time
+
+  Résumé required; the page lists no experience requirements.
+
+  [View role](https://refresh.dev/careers/research-engineer-benchmarking)
+
+  **Terms & sources**
+
+  - Not stated in the reviewed source (pay, duration and assessment)
+
+  - Research Engineer, BenchmarkingRecorded 25 Dec 2026 · Source for all terms
+
+  Surge AI
+
+  ### [Research Fellow](https://sciencetostartup.com/company/surge_ai/#surge_ai.work.research-fellowship)
+
+  **Hourly · rate unlisted**
+
+  Location not listed
+
+  Terms checked 25 Dec 2026
+
+  Fellowship
+
+  Flexible · nonexclusive
+
+  PhD-level expertise; early work focuses on STEM.
+
+  [Read application instructions](https://surgehq.ai/fellowship)
+
+  **Terms & sources**
+
+  Email a CV or relevant work samples using the address on the official fellowship page.
+
+  - Not stated in the reviewed source (location, duration and assessment)
+
+  - [Surge AI Research Fellowship](https://surgehq.ai/fellowship)Recorded 25 Dec 2026 · Source for all terms
+
   AfterQuery
 
   ### [AI/ML Research Intern](https://sciencetostartup.com/company/afterquery/#afterquery.work.ai-ml-research-intern)
@@ -208,7 +390,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -228,41 +410,13 @@ Filters need JavaScript.
 
   AfterQuery
 
-  ### [Data Acquisition Lead](https://sciencetostartup.com/company/afterquery/#afterquery.work.data-acquisition-lead)
-
-  **$200,000–$350,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
-
-  Staff employment
-
-  Full-time
-
-  5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience · Demonstrated track record personally negotiating and closing complex, high-value enterprise deals, ideally data-purchase agreements (seven figures or more) · Deep understanding of data licensing structures, data rights/IP considerations, and data governance and compliance frameworks, or the ability to learn them quickly alongside Legal. Deal-making experience matters more than data experience · Experience designing a scalable outbound or sourcing motion to reach many potential counterparties, and pricing assets that have few public comparables · Excellent executive-level negotiation, communication, and relationship-building skills · High agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environments · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b)
-
-  **Terms & sources**
-
-  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026[View official application](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for application destination, pay · Specific fields reviewed · HTTP 200
-
-    > $200K – $350K • Offers Equity • Offers Bonus
-
-    Official role descriptionRecorded 22 Nov 2026
-
-  AfterQuery
-
   ### [Machine Learning Engineer, Data Privacy & Anonymization](https://sciencetostartup.com/company/afterquery/#afterquery.work.machine-learning-engineer-data-privacy-anonymization)
 
   **$260,000–$290,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -290,7 +444,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -318,7 +472,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Fellowship
 
@@ -344,7 +498,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Engagement not established
 
@@ -368,7 +522,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -396,7 +550,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -424,7 +578,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -452,7 +606,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -480,7 +634,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -504,7 +658,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -532,7 +686,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -560,7 +714,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -588,7 +742,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -616,7 +770,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -644,7 +798,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -672,7 +826,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -700,7 +854,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -728,7 +882,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -748,30 +902,6 @@ Filters need JavaScript.
 
     Official role descriptionRecorded 22 Nov 2026
 
-  AfterQueryListed again
-
-  ### [Senior Software Engineer - Security/Infrastructure](https://sciencetostartup.com/company/afterquery/#afterquery.work.senior-software-engineer-security-infrastructure)
-
-  **$200,000–$350,000 annual salary**Offered Equity · Offered Bonus
-
-  San Francisco, California, United States
-
-  Pay terms reviewed 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Staff employment
-
-  Full-time
-
-  [Read role details](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6)
-
-  **Terms & sources**
-
-  Both original URLs returned HTTP 404 on 8 November 2026. Ashby gives 9 November 2026 as the publication date for the same listing ID. The listing appears again on both AfterQuery boards. Earlier exact URL requests hit an environment proxy error. The original application displayed labeled fields and a Submit Application control. Application acceptance remains unconfirmed.
-
-  - [Careers](https://www.afterquery.com/careers)Recorded 14 Oct 2026Official careers board · Recorded 22 Nov 2026 · Source for application destination · Specific fields reviewed · HTTP 200[View official application](https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationOfficial posting destination recheck 2026-11-08 · URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedApplication checked · URL checked 22 Nov 2026 · HTTP 200Official description destination recheck 2026-11-08URL checked 8 Nov 2026 · HTTP 404 · Not foundEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 9 Nov 2026 · Description · URL checked 22 Nov 2026 · HTTP 200[Official board destination recheck 2026-11-08](https://jobs.ashbyhq.com/AfterQuery)URL checked 8 Nov 2026 · HTTP 200[AfterQuery job board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: application destination, pay, location, commitment · HTTP 200
-
-    > $200K – $350K • Offers Equity • Offers Bonus
-
   AIXI LabsGoogle sign-in required
 
   ### [AIXI research fellowship](https://sciencetostartup.com/company/aixi/#aixi.work.research-fellowship)
@@ -780,7 +910,7 @@ Filters need JavaScript.
 
   Remote (worldwide), or Berkeley, US or London, UK
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Fellowship
 
@@ -810,7 +940,7 @@ Filters need JavaScript.
 
   London / Berkeley
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -838,7 +968,7 @@ Filters need JavaScript.
 
   On-site preferred · remote considered
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -852,180 +982,6 @@ Filters need JavaScript.
 
     > $300,000 – $350,000 USD / year
 
-  Labelbox
-
-  ### [Alignerr mechanical engineer](https://sciencetostartup.com/company/labelbox/#labelbox.work.mechanical-engineering)
-
-  **$35–60 / hour**Hourly or accepted tasks; rejected tasks may be unpaid
-
-  Remote · country eligibility requires confirmation
-
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
-
-  Contract work
-
-  10–40 hours/week advertised
-
-  Master’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
-
-  [View role](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)
-
-  **Terms & sources**
-
-  This listing specifies an hourly contract. Alignerr’s general payment FAQ also covers work paid per accepted task.
-
-  - Mechanical engineering listingRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements, commitment · Earlier source for payPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Alignerr mechanical engineer · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
-
-    > $35-60/hr
-
-    [Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)Published 16 Apr 2026 · Recorded 23 Oct 2026
-
-  Polymath
-
-  ### [Member of Technical Staff: Engineering](https://sciencetostartup.com/company/polymath_ai_labs/#polymath_ai_labs.work.member-of-technical-staff-engineering)
-
-  **$150,000–300,000/year**
-
-  San Francisco · US citizen / visa
-
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Staff employment
-
-  Full-time; weekly hours not specified
-
-  San Francisco; US citizen/visa only; new graduates permitted; strong engineering/full-stack/infrastructure experience.
-
-  [View role](https://www.ycombinator.com/companies/polymath/jobs/t8l6gRt-member-of-technical-staff-engineering)
-
-  **Terms & sources**
-
-  - Member of Technical Staff: EngineeringRecorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment
-
-    > $150K - $300K
-
-  Polymath
-
-  ### [Member of Technical Staff: Research](https://sciencetostartup.com/company/polymath_ai_labs/#polymath_ai_labs.work.member-of-technical-staff-research)
-
-  **$150,000–300,000/year**
-
-  San Francisco · US citizen / visa
-
-  Pay terms reviewed 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Staff employment
-
-  Full-time; weekly hours not specified
-
-  San Francisco; US citizen/visa only; post-training and publication experience requested.
-
-  [View role](https://www.ycombinator.com/companies/polymath/jobs/N7ZQQxs-member-of-technical-staff-research)
-
-  **Terms & sources**
-
-  - Member of Technical Staff: ResearchRecorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment
-
-    > $150K - $300K
-
-  Polymath
-
-  ### [Software Engineer contractor](https://sciencetostartup.com/company/polymath_ai_labs/#polymath_ai_labs.work.software-engineer)
-
-  **Pay not listed**
-
-  Remote
-
-  Page checked 28 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Contract work
-
-  [View role](https://jobs.ashbyhq.com/polymath/44812b4a-b41c-4288-8232-e0131da6eefe)
-
-  **Terms & sources**
-
-  Terms recorded · 12 Oct 2026
-
-  - Software EngineerRecorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location
-
-  Proximal
-
-  ### [FrontierSWE Research Fellow](https://sciencetostartup.com/company/proximal/#proximal.work.frontierswe-fellowship)
-
-  **Stipend + compute**
-
-  Location not listed
-
-  Pay terms reviewed 18 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Fellowship
-
-  A few weeks to multiple months; weekly hours not published · Weeks to months
-
-  Researchers and engineers proposing benchmark tasks, infrastructure, tooling, or publication work; proposal discussion and possibly technical interview.
-
-  [View role](https://www.frontierswe.com/contribute)
-
-  **Terms & sources**
-
-  Stipend amount and remote eligibility are not established.
-
-  Terms recorded · 12 Oct 2026
-
-  - Help build FrontierSWERecorded 12 Oct 2026FrontierSWE Research Fellow · Recorded 14 Oct 2026 · Source for application destination, requirements, commitment, duration, assessmentFrontierSWE Research Fellow: scoped pay review · Recorded 18 Nov 2026 · Source for pay · Specific fields reviewed · HTTP 200Pay · You will be compensated through a stipend
-
-  Refresh
-
-  ### [Research Engineer, Benchmarking](https://sciencetostartup.com/company/refresh/#refresh.work.research-engineer-benchmarking)
-
-  **Pay not listed**
-
-  San Francisco
-
-  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Staff employment
-
-  Full-time
-
-  San Francisco; engineering and benchmark-building experience; resume required.
-
-  [View role](https://refresh.dev/careers/research-engineer-benchmarking)
-
-  **Terms & sources**
-
-  - Reviewed 14 Oct 2026 · Not stated in the reviewed source (pay)
-
-  - Research Engineer, BenchmarkingRecorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
-
-  Surge AI
-
-  ### [STEM Research Fellow](https://sciencetostartup.com/company/surge_ai/#surge_ai.work.research-fellowship)
-
-  **Hourly · rate unlisted**
-
-  Location not listed
-
-  Recorded 12 Oct 2026 · Terms not rechecked · Full terms review not recorded (as of 19 Dec 2026)
-
-  Fellowship
-
-  Flexible · nonexclusive
-
-  PhD-level STEM expertise.
-
-  [Read application instructions](https://surgehq.ai/fellowship)
-
-  **Terms & sources**
-
-  Email a CV or relevant work samples using the address on the official fellowship page.
-
-  - Reviewed 22 Nov 2026 · Not stated in the reviewed source (location)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Surge AI Research Fellowship](https://surgehq.ai/fellowship)Description · Recorded 12 Oct 2026 · Source for pay, requirements, commitment · Earlier source for application destinationSpecific fields reviewed · Recorded 22 Nov 2026 · Source for application destination, location · HTTP 200Application destination · with a CV or any relevant work samples.
-
   AfterQueryApplication access unconfirmed
 
   ### [World Models Machine Learning Expert](https://sciencetostartup.com/company/afterquery/#afterquery.work.world-models)
@@ -1034,7 +990,7 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
+  Recheck blocked 25 Dec 2026 · Full terms review not recorded
 
   Contract work
 
@@ -1046,9 +1002,9 @@ Filters need JavaScript.
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [World Models Machine Learning Expert](https://experts.afterquery.com/apply/world-models-ml-experts)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026World Models · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [World Models Machine Learning Expert](https://experts.afterquery.com/apply/world-models-ml-experts)Application checked · Recorded 12 Oct 2026Recorded 14 Oct 2026World Models · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   AfterQueryApplication access unconfirmed
 
@@ -1058,7 +1014,7 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
+  Recheck blocked 25 Dec 2026 · Full terms review not recorded
 
   Contract work
 
@@ -1070,9 +1026,9 @@ Filters need JavaScript.
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [Fullstack](https://experts.afterquery.com/apply/swe-puzzle)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [Fullstack](https://experts.afterquery.com/apply/swe-puzzle)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   AfterQueryApplication access unconfirmed
 
@@ -1082,7 +1038,7 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
+  Recheck blocked 25 Dec 2026 · Full terms review not recorded
 
   Contract work
 
@@ -1094,9 +1050,9 @@ Filters need JavaScript.
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [Esl](https://experts.afterquery.com/apply/esl-teacher-expert)Application checked · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessmentApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [Esl](https://experts.afterquery.com/apply/esl-teacher-expert)Application checked · Recorded 14 Oct 2026 · Source for all termsApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   AfterQueryApplication access unconfirmed
 
@@ -1106,7 +1062,7 @@ Filters need JavaScript.
 
   UK/US remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
+  Recheck blocked 25 Dec 2026 · Full terms review not recorded
 
   Contract work
 
@@ -1118,9 +1074,9 @@ Filters need JavaScript.
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
-  - [Content Writer & AI Evaluation Specialist (UK/US)](https://experts.afterquery.com/apply/content-writing)Application checked · Recorded 14 Oct 2026Expert Writer · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [Content Writer & AI Evaluation Specialist (UK/US)](https://experts.afterquery.com/apply/content-writing)Application checked · Recorded 14 Oct 2026Expert Writer · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
   AfterQueryPay details conflict
 
@@ -1130,7 +1086,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -1160,7 +1116,7 @@ Filters need JavaScript.
 
   San Francisco, California, United States
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -1192,7 +1148,7 @@ Filters need JavaScript.
 
   San Francisco, onsite
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Fellowship
 
@@ -1220,7 +1176,7 @@ Filters need JavaScript.
 
   LATAM, remote
 
-  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded
+  Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)
 
   Staff employment
 
@@ -1244,7 +1200,7 @@ Filters need JavaScript.
 
   Remote
 
-  Recheck blocked 22 Nov 2026 · Full terms review not recorded (as of 19 Dec 2026)
+  Recheck blocked 25 Dec 2026 · Full terms review not recorded
 
   Contract work
 
@@ -1258,71 +1214,373 @@ Filters need JavaScript.
 
   **Terms & sources**
 
-  The recorded application and platform homepage returned HTTP 403 in this check. The route’s intake and earlier terms remain unconfirmed.
+  AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.
 
   - Sources conflict (pay)
 
-  - [College Software Engineering Expert](https://experts.afterquery.com/apply/collegeswe)Application checked · Recorded 12 Oct 2026College Swe · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
+  - [College Software Engineering Expert](https://experts.afterquery.com/apply/collegeswe)Application checked · Recorded 12 Oct 2026College Swe · Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment, durationApplication checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication checked · URL checked 25 Dec 2026 · HTTP 429 · Blocked[AfterQuery Experts platform homepage](https://experts.afterquery.com/)Program page · URL checked 22 Nov 2026 · HTTP 403 · Blocked
 
-  Trajectory Labs, PBCApplication access unconfirmed
-
-  ### [AI Cyber Red Teamer](https://sciencetostartup.com/company/trajectory_labs_pbc/#trajectory_labs_pbc.work.cyber-red-teamer)
-
-  **Pay not listed**
-
-  Remote
-
-  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Contract work
-
-  Remote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · Paid work test; rolling applications.
-
-  [Read role details](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)
-
-  **Terms & sources**
-
-  The employer’s description is readable. The linked application returned HTTP 403 in the review environment.
-
-  - Reviewed 14 Oct 2026 · Not stated in the reviewed source (pay)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Recorded 12 Oct 2026[AI Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-red-teamer)Recorded 12 Oct 2026AI Cyber Red Teamer (Contract)Description · Recorded 12 Oct 2026AI Cyber Red Teamer · Recorded 14 Oct 2026 · Source for pay, location, requirements, assessment · Earlier source for application destinationDescription · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[Application access unconfirmed](https://terminal.trajectorylabs.net/apply/ai-cyber-red-teamer)Application checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication check · 22 Nov 2026 · HTTP 403 · Blocked
-
-  Trajectory Labs, PBCApplication access unconfirmed
-
-  ### [AI Red Teamer](https://sciencetostartup.com/company/trajectory_labs_pbc/#trajectory_labs_pbc.work.ai-red-teamer)
-
-  **Pay not listed**
-
-  Remote
-
-  Pay terms reviewed 14 Oct 2026 · Full terms review not recorded (as of 19 Dec 2026)
-
-  Contract work
-
-  Remote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · Paid work test; rolling applications.
-
-  [Read role details](https://www.trajectorylabs.com/careers/ai-red-teamer)
-
-  **Terms & sources**
-
-  The employer’s description is readable. The linked application returned HTTP 403 in the review environment.
-
-  - Reviewed 14 Oct 2026 · Not stated in the reviewed source (pay)
-
-  Terms recorded · 12 Oct 2026
-
-  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Recorded 12 Oct 2026AI Red Teamer (Contract)Description · Recorded 12 Oct 2026AI Red Teamer · Recorded 14 Oct 2026 · Source for pay, location, requirements, assessment · Earlier source for application destinationDescription · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[AI Cyber Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)Recorded 12 Oct 2026[Application access unconfirmed](https://terminal.trajectorylabs.net/apply/ai-red-teamer)Application checked · URL checked 22 Nov 2026 · HTTP 403 · BlockedApplication check · 22 Nov 2026 · HTTP 403 · Blocked
-
-## Networks and programs 21
+## Networks and programs 20
 
 Filters need JavaScript.
 
 Membership and intake routes. Joining a network does not guarantee a project.
 
-- Invisible Technologies
+- A.Team
+
+  ### [Apply to A.Team](https://sciencetostartup.com/company/a-team/#a-team.work.expert-network)
+
+  **Set by engagement**Company-reported US builder booked rates: $115/hour median, middle 50% $90–130/hour.
+
+  Remote · some missions limit location
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Part-time to full-time; overlap agreed by mission · Most missions run 12 to 18 months
+
+  Senior production experience; portfolio review, interview, and additional AI evaluation for AI roles · Senior experience; project review and 30–45 minute AI evaluation.
+
+  [View program](https://www.a.team/join)
+
+  **Terms & sources**
+
+  Published example missions are anonymized examples; matching and workload are not guaranteed.
+
+  - Join A.Team: Contract Work for Senior Engineers & AI BuildersRecorded 25 Dec 2026 · Source for all terms[AI Engineer, Architect & PM Jobs](https://www.a.team/ai-jobs)Recorded 12 Oct 2026Recorded 25 Dec 2026 · Source for assessment
+
+  AppenProgram · project intake varies
+
+  ### [CrowdGen project network](https://sciencetostartup.com/company/appen/#appen.work.crowdgen)
+
+  **Set by project**On 25 Dec 2026, Appen advertised maximum rates from $90 to $450 an hour, depending on the field.
+
+  Remote · country rules vary by project
+
+  Terms checked 25 Dec 2026
+
+  Engagement varies
+
+  You choose projects and set your pace
+
+  Domain expertise; most projects need no technical skills. · Appen verifies applicants first. Most projects also have a qualification process.
+
+  [Explore Appen Experts](https://appenexperts.com/)
+
+  **Terms & sources**
+
+  CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills.
+
+  - Not stated in the reviewed source (duration)
+
+  - [Former public network URL](https://crowdgen.com/)Program page · Recorded 12 Oct 2026CrowdGen project network · Recorded 14 Oct 2026 · Earlier sourceHistorical observation · URL checked 22 Nov 2026 · Earlier source · HTTP 200CrowdGen by Appen · Recorded 25 Dec 2026 · Source for application destinationExplore Appen ExpertsRecorded 25 Dec 2026 · Source for all terms
+
+  Datacurve
+
+  ### [Shipd contributor signup](https://sciencetostartup.com/company/datacurve/#datacurve.work.shipd-bounties)
+
+  **Per approved submission**Payment requires approval
+
+  Global network · country rules vary
+
+  Terms checked 25 Dec 2026
+
+  Contribution bounty
+
+  At least 18, legal capacity to contract, and one active account; project access depends on skills and invitation. · Shipd may check your identity before it pays.
+
+  [View program](https://shipd.ai/sign-up)
+
+  **Terms & sources**
+
+  Shipd posts its rates on the platform or sends them to you. For each project, it invites top contributors to join.
+
+  - Not stated in the reviewed source (commitment and duration)
+
+  - [Shipd Privacy Policy](https://router.shipd.ai/privacy)Published 1 Jun 2026 · Recorded 12 Oct 2026[Strategic Project Lead: Growth & Operations](https://jobs.ashbyhq.com/datacurve/ce95a1ce-957e-4482-805e-964c4690ba9a)Unavailable 22 Nov 2026Recorded 12 Oct 2026Shipd contributor signupRecorded 14 Oct 2026 · Earlier sourceRecorded 25 Dec 2026 · Source for application destination, pay[Shipd contributor signup](https://shipd.ai/terms)Shipd contributor terms · Recorded 25 Dec 2026 · Source for all terms[Shipd contributor signup](https://shipd.ai/)Recorded 14 Oct 2026Recorded 25 Dec 2026 · Source for location
+
+  G2i
+
+  ### [AI training engineering roles](https://sciencetostartup.com/company/g2i/#g2i.work.talent-network)
+
+  **Set by engagement**Talent page FAQ: $50–$200+/hour across projects; another section advertises $75–200/hour.
+
+  Remote · country rules vary by project
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Flexible; specific commitment varies by role
+
+  Experienced software developers; no prior AI/annotation required; countries supported through Deel; vetting may include take-home task · Vetted independent contractor; engagement through Deel.
+
+  [View program](https://www.g2i.ai/for-talent)
+
+  **Terms & sources**
+
+  Roster admission does not guarantee work.
+
+  - Not stated in the reviewed source (duration)
+
+  - For TalentRecorded 25 Dec 2026 · Source for all terms
+
+  Handshake AI
+
+  ### [AI training program](https://sciencetostartup.com/company/handshake_ai/#handshake_ai.work.ai-program)
+
+  **Set by role**On 25 Dec 2026, the seven roles on Handshake’s page advertised maximum rates from $17 to $125 an hour.
+
+  Remote · US, Canada, Guatemala, India, Mexico, Puerto Rico, Spain, and UK; some projects elsewhere
+
+  Terms checked 25 Dec 2026
+
+  Engagement varies
+
+  Part-time, at any time
+
+  US applicants need work authorization that Handshake can support. F-1 students eligible for CPT or OPT may qualify. · STEM OPT (a US work extension for certain international graduates) is not supported. · No AI experience needed. Each role lists the degrees it accepts. Five of the seven on the page start at a bachelor’s degree. · Identity check, then training before project work.
+
+  [View program](https://joinhandshake.com/ai/)
+
+  **Terms & sources**
+
+  Each role sets its own rate. Handshake matches you to a project after it verifies your identity.
+
+  - Not stated in the reviewed source (duration)
+
+  - Handshake AI work programRecorded 25 Dec 2026 · Source for all terms
+
+  iMerit / EXLProgram · project intake varies
+
+  ### [iMerit Scholars expert route](https://sciencetostartup.com/company/imerit/#imerit.work.expert-network)
+
+  **Hourly**iMerit’s description for search engines says $40 or more an hour. The page shows no rate.
+
+  Remote · each role names its countries
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Some tasks need a set number of hours a week
+
+  Open to anyone of legal age; sign-up is free. · iMerit must approve your sign-up. It then assesses your skills.
+
+  [Explore iMerit Scholars](https://scholars.net/en)
+
+  **Terms & sources**
+
+  iMerit’s old join-scholars.imerit.net address now leads to iMerit Scholars. Joining does not guarantee work.
+
+  - Not stated in the reviewed source (duration)
+
+  - [Former public network URL](https://join-scholars.imerit.net/)Program page · Recorded 14 Oct 2026iMerit Scholars expert route · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Earlier sourceHistorical observation · URL checked 22 Nov 2026 · Earlier source · HTTP 200iMerit Scholars expert route · Recorded 25 Dec 2026 · Source for application destination
+
+    > Becoming a Scholar, however, does not provide a guarantee that you will be contacted or accepted to work on tasks.
+
+    Explore iMerit ScholarsRecorded 25 Dec 2026 · Source for all terms
+
+  Labelbox
+
+  ### [Alignerr expert network](https://sciencetostartup.com/company/labelbox/#labelbox.work.expert-network)
+
+  **Set by role**On 25 Dec 2026, Alignerr’s 44 open roles advertised $40 to $250 an hour.
+
+  Remote · some roles limit location
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Flexible project work
+
+  Senior engineers, PhDs, researchers, and licensed professionals; clear written English. · Identity check. Some jobs may also need an interview or a skills assessment.
+
+  [View program](https://www.alignerr.com/)
+
+  **Terms & sources**
+
+  Check the linked page for individual opportunities.
+
+  - Not stated in the reviewed source (duration)
+
+  - Alignerr expert networkRecorded 25 Dec 2026 · Source for all terms[Alignerr open roles](https://www.alignerr.com/jobs)Recorded 25 Dec 2026 · Source for pay, location
+
+  MercorProgram · project intake varies
+
+  ### [Expert project network](https://sciencetostartup.com/company/mercor/#mercor.work.expert-network)
+
+  **Set by role**Company-reported average contracted rate of $130/hour on 25 Dec 2026. Individual role rates vary.
+
+  Remote · country rules vary by project
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Flexible schedule; individual projects determine available work. · Weeks to months; projects may be extended, shortened or ended early.
+
+  Undergraduate-level expertise is typically required. Many projects require years of professional experience or an advanced degree. · Professional profile and AI assessments; selection and project matching apply.
+
+  [Explore Mercor experts](https://www.mercor.com/experts/)
+
+  **Terms & sources**
+
+  Project availability, rate and eligibility are determined by each listing.
+
+  - [Mercor mission](https://www.mercor.com/mission/)Recorded 12 Oct 2026[Mercor newsroom](https://www.mercor.com/newsroom/)Recorded 12 Oct 2026Expert project networkRecorded 25 Dec 2026 · Source for all terms
+
+  micro1
+
+  ### [Expert projects](https://sciencetostartup.com/company/micro1/#micro1.work.expert-projects)
+
+  **Set by project**
+
+  Remote · worldwide except 21 listed countries and regions
+
+  Terms checked 25 Dec 2026
+
+  Engagement varies
+
+  Most opportunities have flexible hours
+
+  Open to early-career professionals, PhDs, and industry leaders. · AI interview when you apply for a role. You can also certify skills, which does not guarantee immediate placement.
+
+  [View program](https://www.micro1.ai/experts)
+
+  **Terms & sources**
+
+  micro1’s FAQ names the countries and regions where it can’t hire, including China, Russia, and Ukraine.
+
+  - Not stated in the reviewed source (pay and duration)
+
+  - Expert workRecorded 25 Dec 2026 · Source for all terms[Robotics recordings](https://www.micro1.ai/experts/everyday-tasks)Recorded 12 Oct 2026
+
+  RWS / TrainAI
+
+  ### [TrainAI community](https://sciencetostartup.com/company/rws_trainai/#rws_trainai.work.community)
+
+  **Task-specific fees**
+
+  Remote · country rules vary by project
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Remote, part-time and flexible; assignments depend on fit
+
+  18+; no experience needed for entry; Windows/Mac computer, Chrome and high-speed internet; project-specific qualifications · Project qualification and training; joining is free.
+
+  [View program](https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/)
+
+  **Terms & sources**
+
+  Allocation and pay depend on the project; payment via PayPal or bank.
+
+  - Not stated in the reviewed source (duration)
+
+  - TrainAI communityRecorded 25 Dec 2026 · Source for all terms
+
+  Snorkel AI
+
+  ### [Expert community](https://sciencetostartup.com/company/snorkel_ai/#snorkel_ai.work.expert-community)
+
+  **Set by project**
+
+  Remote · country rules vary by project
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  You choose when and how much you work · One-off projects to multi-week engagements
+
+  Typically an advanced degree; country and US-state restrictions can apply. · A short screening or assessment comes first.
+
+  [View program](https://snorkel.ai/expert-community/)
+
+  **Terms & sources**
+
+  Snorkel sets the rate by expertise and complexity. It aims to pay within two weeks of accepting the work.
+
+  - Expert workRecorded 25 Dec 2026 · Source for all terms
+
+  Terac
+
+  ### [Finance expert intake](https://sciencetostartup.com/company/terac/#terac.work.finance-experts)
+
+  **$60–160 / hour advertised**Approved deliverables · advertised range
+
+  Remote
+
+  Terms checked 25 Dec 2026
+
+  Engagement varies
+
+  A few hours a week, on your schedule
+
+  Finance expertise. You don’t need AI experience or an active CFA or CPA.
+
+  [View program](https://terac.com/experts/finance)
+
+  **Terms & sources**
+
+  Terac pays when a deliverable is approved, with no minimums or retainer.
+
+  - Not stated in the reviewed source (duration and assessment)
+
+  - Finance Experts: Get Paid $60–$160/hr to Evaluate AIRecorded 25 Dec 2026 · Source for all terms
+
+  Toloka
+
+  ### [Mindrift task contributor](https://sciencetostartup.com/company/toloka/#toloka.work.toloka-work-now-on-mindrift)
+
+  **Fixed reward per task**On 25 Dec 2026, Mindrift advertised $15 to $100+ an hour, depending on the project and your expertise. · Payment requires acceptance
+
+  Remote · geographic restrictions
+
+  Terms checked 25 Dec 2026
+
+  Contract work
+
+  Flexible availability; no guaranteed volume
+
+  General tasks plus qualification-gated specialist projects; geographic restrictions apply
+
+  [View program](https://mindrift.ai/)
+
+  **Terms & sources**
+
+  - Not stated in the reviewed source (duration)
+
+  - [Toloka work now on Mindrift](https://toloka.ai/annotators/)Recorded 25 Dec 2026 · Source for all termsMindriftRecorded 25 Dec 2026 · Source for pay
+
+  TuringGeneral network intake
+
+  ### [Expert contract network](https://sciencetostartup.com/company/turing/#turing.work.expert-network)
+
+  **Set by role**On 25 Dec 2026, one senior software engineer role advertised $100–$150 an hour.
+
+  Location set per role
+
+  Terms checked 25 Dec 2026
+
+  Engagement varies
+
+  [Browse Turing roles](https://work.turing.com/jobs)
+
+  **Terms & sources**
+
+  Turing’s role directory showed 299 roles on 25 December 2026. The 12 on its first page each give a location and say contract or full-time.
+
+  - Not stated in the reviewed source (requirements, duration and assessment)
+
+  - [Expert contract network](https://work.turing.com/)Program page · Recorded 14 Oct 2026 · Earlier sourcePublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200 · Unreadable shellTuring general role directoryRecorded 25 Dec 2026 · Source for all terms[General Turing intake redirect](https://developers.turing.com/)Program page · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell[View Turing talent directory](https://www.turing.com/talent)Program page · URL checked 22 Nov 2026 · HTTP 200
+
+  Invisible Technologies
 
   ### [Meridial expert network](https://sciencetostartup.com/company/invisible/#invisible.work.meridial-network)
 
@@ -1351,198 +1609,6 @@ Membership and intake routes. Joining a network does not guarantee a project.
   - Become an expertRecorded 12 Oct 2026How to become an AI trainer · Recorded 19 Dec 2026 · Source for application destination, pay, location, requirements, commitment, duration, assessment · Key terms reviewed · HTTP 200[Meridial expert network](https://www.meridial.ai/)Program page · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, location, requirementsEarlier excerpt · Access to the Meridial network does not guarantee project engagements.
 
     > Compensation is set per project.
-
-  MercorProgram · project intake varies
-
-  ### [Expert project network](https://sciencetostartup.com/company/mercor/#mercor.work.expert-network)
-
-  **Set by role**Company-reported average contracted rate of $94/hour on 22 Nov 2026. Individual role rates vary.
-
-  Remote · country rules vary by project
-
-  Terms checked 8 Nov 2026
-
-  Engagement varies
-
-  Flexible schedule; individual projects determine available work. · Weeks to months; projects may be extended, shortened or ended early.
-
-  Undergraduate-level expertise is typically required; some projects require professional experience or advanced degrees. · Professional profile and AI assessments; selection and project matching apply.
-
-  [Explore Mercor experts](https://www.mercor.com/experts/)
-
-  **Terms & sources**
-
-  Project availability, rate and eligibility are determined by each listing.
-
-  - [Mercor mission](https://www.mercor.com/mission/)Recorded 12 Oct 2026[Mercor newsroom](https://www.mercor.com/newsroom/)Recorded 12 Oct 2026Expert project networkProgram page · Recorded 14 Oct 2026Listing checked 28 Oct 2026Public source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Official page key terms reviewed 2026-11-08 · Recorded 8 Nov 2026 · Source for application destination, location, requirements, commitment, duration, assessment · Earlier source for pay · Key terms reviewed · HTTP 200Pay · Compensation depends on your expertiseLocation · Work remotelyRequirements · undergraduate-level expertiseAssessment · Take AI assessmentsDuration · weeks to monthsCommitment · Work on your scheduleExpert project network: scoped pay review · Recorded 18 Nov 2026 · Earlier source for pay · Specific fields reviewed · HTTP 200Pay · Average contracted rateURL checked 22 Nov 2026 · Terms fields reviewed: pay · HTTP 200
-
-  A.Team
-
-  ### [Apply to A.Team](https://sciencetostartup.com/company/a-team/#a-team.work.expert-network)
-
-  **Set by engagement**Company-reported US builder booked rates: $115/hour median, middle 50% $90–130/hour.
-
-  Remote
-
-  Page checked 28 Oct 2026
-
-  Contract work
-
-  Part-time to full-time; overlap agreed by mission
-
-  Senior production experience; portfolio review, interview, and additional AI evaluation for AI roles · Senior experience; project review and 30–45 minute AI evaluation.
-
-  [View program](https://www.a.team/join)
-
-  **Terms & sources**
-
-  Published example missions are anonymized examples; matching and workload are not guaranteed.
-
-  Terms recorded · 12 Oct 2026
-
-  - Join A.Team: Contract Work for Senior Engineers & AI BuildersRecorded 12 Oct 2026Apply to A.Team · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment, assessment[AI Engineer, Architect & PM Jobs](https://www.a.team/ai-jobs)Recorded 12 Oct 2026
-
-  G2i
-
-  ### [AI training engineering roles](https://sciencetostartup.com/company/g2i/#g2i.work.talent-network)
-
-  **Set by engagement**Talent page FAQ: $50–$200+/hour across projects; hero advertises $75–200/hour.
-
-  Remote · country rules vary by project
-
-  Page checked 28 Oct 2026
-
-  Contract work
-
-  Flexible; specific commitment varies by role
-
-  Experienced software developers; no prior AI/annotation required; countries supported through Deel; vetting may include take-home task · Vetted independent contractor; engagement through Deel.
-
-  [View program](https://www.g2i.ai/for-talent)
-
-  **Terms & sources**
-
-  Roster admission does not guarantee work.
-
-  Terms recorded · 12 Oct 2026
-
-  - For TalentRecorded 12 Oct 2026AI training engineering roles · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirements, commitment, assessment
-
-  Handshake AI
-
-  ### [AI training program](https://sciencetostartup.com/company/handshake_ai/#handshake_ai.work.ai-program)
-
-  **Pay not listed**
-
-  Remote US · work authorization required
-
-  Page checked 28 Oct 2026
-
-  Engagement varies
-
-  Applicants must be based in the US and authorized to work there. · STEM OPT (a US work extension for certain international graduates) is not supported.
-
-  [View program](https://joinhandshake.com/ai/)
-
-  **Terms & sources**
-
-  Official AI program page displays roles with distinct advertised maximum rates; joining the program does not establish an hourly rate or allocated work.
-
-  - Reviewed 14 Oct 2026 (application destination)
-
-  - Handshake AI work programRecorded 12 Oct 2026AI training program · Recorded 14 Oct 2026AI training program · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location, requirements
-
-  micro1
-
-  ### [Expert projects](https://sciencetostartup.com/company/micro1/#micro1.work.expert-projects)
-
-  **Set by project**
-
-  Remote · country rules vary by project
-
-  Page checked 28 Oct 2026
-
-  Engagement varies
-
-  [View program](https://www.micro1.ai/experts)
-
-  **Terms & sources**
-
-  Official expert page is readable and describes applying, certification and project matching. Rate and available work depend on individual engagements.
-
-  - Reviewed 14 Oct 2026 (application destination)
-
-  - Expert workRecorded 12 Oct 2026Expert projects · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, location[Robotics recordings](https://www.micro1.ai/experts/everyday-tasks)Recorded 12 Oct 2026
-
-  Snorkel AI
-
-  ### [Expert community](https://sciencetostartup.com/company/snorkel_ai/#snorkel_ai.work.expert-community)
-
-  **Set by project**
-
-  Remote · country rules vary by project
-
-  Page checked 28 Oct 2026
-
-  Contract work
-
-  Typically an advanced degree; country and US-state restrictions can apply.
-
-  [View program](https://snorkel.ai/expert-community/)
-
-  **Terms & sources**
-
-  Official community page describes project-based payments, quality review, and expertise-based rates; it does not establish a universal hourly wage. No application or payment was tested.
-
-  - Reviewed 14 Oct 2026 (application destination)
-
-  - Expert workRecorded 12 Oct 2026Expert community · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Source for application destination, pay, location, requirementsPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200
-
-  AppenProgram · project intake varies
-
-  ### [CrowdGen project network](https://sciencetostartup.com/company/appen/#appen.work.crowdgen)
-
-  **Set by project**
-
-  Remote · country rules vary by project
-
-  Page checked 22 Nov 2026
-
-  Engagement varies
-
-  [Explore Appen Experts](https://appenexperts.com/)
-
-  **Terms & sources**
-
-  The former public network URL redirects to Appen Experts. Project selection and allocation vary.
-
-  Terms recorded · 12 Oct 2026
-
-  - [Former public network URL](https://crowdgen.com/)Program page · Recorded 12 Oct 2026CrowdGen project network · Recorded 14 Oct 2026 · Source for location · Earlier source for application destinationHistorical observation · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewedExplore Appen ExpertsProgram page · Recorded 22 Nov 2026
-
-  iMerit / EXLProgram · project intake varies
-
-  ### [iMerit Scholars expert route](https://sciencetostartup.com/company/imerit/#imerit.work.expert-network)
-
-  **Pay not listed**
-
-  Location set per role
-
-  Page checked 22 Nov 2026
-
-  Engagement varies
-
-  [Explore iMerit Scholars](https://scholars.net/en)
-
-  **Terms & sources**
-
-  The former public network URL redirects to iMerit Scholars. Project selection and allocation vary.
-
-  - [Former public network URL](https://join-scholars.imerit.net/)Program page · Recorded 14 Oct 2026iMerit Scholars expert route · October 15 source review · Recorded 15 Oct 2026Listing checked 28 Oct 2026 · Source for location · Earlier source for application destinationHistorical observation · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed
-
-    > Becoming a Scholar, however, does not provide a guarantee that you will be contacted or accepted to work on tasks.
-
-    Explore iMerit ScholarsProgram page · Recorded 22 Nov 2026
 
   ProlificWaitlist before invitation
 
@@ -1604,141 +1670,55 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
     [Prolific reward requirements](https://researcher-help.prolific.com/en/articles/445230-prolific-s-payment-model)Published 17 Jul 2026 · Recorded 14 Oct 2026
 
-  TuringGeneral network intake
+  APTOPublic registration form
 
-  ### [Expert contract network](https://sciencetostartup.com/company/turing/#turing.work.expert-network)
-
-  **Pay not listed**
-
-  Location set per role
-
-  Recheck failed 22 Nov 2026
-
-  Engagement varies
-
-  [Browse Turing roles](https://work.turing.com/jobs)
-
-  **Terms & sources**
-
-  Turing provides a general role directory. The latest check did not confirm a role count or individual project availability.
-
-  - [Expert contract network](https://work.turing.com/)Program page · Recorded 14 Oct 2026 · Source for application destination, locationPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200 · Unreadable shellTuring general role directoryProgram page · Recorded 22 Nov 2026[General Turing intake redirect](https://developers.turing.com/)Program page · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell[View Turing talent directory](https://www.turing.com/talent)Program page · URL checked 22 Nov 2026 · HTTP 200
-
-  Datacurve
-
-  ### [Shipd contributor signup](https://sciencetostartup.com/company/datacurve/#datacurve.work.shipd-bounties)
-
-  **Per approved submission**Payment requires approval
-
-  Global network · country rules vary
-
-  Page checked 14 Oct 2026
-
-  Contribution bounty
-
-  No public minimum verified
-
-  At least 18, legal capacity to contract, and one active account; project access depends on skills and invitation.
-
-  [View program](https://shipd.ai/sign-up)
-
-  **Terms & sources**
-
-  Project access and acceptance govern earnings; no general hourly rate is established.
-
-  Terms recorded · 12 Oct 2026
-
-  - [Shipd Privacy Policy](https://router.shipd.ai/privacy)Published 1 Jun 2026 · Recorded 12 Oct 2026[Strategic Project Lead: Growth & Operations](https://jobs.ashbyhq.com/datacurve/ce95a1ce-957e-4482-805e-964c4690ba9a)Unavailable 22 Nov 2026Recorded 12 Oct 2026Shipd contributor signupRecorded 14 Oct 2026 · Source for application destination, pay, location, requirements, duration[Shipd contributor signup](https://shipd.ai/terms)Recorded 14 Oct 2026[Shipd contributor signup](https://shipd.ai/)Recorded 14 Oct 2026
-
-  Labelbox
-
-  ### [Alignerr expert network](https://sciencetostartup.com/company/labelbox/#labelbox.work.expert-network)
+  ### [harBest Expert contributor](https://sciencetostartup.com/company/apto/#apto.work.harbest-experts)
 
   **Pay not listed**
 
-  Location set per role
+  Japan-focused · US eligibility not confirmed
 
-  Page checked 14 Oct 2026
-
-  Engagement varies
-
-  [View program](https://www.alignerr.com/)
-
-  **Terms & sources**
-
-  Check the linked page for individual opportunities.
-
-  - Alignerr expert networkRecorded 14 Oct 2026 · Source for application destination, location
-
-  RWS / TrainAI
-
-  ### [TrainAI community](https://sciencetostartup.com/company/rws_trainai/#rws_trainai.work.community)
-
-  **Task-specific fees**
-
-  Remote · country rules vary by project
-
-  Page checked 14 Oct 2026
-
-  Contract work
-
-  Remote, part-time and flexible; assignments depend on fit
-
-  18+; no experience needed for entry; Windows/Mac computer, Chrome and high-speed internet; project-specific qualifications · Project qualification and training; joining is free.
-
-  [View program](https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/)
-
-  **Terms & sources**
-
-  Allocation and pay depend on the project; payment via PayPal or bank.
-
-  Terms recorded · 12 Oct 2026
-
-  - TrainAI communityRecorded 12 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
-
-  Toloka
-
-  ### [Mindrift task contributor](https://sciencetostartup.com/company/toloka/#toloka.work.toloka-work-now-on-mindrift)
-
-  **Fixed reward per task**Payment requires acceptance
-
-  Remote · geographic restrictions
-
-  Page checked 14 Oct 2026
+  Terms checked 25 Dec 2026
 
   Engagement varies
 
-  Flexible availability; no guaranteed volume
+  From 30 minutes a day
 
-  General tasks plus qualification-gated specialist projects; geographic restrictions apply
+  Japanese-language workflow. · No experience needed; you need a phone or computer. · Online skills check after registration.
 
-  [View program](https://mindrift.ai/)
+  [Open harBest registration](https://expert.harbest.io/sign-up)
 
   **Terms & sources**
 
-  - [Toloka work now on Mindrift](https://toloka.ai/annotators/)Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
+  The Japanese sign-up form was open on 25 December 2026. The page gives no pay rate and names no eligible countries.
 
-  Terac
+  - Not stated in the reviewed source (pay and duration)
 
-  ### [Finance expert intake](https://sciencetostartup.com/company/terac/#terac.work.finance-experts)
+  - [Read harBest program details](https://expert.harbest.io/)harBest Expert contributor portal · Recorded 25 Dec 2026 · Source for all termsharBest Expert public registration formRegistration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellRecorded 25 Dec 2026 · Source for application destination
 
-  **$60–160 / hour advertised**Approved deliverables · advertised range
+  micro1Program · project intake varies
 
-  Remote
+  ### [At-home robotics recordings](https://sciencetostartup.com/company/micro1/#micro1.work.everyday-tasks)
 
-  Recorded 12 Oct 2026 · Terms not rechecked
+  **Approval-based**On 25 Dec 2026, one US role advertised $13–$15 per hour of recorded video. · Payment requires approval
+
+  At home · worldwide except 21 countries and regions
+
+  Terms checked 25 Dec 2026
 
   Engagement varies
 
-  [View program](https://terac.com/experts/finance)
+  Record everyday tasks from your own point of view. · An AI interview comes first.
+
+  [View opportunities](https://www.micro1.ai/experts/everyday-tasks)
 
   **Terms & sources**
 
-  Intake marketing range; no minimum commitment or retainer is promised.
+  Each role sets its own terms. One US role is open in 39 states to people who can work in the US. It needs a compatible phone and a head strap. After 20 hours of work, micro1 pays $20 as a signing bonus and head strap reimbursement.
 
-  Terms recorded · 12 Oct 2026
+  - Not stated in the reviewed source (commitment and duration)
 
-  - Finance Experts: Get Paid $60–$160/hr to Evaluate AIRecorded 12 Oct 2026 · Source for application destination, pay, locationPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200
+  - [Expert work](https://www.micro1.ai/experts)Recorded 12 Oct 2026Recorded 25 Dec 2026 · Source for locationRobotics recordingsRecorded 25 Dec 2026 · Source for all terms[US Data-Video Generalist example](https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149)Description · URL checked 22 Nov 2026 · HTTP 200US Data-Video Generalist · separate example · Recorded 25 Dec 2026 · Source for pay
 
   TolokaCoding domain quiet for now
 
@@ -1748,97 +1728,27 @@ Membership and intake routes. Joining a network does not guarantee a project.
 
   Remote · country rules vary by project
 
-  Pay terms reviewed 28 Oct 2026
+  Terms checked 25 Dec 2026
 
   Contract work
 
   5–20 hours/week, demand-dependent
 
-  Senior coding experience and assessments.
+  For working professionals with strong software engineering judgment. Most projects need Python; the senior Python profile asks for 5+ years. No AI experience needed. · CV and technical assessment, then an identity check.
 
   [View coding program](https://mindrift.ai/project/code)
 
   **Terms & sources**
 
-  Mindrift says “This domain is quiet for now.” Displayed hourly equivalents reflect fixed task rewards. Current coding-task allocation is unconfirmed.
+  Mindrift says “This domain is quiet for now.” You can start on its general tasks and qualify for the next coding project.
 
-  Terms recorded · 12 Oct 2026
+  - Not stated in the reviewed source (duration)
 
-  - Coding experts on MindriftProgram page · Recorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for pay, location, requirements, commitment, assessment · Earlier source for application destinationPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Program page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed
+  - Coding experts on MindriftRecorded 25 Dec 2026 · Source for all terms
 
     > This domain is quiet for now
 
-    [Mindrift terms of use](https://mindrift.ai/legal/terms)Published 17 Sep 2026 · Recorded 12 Oct 2026
-
-  APTOPublic registration form
-
-  ### [harBest Expert contributor](https://sciencetostartup.com/company/apto/#apto.work.harbest-experts)
-
-  **Pay not listed**
-
-  Japan-focused · US eligibility not confirmed
-
-  Page checked 22 Nov 2026
-
-  Engagement varies
-
-  Japanese-language workflow.
-
-  [Open harBest registration](https://expert.harbest.io/sign-up)
-
-  **Terms & sources**
-
-  The Japanese registration form rendered. Individual country eligibility and assignment matching remain unconfirmed.
-
-  Terms recorded · 12 Oct 2026
-
-  - [Read harBest program details](https://expert.harbest.io/)Program page · Recorded 12 Oct 2026 · Source for location, requirements · Earlier source for application destinationDescription · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewedharBest Expert public registration formRegistration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell
-
-  micro1Program · project intake varies
-
-  ### [At-home robotics recordings](https://sciencetostartup.com/company/micro1/#micro1.work.everyday-tasks)
-
-  **Approval-based**Payment requires approval
-
-  At home · country rules not confirmed
-
-  Page checked 22 Nov 2026
-
-  Engagement varies
-
-  [View opportunities](https://www.micro1.ai/experts/everyday-tasks)
-
-  **Terms & sources**
-
-  The program lists distinct opportunities. The Data-Video Generalist example is US-based and has its own state, device and payment conditions.
-
-  - [Expert work](https://www.micro1.ai/experts)Recorded 12 Oct 2026Robotics recordingsProgram page · Recorded 12 Oct 2026 · Source for pay, location · Earlier source for application destinationProgram page · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[US Data-Video Generalist example](https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149)Description · URL checked 22 Nov 2026 · HTTP 200
-
-  Pareto AIRegistration access unconfirmed
-
-  ### [Join as an expert](https://sciencetostartup.com/company/pareto/#pareto.work.forte-experts)
-
-  **Set by project**
-
-  Location set per project
-
-  Pay terms reviewed 14 Oct 2026
-
-  Engagement varies
-
-  Share a résumé that shows your domain expertise. Pareto reviews applications as they arrive and contacts applicants when it finds a project match.
-
-  [Read expert program details](https://pareto.ai/experts)
-
-  **Terms & sources**
-
-  The expert program description is readable. Both linked Forte registration URLs displayed an error when rendered after HTTP 200.
-
-  - Reviewed 14 Oct 2026 · Not stated in the reviewed source (pay)
-
-  Terms recorded · 12 Oct 2026
-
-  - Join as an ExpertRecorded 12 Oct 2026Description · URL checked 22 Nov 2026 · Source for application destination, requirements · HTTP 200 · Specific fields reviewedCreate an account and share your resume.Applications are reviewed on a rolling basis. We’ll reach out when there’s a strong match for your background.[Former Forte registration](https://forte.pareto.ai/register)Registration · Recorded 14 Oct 2026 · Source for pay, location · Earlier source for application destination, requirementsRegistration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell[Forte registration · guided](https://forte.pareto.ai/register?redirect-to=%2Fdocs)Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell
+    [Mindrift terms of use](https://mindrift.ai/legal/terms)Published 17 Sep 2026 · Recorded 12 Oct 2026Recorded 25 Dec 2026 · Source for pay
 
 **Career pages 22**
 
@@ -2446,7 +2356,7 @@ Staff roles outside AI training, kept separate from paid AI training listings.
 
     Earlier proxy check of exact descriptionEnvironment proxy failure · URL checked 22 Nov 2026 · HTTP 503 · BlockedPublished 6 Aug 2026 · Description · URL checked 22 Nov 2026 · HTTP 200
 
-**Past & reference 37**
+**Past & reference 42**
 
 ## Past & reference
 
@@ -2645,6 +2555,108 @@ Past, paused and information-only records. These stay outside the paid work rout
   - [Model Safety Contractor](https://jobs.ashbyhq.com/elorian-ai-inc/69acef27-d755-4b22-8257-94759edb0efb)Unavailable 23 Oct 2026Recorded 12 Oct 2026Recorded 14 Oct 2026 · Source for application destination, pay, location, requirements, commitment
 
     > Compensation: $75-125/hr, depending on experience.
+
+  AfterQueryPast listing · page unavailable
+
+  ### [Data Acquisition Lead](https://sciencetostartup.com/company/afterquery/#afterquery.work.data-acquisition-lead)
+
+  Historical advertised pay · **$200,000–$350,000 annual salary**Offered. Amount and eligibility unspecified. Bonus · Offered Equity
+
+  San Francisco, California, United States
+
+  Pay terms reviewed 19 Dec 2026
+
+  Specific listing · Staff employment
+
+  Full-time
+
+  5+ years of experience negotiating and closing high-value enterprise deals, in enterprise data acquisition, strategic partnerships, corporate development, enterprise sales, or data/vendor licensing negotiation, including people-leadership experience · Demonstrated track record personally negotiating and closing complex, high-value enterprise deals, ideally data-purchase agreements (seven figures or more) · Deep understanding of data licensing structures, data rights/IP considerations, and data governance and compliance frameworks, or the ability to learn them quickly alongside Legal. Deal-making experience matters more than data experience · Experience designing a scalable outbound or sourcing motion to reach many potential counterparties, and pricing assets that have few public comparables · Excellent executive-level negotiation, communication, and relationship-building skills · High agency and strong work ethic; comfort operating with minimal direction in ambiguous, fast-moving environments · Genuine passion for AI and an entrepreneurial inclination · Demonstrated competitive success
+
+  [Browse current company careers](https://www.afterquery.com/careers)
+
+  **Terms & sources**
+
+  The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.
+
+  The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.
+
+  - CareersRecorded 14 Oct 2026Recorded 25 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Data Acquisition Lead: public application form](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b/application)Application checked · Recorded 14 Oct 2026Listing checked 28 Oct 2026 · Earlier source for application destination, pay, locationApplication checked · URL checked 22 Nov 2026 · HTTP 200URL checked 25 Dec 2026 · HTTP 404 · Not found[AfterQuery employer board](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Recorded 22 Nov 2026 · Terms fields reviewed: location, requirements, commitment · Earlier source for application destination, payAfterQuery job and compensation details · Recorded 19 Dec 2026 · Source for pay · Earlier source for application destination · Specific fields reviewed · HTTP 200
+
+    > $200K – $350K • Offers Equity • Offers Bonus
+
+    AfterQuery employer board · Data Acquisition Lead · Recorded 25 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200[Official role description](https://jobs.ashbyhq.com/AfterQuery/8041b75b-aeda-4363-be56-87ecabef682b)Description · Recorded 22 Nov 2026URL checked 25 Dec 2026 · HTTP 404 · Not found
+
+  LabelboxPast listing · page unavailable
+
+  ### [Alignerr mechanical engineer](https://sciencetostartup.com/company/labelbox/#labelbox.work.mechanical-engineering)
+
+  Historical advertised pay · **$35–60 / hour**Hourly or accepted tasks; rejected tasks may be unpaid
+
+  Remote · country eligibility requires confirmation
+
+  Pay terms reviewed 19 Dec 2026
+
+  Specific listing · Contract work
+
+  10–40 hours/week advertised
+
+  Master’s (pursuing or completed) or PhD in mechanical/aerospace engineering or a closely related field. · Strong technical knowledge and clear written explanations.
+
+  [Browse current company careers](https://www.alignerr.com/jobs)
+
+  **Terms & sources**
+
+  This posting’s page is gone, and Alignerr’s job board no longer lists it. The board shows a separate mechanical engineer role at $90–$120 an hour.
+
+  - [Mechanical engineering listing](https://www.alignerr.com/jobs/beaf4855-aaea-46d8-9d64-d5006bc7327a)Description · Recorded 12 Oct 2026Listing checked 28 Oct 2026 · Source for location, requirements, commitment · Earlier source for application destination, payPublic source retrieval for editorial calibration · URL checked 8 Nov 2026 · HTTP 200Alignerr mechanical engineer · pay terms · Recorded 19 Dec 2026 · Source for pay · Specific fields reviewed · HTTP 200
+
+    > $35-60/hr
+
+    URL checked 25 Dec 2026 · HTTP 404 · Not found[Contributor pay rules](https://intercom.help/alignerr/en/articles/13600616-alignerr-payment-faqs)Published 16 Apr 2026 · Recorded 23 Oct 2026Alignerr open rolesRecorded 25 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200
+
+  Trajectory Labs, PBCApplications paused
+
+  ### [AI Cyber Red Teamer](https://sciencetostartup.com/company/trajectory_labs_pbc/#trajectory_labs_pbc.work.cyber-red-teamer)
+
+  Remote
+
+  Terms checked 25 Dec 2026
+
+  Specific listing · Contract work
+
+  Remote; demonstrated model jailbreaks and security mindset; offensive security experience valued. · You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow.
+
+  [Read role details](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)
+
+  **Terms & sources**
+
+  Trajectory Labs has paused applications for this role. You can join its waitlist from the role page.
+
+  - Not stated in the reviewed source (pay, commitment and duration)
+
+  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Recorded 12 Oct 2026[AI Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-red-teamer)Recorded 12 Oct 2026AI Cyber Red Teamer (Contract)Description · Recorded 25 Dec 2026 · Source for all terms[Exact linked application](https://terminal.trajectorylabs.net/apply/ai-cyber-red-teamer)Application checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[Trajectory Labs careers](https://www.trajectorylabs.com/careers)Recorded 25 Dec 2026 · Source for location
+
+  Trajectory Labs, PBCApplications paused
+
+  ### [AI Red Teamer](https://sciencetostartup.com/company/trajectory_labs_pbc/#trajectory_labs_pbc.work.ai-red-teamer)
+
+  Remote
+
+  Terms checked 25 Dec 2026
+
+  Specific listing · Contract work
+
+  Remote; demonstrated successful jailbreaks of frontier models; self-directed problem-solving. · You sign a confidentiality agreement and complete “Terminal, The Game.” A paid work test and an interview with the founders follow.
+
+  [Read role details](https://www.trajectorylabs.com/careers/ai-red-teamer)
+
+  **Terms & sources**
+
+  Trajectory Labs has paused applications for this role. You can join its waitlist from the role page.
+
+  - Not stated in the reviewed source (pay, commitment and duration)
+
+  - [Trajectory Labs, PBC](https://www.trajectorylabs.com/)Recorded 12 Oct 2026AI Red Teamer (Contract)Description · Recorded 25 Dec 2026 · Source for all terms[AI Cyber Red Teamer (Contract)](https://www.trajectorylabs.com/careers/ai-cyber-red-teamer)Recorded 12 Oct 2026[Exact linked application](https://terminal.trajectorylabs.net/apply/ai-red-teamer)Application checked · URL checked 22 Nov 2026 · HTTP 403 · Blocked[Trajectory Labs careers](https://www.trajectorylabs.com/careers)Recorded 25 Dec 2026 · Source for location
 
   AfterQueryPast listing · page unavailable
 
@@ -2869,6 +2881,32 @@ Past, paused and information-only records. These stay outside the paid work rout
     > $210K – $450K • Offers Equity • Offers Bonus
 
     Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Exact historical description · HTTP 404](https://jobs.ashbyhq.com/AfterQuery/a565ac3b-8cb6-4145-8d09-1e008203a457)Historical observation · URL checked 22 Nov 2026 · HTTP 404 · Not found[Official board checked for exact historical role](https://api.ashbyhq.com/posting-api/job-board/AfterQuery?includeCompensation=true)Official careers board · URL checked 22 Nov 2026 · HTTP 200
+
+  Pareto AIProgram site offline
+
+  ### [Join as an expert](https://sciencetostartup.com/company/pareto/#pareto.work.forte-experts)
+
+  Historical advertised pay · **Set by project**
+
+  Location set per project
+
+  Pay terms reviewed 14 Oct 2026
+
+  Expert network or program · Engagement varies
+
+  Share a résumé that shows your domain expertise. Pareto reviews applications as they arrive and contacts applicants when it finds a project match.
+
+  [Former Forte registration](https://forte.pareto.ai/register)
+
+  **Terms & sources**
+
+  Pareto’s website did not load on 24 and 25 December 2026. Its registration address showed an error page.
+
+  - Reviewed 14 Oct 2026 · Not stated in the reviewed source (pay)
+
+  Terms recorded · 12 Oct 2026
+
+  - [Join as an Expert](https://pareto.ai/experts)Recorded 12 Oct 2026Description · URL checked 22 Nov 2026 · Source for application destination, requirements · HTTP 200 · Specific fields reviewedCreate an account and share your resume.Applications are reviewed on a rolling basis. We’ll reach out when there’s a strong match for your background.Join as an expertRegistration · Recorded 14 Oct 2026 · Source for pay, location · Earlier source for application destination, requirementsRegistration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellRegistration · URL checked 25 Dec 2026 · HTTP 200 · UnavailableApplication check · 25 Dec 2026 · HTTP 200 · Unavailable[Forte registration · guided](https://forte.pareto.ai/register?redirect-to=%2Fdocs)Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shell
 
   AppenPast US board · link unavailable
 

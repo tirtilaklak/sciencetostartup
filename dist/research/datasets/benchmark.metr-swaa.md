@@ -1,6 +1,6 @@
 ---
 title: "SWAA task collection"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "SWAA task collection: Software Atomic Actions (SWAA) consists of 66 short tasks representing software-engineering actions under one minute…"
 canonical: "https://sciencetostartup.com/research/datasets/benchmark.metr-swaa/"
 url: "https://sciencetostartup.com/research/datasets/benchmark.metr-swaa/"
 last-updated: "2026-11-12"

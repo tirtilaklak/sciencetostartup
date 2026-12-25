@@ -1,6 +1,6 @@
 ---
 title: "HelpSteer2 pinned collection"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HelpSteer2 pinned collection: Human ratings cover helpfulness, correctness, coherence, complexity and verbosity on a 0-4 scale; dedicated preference…"
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.helpsteer2.990b271/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.helpsteer2.990b271/"
 last-updated: "2026-11-10"

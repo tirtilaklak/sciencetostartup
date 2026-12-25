@@ -3,7 +3,7 @@ title: "AIXI Labs"
 description: "AIXI Labs studies the mathematics behind AI decision-making and ways to reduce AI risks."
 canonical: "https://sciencetostartup.com/company/aixi/"
 url: "https://sciencetostartup.com/company/aixi/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # AIXI Labs
@@ -59,7 +59,7 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Named listings
 
-- **AIXI research fellowship** Google sign-in requiredPay: £2K–£3,500 / month. Where: Remote (worldwide), or Berkeley, US or London, UK. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Monthly stipendSpecific listing · FellowshipApproximately one quarter; weekly hours unspecified · Approximately three monthsA research background at the level of a current PhD student. · For primarily empirical projects, a master’s-level command of the relevant mathematics paired with substantial industry or applied research experience can also qualify.
+- **AIXI research fellowship** Google sign-in requiredPay: £2K–£3,500 / month. Where: Remote (worldwide), or Berkeley, US or London, UK. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Monthly stipendSpecific listing · FellowshipApproximately one quarter; weekly hours unspecified · Approximately three monthsA research background at the level of a current PhD student. · For primarily empirical projects, a master’s-level command of the relevant mathematics paired with substantial industry or applied research experience can also qualify.
 
   **Terms & sources**
 
@@ -78,7 +78,7 @@ Pay and availability may have changed. Check the current terms on the company’
     [Opens Google Forms (sign-in required)](https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform)AIXI Labs · Application checked · URL checked 22 Nov 2026 · HTTP 401 · BlockedApplication check · 22 Nov 2026 · HTTP 401 · Blocked · Google Forms requested sign-in. The separate Chromium observation reached the Google sign-in page.
 
   [Read role details](https://www.aixi.uk/team/opportunities/aixi-labs-fellowship/)
-- **Machine Learning Research Scientist** Google sign-in requiredPay: $150K–$250K / year. Where: London / Berkeley. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 19 Dec 2026)Specific listing · Staff employmentFull-timeLondon or Berkeley; independent LLM-agent experimentation and mathematical foundations
+- **Machine Learning Research Scientist** Google sign-in requiredPay: $150K–$250K / year. Where: London / Berkeley. Pay terms reviewed 19 Dec 2026 · Full terms review not recorded (as of 25 Dec 2026)Specific listing · Staff employmentFull-timeLondon or Berkeley; independent LLM-agent experimentation and mathematical foundations
 
   **Terms & sources**
 

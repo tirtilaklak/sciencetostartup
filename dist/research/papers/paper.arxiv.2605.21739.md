@@ -1,6 +1,6 @@
 ---
 title: "AttuneBench: A Conversation-Based Benchmark for LLM Emotional Intelligence"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AttuneBench: Only 11 participants contribute 200 imbalanced conversations, with self-reported demographic/diagnostic data and cultural/language…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.21739/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2605.21739/"
 last-updated: "2026-11-11"

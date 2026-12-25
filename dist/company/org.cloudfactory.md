@@ -1,6 +1,6 @@
 ---
 title: "CloudFactory"
-description: "Approved public research evidence and its qualifications."
+description: "CloudFactory reports delivering a first training dataset for an unnamed global AgTech company’s computer-vision model."
 canonical: "https://sciencetostartup.com/company/org.cloudfactory/"
 url: "https://sciencetostartup.com/company/org.cloudfactory/"
 last-updated: "2026-11-10"
@@ -12,7 +12,7 @@ Reports delivering a first training dataset for an unnamed global AgTech company
 
 [Read finding](https://sciencetostartup.com/company/org.cloudfactory/#assertion-candidate.cohort2.cloudfactory.agtech-delivery)
 
-5 approved findings · 5 source records
+5 approved findings · 2 sources
 
 [Website](https://www.cloudfactory.com/)
 
@@ -94,25 +94,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.cloudfactory.agtech-delivery](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort2.cloudfactory.agtech-delivery)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - The client remains unnamed. Timing is not dated to a calendar window, and comparative cost/speed claims are omitted.
 
-Source records
+Sources
 
-- [A Global AgTech Company + CloudFactory Partnership](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.cloudfactory.delivery.8b555cbb3b.a7844943) Locator: Captured extracted text lines 44-52; Results / first training dataset
+- [A Global AgTech Company + CloudFactory Partnership](https://www.cloudfactory.com/client-stories/global-agtech-company) CloudFactory · Checked 9 Nov 2026
 
   > CloudFactory delivered the first
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/5/#assertion-candidate.cohort2.cloudfactory.agtech-delivery)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -124,24 +115,15 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.cloudfactory.annotation-offering](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort2.cloudfactory.annotation-offering)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 
-Source records
+Sources
 
-- [A Global AgTech Company + CloudFactory Partnership](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.cloudfactory.delivery.e584e19872.3402adf4) Locator: Captured extracted text lines 35-43; Accelerated Annotation solution
+- [A Global AgTech Company + CloudFactory Partnership](https://www.cloudfactory.com/client-stories/global-agtech-company) CloudFactory · Checked 9 Nov 2026
 
   > skilled workforce and advanced ML algorithms
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/4/#assertion-candidate.cohort2.cloudfactory.annotation-offering)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -153,25 +135,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.cloudfactory.dataset-qa](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort2.cloudfactory.dataset-qa)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - Project-specific provider disclosure; it does not establish an accuracy rate or a universal all-project guarantee.
 
-Source records
+Sources
 
-- [A Global AgTech Company + CloudFactory Partnership](https://sciencetostartup.com/research/data/sources/9/#source-cohort2.source.cloudfactory.delivery.68c42b00ea.2645084a) Locator: Captured extracted text lines 47-50; AgTech results / labeled-data QA
+- [A Global AgTech Company + CloudFactory Partnership](https://www.cloudfactory.com/client-stories/global-agtech-company) CloudFactory · Checked 9 Nov 2026
 
   > QA on all labeled data
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort2.cloudfactory.dataset-qa)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -183,25 +156,16 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.cloudfactory.endpoint-controls](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort2.cloudfactory.endpoint-controls)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - These additional endpoint controls are not asserted for the baseline tier or for the AgTech client specifically.
 
-Source records
+Sources
 
-- [Data Security | CloudFactory](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.cloudfactory.security.9bc9a2e67f.176dd24d) Locator: Captured extracted text lines 36-40; Endpoint Security offering
+- [Data Security | CloudFactory](https://www.cloudfactory.com/data-security) CloudFactory · Checked 9 Nov 2026
 
   > CloudFactory provisioned workstations
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/e/#assertion-candidate.cohort2.cloudfactory.endpoint-controls)
 
 Approved evidence · As of 10 Nov 2026
 
@@ -213,32 +177,20 @@ Approved evidence · As of 10 Nov 2026
 
 first-party public disclosure; execution not independently audited
 
-Permanent record ID: [candidate.cohort2.cloudfactory.network-baseline](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort2.cloudfactory.network-baseline)
-
 - This assertion originated as an author proposal. First-party disclosure; operational execution and outcomes have not been independently audited. Separate review receipts determine its current status; publication status is recorded independently.
 - This is the provider’s security-tier description, not a review of deployed controls.
 
-Source records
+Sources
 
-- [Data Security | CloudFactory](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.cloudfactory.security.8452170d6f.7a984914) Locator: Captured extracted text lines 24-25; Layered security options
+- [Data Security | CloudFactory](https://www.cloudfactory.com/data-security) CloudFactory · Checked 9 Nov 2026
 
   > included in every client engagement
 
-**AI review receipts**
-
-- Adversarial: pass · 9 Nov 2026
-  176728b8-561f-4885-a69c-a182e778c223
-- Author: pass · 9 Nov 2026
-  supplier-cohort2-author-revision002-9d393d35-3bce-4aea-8e1c-7a16e16fcc3b
-- Source verifier: pass · 9 Nov 2026
-  969dbd96-dc0f-4056-93bd-0c3fe1923c6f
+[Full research record](https://sciencetostartup.com/research/data/assertions/7/#assertion-candidate.cohort2.cloudfactory.network-baseline)
 
 **Sources**
 
 ## Connected evidence
 
-- [A Global AgTech Company + CloudFactory Partnership](https://sciencetostartup.com/research/data/sources/9/#source-cohort2.source.cloudfactory.delivery.68c42b00ea.2645084a)
-- [A Global AgTech Company + CloudFactory Partnership](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.cloudfactory.delivery.8b555cbb3b.a7844943)
-- [A Global AgTech Company + CloudFactory Partnership](https://sciencetostartup.com/research/data/sources/6/#source-cohort2.source.cloudfactory.delivery.e584e19872.3402adf4)
-- [Data Security | CloudFactory](https://sciencetostartup.com/research/data/sources/1/#source-cohort2.source.cloudfactory.security.8452170d6f.7a984914)
-- [Data Security | CloudFactory](https://sciencetostartup.com/research/data/sources/2/#source-cohort2.source.cloudfactory.security.9bc9a2e67f.176dd24d)
+- [A Global AgTech Company + CloudFactory Partnership](https://www.cloudfactory.com/client-stories/global-agtech-company) CloudFactory · Checked 9 Nov 2026
+- [Data Security | CloudFactory](https://www.cloudfactory.com/data-security) CloudFactory · Checked 9 Nov 2026

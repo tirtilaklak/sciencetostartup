@@ -3,7 +3,7 @@ title: "Technology consulting and delivery leadership"
 description: "Define what your engineering team can release and how it will resolve decisions that hold up delivery."
 canonical: "https://sciencetostartup.com/consulting/delivery-leadership/"
 url: "https://sciencetostartup.com/consulting/delivery-leadership/"
-last-updated: "2026-12-15"
+last-updated: "2026-12-25"
 ---
 
 # Technology consulting and *delivery leadership*

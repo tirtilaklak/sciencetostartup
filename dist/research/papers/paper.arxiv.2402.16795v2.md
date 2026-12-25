@@ -1,6 +1,6 @@
 ---
 title: "If in a Crowdsourced Data Annotation Pipeline, a GPT-4 (2402.16795v2)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "This version: Against Bio Expert reference labels, combining GPT4 at temperature 0.2 with advanced-interface crowd labels surpasses GPT4 alone…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.16795v2/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.16795v2/"
 last-updated: "2026-11-10"

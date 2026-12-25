@@ -1,6 +1,6 @@
 ---
 title: "apex-swe"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "apex-swe: The APEX-SWE v3 paper says Integration tasks were built by engineers with at least three years of experience and checked for prompt/source…"
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-swe/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark.apex-swe/"
 last-updated: "2026-11-12"

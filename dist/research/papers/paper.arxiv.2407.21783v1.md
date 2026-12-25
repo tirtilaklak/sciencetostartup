@@ -1,6 +1,6 @@
 ---
 title: "The Llama 3 Herd of Models (2407.21783v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "The Llama 3 Herd of Models (2407.21783v1): The Llama 3 DPO recipe masks header and termination tokens from both chosen and rejected response losses…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.21783v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2407.21783v1/"
 last-updated: "2026-11-10"

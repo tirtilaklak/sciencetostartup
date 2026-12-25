@@ -1,6 +1,6 @@
 ---
 title: "HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "HarmBench: The pinned HarmBench paper describes 510 behaviors: 400 textual and 110 multimodal, split into 100 development/validation and 410 test…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.04249/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2402.04249/"
 last-updated: "2026-11-10"

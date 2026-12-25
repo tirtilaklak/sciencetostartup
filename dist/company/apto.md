@@ -3,7 +3,7 @@ title: "APTO"
 description: "APTO creates AI training data with specialist workers and its harBest software."
 canonical: "https://sciencetostartup.com/company/apto/"
 url: "https://sciencetostartup.com/company/apto/"
-last-updated: "2026-12-04"
+last-updated: "2026-12-25"
 ---
 
 # APTO
@@ -80,19 +80,19 @@ Pay and availability may have changed. Check the current terms on the company’
 
 ### Networks and programs
 
-- **harBest Expert contributor** Public registration formPay not listed. Where: Japan-focused · US eligibility not confirmed. Page checked 22 Nov 2026Expert network or program · Engagement variesJapanese-language workflow.
+- **harBest Expert contributor** Public registration formPay not listed. Where: Japan-focused · US eligibility not confirmed. Terms checked 25 Dec 2026Expert network or program · Engagement variesFrom 30 minutes a dayJapanese-language workflow. · No experience needed; you need a phone or computer. · Online skills check after registration.
 
   **Terms & sources**
 
   Remote specialist contributions matched to project skills.
 
-  The Japanese registration form rendered. Individual country eligibility and assignment matching remain unconfirmed.
+  The Japanese sign-up form was open on 25 December 2026. The page gives no pay rate and names no eligible countries.
 
-  - Reviewed 22 Nov 2026 · Source evidence recorded. The program describes its public account-creation and skills-diagnosis flow. (application destination)Not researched (pay, commitment, duration and assessment)Source evidence recorded. Recorded location wording is not an individual eligibility decision. (location)Source evidence recorded (requirements)
+  - Reviewed 25 Dec 2026 · Source evidence recorded. Registration is free, and the sign-up form was open. (application destination)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no rate. (pay)Reviewed 25 Dec 2026 · Source evidence recorded. The page says you can work anywhere. It names no eligible countries. (location)Reviewed 25 Dec 2026 · Source evidence recorded. No experience needed. The page is in Japanese. (requirements)Reviewed 25 Dec 2026 · Source evidence recorded. From 30 minutes a day. (commitment)Reviewed 25 Dec 2026 · Not stated in the reviewed source. The page gives no project length. (duration)Reviewed 25 Dec 2026 · Source evidence recorded. An online skills check. (assessment)
 
   Terms recorded · 12 Oct 2026
 
-  - [Read harBest program details](https://expert.harbest.io/)APTO · Program page · Recorded 12 Oct 2026 · Source for location, requirements · Earlier source for application destinationharBest Expert public program · APTO · Description · URL checked 22 Nov 2026 · Source for application destination · HTTP 200 · Specific fields reviewed[harBest Expert public registration form](https://expert.harbest.io/sign-up)APTO · Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellApplication check · 22 Nov 2026 · HTTP 200 · Unreadable shell · The HTTPS response loads JavaScript. Chromium later rendered a Japanese registration form.
+  - [Read harBest program details](https://expert.harbest.io/)APTO · Program page · Recorded 12 Oct 2026 · Earlier source for application destination, location, requirementsharBest Expert public program · APTO · Description · URL checked 22 Nov 2026 · Earlier source for application destination · HTTP 200 · Specific fields reviewedharBest Expert contributor portal · APTO · Recorded 25 Dec 2026 · Source for all terms[harBest Expert public registration form](https://expert.harbest.io/sign-up)APTO · Registration · URL checked 22 Nov 2026 · HTTP 200 · Unreadable shellharBest Expert public registration form · APTO · Recorded 25 Dec 2026 · Source for application destination · Specific fields reviewed · HTTP 200Application check · 25 Dec 2026 · HTTP 200 · Readable · The Japanese sign-up form was open. No account was created.
 
   [Open harBest registration](https://expert.harbest.io/sign-up)
 

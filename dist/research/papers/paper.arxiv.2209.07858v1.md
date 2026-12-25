@@ -1,6 +1,6 @@
 ---
 title: "Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned (2209.07858v1)"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "Red Teaming Language Models to Reduce Harms (2209.07858v1): The authors state that they do not know whether crowdworkers have expertise needed to assess…"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.07858v1/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2209.07858v1/"
 last-updated: "2026-11-10"

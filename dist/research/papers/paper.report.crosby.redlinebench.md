@@ -1,6 +1,6 @@
 ---
 title: "Crosby RedlineBench"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper record awaiting review, with no approved finding yet: Crosby RedlineBench"
 canonical: "https://sciencetostartup.com/research/papers/paper.report.crosby.redlinebench/"
 url: "https://sciencetostartup.com/research/papers/paper.report.crosby.redlinebench/"
 ---

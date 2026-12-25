@@ -1,4 +1,31 @@
+/* Installed serifs scaled to Instrument Serif, so a heading keeps its lines when the web font arrives. */
+@font-face {
+  font-family: "Instrument Georgia";
+  src: local("Georgia");
+  size-adjust: 76%;
+  ascent-override: 130.26%;
+  descent-override: 40.79%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Noto";
+  src: local("Noto Serif"), local("Noto Serif Regular"), local("NotoSerif"), local("NotoSerif-Regular");
+  size-adjust: 70.5%;
+  ascent-override: 140.43%;
+  descent-override: 43.97%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Times";
+  src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("LiberationSerif");
+  size-adjust: 83%;
+  ascent-override: 119.28%;
+  descent-override: 37.35%;
+  line-gap-override: 0%;
+}
+
 .consulting {
+  --print-display: "Instrument Serif", "Instrument Georgia", "Instrument Noto", "Instrument Times", Georgia, serif;
   --consult-forest: #183d35;
   --consult-paper: #fbf8ef;
   --consult-rule: #b8b6a6;
@@ -38,7 +65,7 @@
 }
 
 .static-page main .consulting h1 {
-  max-width: 15ch;
+  max-width: 6.9em;
   margin: 0 0 18px;
   font: 400 clamp(3.15rem, 6.15vw, 5.65rem)/.98 var(--print-display);
   letter-spacing: -.03em;
@@ -205,7 +232,7 @@
 .consulting-company { border-left: 2px solid var(--consult-forest); padding-left: clamp(16px, 2.8vw, 36px); }
 .consulting-company .consulting-resource-links { display: grid; justify-items: start; gap: 0; }
 .consulting-company .consulting-resource-note { margin-block: 4px 12px; }
-.consulting-contact a { overflow-wrap: anywhere; }
+.consulting-contact a, #consulting-draft-help { overflow-wrap: anywhere; }
 .consulting-form {
   display: grid;
   justify-items: start;
@@ -228,7 +255,14 @@
 }
 
 .consulting-form > textarea { resize: vertical; }
-.consulting-form > :is(button, a) { margin-top: 6px; }
+.consulting-form > .consulting-count { margin: 0; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.consulting-form > [aria-invalid="true"] { border-color: #9a3a1e; }
+.consulting-form > [aria-invalid="true"] + .consulting-count { color: #9a3a1e; font-weight: 600; }
+.consulting-form > :is(button, .consulting-draft-actions) { margin-top: 6px; }
+.consulting-draft-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.consulting .consulting-copy { border: 1px solid var(--print-control); background: none; color: var(--print-link); font-size: .875rem; }
+.consulting .consulting-copy:hover { background: var(--consult-paper); }
+.consulting-form > #consulting-draft-status { min-height: 1.5em; margin: 0; color: var(--ink); }
 .consulting-draft { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); }
 
 @media (max-width: 720px) {

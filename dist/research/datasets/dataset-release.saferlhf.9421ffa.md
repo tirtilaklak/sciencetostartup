@@ -1,6 +1,6 @@
 ---
 title: "PKU-SafeRLHF creator documentation at 9421ffa"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "PKU-SafeRLHF creator documentation at 9421ffa: The card defines 19 harm categories and labels each question-answer pair with one or more categories."
 canonical: "https://sciencetostartup.com/research/datasets/dataset-release.saferlhf.9421ffa/"
 url: "https://sciencetostartup.com/research/datasets/dataset-release.saferlhf.9421ffa/"
 last-updated: "2026-11-10"

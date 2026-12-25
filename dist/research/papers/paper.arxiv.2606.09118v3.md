@@ -1,6 +1,6 @@
 ---
 title: "ComplexConstraints and Beyond: Expert Rubrics for RLVR (2606.09118v3)"
-description: "Candidate · review pending. Evidence, source metadata, review status, and limitations."
+description: "Paper version record awaiting review, with no approved finding yet: ComplexConstraints and Beyond: Expert Rubrics for RLVR (2606.09118v3)"
 canonical: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.09118v3/"
 url: "https://sciencetostartup.com/research/papers/paper.arxiv.2606.09118v3/"
 ---

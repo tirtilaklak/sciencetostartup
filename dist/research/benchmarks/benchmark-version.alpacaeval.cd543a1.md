@@ -1,6 +1,6 @@
 ---
 title: "AlpacaEval creator documentation at cd543a1"
-description: "Approved evidence. Evidence, source metadata, review status, and limitations."
+description: "AlpacaEval creator documentation at cd543a1: The README declares Apache-2.0 for code and CC BY-NC 4.0 for data."
 canonical: "https://sciencetostartup.com/research/benchmarks/benchmark-version.alpacaeval.cd543a1/"
 url: "https://sciencetostartup.com/research/benchmarks/benchmark-version.alpacaeval.cd543a1/"
 last-updated: "2026-11-11"
