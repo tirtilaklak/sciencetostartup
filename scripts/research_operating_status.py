@@ -16,7 +16,9 @@ from zoneinfo import ZoneInfo
 
 STATUS_PATH = "data/research/operating-status.json"
 VERSION = "research-operating-status-v1"
+UNSCHEDULED_VERSION = "research-operating-status-v2"
 CONTEXT_KEY = "operating_status"
+NOTICE_ID = "next-edition"
 FIELDS = {"schema_version", "state", "observed_on", "published_source_sha256",
           "current_release_id", "current_edition_date", "next_edition_date", "reason_codes"}
 REASONS = {
@@ -25,6 +27,18 @@ REASONS = {
     "source_checks": "Source checks were still in progress.",
     "technical_checks": "Final file and website checks were still in progress.",
 }
+# Version 2 records an edition with no date yet. It adds the missed targets and one reason.
+UNSCHEDULED_FIELDS = FIELDS | {"missed_edition_dates"}
+OPEN_WORK = {
+    "publication_preparation": "final publication preparation",
+    "research_review": "research review",
+    "source_checks": "source checks",
+    "technical_checks": "final file and website checks",
+}
+PAUSED = "publishing_paused"
+UNSCHEDULED_REASONS = {*OPEN_WORK, PAUSED}
+CONTRACTS = {VERSION: (FIELDS, {"held", "preparing"}, set(REASONS)),
+             UNSCHEDULED_VERSION: (UNSCHEDULED_FIELDS, {"unscheduled"}, UNSCHEDULED_REASONS)}
 _HASH = re.compile(r"[0-9a-f]{64}\Z")
 _TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 _DATE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}\Z")
@@ -33,6 +47,7 @@ _TIMESTAMP = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}"
 _PACIFIC = ZoneInfo("America/Los_Angeles")
 _MONTHS = ("", "January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December")
+_COUNTS = ("", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve")
 
 
 @dataclass(frozen=True)
@@ -43,8 +58,9 @@ class OperatingStatus:
     observed_on: datetime
     current_release_id: str
     current_edition_date: date
-    next_edition_date: date
+    next_edition_date: date | None
     reason_codes: tuple[str, ...]
+    missed_edition_dates: tuple[date, ...] = ()
 
 
 def _day(value):
@@ -72,6 +88,19 @@ def _next_week(day):
     return day + timedelta(days=7 - day.weekday())
 
 
+def _target(day):
+    return datetime.combine(day, time(9), _PACIFIC)
+
+
+def _passed_targets(current_day, observed):
+    """Every weekly target after the published edition that had passed when observed."""
+    day, passed = _next_week(current_day), []
+    while _target(day) <= observed:
+        passed.append(day)
+        day += timedelta(days=7)
+    return tuple(passed)
+
+
 def validate_operating_status(value, context, *, now):
     """Pure shape/time/binding checks against an already verified public context.
 
@@ -83,10 +112,11 @@ def validate_operating_status(value, context, *, now):
     from research_edition_replay import MARKER, SOURCE_MARKER, SOURCE_LEDGER, SOURCE_VERSION
 
     actual_now = _clock(now)
-    if (not isinstance(value, dict) or set(value) != FIELDS
-            or value.get("schema_version") != VERSION
+    version = value.get("schema_version") if isinstance(value, dict) else None
+    fields, states, known_reasons = CONTRACTS.get(version if isinstance(version, str) else None, (None, (), ()))
+    if (fields is None or set(value) != fields
             or not isinstance(value.get("state"), str)
-            or value["state"] not in {"held", "preparing"}):
+            or value["state"] not in states):
         raise ValueError("Invalid operating status fields or state")
     if not isinstance(context, dict):
         raise ValueError("Operating status requires a verified public context")
@@ -114,7 +144,10 @@ def validate_operating_status(value, context, *, now):
     if not isinstance(release, str) or not _TOKEN.fullmatch(release) or release != report.get("release_id"):
         raise ValueError("Operating status cannot change the current published release")
     current_day = _day(value["current_edition_date"])
-    target_day = _day(value["next_edition_date"])
+    unscheduled = value["state"] == "unscheduled"
+    if unscheduled and value["next_edition_date"] is not None:
+        raise ValueError("An unscheduled edition cannot name its next date")
+    target_day = _next_week(current_day) if unscheduled else _day(value["next_edition_date"])
     if current_day != _day(report.get("edition_date")) or target_day != _next_week(current_day):
         raise ValueError("Operating status must retain the published date and its next weekly target")
     observed = _timestamp(value["observed_on"])
@@ -122,10 +155,19 @@ def validate_operating_status(value, context, *, now):
     if not datetime.combine(current_day, time(), _PACIFIC) <= confirmed <= observed <= actual_now:
         raise ValueError("Operating status observation conflicts with actual publication or clock")
     reasons = value["reason_codes"]
-    if (not isinstance(reasons, list) or any(not isinstance(code, str) or code not in REASONS for code in reasons)
+    if (not isinstance(reasons, list)
+            or any(not isinstance(code, str) or code not in known_reasons for code in reasons)
             or len(set(reasons)) != len(reasons)):
         raise ValueError("Operating status permits only distinct known reason codes")
-    target = datetime.combine(target_day, time(9), _PACIFIC)
+    target = _target(target_day)
+    if unscheduled:
+        if not reasons or observed < target:
+            raise ValueError("An unscheduled edition requires observed known reasons at or after its first target")
+        missed = value["missed_edition_dates"]
+        missed = tuple(_day(day) for day in missed) if isinstance(missed, list) else ()
+        if missed != _passed_targets(current_day, observed):
+            raise ValueError("Missed dates must be every weekly target that had passed when observed")
+        return OperatingStatus(value["state"], observed, release, current_day, None, tuple(sorted(reasons)), missed)
     if value["state"] == "held":
         if not reasons or observed < target:
             raise ValueError("A delayed edition requires observed known reasons at or after its target")
@@ -195,6 +237,40 @@ def _label(day):
     return f"{_MONTHS[day.month]} {day.day}, {day.year}"
 
 
+def _series(items):
+    items = [str(item) for item in items]
+    return ", ".join(items[:-1]) + ", and " + items[-1] if len(items) > 2 else " and ".join(items)
+
+
+def _dates(days, year):
+    """'16, 23, and 30 November, and 7 December'; a year appears only when it differs from `year`."""
+    months = {}
+    for day in days:
+        months.setdefault((day.year, day.month), []).append(day.day)
+    show_year = any(key[0] != year for key in months)
+    groups = [_series(numbers) + " " + _MONTHS[month] + (f" {value}" if show_year else "")
+              for (value, month), numbers in months.items()]
+    return ", and ".join(groups) if len(groups) < 3 else "; ".join(groups[:-1]) + "; and " + groups[-1]
+
+
+def _unscheduled_notice(status):
+    """Open notice: the next date is not set, the weekly editions missed, and why."""
+    observed = status.observed_on.astimezone(_PACIFIC).date()
+    observed_iso = status.observed_on.isoformat().replace("+00:00", "Z")
+    count = len(status.missed_edition_dates)
+    editions = (_COUNTS[count] if count < len(_COUNTS) else str(count)) + " Monday edition" + ("s" if count > 1 else "")
+    work = [code for code in OPEN_WORK if code in status.reason_codes]
+    plural = len(work) > 1 or bool(work) and OPEN_WORK[work[0]].endswith("checks")
+    reasons = [f"The {_series(OPEN_WORK[code] for code in work)} {'aren’t' if plural else 'isn’t'} finished."] if work else []
+    if PAUSED in status.reason_codes:
+        reasons.append(f"We have {'also ' if work else ''}paused publishing while we fix the tool that releases new pages.")
+    return (f'<section class="r-section r-operating-status" id="{NOTICE_ID}" aria-label="Next edition">'
+            f'<p>As of <time datetime="{observed_iso}">{observed.day} {_MONTHS[observed.month]} {observed.year}</time>, '
+            f'the next edition date isn’t set, and we have missed {editions}: '
+            f'{_dates(status.missed_edition_dates, observed.year)}. {" ".join(reasons)}</p>'
+            '<p>For individual papers and company news, see the <a href="/daily/">Daily scan</a>.</p></section>')
+
+
 def operating_status_notice(context):
     """Plain static HTML for current hub/report/data only; empty when absent."""
     status = context.get(CONTEXT_KEY)
@@ -202,7 +278,9 @@ def operating_status_notice(context):
         return ""
     if not isinstance(status, OperatingStatus):
         raise ValueError("Render only validated operating status")
-    target = datetime.combine(status.next_edition_date, time(9), _PACIFIC)
+    if status.state == "unscheduled":
+        return _unscheduled_notice(status)
+    target = _target(status.next_edition_date)
     target_iso = target.isoformat()
     target_label = _label(status.next_edition_date) + " at 9:00 a.m. Pacific"
     state = "the scheduled edition was delayed" if status.state == "held" else "the next edition was in preparation"
