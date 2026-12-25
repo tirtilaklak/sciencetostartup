@@ -21,6 +21,10 @@ def read(name):
     return json.loads((ROOT / 'data' / name).read_text())
 
 
+def published(href):
+    return json.loads((ROOT / 'dist' / href.lstrip('/')).read_text())
+
+
 class GuideSearchTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -28,10 +32,12 @@ class GuideSearchTests(unittest.TestCase):
         cls.data = read('canonical.json')
         cls.release = read('editorial-release.json')
         cls.work = read('work-routes.json')
-        published = json.loads(next((ROOT / 'dist/presentation').glob('full-search.*.json')).read_text())['researchSearchEntries']
+        # dist keeps two earlier generations, so follow the manifest to the current one.
+        summary = published(published('/manifest.json')['summary']['href'])
+        research = published(summary['fullSearch']['href'])['researchSearchEntries']
         sidecars = dict(EDITORIAL=read('editorial.json'), PROFILE_CONTENT=read('profile-content.json'), COMPANY_EVENTS=read('company-events.json'),
                         WORK_ROUTES=cls.work, SOURCE_UPDATES=read('source-updates.json'), BUSINESS_HEALTH=read('business-health.json'),
-                        RESEARCH_SEARCH=[row for row in published if row['kind'] not in ('daily', 'market')])
+                        RESEARCH_SEARCH=[row for row in research if row['kind'] not in ('daily', 'market')])
         temporary = tempfile.TemporaryDirectory(prefix='guide-search-')
         cls.addClassCleanup(temporary.cleanup)
         cls.destination = Path(temporary.name)
