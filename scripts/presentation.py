@@ -618,7 +618,7 @@ def work_native_selection(work, companies):
     from static_pages import work_approved_terms_receipt
 
     fields = ("id", "company_id", "role", "route_kind", "engagement_type", "status", "group", "ai_data_work",
-              "arrangements", "geography", "numeric_pay", "pay_label", "pay_basis", "terms_checked_on",
+              "arrangements", "geography", "numeric_pay", "pay_indicator", "pay_label", "pay_basis", "terms_checked_on",
               "reviewed_on", "availability_checked_on")
     rows = []
     for route in work.get("routes", []):
