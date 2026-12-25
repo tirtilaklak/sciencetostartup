@@ -403,17 +403,17 @@ class ResearchProfileDirectoryTests(unittest.TestCase):
         self.assertEqual(json.loads(page.cards[1]["data-search-aliases"]), ["One & Co."])
         self.assertEqual(page.cards[1]["data-search"], "Library One / First Describes a “trial” on sample data & a review. One & Co.")
         section = text.split('<section class="directory-section" data-group="research-library">', 1)[1].split("</section>", 1)[0]
-        self.assertTrue(section.startswith('<div class="directory-section-heading"><h2 id="research-library" tabindex="-1">Companies in the research library</h2><span>2 companies</span></div>'
+        self.assertTrue(section.startswith('<div class="directory-section-heading"><h2 id="research-library" tabindex="-1">Companies with research findings only</h2><span>2 companies</span></div>'
                                            '<p class="directory-section-note">These profiles list approved research findings. They have no company description.</p>'))
         self.assertIn('<p class="directory-company-summary">Describes a “trial” on sample data &amp; a review.</p><div class="directory-company-evidence"><p class="company-research-snapshot">1 approved finding</p></div></li>', section)
-        # A profile without a highlighted finding shows its name and count only.
+        # A profile without a finding in words shows its name and count only.
         self.assertTrue(section.endswith('</a></h3></div><div class="directory-company-evidence"><p class="company-research-snapshot">5 approved findings</p></div></li></ul>'))
         self.assertEqual(section.count("directory-company-summary"), 1)
         self.assertNotIn("Compare", section)
         for row in self.profiles:
             self.assertIn(f'{sp.ORIGIN}/company/{row["id"]}/', page.links)
-        self.assertIn('<option value="research-library">Companies in the research library</option></select>', text)
-        self.assertIn('<li><a href="#research-library">Companies in the research library <span>2</span></a></li></ul></nav>', text)
+        self.assertIn('<option value="research-library">Companies with research findings only</option></select>', text)
+        self.assertIn('<li><a href="#research-library">Companies with research findings only <span>2</span></a></li></ul></nav>', text)
 
     def test_directory_counts_include_research_profiles(self):
         text = self.directory(self.profiles)
@@ -642,14 +642,21 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
         self.assertEqual({row["id"] for row in rows}, published.keys() - added)
         self.assertEqual(len(rows), 36)
         self.assertEqual([row["name"] for row in rows], sorted((row["name"] for row in rows), key=sp.locale_key))
+        unhighlighted = []
         for row in rows:
             with self.subTest(company=row["id"]):
                 profile = research_pages._detail(self.context, published[row["id"]])
                 self.assertIn(f'<p class="company-research-snapshot">{row["approved"]} approved findings · ', profile)
-                self.assertEqual(row["finding"], cc.highlighted_finding(profile))
+                highlighted = cc.highlighted_finding(profile)
+                if highlighted:
+                    self.assertEqual(row["finding"], highlighted)
+                else:
+                    unhighlighted.append(row["name"])
+                    self.assertIn(sp.escape(row["finding"][1:]), re.sub(r"<[^>]+>", "", profile))
+                    self.assertIn(row["finding"][1:60], research_pages._record_description(self.context, published[row["id"]]))
                 self.assertNotIn("description", published[row["id"]])
                 self.assertFalse([alias for alias in row["aliases"] if "(" in alias or alias == row["name"]])
-        self.assertEqual([row["name"] for row in rows if not row["finding"]],
+        self.assertEqual(unhighlighted,
                          ["Clickworker", "DataPure", "Datatang", "FutureBeeAI", "Globose Technology Solutions", "HabileData", "Nexdata", "SunTec.AI", "TagX", "Trupp Global"])
         # A profile enters and leaves the list with its record; no second list needs an edit.
         without_one = {**self.context, "graph": {**self.context["graph"], "entities": [row for row in self.context["graph"]["entities"] if row["id"] != "org.superannotate"]}}

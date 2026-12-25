@@ -3706,7 +3706,7 @@
         }
       ],
       "hours": "10–20 hours/week",
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
+      "availability_note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "ba7d9e9eabe49405d6618bda242594fcafaa06442180e9bc79bc7a66a14ff018",
         "url": "https://experts.afterquery.com/apply/world-models-ml-experts",
@@ -3718,7 +3718,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
+        "note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "research_record": {
         "raw_path": "data/raw/afterquery-round2/afterquery_profile_round2.json",
@@ -4080,7 +4080,7 @@
           "value": "$40–$60/hour"
         }
       ],
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
+      "availability_note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "88de2ec41f2d4abd77c9ba4fe0ed0a58e2d3bae2366002883db5c6e9153e1626",
         "url": "https://experts.afterquery.com/apply/collegeswe",
@@ -4092,7 +4092,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
+        "note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "hours": "10 hours/week",
       "duration": "Ongoing label",
@@ -19686,7 +19686,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
+        "note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "source_publication_date": "undated",
       "hours": "40 hours/week",
@@ -19694,7 +19694,7 @@
       "form_available": null,
       "application_submitted": false,
       "listed_on_current_company_board": null,
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
+      "availability_note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "blocked",
@@ -45525,7 +45525,7 @@
       "form_available": null,
       "application_submitted": false,
       "listed_on_current_company_board": null,
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
+      "availability_note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "7c1bc9e655daa1f1801b118bc9a12b08aa8d0ada8dc1249632ac846e2e65766d",
         "url": "https://experts.afterquery.com/apply/swe-puzzle",
@@ -45537,7 +45537,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
+        "note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "research_record": {
         "raw_path": "data/raw/afterquery-round2/afterquery_profile_round2.json",
@@ -45868,7 +45868,7 @@
       "form_available": null,
       "application_submitted": false,
       "listed_on_current_company_board": null,
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
+      "availability_note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "15f841832adfa7024cb3502c0b8d3bfce4a0bdb9433a55f2cada6447d156636e",
         "url": "https://experts.afterquery.com/apply/esl-teacher-expert",
@@ -45880,7 +45880,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
+        "note": "AfterQuery’s Experts site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "research_record": {
         "raw_path": "data/raw/afterquery-round2/afterquery_profile_round2.json",

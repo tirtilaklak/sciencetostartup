@@ -5,7 +5,7 @@
   "publication_as_of": "2026-12-25T10:20:00Z",
   "canonical_dataset_version": "2.5.0",
   "canonical_sha256": "948e69229fa24a4a1e6b5eed6d9c11570568a3c05bf9512e442d19611061a061",
-  "work_routes_sha256": "7ed1cf7b5fb42edd99551dc8733f2a75ea0ca5483aef85bc396d548d4bbe895a",
+  "work_routes_sha256": "c7fec0567da09e2363f2c455027b29b45b4a5149a1dc4e3f68ac3126a775acdd",
   "counts": {
     "records": 136,
     "work_routes": 64,
@@ -30,7 +30,7 @@
     "terac.work.finance-experts",
     "toloka.work.mindrift-code"
   ],
-  "review_scope": "On 25 December we re-read 24 listings and programs that were past their review date. AfterQuery’s site blocked our check of five more. We moved five records out of the open list: AfterQuery’s Data Acquisition Lead, Alignerr’s mechanical engineer, both Trajectory Labs roles, and Pareto AI. Handshake AI and Alignerr now show the hourly rates they advertise. A working link alone does not confirm pay or hiring.",
+  "review_scope": "On 25 December we re-read 24 listings and programs that were past their review date. AfterQuery’s Experts site blocked our check of five more. We moved five records out of the open list: AfterQuery’s Data Acquisition Lead, Alignerr’s mechanical engineer, both Trajectory Labs roles, and Pareto AI. Handshake AI and Alignerr now show the hourly rates they advertise. A working link alone does not confirm pay or hiring.",
   "publication_policy": {
     "automated_checks_change_facts": false,
     "automated_check_interval_days": 1,

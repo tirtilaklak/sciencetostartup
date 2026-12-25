@@ -89,7 +89,7 @@ def _terac_current_finance(fact, profile_content, require):
     require(sources, 'the reported total requires the reviewed current profile source')
     source = sources[0]
     rows = {row['label']: row for row in current.get('rows', []) if 0 in row['source_indexes']}
-    total = re.fullmatch(r'\$(\d+) million · company-reported', rows.get('Total raised', {}).get('value', ''))
+    total = re.fullmatch(r'\$(\d+) million · company-reported', rows.get('Total funding reported', {}).get('value', ''))
     require(total and source.get('published_on') is None
             and fact.get('source_id') == 'profile-content.json/terac/current_facts/sources/0'
             and fact.get('source_url') == source['url'] and fact.get('source_title') == source['title']

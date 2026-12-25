@@ -125,12 +125,12 @@ test('the directory finds research profiles by name, alias and group', async ({ 
   await expect(results).toHaveAttribute('data-company', 'org.mindy_support');
 
   await page.getByRole('button', { name: 'Clear', exact: true }).click();
-  await page.getByRole('combobox', { name: 'Business group' }).selectOption({ label: 'Companies in the research library' });
+  await page.getByRole('combobox', { name: 'Business group' }).selectOption({ label: 'Companies with research findings only' });
   await expect(page).toHaveURL('/companies/?group=research-library');
   await expect(results).toHaveCount(researchProfileCount);
   const section = page.locator('.directory-section:visible');
   await expect(section).toHaveCount(1);
-  await expect(section.getByRole('heading', { level: 2 })).toHaveText('Companies in the research library');
+  await expect(section.getByRole('heading', { level: 2 })).toHaveText('Companies with research findings only');
   await expect(section.locator('.directory-section-heading > span')).toHaveText(researchProfileCount + ' companies');
   await expect(section.locator('.directory-section-note')).toBeVisible();
   await expect(results.filter({ hasText: /\d+ approved findings?/ })).toHaveCount(researchProfileCount);

@@ -394,10 +394,15 @@ def research_profiles(context, registry):
             continue
         _require(rp.entity_url(entity, context) == "/company/" + entity["id"] + "/", "research profile has an unexpected address: " + entity["id"])
         approved = rp._assertions(context, entity)
+        finding = highlighted_finding(rp._company_highlight(context, entity, approved, sources))
+        if not finding and (statement := next(filter(None, map(rp._finding_statement, approved)), "")):
+            # The profile highlights none of its findings, so the row gives the one its search description uses.
+            statement = statement.removeprefix(entity["name"] + " ")
+            finding = statement[0].upper() + statement[1:]
         # A closing note such as "(service)" describes the record; it is not part of the name.
         aliases = [re.sub(r"\s*\([^()]*\)$", "", alias) for alias in entity.get("aliases", [])]
         rows.append({"id": entity["id"], "name": entity["name"], "aliases": [alias for alias in dict.fromkeys(aliases) if alias != entity["name"]],
-                     "approved": len(approved), "finding": highlighted_finding(rp._company_highlight(context, entity, approved, sources))})
+                     "approved": len(approved), "finding": finding})
     return sorted(rows, key=lambda row: (locale_key(row["name"]), row["id"]))
 
 

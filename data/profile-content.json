@@ -5558,7 +5558,7 @@
         "reviewed_on": "2026-12-25",
         "rows": [
           {
-            "label": "Total raised",
+            "label": "Total funding reported",
             "value": "$16 million · company-reported",
             "source_indexes": [
               0,

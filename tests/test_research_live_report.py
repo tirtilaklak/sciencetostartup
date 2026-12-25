@@ -228,7 +228,8 @@ class LiveReportTests(unittest.TestCase):
                 for link, visible, full in zip(links, shown, spoken):
                     self.assertTrue(full.endswith(visible))
                     self.assertRegex(full, r'[^\W\d]{2}')
-                    self.assertNotRegex(full, r'(?i)undated|\bNone\b')
+                    self.assertNotRegex(full, r'(?i)undated|\bNone\b| authors?-funder|primary-document')
+                    self.assertRegex(full, r' \((?:checked )?\d{1,2} [A-Z][a-z]{2} \d{4}\)')
                     cid = next(cid for cid in cited if rp._evidence_url('assertion', cid) == link['attrs']['href'])
                     self.assertNotIn(cid, full)
                     day = re.search(r'\((\d{1,2} [A-Z][a-z]{2} \d{4})\)', full)
@@ -236,17 +237,31 @@ class LiveReportTests(unittest.TestCase):
                              if sources[pin['source_id']].get('published_on')}
                     if day:
                         self.assertIn(day[1], dates)
+                    checked = re.search(r'\(checked (\d{1,2} [A-Z][a-z]{2} \d{4})\)', full)
+                    if checked:
+                        self.assertIn(checked[1], {rp._date(sources[pin['source_id']]['captured_on']) for pin in claims[cid]['evidence']
+                                                   if not sources[pin['source_id']].get('published_on')})
         self.assertEqual(total, sum(len(row['claim_ids']) for section in self.sections.values() for row in section['paragraphs']
                                     if row.get('claim_ids')) + sum(len(finding['claim_ids']) for finding in findings))
         edition = ReaderTree(self.render(self.context, 'weekly-developments', edition=True)).with_class('r-paragraph-citations')
         self.assertEqual([text(link) for block in edition for link in nodes(block)],
                          [cid for paragraph in self.sections['weekly-developments']['paragraphs'] for cid in paragraph.get('claim_ids', [])])
 
-    def test_source_names_use_the_publisher_title_and_recorded_date(self):
+    def test_source_names_use_the_publisher_title_and_date(self):
         sha = 'a' * 40
         rows = (
             ({'publisher': 'Mercor', 'title': 'APEX results', 'published_on': '2026-09-08'}, 'Mercor: APEX results (8 Sep 2026)'),
+            ({'publisher': 'Mercor', 'title': 'APEX results', 'published_on': '2026-09-08', 'captured_on': '2026-11-09T10:00:00Z'},
+             'Mercor: APEX results (8 Sep 2026)'),
+            # Without a publication date, the day we checked the page.
+            ({'publisher': 'Prolific', 'title': 'Prolific Pricing | Prolific', 'captured_on': '2026-11-09T10:00:00Z'},
+             'Prolific Pricing | Prolific (checked 9 Nov 2026)'),
             ({'publisher': 'Prolific', 'title': 'Prolific Pricing | Prolific'}, 'Prolific Pricing | Prolific'),
+            ({'publisher': 'Mercor and named primary-document authors', 'title': 'The Index'}, 'Mercor: The Index'),
+            ({'publisher': 'METR and primary-document authors', 'title': 'Long Tasks'}, 'METR: Long Tasks'),
+            ({'publisher': 'bioRxiv / author-funder', 'title': 'GeneBench-Pro'}, 'bioRxiv: GeneBench-Pro'),
+            ({'publisher': 'Ada Li and coauthors; Atlas creators', 'title': 'The LICENSE'}, 'Ada Li and coauthors: The LICENSE'),
+            ({'publisher': 'Ada Li and Bo Chen; Workshop Proceedings', 'title': 'The Paper'}, 'Ada Li and Bo Chen; Workshop Proceedings: The Paper'),
             ({'publisher': 'Snorkel AI, Inc.', 'title': 'Join our Expert Community | Snorkel AI'}, 'Join our Expert Community | Snorkel AI'),
             ({'publisher': 'Meta', 'title': 'MetaMath: a dataset'}, 'Meta: MetaMath: a dataset'),
             ({'publisher': 'arXiv (Cornell University)', 'title': r'$\tau$-bench — results table'}, 'arXiv: τ-bench'),
@@ -272,6 +287,11 @@ class LiveReportTests(unittest.TestCase):
         self.assertEqual(rp._citations(['a.1', 'b.1'], names),
                          f'<a href="{url["a.1"]}">Mercor: APEX</a> · <a href="{url["b.1"]}">Prolific Pricing</a>')
         self.assertEqual(rp._citations(['gone'], names), f'<a href="{url["gone"]}">gone</a>')
+        # A page checked on two days is still one source, and each link keeps its own day.
+        names = {'a.1': ('u1', 'APEX (checked 9 Nov 2026)', 0), 'a.2': ('u1', 'APEX (checked 12 Nov 2026)', 0)}
+        self.assertEqual(rp._citations(['a.1', 'a.2'], names),
+                         f'<a href="{url["a.1"]}">APEX (checked 9 Nov 2026) [1]</a> '
+                         f'<a href="{url["a.2"]}" aria-label="APEX (checked 12 Nov 2026) [2]">[2]</a>')
 
     # Publication status and the next edition
 

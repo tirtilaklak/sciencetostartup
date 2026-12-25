@@ -1650,7 +1650,7 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
         parts.append('<p>Terms recorded · ' + escape(format_date(route["as_of"]) if route["as_of"] != "undated" else "date not stated"))
     parts.append(work_source_lines(research, route, employer, detailed, primary_action_url, directory=directory))
     disposition = (route.get("editorial_review") or {}).get("disposition") or {}
-    if detailed and disposition.get("note"): parts.append('<p>' + escape(clean(disposition["note"])))
+    if detailed and disposition.get("note") and clean(disposition["note"]) != availability_note: parts.append('<p>' + escape(clean(disposition["note"])))
     parts.append('</details>')
     return "".join(parts)
 
@@ -2172,7 +2172,7 @@ def render_index(research, companies, editorial_by_id, labels, work_count, modif
     order = group_order(groups)
     sections = [(group_slug(g), labels.get(g, g), len(groups[g])) for g in order]
     if research_profiles:
-        sections.append(("research-library", "Companies in the research library", len(research_profiles)))
+        sections.append(("research-library", "Companies with research findings only", len(research_profiles)))
     nonprofit = len(groups.get("Nonprofit research", []))
     compiled = f" · {'historical ' if current_entries else ''}research compiled {format_date(research.as_of)}" if research.as_of else ""
     body = ['<link rel="stylesheet" href="/companies-page.css">', crumb_nav(crumbs, "directory-crumbs"),

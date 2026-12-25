@@ -307,7 +307,7 @@ def render(edition, editions, canonical, root=ROOT, context=None):
         search_note = f'Site search covers {scope}{plural(count, "published snapshot")}.'
     pause = context.pause if context is not None else load_pause(root, editions)
     # Two lines on a small phone, so the first headline stays on the first screen.
-    notice = '<p class="scan-pause" role="note">The next date isn’t set. New editions are on hold until we fix our publishing tool.</p>' if latest_page and pause else ''
+    notice = '<p class="scan-pause" role="note">The next scan date isn’t set. New scans are on hold until we fix our publishing tool.</p>' if latest_page and pause else ''
     current = next(i for i, row in enumerate(editions) if row["date"] == day)
     steps = "".join(
         f'<a class="scan-day-step" href="{_edition_path(editions[target])}" rel="{relation}">'

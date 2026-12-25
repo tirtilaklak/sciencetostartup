@@ -75,12 +75,15 @@ PASSAGE_SHORTCUTS = {
 SOURCE_KEY = re.compile(r'[a-z0-9]+(?:[-.][a-z0-9]+)+(?: pinned README\.md)?')
 SOURCE_PLACE = re.compile(r' — (?:[a-z0-9][a-z0-9 _-]*|\S+/\S+)$| at immutable [0-9a-f]{40}$| \(https?://\S+\)$')
 SOURCE_CONTEXT = re.compile(r' primary (paper|dataset_card|provider_documentation|repository) context: .*$')
-PUBLISHER_NOTE = re.compile(r'(?:\s*\([^()]*\)|,? creator .*)$')
+PUBLISHER_NOTE = re.compile(r'(?:\s*\([^()]*\)|,? creator .*| and (?:named|primary-document) .*| / author-funder'
+                            r'|; (?:institutional PDF copy|HF card .*|.* creators))$')
+CHECKED_ON = re.compile(r' \(checked [^()]*\)$')
 COMPANY_SUFFIX = re.compile(r',? (?:Inc\.|PBC|Limited|Corporation|B\.V\.)$')
 # Status sentences in the edition's own text that its publication on the archive has overtaken.
 PRE_PUBLICATION_STATUS = ('archive not_published, DOI null', 'publication separately requires screening and all other gates',
                           'The first actual edition may follow only after all existing gates pass',
-                          'does not assert that the expanded matching package, DOI, Zenodo archive')
+                          'does not assert that the expanded matching package, DOI, Zenodo archive',
+                          'the pending separate exact synthesis reviews')
 EARLY_READER_SHORTCUTS = {'technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices',
                           'commercial-evidence'}
 PROVIDER_BRANDS = {'Nexdata': 'org.nexdata', 'Clickworker': 'org.clickworker'}
@@ -741,6 +744,7 @@ def _document_list(documents, *, disclosure_return=False):
 AUTHOR_STAGE_NOTES = (
     'Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.',
     'private author-only candidate, with no approved scientific independence',
+    'not independently replicated or approved',
 )
 
 
@@ -820,7 +824,7 @@ def _source_title(source):
 
 
 def _source_name(source, titled):
-    """Publisher, title and any recorded date.
+    """Publisher, title and date: when it was published or, with no recorded date, when we checked it.
 
     A title that is only a record key gives way to another recorded title for the address, or to the address.
     """
@@ -835,7 +839,8 @@ def _source_name(source, titled):
     known = COMPANY_SUFFIX.sub('', publisher)
     named = not known or re.search(r'(?<!\w)' + re.escape(known) + r'(?!\w)', title, re.IGNORECASE)
     return (('' if named else publisher + ': ') + sp.truncate(title, 100).replace(' --…', '…')
-            + (f' ({_date(source["published_on"])})' if source.get('published_on') else ''))
+            + (f' ({_date(source["published_on"])})' if source.get('published_on')
+               else f' (checked {_date(source["captured_on"])})' if source.get('captured_on') else ''))
 
 
 def _source_names(context, ids):
@@ -851,10 +856,10 @@ def _source_names(context, ids):
         cited = {}
         for pin in assertions.get(cid, {}).get('evidence', []):
             if source := sources.get(pin.get('source_id')):
-                cited.setdefault(_source_name(source, titled), source.get('url'))
+                name = _source_name(source, titled)
+                cited.setdefault(CHECKED_ON.sub('', name), (source.get('url'), name))
         if cited:
-            name, address = next(iter(cited.items()))
-            names[cid] = address, name, len(cited) - 1
+            names[cid] = *next(iter(cited.values())), len(cited) - 1
     return names
 
 
@@ -863,11 +868,11 @@ def _citations(ids, names, *, disclosure_return=False):
     groups, named = {}, {}
     for cid in ids:
         address, name, more = names.get(cid, (cid, cid, 0))
-        groups.setdefault(named.setdefault(address, name), []).append((cid, more))
+        groups.setdefault(named.setdefault(address, CHECKED_ON.sub('', name)), []).append((cid, name, more))
     number, sources = 0, []
-    for name, cited in groups.items():
+    for cited in groups.values():
         links = []
-        for cid, more in cited:
+        for cid, name, more in cited:
             number += 1
             mark = f'[{number}]' if len(groups) < len(ids) else ''
             full = sp.escape(' '.join(filter(None, (name, more and 'and ' + sp.plural(more, 'more source'), mark))))
@@ -2026,6 +2031,8 @@ def _finding_statement(assertion):
 
 # A name that leaves the finding fewer characters than this gives way to it.
 FINDING_ROOM = 80
+# Words that two stored findings run together. The findings keep their recorded text.
+RUN_TOGETHER = {'andoffers': 'and offers', 'describes150': 'describes 150'}
 
 
 def _record_description(context, entity):
@@ -2043,6 +2050,12 @@ def _record_description(context, entity):
         statement = unescape(re.sub(r'<[^>]+>', '', _claim_text(context, approved[0])))
         if statement.endswith(f' {entity["name"]}.'):
             statement = statement.removesuffix(entity['name'] + '.') + f'this {kind}.'
+        if approved[0].get('predicate') == 'recruited_for':
+            # On another record, "Translated recruited for…" hides that Translated is a company.
+            company = '' if approved[0].get('subject_id') == entity['id'] else 'The company '
+            statement = company + statement.replace(' recruited for ', ' recruited people for ', 1)
+    for joined, words in RUN_TOGETHER.items():
+        statement = statement.replace(joined, words)
     arxiv = entity.get('identifiers', {}).get('arxiv') if entity['name'] == entity['id'] else None
     name = f'arXiv {arxiv}' if arxiv else _display_title(entity['name'])
 

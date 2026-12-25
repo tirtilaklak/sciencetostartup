@@ -7456,7 +7456,7 @@
         "evidence_date": null
       },
       "archived_record": "terac.claim.total_funding.metric-0",
-      "archived_record_context": "Terac’s earlier total, checked on 12 Oct 2026. The same post and its About page now say $16M.",
+      "archived_record_context": "On 12 Oct 2026 the post cited here gave $9M. The same post and Terac’s About page now say $16M.",
       "preserved_metric_rows": [
         "terac.claim.total_funding.metric-0",
         "terac.claim.growth_metrics-0.metric-0",

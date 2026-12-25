@@ -37,7 +37,7 @@ class CompanyRecordCorrectionTests(unittest.TestCase):
         self.assertNotIn("$9M", page)
         earlier = html.unescape(self.rows("terac")["terac.claim.total_funding.metric-0"])
         self.assertIn("$9M", earlier)
-        self.assertIn("Terac’s earlier total, checked on 12 Oct 2026. The same post and its About page now say $16M.", earlier)
+        self.assertIn("On 12 Oct 2026 the post cited here gave $9M. The same post and Terac’s About page now say $16M.", earlier)
         current = self.profiles["terac"]["current_facts"]
         self.assertEqual((current["reviewed_on"], current["rows"][0]["value"]), ("2026-12-25", "$16 million · company-reported"))
         self.assertEqual([source["published_on"] for source in current["sources"]], [None, "2026-06-18"])

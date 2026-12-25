@@ -546,27 +546,32 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
     def test_author_stage_notes_on_approved_findings_show_the_later_checks(self):
         live, frozen = self.live(), rp._render_context(self.context, rp._correction_records(self.context))
         label = '<strong>Original author-stage note:</strong> '
-        later = (' <strong>Later AI checks:</strong> source verification passed 10 Nov 2026; '
-                 'adversarial review passed 10 Nov 2026.')
+        receipts = live['_render_reviews']
+
+        def later(finding):
+            day = {receipts[rid]['role']: rp._date(receipts[rid]['reviewed_on']) for rid in finding['review_ids']}
+            return (f' <strong>Later AI checks:</strong> source verification passed {day["source_verifier"]}; '
+                    f'adversarial review passed {day["adversarial"]}.')
+
         findings = live['graph']['assertions']
-        for note, count in zip(rp.AUTHOR_STAGE_NOTES, (154, 81), strict=True):
+        for note, count in zip(rp.AUTHOR_STAGE_NOTES, (154, 81, 44), strict=True):
             noted = [(finding, text) for finding in findings for text in finding.get('qualifications', []) if note in text]
             self.assertEqual(len(noted), count, note)
             for finding, text in noted:
                 self.assertEqual(finding['status'], 'approved')
                 stored = '<li>' + escape(text) + '</li>'
-                self.assertIn('<li>' + label + escape(text) + later + '</li>', rp._assertion(live, finding))
+                self.assertIn('<li>' + label + escape(text) + later(finding) + '</li>', rp._assertion(live, finding))
                 # Frozen editions keep the wording they were published with.
                 self.assertIn(stored, rp._assertion(frozen, finding))
         # A new way of calling an approved finding pending or unapproved must be labelled too.
-        unsettled = re.compile(r'author[- ]only (?:candidate|source-content proposal)|candidate pending|reviews? (?:are|remain) pending|no approved', re.I)
+        unsettled = re.compile(r'author[- ]only (?:candidate|source-content proposal)|candidate pending|reviews? (?:are|remain) pending|no approved|or approved', re.I)
         for finding in (row for row in findings if row['status'] == 'approved'):
             page = rp._assertion(live, finding)
             for text in filter(unsettled.search, finding.get('qualifications', [])):
                 self.assertIn('<li>' + label + escape(text), page, finding['id'])
         # Only this finding's own two passes support the line and the label.
         finding, text = noted[0]
-        receipts = live['_render_reviews']
+        self.assertTrue(later(finding).endswith('source verification passed 9 Nov 2026; adversarial review passed 9 Nov 2026.'))
         unlabelled = [rp._assertion(live, {**finding, 'status': 'historical'})]
         for role in ('source_verifier', 'adversarial'):
             rid = next(rid for rid in finding['review_ids'] if receipts[rid]['role'] == role)
@@ -949,6 +954,10 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                             any(q.startswith('Scoped source statement: ') for q in claim['qualifications'])), approved[0])
             shown = ' '.join(unescape(re.sub(r'<[^>]+>', '', rp._claim_text(live, finding))).split())
             shown += '\n' + shown.replace(row['name'] + '.', f'this {row["kind"].split("_")[0]}.')
+            if finding['predicate'] == 'recruited_for':
+                shown = re.sub(r'(?m)^(.+?) recruited for ', r'The company \1 recruited people for ', shown)
+            for joined, words in rp.RUN_TOGETHER.items():
+                shown = shown.replace(joined, words)
             # Only the name may stand before the words of that finding.
             said = text.removesuffix('…')
             starts = [0] + [mark.end() for mark in re.finditer(': ', said)]
@@ -965,6 +974,13 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
             'dataset.openmathinstruct': 'OpenMathInstruct-1 problems come from the GSM8K and MATH training subsets.',
             # A bare relation is the only finding.
             'cohort4.workflow.g2i-multiswe-typescript': 'G2i Multi-SWE-bench TypeScript verification workflow: G2i annotated for this workflow.',
+            # The recruiter is named as a company, except on its own page.
+            'workflow.helpsteer3.preference-multilingual.2505.11475v2': 'HelpSteer3-Preference Multilingual annotator sourcing and management '
+                                                                        '(2505.11475v2): The company Translated recruited people for this workflow.',
+            'org.translated': 'Translated recruited people for HelpSteer3-Preference Multilingual annotator sourcing and management (2505.11475v2).',
+            # The stored finding runs two words together.
+            'dataset.nexdata.product1463': 'nexdata product1463: Nexdata’s product 1463 page labels the collection as a paid dataset licensed '
+                                           'for commercial use and offers sample/quote requests.',
             # The title is too long to stand before the finding.
             'paper.arxiv.2106.10328': 'The study was limited to U.S. English and selected prompt formats, and the authors warn that '
                                       'underrepresented cultural contexts and other downstream…',
