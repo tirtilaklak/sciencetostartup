@@ -693,6 +693,31 @@ def _source_evidence(context, assertion):
     return ('<p class="r-meta">Source records</p><ul class="r-evidence-links">' + "".join(rows) + "</ul>") if rows else ''
 
 
+# Notes stored before the separate source and adversarial checks had run.
+AUTHOR_STAGE_NOTES = (
+    'Bounded source-content author review only; candidate pending separate source-verifier and adversarial review.',
+    'private author-only candidate, with no approved scientific independence',
+)
+
+
+def _later_checks(context, assertion, receipts):
+    """The passes that followed an author-stage note, or nothing when either is missing."""
+    if not context.get('_legacy_current_bookmarks') or assertion.get('status') != 'approved':
+        return ''
+    passed = {row.get('role'): row['reviewed_on'] for row in receipts
+              if row.get('verdict') == 'pass' and row.get('reviewed_on') and assertion['id'] in row.get('assertion_ids', [])}
+    if not {'source_verifier', 'adversarial'} <= passed.keys():
+        return ''
+    return (f' <strong>Later AI checks:</strong> source verification passed {_date(passed["source_verifier"])}; '
+            f'adversarial review passed {_date(passed["adversarial"])}.')
+
+
+def _qualification(text, later_checks):
+    overtaken = bool(later_checks) and any(note in text for note in AUTHOR_STAGE_NOTES)
+    labelled = overtaken or text.startswith(('Author-only candidate', 'Actual new author-only source-content proposal.'))
+    return ('<strong>Original author-stage note:</strong> ' if labelled else '') + sp.escape(text) + (later_checks if overtaken else '')
+
+
 def _assertion(context, assertion, *, compact=False, correction='', focusable=False):
     status = assertion.get("status")
     aid = assertion["id"]
@@ -714,19 +739,19 @@ def _assertion(context, assertion, *, compact=False, correction='', focusable=Fa
             body += '<p>Approved replacement: ' + _link(_evidence_url('assertion', row['replacement_claim_id']), row['replacement_claim_id']) + '</p>'
     body += f'<p class="r-record-id">Permanent record ID: {_link(_evidence_url("assertion", aid), aid)}</p>'
     body += correction
+    reviews = context.get('_render_reviews')
+    if reviews is None:
+        reviews = {row['id']: row for row in context['graph'].get('reviews', [])}
+    receipts = [reviews[rid] for rid in assertion.get("review_ids", []) if rid in reviews]
     if assertion.get("qualifications") and status in {"approved", "historical"}:
+        later_checks = _later_checks(context, assertion, receipts)
         body += '<ul class="r-qualifications">' + "".join(
-            '<li>' + ('<strong>Original author-stage note:</strong> ' if q.startswith(('Author-only candidate', 'Actual new author-only source-content proposal.')) else '') + sp.escape(q) + '</li>'
-            for q in assertion["qualifications"]) + "</ul>"
+            '<li>' + _qualification(q, later_checks) + '</li>' for q in assertion["qualifications"]) + "</ul>"
     if compact:
         body += '<p class="r-meta">' + _link(_evidence_url("assertion", aid),
                     "Inspect pinned sources, evidence and separate AI review receipts") + '</p>'
         return f'<article class="r-assertion" data-status="{sp.escape(status)}" id="{sp.escape(_anchor("assertion", aid))}">{body}</article>'
     body += _source_evidence(context, assertion)
-    reviews = context.get('_render_reviews')
-    if reviews is None:
-        reviews = {row['id']: row for row in context['graph'].get('reviews', [])}
-    receipts = [reviews[rid] for rid in assertion.get("review_ids", []) if rid in reviews]
     if receipts:
         body += '<details class="r-receipts"><summary>AI review receipts</summary><ul>' + "".join(
             f'<li>{sp.escape(r.get("role", "").replace("_", " ").capitalize())}: {sp.escape(r.get("verdict"))} '

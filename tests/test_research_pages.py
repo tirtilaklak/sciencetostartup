@@ -137,6 +137,13 @@ class ResearchPageTests(unittest.TestCase):
     def build(self):
         return rp.write_research_pages(self.output, self.context)
 
+    def live(self):
+        """The prepared context behind the current pages, without writing the whole site."""
+        return rp._render_context({**self.context, '_legacy_current_bookmarks': True,
+                                   '_render_source_rechecks': rp._source_rechecks(self.context),
+                                   '_render_source_anchor_ids': rp._source_anchor_ids(ROOT)},
+                                  rp._correction_records(self.context))
+
     def page(self, path):
         return (self.output / path.strip('/') / 'index.html').read_text()
 
@@ -518,6 +525,39 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         self.assertIn(assertion['evidence'][0]['locator'], data)
         self.assertIn('Inherited provenance; no fresh research review is claimed.', data)
         self.assertIn('/company/mercor/', self.page('/research/data/'))
+
+    def test_author_stage_notes_on_approved_findings_show_the_later_checks(self):
+        live, frozen = self.live(), rp._render_context(self.context, rp._correction_records(self.context))
+        label = '<strong>Original author-stage note:</strong> '
+        later = (' <strong>Later AI checks:</strong> source verification passed 10 Nov 2026; '
+                 'adversarial review passed 10 Nov 2026.')
+        findings = live['graph']['assertions']
+        for note, count in zip(rp.AUTHOR_STAGE_NOTES, (154, 81), strict=True):
+            noted = [(finding, text) for finding in findings for text in finding.get('qualifications', []) if note in text]
+            self.assertEqual(len(noted), count, note)
+            for finding, text in noted:
+                self.assertEqual(finding['status'], 'approved')
+                stored = '<li>' + escape(text) + '</li>'
+                self.assertIn('<li>' + label + escape(text) + later + '</li>', rp._assertion(live, finding))
+                # Frozen editions keep the wording they were published with.
+                self.assertIn(stored, rp._assertion(frozen, finding))
+        # A new way of calling an approved finding pending or unapproved must be labelled too.
+        unsettled = re.compile(r'author[- ]only (?:candidate|source-content proposal)|candidate pending|reviews? (?:are|remain) pending|no approved', re.I)
+        for finding in (row for row in findings if row['status'] == 'approved'):
+            page = rp._assertion(live, finding)
+            for text in filter(unsettled.search, finding.get('qualifications', [])):
+                self.assertIn('<li>' + label + escape(text), page, finding['id'])
+        # Only this finding's own two passes support the line and the label.
+        finding, text = noted[0]
+        receipts = live['_render_reviews']
+        unlabelled = [rp._assertion(live, {**finding, 'status': 'historical'})]
+        for role in ('source_verifier', 'adversarial'):
+            rid = next(rid for rid in finding['review_ids'] if receipts[rid]['role'] == role)
+            for gap in ({'role': 'author'}, {'verdict': 'fail'}, {'assertion_ids': []}):
+                unlabelled.append(rp._assertion({**live, '_render_reviews': {**receipts, rid: {**receipts[rid], **gap}}}, finding))
+        for page in unlabelled:
+            self.assertIn('<li>' + escape(text) + '</li>', page)
+            self.assertNotIn('Later AI checks', page)
 
     def test_approved_subject_creates_only_its_new_company_page_with_receipts(self):
         claim = approved_new_org(self.context)
