@@ -131,14 +131,14 @@
     const typed = words(key.replace(/['’]s(?=\s|$)/gu, ''));
     const known = (list, word, index) => list.includes(word) || loose && index === typed.length - 1 && list.some(item => item.startsWith(word));
     const kinds = typed.map((word, index) => known(workWords, word, index) ? 'work' : known(plainWords, word, index) || loose && word === 'ai' ? 'plain' : '');
-    const first = kinds.indexOf(''), last = kinds.lastIndexOf(''), found = [];
+    const first = kinds.indexOf(''), last = kinds.lastIndexOf(''), found = [], companies = entries.filter(entry => entry.names.length);
     for (let start = first; start >= 0; start--) for (let end = last + 1; end <= Math.min(typed.length, start + 8); end++) {
       const text = typed.slice(start, end).join(' '), letters = squeeze(text);
       const others = typed.map((word, index) => ({ word, work: kinds[index] === 'work' })).filter((_, index) => index < start || index >= end);
       const work = others.some(other => other.work);
       // A short word may be the start of a longer one: "aya data in" can become "instruction".
       const asks = work || others.some(({ word }) => word.length > 3);
-      for (const entry of entries) for (const name of entry.names) {
+      for (const entry of companies) for (const name of entry.names) {
         if (name.short && kinds[start - 1] === 'work') continue; // "pay scale" is not Scale AI
         const exact = others.length && !name.short && name.text === text;
         const spaced = letters.length > 4 && name.letters === letters;
