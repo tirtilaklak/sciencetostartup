@@ -81,12 +81,11 @@
   function companyNames({ href, name }, aliases) {
     // Company directory and Paid work rows are all companies and carry no address.
     if (href && !href.startsWith('/company/')) return [];
-    const names = new Map();
-    for (const [key, label, own] of [[normalize(name), name, true], ...aliases.map(alias => [alias.key, aliasName(alias.raw), false])]) {
-      for (const part of [key, ...key.split(/\s+\/\s+/u)]) for (const short of [false, true]) {
-        const text = words(short ? part.replace(nameEnding, '') : part).join(' ');
-        if (text && !names.has(text)) names.set(text, { text, letters: squeeze(text), label, own, short });
-      }
+    const names = new Map(), recorded = [[normalize(name), name, true], ...aliases.map(alias => [alias.key, aliasName(alias.raw), false])];
+    // "Ooak" is an alias of Ooak Data as well as its short form, so recorded names come first.
+    for (const short of [false, true]) for (const [key, label, own] of recorded) for (const part of [key, ...key.split(/\s+\/\s+/u)]) {
+      const text = words(short ? part.replace(nameEnding, '') : part).join(' ');
+      if (text && !names.has(text)) names.set(text, { text, letters: squeeze(text), label, own, short });
     }
     return [...names.values()];
   }
