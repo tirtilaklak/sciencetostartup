@@ -1799,7 +1799,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "Each role sets its own terms. One US role is open in 39 states to people who can work in the US. It needs a compatible phone and a head strap.",
+      "availability_note": "Each role sets its own terms. One US role is open in 39 states to people who can work in the US. It needs a compatible phone and a head strap. You buy the strap; micro1 pays $20 toward it after 20 hours of work.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -3706,7 +3706,7 @@
         }
       ],
       "hours": "10–20 hours/week",
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October.",
+      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "ba7d9e9eabe49405d6618bda242594fcafaa06442180e9bc79bc7a66a14ff018",
         "url": "https://experts.afterquery.com/apply/world-models-ml-experts",
@@ -3718,7 +3718,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October."
+        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "research_record": {
         "raw_path": "data/raw/afterquery-round2/afterquery_profile_round2.json",
@@ -4080,7 +4080,7 @@
           "value": "$40–$60/hour"
         }
       ],
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October.",
+      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "88de2ec41f2d4abd77c9ba4fe0ed0a58e2d3bae2366002883db5c6e9153e1626",
         "url": "https://experts.afterquery.com/apply/collegeswe",
@@ -4092,7 +4092,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October."
+        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "hours": "10 hours/week",
       "duration": "Ongoing label",
@@ -8222,6 +8222,14 @@
           "publisher": "Datacurve",
           "accessed_on": "2026-12-25",
           "retrieval_status": "content_reviewed"
+        },
+        {
+          "id": "datacurve.work.shipd-bounties.home-page-2026-12-25",
+          "url": "https://shipd.ai/",
+          "title": "Shipd contributor signup",
+          "publisher": "Datacurve",
+          "accessed_on": "2026-12-25",
+          "retrieval_status": "content_reviewed"
         }
       ],
       "availability_note": "Shipd posts its rates on the platform or sends them to you. For each project, it invites top contributors to join.",
@@ -8354,6 +8362,28 @@
             ],
             "rendered_checked_at": "2026-12-25T09:41:49Z",
             "rendered_snapshot_sha256": "3f936cc4d1cbf4498bfebd65637910a36db5ee6bac8588bb8ee08d434821ffd8"
+          },
+          {
+            "id": "datacurve.work.shipd-bounties.home-page-2026-12-25.review",
+            "source_id": "datacurve.work.shipd-bounties.home-page-2026-12-25",
+            "scope": "field_review",
+            "result": "readable",
+            "checked_on": "2026-12-25",
+            "checked_at": "2026-12-25T10:15:00Z",
+            "approved": true,
+            "evidence": [
+              "location: Engineers from 40+ countries"
+            ],
+            "response_sha256": "b0e9d153b815762c4adc60ead0394c2e521fe504d787ea07526d2c9c8b62c578",
+            "url": "https://shipd.ai/",
+            "http_status": 200,
+            "final_url": "https://shipd.ai/",
+            "retrieved_at": "2026-12-25T09:41:21Z",
+            "approval_basis": "source_content_review",
+            "reviewer": "Claude Code source review",
+            "reviewed_fields": [
+              "location"
+            ]
           }
         ],
         "approved_terms_receipt_id": "datacurve.work.shipd-bounties.terms-2026-12-25.review",
@@ -8460,7 +8490,8 @@
           "basis": "direct_source",
           "reviewed_on": "2026-12-25",
           "source_ids": [
-            "datacurve.work.shipd-bounties.terms-2026-12-25"
+            "datacurve.work.shipd-bounties.terms-2026-12-25",
+            "datacurve.work.shipd-bounties.home-page-2026-12-25"
           ],
           "note": "Open to people in many countries. US sanctions rules exclude some."
         },
@@ -10018,7 +10049,7 @@
       "as_of": "2026-10-12",
       "reviewed_on": "2026-10-14",
       "status": "program",
-      "geography": "Remote · some projects limit location",
+      "geography": "Remote · some missions limit location",
       "eligibility": "Check project / unverified",
       "url": "https://www.a.team/join",
       "requirements": [
@@ -10154,7 +10185,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "listing_content_reviewed",
-        "note": "The page gives the rates US members booked over the last two years. They are not an offer for a role."
+        "note": "The page gives the rates A.Team’s US builders booked over the last two years. They are not an offer for a role."
       },
       "source_publication_date": "undated",
       "hours": "Part-time to full-time; overlap agreed by mission",
@@ -10368,7 +10399,7 @@
           "source_ids": [
             "a-team.work.expert-network.page-2026-12-25"
           ],
-          "note": "A.Team says its US members booked a median of $115 an hour over the last two years. You set your rate inside the client’s range."
+          "note": "A.Team says its US builders booked a median of $115 an hour over the last two years. You set your rate inside the client’s range."
         },
         "location": {
           "state": "sourced",
@@ -10377,7 +10408,7 @@
           "source_ids": [
             "a-team.work.expert-network.page-2026-12-25"
           ],
-          "note": "Almost always remote. Some projects limit location."
+          "note": "Almost always remote. Some missions limit location."
         },
         "requirements": {
           "state": "sourced",
@@ -10404,7 +10435,7 @@
           "source_ids": [
             "a-team.work.expert-network.page-2026-12-25"
           ],
-          "note": "Most projects run 12 to 18 months."
+          "note": "Most missions run 12 to 18 months."
         },
         "assessment": {
           "state": "sourced",
@@ -10417,7 +10448,7 @@
           "note": "A call. AI roles add a 30- to 45-minute evaluation that can include a coding challenge or case study."
         }
       },
-      "duration": "Most projects run 12 to 18 months",
+      "duration": "Most missions run 12 to 18 months",
       "availability_checked_on": "2026-12-25"
     },
     {
@@ -14546,6 +14577,14 @@
           "publisher": "Mindrift",
           "accessed_on": "2026-12-25",
           "retrieval_status": "content_reviewed"
+        },
+        {
+          "id": "toloka.work.mindrift-code.terms-2026-12-25",
+          "url": "https://mindrift.ai/legal/terms",
+          "title": "Mindrift terms of use",
+          "publisher": "Mindrift",
+          "accessed_on": "2026-12-25",
+          "retrieval_status": "content_reviewed"
         }
       ],
       "hours": "5–20 hours/week, demand-dependent",
@@ -14681,6 +14720,28 @@
               "commitment",
               "duration",
               "assessment"
+            ]
+          },
+          {
+            "id": "toloka.work.mindrift-code.terms-2026-12-25.review",
+            "source_id": "toloka.work.mindrift-code.terms-2026-12-25",
+            "scope": "field_review",
+            "result": "readable",
+            "checked_on": "2026-12-25",
+            "checked_at": "2026-12-25T10:15:00Z",
+            "approved": true,
+            "evidence": [
+              "pay: and Toloka and/or the Customer accepts your Output, you will be entitled to the payment amount set forth in the Task terms"
+            ],
+            "response_sha256": "47ebefdb6f098c267816db8d288e14c017937e3c6cbc9988413491cca1cc123b",
+            "url": "https://mindrift.ai/legal/terms",
+            "http_status": 200,
+            "final_url": "https://mindrift.ai/legal/terms",
+            "retrieved_at": "2026-12-25T09:41:22Z",
+            "approval_basis": "source_content_review",
+            "reviewer": "Claude Code source review",
+            "reviewed_fields": [
+              "pay"
             ]
           }
         ],
@@ -14841,9 +14902,10 @@
           "basis": "direct_source",
           "reviewed_on": "2026-12-25",
           "source_ids": [
-            "toloka.work.mindrift-code.page-2026-12-25"
+            "toloka.work.mindrift-code.page-2026-12-25",
+            "toloka.work.mindrift-code.terms-2026-12-25"
           ],
-          "note": "Mindrift sets a fixed rate for each task and pays for completed tasks. It says contributors typically earn the equivalent of $32–$90+ an hour."
+          "note": "Mindrift sets a fixed rate for each task and pays for accepted work. It says contributors typically earn the equivalent of $32–$90+ an hour."
         },
         "location": {
           "state": "sourced",
@@ -16523,7 +16585,7 @@
       "role": "CrowdGen project network",
       "primaryRole": "CrowdGen project network",
       "group": "Expert & contractor projects",
-      "summary": "Remote expert and general AI-data projects.",
+      "summary": "Remote AI projects matched to your field of expertise.",
       "pay_label": "Set by project",
       "pay_basis": "undisclosed",
       "numeric_pay": false,
@@ -16719,6 +16781,7 @@
               "commitment: Choose projects, set your pace.",
               "assessment: Apply & get verified",
               "location: var BLOCK=['KE','VE','MM','TZ','NG']",
+              "requirements: Matched only to projects where your expertise applies. No random tasks. No work outside your field.",
               "assessment: Most of our projects have a qualification process."
             ],
             "response_sha256": "487504f34ed002820b370cdd68375ebb63567e2a527ff8bac1264de68beb055e",
@@ -16810,6 +16873,7 @@
             "basis": "source_content_review",
             "reviewer": "Claude Code source review",
             "previous_values": {
+              "summary": "Remote expert and general AI-data projects.",
               "pay_indicator": null,
               "requirements": [],
               "hours": null,
@@ -19622,7 +19686,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October."
+        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "source_publication_date": "undated",
       "hours": "40 hours/week",
@@ -19630,7 +19694,7 @@
       "form_available": null,
       "application_submitted": false,
       "listed_on_current_company_board": null,
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October.",
+      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "blocked",
@@ -23867,7 +23931,7 @@
         "response_sha256": "fb65cfd50b597617cbf992471ac021f9097b686d7e99637539d132226d963320"
       },
       "route_kind": "network_program",
-      "engagement_type": "varies",
+      "engagement_type": "contract",
       "arrangements": [
         "remote"
       ],
@@ -23930,7 +23994,8 @@
             "checked_at": "2026-12-25T10:15:00Z",
             "approved": true,
             "evidence": [
-              "pay: $15 to $100+ per hour depending on project complexity and your domain expertise."
+              "pay: $15 to $100+ per hour depending on project complexity and your domain expertise.",
+              "commitment: There is no employment contract and no fixed hours."
             ],
             "response_sha256": "02b221c08e8d8a58693eefe17d8126d17cacb7302300a05e9675b6abf58d39c5",
             "url": "https://mindrift.ai/",
@@ -23954,6 +24019,7 @@
             "reviewer": "Claude Code source review",
             "previous_values": {
               "pay_indicator": null,
+              "engagement_type": "varies",
               "last_route_check": {
                 "date": "2026-10-14",
                 "result": "public_page_live",
@@ -28575,8 +28641,8 @@
       "eligibility": "Check project / unverified",
       "url": "https://jobs.ashbyhq.com/AfterQuery/99afbbe0-5ad1-4f25-a00a-049f14428ac6/application",
       "requirements": [
-        "2–7 years building software or security systems; Python, Go or TypeScript; cloud experience with IAM, networking and containers.",
-        "Experience building internal security tools and monitoring systems. Able to find vulnerabilities in code and system design."
+        "2–7 years building software or security systems; Python, Go or TypeScript; cloud experience.",
+        "Experience building security tools and monitoring systems. Able to find vulnerabilities in code."
       ],
       "claim_ids": [
         "afterquery.claim.round2-career-board-3",
@@ -28731,7 +28797,7 @@
           "purpose": "terms"
         }
       ],
-      "availability_note": "AfterQuery published this role again on 9 November 2026. The application form was open on 25 December.",
+      "availability_note": "The application form was open on 25 December 2026.",
       "listed_on_current_company_board": true,
       "application_submitted": false,
       "availability_checked_on": "2026-12-25",
@@ -36842,7 +36908,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting.",
+      "availability_note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting.",
       "listed_on_current_company_board": false,
       "form_available": false,
       "application_submitted": false,
@@ -36857,7 +36923,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "not_found",
-        "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting.",
+        "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting.",
         "retrieval_reason": "http_not_found"
       },
       "pay_context": "The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.",
@@ -37260,7 +37326,7 @@
             "afterquery.work.data-acquisition-lead.employer-board-2026-12-25",
             "afterquery.work.data-acquisition-lead.careers-2026-12-25"
           ],
-          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting."
+          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting."
         }
       },
       "field_reviews": {
@@ -37272,7 +37338,7 @@
             "afterquery.work.data-acquisition-lead.employer-board-2026-12-25",
             "afterquery.work.data-acquisition-lead.careers-2026-12-25"
           ],
-          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board lists this role. The pay and requirements describe the past posting."
+          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting."
         },
         "pay": {
           "state": "sourced",
@@ -45459,7 +45525,7 @@
       "form_available": null,
       "application_submitted": false,
       "listed_on_current_company_board": null,
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October.",
+      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "7c1bc9e655daa1f1801b118bc9a12b08aa8d0ada8dc1249632ac846e2e65766d",
         "url": "https://experts.afterquery.com/apply/swe-puzzle",
@@ -45471,7 +45537,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October."
+        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "research_record": {
         "raw_path": "data/raw/afterquery-round2/afterquery_profile_round2.json",
@@ -45802,7 +45868,7 @@
       "form_available": null,
       "application_submitted": false,
       "listed_on_current_company_board": null,
-      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October.",
+      "availability_note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October.",
       "last_route_check": {
         "response_sha256": "15f841832adfa7024cb3502c0b8d3bfce4a0bdb9433a55f2cada6447d156636e",
         "url": "https://experts.afterquery.com/apply/esl-teacher-expert",
@@ -45814,7 +45880,7 @@
         "date": "2026-12-25",
         "result": "blocked",
         "retrieval_reason": "access_restricted",
-        "note": "AfterQuery’s site blocked our check on 25 December 2026. The pay and terms shown come from October."
+        "note": "AfterQuery’s site blocked our check on 25 December 2026. The terms shown come from October."
       },
       "research_record": {
         "raw_path": "data/raw/afterquery-round2/afterquery_profile_round2.json",
