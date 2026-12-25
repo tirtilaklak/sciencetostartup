@@ -1511,8 +1511,12 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 check.get("scope") == "field_review" and check.get("checked_on") == source.get("accessed_on")
                 for check in entry_receipts
             )
+            # A listing read again keeps its earlier reviews on the company page. They use the same short form.
+            earlier_review = compact_profile and sid in earlier_fields and reread_listing(route) and any(
+                check.get("scope") == "field_review" and check.get("checked_on") == source.get("accessed_on") for check in entry_receipts
+            )
             repeats_description = repeats_action and not index and purpose == "description" and label.lower().endswith("description")
-            if purpose and not terms_review and not repeats_description and not (compact_profile and purpose == "application" and url in secondary):
+            if purpose and not terms_review and not earlier_review and not (sid in covered and purpose == "terms") and not repeats_description and not (compact_profile and purpose == "application" and url in secondary):
                 details.append(WORK_SOURCE_PURPOSES.get(purpose) or readable(purpose))
             if recorded:
                 verb = "URL checked" if any(r.get("scope") == "retrieval" for r in entry_receipts) else "Recorded"
@@ -1527,7 +1531,7 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 # The source date and exact fields already describe this same terms review.
                 # For a listing re-read in full, the directory gives the fields and date of each approved review once.
                 read_in_full = check.get("approved") and (sid in covered or reread and (sid in fields or sid in earlier_fields))
-                repeated_scope = reviewed == source.get("accessed_on") and (terms_review and scope == "field_review" or read_in_full)
+                repeated_scope = reviewed == source.get("accessed_on") and ((terms_review or earlier_review) and scope == "field_review" or read_in_full)
                 summary = ["" if repeated_scope else WORK_SOURCE_PURPOSES.get(scope) or readable(scope),
                            format_date(reviewed) if reviewed and reviewed != source.get("accessed_on") else "",
                            f'HTTP {check["http_status"]}' if check.get("http_status") and not (read_in_full and repeated_scope) else "",
