@@ -430,6 +430,8 @@ test.describe('late headline fonts', () => {
       for (let frame = 0; frame < 4; frame++) await new Promise(requestAnimationFrame);
     });
     const loaded = () => page.evaluate(() => document.fonts.check('400 40px "Instrument Serif"'));
+    const lines = () => page.locator('main h1').evaluate(heading =>
+      Math.round(heading.getBoundingClientRect().height / parseFloat(getComputedStyle(heading).lineHeight)));
 
     for (const width of [360, 390, 412]) {
       await page.setViewportSize({ width, height: 823 });
@@ -438,13 +440,15 @@ test.describe('late headline fonts', () => {
         await page.goto(path, { waitUntil: 'domcontentloaded' });
         await settle();
         expect(await loaded()).toBe(false);
+        const before = await lines();
         // Count only the movement that the fonts cause.
         await page.evaluate(() => { window.consultingShift = 0; });
         release();
         await expect.poll(loaded).toBe(true);
         await page.evaluate(() => document.fonts.ready);
         await settle();
-        expect(await page.evaluate(() => window.consultingShift), `${path} at ${width} pixels`).toBeLessThanOrEqual(0.05);
+        expect(await page.evaluate(() => window.consultingShift),
+          `${path} at ${width} pixels, headline on ${before} then ${await lines()} lines`).toBeLessThanOrEqual(0.05);
       }
     }
   });

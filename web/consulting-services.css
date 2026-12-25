@@ -66,6 +66,33 @@
   descent-override: 37.99%;
   line-gap-override: 0%;
 }
+/* In Times these headlines need a narrower italic to keep their lines. */
+@font-face {
+  font-family: "Instrument Times Narrow";
+  src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT"), local("Liberation Serif Italic"), local("LiberationSerif-Italic");
+  font-style: italic;
+  size-adjust: 88.8%;
+  ascent-override: 111.49%;
+  descent-override: 34.91%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Times Readiness";
+  src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("LiberationSerif");
+  size-adjust: 86.3%;
+  ascent-override: 114.72%;
+  descent-override: 35.92%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Instrument Times Readiness";
+  src: local("Times New Roman Italic"), local("TimesNewRomanPS-ItalicMT"), local("Liberation Serif Italic"), local("LiberationSerif-Italic");
+  font-style: italic;
+  size-adjust: 84.2%;
+  ascent-override: 117.58%;
+  descent-override: 36.82%;
+  line-gap-override: 0%;
+}
 
 body.static-page:has(.studio) {
   --content: 1216px;
@@ -499,6 +526,8 @@ body.static-page:has(.studio) {
 }
 .cloud .legend span:last-child::before { background: #f29863 }
 .managed h1 em { font-family: "Instrument Serif", "Instrument Georgia Wide", var(--print-display) }
+:is(.product,.integration,.leadership) h1 em { font-family: "Instrument Serif", "Instrument Georgia", "Instrument Noto", "Instrument Times Narrow", Georgia, serif }
+.readiness h1 { --print-display: "Instrument Serif", "Instrument Georgia", "Instrument Noto", "Instrument Times Readiness", Georgia, serif }
 .managed .sample { border: 1px solid var(--border); background: var(--paper); border-top: 5px solid var(--green) }
 .managed .sample h2 { margin-bottom: 18px }
 .managed .event {
