@@ -91,6 +91,10 @@ class ReaderTree(HTMLParser):
         return [node for node in self.elements if name in node['attrs'].get('class', '').split()]
 
 
+# Working details that belong on a finding's full record, never on a company page.
+INTERNAL_NOTES = re.compile(r'Locator:|\b[0-9a-f]{64}\b|SHA-?256|\.(?:txt|html|json|js):L?\d|: pass\b|Permanent record ID|AI review receipts')
+
+
 def approved_new_org(context):
     """Promote one test-only source-bound assertion with honest fixture receipts."""
     original = next(a for a in context['graph']['assertions'] if a['subject_id'] == 'org.translated')
@@ -559,6 +563,29 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
             self.assertIn('<li>' + escape(text) + '</li>', page)
             self.assertNotIn('Later AI checks', page)
 
+    def test_current_ledger_links_each_source_title_to_its_original(self):
+        live, frozen = self.live(), rp._render_context(self.context, rp._correction_records(self.context))
+        sources = live['_render_sources']
+        findings = [row for row in live['graph']['assertions'] if row['status'] in {'approved', 'historical'}]
+        pins = [(finding, pin) for finding in findings for pin in finding['evidence']]
+        current, archived = (''.join(body for path, _, _, body, _, _ in rp._ledger_pages(context, base) if '/assertions/' in path)
+                             for context, base in ((live, '/research/data/'), (frozen, '/research/editions/2026-11-12/data/')))
+        for _, pin in pins:
+            source = sources[pin['source_id']]
+            title, record = escape(source['title']), rp._evidence_url('source', source['id'])
+            locator = escape('Locator: ' + pin['locator'])
+            self.assertTrue(rp._safe_url(source['url']), source['id'])
+            linked = f'<li><a href="{escape(source["url"])}">{title}</a> · <a href="{record}">Source record</a>'
+            notice = '' if source['id'] not in live['_render_source_rechecks'] else (
+                f'<span class="r-source-locator">{rp._source_recheck_notice(live["_render_source_rechecks"][source["id"]])}</span>')
+            self.assertIn(f'{linked}{notice}<span class="r-source-locator">{locator}</span>', current)
+            self.assertIn(f'<li><a href="{record}">{title}</a><span class="r-source-locator">{locator}</span>', archived)
+        self.assertEqual(current.count('>Source record</a>'), len(pins))
+        self.assertNotIn('>Source record</a>', archived)
+        # The page writer must pass the later checks to the live ledger only.
+        self.assertEqual(current.count('Later AI checks'), 154 + 81)
+        self.assertNotIn('Later AI checks', archived)
+
     def test_approved_subject_creates_only_its_new_company_page_with_receipts(self):
         claim = approved_new_org(self.context)
         records = self.build()
@@ -569,11 +596,17 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         self.assertIn('Translated', page)
         self.assertIn('supplies data for', page)
         self.assertIn('Synthetic approval fixture only.', page)
-        self.assertIn(claim['evidence'][0]['locator'], page)
         source = next(s for s in self.context['graph']['sources'] if s['id'] == claim['evidence'][0]['source_id'])
         self.assertIn(source['excerpt'].replace("'", '&#x27;'), page)
-        for role in ('author', 'source_verifier', 'adversarial'):
-            self.assertIn('test-only-distinct-' + role, page)
+        self.assertIn(f'<a href="{escape(source["url"])}">{escape(source["title"])}</a>', page)
+        self.assertIn(escape(f'{source["publisher"]} · Checked {rp._date(source["captured_on"])}'), page)
+        # The linked full record holds the pointer and the three receipts.
+        record = rp._evidence_url('assertion', claim['id'])
+        self.assertIn(record, Facts(page).links)
+        full = self.page(urlsplit(record).path)
+        for detail in [claim['evidence'][0]['locator']] + ['test-only-distinct-' + role for role in ('author', 'source_verifier', 'adversarial')]:
+            self.assertIn(detail, full)
+            self.assertNotIn(detail, page)
         tree = ReaderTree(page)
         self.assertEqual(len(tree.with_class('research-company-dossier')), 1)
         self.assertTrue(all('open' not in node['attrs'] for node in tree.with_class('company-fold')))
@@ -581,15 +614,23 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         self.assertTrue(any(e['url'] == '/company/org.fixture_translated/' for e in rp.research_search_entries(self.context)))
 
     def test_new_company_dossiers_preserve_full_records_inside_closed_sections(self):
-        companies = [entity for entity in self.context['graph']['entities'] if rp._new_company(self.context, entity)]
-        self.assertTrue(companies)
+        context = self.live()
+        sources, reviews = context['_render_sources'], context['_render_reviews']
+
+        def credit(source):
+            dated = ('Published ' + rp._date(source['published_on']) if source.get('published_on')
+                     else 'Checked ' + rp._date(source['captured_on']))
+            return source['publisher'] + ' · ' + dated
+
+        companies = [entity for entity in context['graph']['entities'] if rp._new_company(context, entity)]
+        self.assertEqual(len(companies), 43)
         for entity in companies:
             with self.subTest(company=entity['id']):
-                text = rp._detail(self.context, entity)
+                text = rp._detail(context, entity)
                 tree = ReaderTree(text)
                 folds = tree.with_class('company-fold')
-                approved = rp._assertions(self.context, entity)
-                historical = rp._assertions(self.context, entity, ('historical',))
+                approved = rp._assertions(context, entity)
+                historical = rp._assertions(context, entity, ('historical',))
                 self.assertEqual(len(folds), 4 if historical else 3)
                 self.assertTrue(all('open' not in node['attrs'] for node in folds))
                 scope = next(node for node in folds if node['attrs']['id'] == 'company-scope')
@@ -597,20 +638,44 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                 for value in (entity['id'], entity['disposition_reason'], entity['disposition'],
                               entity['review_depth'].replace('_', ' '), *entity.get('identifiers', {}).values()):
                     self.assertIn(value, scope_text)
-                self.assertIn(rp._meta(self.context), text)
-                for assertion in approved:
-                    # Full records include source locators, qualifications and actual receipts.
-                    self.assertIn(rp._assertion(self.context, assertion, focusable=True), text)
-                for assertion in historical:
-                    self.assertIn(rp._assertion(self.context, assertion), text)
-                linked = [a for a in self.context['graph']['assertions']
+                self.assertIn(rp._meta(context), text)
+                shown = {node['attrs']['id']: node for node in tree.elements if node['tag'] == 'article' and 'id' in node['attrs']}
+                for assertion in approved + historical:
+                    finding = shown['assertion-' + assertion['id']]
+                    words, links = ReaderTree.text(finding), ReaderTree.links(finding)
+                    for part in (rp._claim_text(context, assertion), rp._claim_scope(assertion)):
+                        self.assertIn(part, text)
+                    self.assertIn('As of ' + rp._date(assertion['as_of']), words)
+                    for qualification in assertion.get('qualifications', []):
+                        self.assertIn(qualification, words)
+                    # The full record keeps every pointer and receipt that the page leaves out.
+                    self.assertIn(rp._evidence_url('assertion', assertion['id']), links)
+                    full = rp._assertion(context, assertion)
+                    for evidence in assertion['evidence']:
+                        source = sources[evidence['source_id']]
+                        self.assertIn(source['url'], links)
+                        self.assertIn(source['title'] + credit(source), words)
+                        self.assertIn(escape('Locator: ' + evidence['locator']), full)
+                        self.assertNotIn(evidence['locator'], words)
+                    for review_id in assertion.get('review_ids', []):
+                        self.assertIn(escape(reviews[review_id]['invocation_id']), full)
+                        self.assertNotIn(reviews[review_id]['invocation_id'], words)
+                linked = [a for a in context['graph']['assertions']
                           if entity['id'] in {a.get('subject_id'), a.get('object_id')}]
-                source_ids = {evidence['source_id'] for assertion in linked for evidence in assertion.get('evidence', [])}
-                sources = next(node for node in folds if node['attrs']['id'] == 'company-sources')
-                for source_id in source_ids:
-                    self.assertIn(rp._evidence_url('source', source_id), ReaderTree.links(sources))
+                cited = [sources[evidence['source_id']] for assertion in linked for evidence in assertion.get('evidence', [])]
+                source_fold = next(node for node in folds if node['attrs']['id'] == 'company-sources')
+                for source in cited:
+                    self.assertIn(source['url'], ReaderTree.links(source_fold))
+                    self.assertIn(source['title'] + credit(source), ReaderTree.text(source_fold))
+                # One page or file is listed once, and the opening line counts that list.
+                documents = {(source['url'], source['title'], credit(source)) for source in cited}
+                items = [node for node in tree.with_class('r-evidence-links')[-1]['children'] if isinstance(node, dict)]
+                self.assertEqual(len(items), len(documents))
+                for fold in folds[1:]:
+                    self.assertNotRegex(ReaderTree.text(fold), INTERNAL_NOTES)
                 hero = ReaderTree.text(tree.with_class('company-hero')[0])
                 self.assertIn(f'{len(approved)} approved finding', hero)
+                self.assertIn(' · ' + rp.sp.plural(len(documents), 'source'), hero)
                 self.assertNotIn(entity['disposition_reason'], hero)
                 website = rp._safe_url(entity.get('identifiers', {}).get('website'))
                 if website:

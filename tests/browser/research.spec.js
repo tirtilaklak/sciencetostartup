@@ -428,7 +428,7 @@ test('Back restores private correction links on current assertion and source rec
     await expect(correction).toHaveAttribute('open', '');
     await expect(contact).toBeFocused();
     await expect(contact).toBeInViewport();
-    evidence = record.locator('.r-evidence-links a').first();
+    evidence = record.locator('.r-evidence-links a[href*="#source-"]').first();
   }
 });
 

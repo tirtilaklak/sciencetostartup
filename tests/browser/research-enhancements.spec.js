@@ -365,6 +365,7 @@ test.describe('legacy evidence remains independently readable', () => {
     expect(scale).toBeTruthy();
     const approved = graph.assertions.filter(assertion => assertion.status === 'approved' && [assertion.subject_id, assertion.object_id].includes(scale.id));
     expect(approved.length).toBeGreaterThan(0);
+    const sources = new Map(graph.sources.map(source => [source.id, source]));
     const canonical = JSON.parse(readFileSync(resolve('data/canonical.json'), 'utf8'));
     expect(await getJSON(request, '/research.json')).toEqual(canonical);
     expect(graph.canonical_dataset_version).toBe(canonical.dataset_version);
@@ -413,9 +414,11 @@ test.describe('legacy evidence remains independently readable', () => {
       const full = page.locator('article.r-assertion' + selector('assertion-' + assertion.id));
       await expect(full.locator('.r-evidence-links li')).toHaveCount(assertion.evidence.length);
       const bindings = await full.locator('.r-evidence-links li').evaluateAll(items => items.map(item => ({
-        href: item.querySelector('a')?.getAttribute('href'), locator: item.querySelector('.r-source-locator')?.textContent })));
+        links: Array.from(item.querySelectorAll('a'), link => [link.textContent, link.getAttribute('href')]),
+        locator: item.querySelector('.r-source-locator')?.textContent })));
       for (const [index, binding] of assertion.evidence.entries()) {
-        expect(bindings[index].href).toBe(evidenceURL('source', binding.source_id));
+        const source = sources.get(binding.source_id);
+        expect(bindings[index].links).toEqual([[source.title, source.url], ['Source record', evidenceURL('source', source.id)]]);
         expect(normalize(bindings[index].locator)).toContain(normalize(binding.locator));
       }
       await page.goBack({ waitUntil: 'domcontentloaded' });

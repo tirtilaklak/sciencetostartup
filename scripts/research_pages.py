@@ -675,7 +675,15 @@ def _claim_text(context, assertion):
     return f'{subject_html} {sp.escape(relation)} {object_html}.'
 
 
-def _source_evidence(context, assertion):
+def _source_excerpt(assertion, evidence, source):
+    if (assertion.get('status') == 'approved' and source.get('status') == 'captured'
+            and source.get('excerpt') and evidence.get('excerpt_sha256') == source.get('excerpt_sha256')):
+        return '<blockquote class="r-evidence-excerpt"><p>' + sp.escape(source['excerpt']) + '</p></blockquote>'
+    return ''
+
+
+def _source_evidence(context, assertion, *, originals=False):
+    """Pinned sources of one finding; originals links each title to its own address."""
     if assertion.get("status") not in {"approved", "historical"}:
         return ''
     sources = context.get('_render_sources')
@@ -684,13 +692,42 @@ def _source_evidence(context, assertion):
     rows = []
     for evidence in assertion.get("evidence", []):
         source = sources.get(evidence.get("source_id"), {})
-        excerpt = ''
-        if (assertion.get('status') == 'approved' and source.get('status') == 'captured'
-                and source.get('excerpt') and evidence.get('excerpt_sha256') == source.get('excerpt_sha256')):
-            excerpt = '<blockquote class="r-evidence-excerpt"><p>' + sp.escape(source['excerpt']) + '</p></blockquote>'
-        rows.append('<li>' + _link(_evidence_url("source", source.get("id", "")), source.get("title", evidence.get("source_id")))
+        excerpt = _source_excerpt(assertion, evidence, source)
+        record, title = _evidence_url("source", source.get("id", "")), source.get("title", evidence.get("source_id"))
+        links = _link(record, title)
+        if originals:
+            notice = _source_recheck_notice(context.get('_render_source_rechecks', {}).get(source.get('id')))
+            links = (_link(source.get('url'), title) + ' · ' + _link(record, 'Source record')
+                     + (f'<span class="r-source-locator">{notice}</span>' if notice else ''))
+        rows.append('<li>' + links
                     + f'<span class="r-source-locator">Locator: {sp.escape(evidence.get("locator", "Not recorded"))}</span>' + excerpt + '</li>')
     return ('<p class="r-meta">Source records</p><ul class="r-evidence-links">' + "".join(rows) + "</ul>") if rows else ''
+
+
+def _cited_documents(context, evidence, assertion=None):
+    """Quotes by document, because one page or file can back several evidence pins."""
+    sources, rechecks, documents = _ledger_records(context)[2], context.get('_render_source_rechecks', {}), {}
+    for pin in evidence:
+        source_id = pin['source_id']
+        source = sources.get(source_id, {})
+        if source.get('_withheld'):
+            document = (_evidence_url('source', source_id), 'Source metadata withheld · ' + source_id, '', '')
+        else:
+            dated = ('Published ' + _date(source['published_on']) if source.get('published_on')
+                     else 'Checked ' + _date(source.get('captured_on')))
+            document = (source.get('url'), source.get('title', source_id), f'{source.get("publisher")} · {dated}',
+                        _source_recheck_notice(rechecks.get(source_id)))
+        documents.setdefault(document, []).append(_source_excerpt(assertion, pin, source) if assertion else '')
+    return documents
+
+
+def _document_list(documents, *, disclosure_return=False):
+    return '<ul class="r-evidence-links">' + ''.join(
+        '<li>' + _link(url, title, disclosure_return=disclosure_return)
+        + (f'<span class="r-source-locator">{sp.escape(credit)}</span>' if credit else '')
+        + (f'<span class="r-source-locator">{notice}</span>' if notice else '')
+        + ''.join(dict.fromkeys(quotes)) + '</li>'
+        for (url, title, credit, notice), quotes in documents.items()) + '</ul>'
 
 
 # Notes stored before the separate source and adversarial checks had run.
@@ -718,7 +755,8 @@ def _qualification(text, later_checks):
     return ('<strong>Original author-stage note:</strong> ' if labelled else '') + sp.escape(text) + (later_checks if overtaken else '')
 
 
-def _assertion(context, assertion, *, compact=False, correction='', focusable=False):
+def _assertion(context, assertion, *, compact=False, correction='', focusable=False, originals=False, profile=False):
+    """One finding. A profile names its sources and leaves pointers and receipts to the full record."""
     status = assertion.get("status")
     aid = assertion["id"]
     public_rows = context.get('_render_corrections')
@@ -737,7 +775,8 @@ def _assertion(context, assertion, *, compact=False, correction='', focusable=Fa
         body += '<p>Correction: ' + _link(_correction_url(row), row['summary']) + '</p>'
         if row.get('replacement_claim_id'):
             body += '<p>Approved replacement: ' + _link(_evidence_url('assertion', row['replacement_claim_id']), row['replacement_claim_id']) + '</p>'
-    body += f'<p class="r-record-id">Permanent record ID: {_link(_evidence_url("assertion", aid), aid)}</p>'
+    if not profile:
+        body += f'<p class="r-record-id">Permanent record ID: {_link(_evidence_url("assertion", aid), aid)}</p>'
     body += correction
     reviews = context.get('_render_reviews')
     if reviews is None:
@@ -751,14 +790,19 @@ def _assertion(context, assertion, *, compact=False, correction='', focusable=Fa
         body += '<p class="r-meta">' + _link(_evidence_url("assertion", aid),
                     "Inspect pinned sources, evidence and separate AI review receipts") + '</p>'
         return f'<article class="r-assertion" data-status="{sp.escape(status)}" id="{sp.escape(_anchor("assertion", aid))}">{body}</article>'
-    body += _source_evidence(context, assertion)
-    if receipts:
+    if profile:
+        body += '<p class="r-meta">Sources</p>' + _document_list(_cited_documents(context, assertion.get('evidence', []), assertion))
+    else:
+        body += _source_evidence(context, assertion, originals=originals)
+    if receipts and not profile:
         body += '<details class="r-receipts"><summary>AI review receipts</summary><ul>' + "".join(
             f'<li>{sp.escape(r.get("role", "").replace("_", " ").capitalize())}: {sp.escape(r.get("verdict"))} '
             f'· {_date(r.get("reviewed_on"))}<br><span class="r-record-id">{sp.escape(r.get("invocation_id"))}</span></li>'
             for r in sorted(receipts, key=lambda row: (row.get("role", ""), row["id"]))) + "</ul></details>"
-    elif status == "historical":
+    elif status == "historical" and not receipts:
         body += '<p class="r-meta">Inherited provenance; no fresh research review is claimed.</p>'
+    if profile:
+        body += '<p class="r-meta">' + _link(_evidence_url('assertion', aid), 'Full research record') + '</p>'
     target = ' tabindex="-1"' if focusable else ''
     return f'<article class="r-assertion" data-status="{sp.escape(status)}" id="{sp.escape(_anchor("assertion", aid))}"{target}>{body}</article>'
 
@@ -1477,7 +1521,8 @@ def _ledger_pages(context, ledger_path='/research/data/'):
                 if kind == 'source':
                     body += _source(sources[stable_id], correction, rechecks.get(stable_id))
                 elif stable_id in assertions:
-                    body += _assertion(context, assertions[stable_id], correction=correction)
+                    body += _assertion(context, assertions[stable_id], correction=correction,
+                                       originals=ledger_path == '/research/data/')
                 elif stable_id in stubs:
                     body += _correction_stub(stable_id, stubs[stable_id], correction)
                 else:
@@ -1960,11 +2005,11 @@ def _company_highlight(context, entity, approved, sources):
 
 
 def _company_detail(context, entity):
-    """A compact company view over the complete, unchanged research records."""
+    """A company view of the research records; each finding links to its complete ledger entry."""
     approved, historical = _assertions(context, entity), _assertions(context, entity, ("historical",))
     linked = [a for a in context["graph"]["assertions"] if entity["id"] in {a.get("subject_id"), a.get("object_id")}]
     _, _, sources = _ledger_records(context)
-    source_ids = sorted({item["source_id"] for a in linked for item in a.get("evidence", [])})
+    documents = _cited_documents(context, sorted((item for a in linked for item in a.get("evidence", [])), key=lambda item: item["source_id"]))
     current = context.get('_render_company_websites', {}).get(entity['id'])
     identifiers = ''.join(
         f'<dt>Recorded website</dt><dd>{_link(value, value)}</dd>' if current and key == 'website'
@@ -1980,7 +2025,7 @@ def _company_detail(context, entity):
     body = ['<article class="company-dossier research-company-dossier"><header class="company-hero">'
             '<div class="company-name"><h1>' + sp.escape(entity["name"]) + '</h1></div>'
             + highlight + '<p class="company-research-snapshot">' + sp.plural(len(approved), "approved finding")
-            + ' · ' + sp.plural(len(source_ids), "source record") + '</p>'
+            + ' · ' + sp.plural(len(documents), "source") + '</p>'
             + ('<p class="company-actions">' + _link(website, website_label) + '</p>' if website else '')
             + '</header><div class="company-record">',
             '<details class="company-fold" id="company-scope"><summary>Company and review scope</summary>'
@@ -1997,22 +2042,17 @@ def _company_detail(context, entity):
             + _record_correction(context, entity['id'], entity_url(entity, context), entity['name']) + '</div></details>',
             '<details class="company-fold" id="approved-findings"><summary>Findings</summary>'
             '<div class="company-fold-body"><h2>Approved findings</h2>'
-            + ("".join(_assertion(context, a, focusable=True) for a in approved) if approved else
+            + ("".join(_assertion(context, a, focusable=True, profile=True) for a in approved) if approved else
                '<p class="r-callout">No approved assertions are available for this record. Source metadata and candidate proposals do not establish a finding.</p>')
             + '</div></details>']
     if historical:
         body.append('<details class="company-fold" id="company-history"><summary>Historical evidence</summary>'
                     '<div class="company-fold-body"><h2>Historical evidence</h2>'
-                    + "".join(_assertion(context, a) for a in historical) + '</div></details>')
-    source_links = []
-    for sid in source_ids:
-        source = sources.get(sid, {})
-        label = f'Source metadata withheld · {sid}' if source.get('_withheld') else source.get('title', sid)
-        source_links.append('<li>' + _link(_evidence_url('source', sid), label, disclosure_return=True) + '</li>')
+                    + "".join(_assertion(context, a, profile=True) for a in historical) + '</div></details>')
     body.append('<details class="company-fold" id="company-sources"><summary>Sources</summary>'
                 '<div class="company-fold-body"><h2>Connected evidence</h2>'
-                + ('<ul class="r-evidence-links">' + ''.join(source_links) + '</ul>'
-                   if source_links else '<p>No source records are attached yet.</p>')
+                + (_document_list(documents, disclosure_return=True)
+                   if documents else '<p>No source records are attached yet.</p>')
                 + '</div></details></div></article>')
     return "".join(body)
 
