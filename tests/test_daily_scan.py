@@ -325,8 +325,7 @@ class DailyScanTests(unittest.TestCase):
         self.assertEqual([row["date"] for row in archive["snapshots"]], ["2026-11-18", "2026-11-16"])
 
     def test_latest_page_explains_a_pause_until_a_newer_issue_exists(self):
-        notice = ('<p class="scan-pause" role="note">No Daily scan has come out since 18 Nov 2026, and the next date isn’t set. '
-                  'We have paused publishing while we fix the tool that releases new pages.</p>')
+        notice = '<p class="scan-pause" role="note">The next date isn’t set. We have paused to fix the tool that releases new pages.</p>'
         for day in ("2026-11-16", "2026-11-18"):
             self.save(edition(day))
         unpaused = self.output()
@@ -338,8 +337,8 @@ class DailyScanTests(unittest.TestCase):
         self.assertEqual([row["date"] for row in load_editions(self.root)], ["2026-11-16", "2026-11-18"])
         write_daily_scan(self.output(), self.root)
         latest = (unpaused / "daily/index.html").read_text()
-        # The notice follows the heading and comes before the navigation and selections.
-        self.assertIn('</header>' + notice + '<nav class="scan-edition-nav"', latest)
+        # The notice closes the heading, before the navigation and selections.
+        self.assertIn('</p>' + notice + '</header><nav class="scan-edition-nav"', latest)
         self.assertEqual(latest.replace(notice, "").encode(), before[unpaused / "daily/index.html"])
         changed = {str(path.relative_to(unpaused)) for path, raw in before.items() if path.read_bytes() != raw}
         self.assertEqual(changed, {"daily/index.html"})

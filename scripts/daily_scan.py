@@ -306,8 +306,8 @@ def render(edition, editions, canonical, root=ROOT, context=None):
         scope = 'the latest ' if count < len(editions) else ''
         search_note = f'Site search covers {scope}{plural(count, "published snapshot")}.'
     pause = context.pause if context is not None else load_pause(root, editions)
-    notice = (f'<p class="scan-pause" role="note">No Daily scan has come out since {format_date(pause["last_issue"])}, and the next date isn’t set. '
-              'We have paused publishing while we fix the tool that releases new pages.</p>') if latest_page and pause else ''
+    # Two lines on a small phone, so the first headline stays on the first screen.
+    notice = '<p class="scan-pause" role="note">The next date isn’t set. We have paused to fix the tool that releases new pages.</p>' if latest_page and pause else ''
     current = next(i for i, row in enumerate(editions) if row["date"] == day)
     steps = "".join(
         f'<a class="scan-day-step" href="{_edition_path(editions[target])}" rel="{relation}">'
@@ -331,8 +331,8 @@ def render(edition, editions, canonical, root=ROOT, context=None):
     )
     body = (f'<div class="daily-scan" data-edition="{day}"><header class="scan-heading">'
             f'<time class="scan-issue" datetime="{day}">{format_date(day)}</time>'
-            '<h1>Daily scan</h1><p class="scan-deck">Research and company news on AI training.</p></header>'
-            f'{notice}<nav class="scan-edition-nav" aria-label="Snapshots">{steps}'
+            f'<h1>Daily scan</h1><p class="scan-deck">Research and company news on AI training.</p>{notice}</header>'
+            f'<nav class="scan-edition-nav" aria-label="Snapshots">{steps}'
             '<nav class="scan-follow" aria-label="Follow Daily scan"><a class="scan-rss" href="/daily/feed.xml">RSS</a></nav>'
             # Keep the links visible on a native history return even when the
             # browser recreates the document and loses its disclosure state.
