@@ -132,7 +132,9 @@
 .r-paragraph-kind{display:block;color:var(--r-quiet);font-size:10px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:7px;font-weight:600}
 .r-paragraph>p{font-size:16px;line-height:1.85;margin-bottom:10px}
 .r-paragraph>.r-paragraph-citations{font-size:11px;line-height:1.7;overflow-wrap:anywhere}
-.r-paragraph-citations a[aria-label]{display:inline-block;min-width:24px;min-height:24px;text-align:center}
+/* A repeated source shows only its number. Screen readers also hear its name. */
+.r-paragraph-citations a[data-cited]{display:inline-block;min-width:24px;min-height:24px;text-align:center}
+.r-paragraph-citations a[data-cited]::after{content:" " attr(data-cited);position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .r-paragraph.is-gap{border-left:2px solid #b9bfac;padding-left:18px}
 /* A dated note stays in view when its paragraph is the link target. */
 .r-dated-note{margin-bottom:14px;padding-left:18px;border-left:2px solid #7d8c6b;font-size:14px}
@@ -337,8 +339,7 @@
 .r-bulk-list summary{width:auto;padding-block:10px;font-size:.9375rem}
 .r-bulk-list summary span{margin-inline-start:6px;color:var(--r-quiet);font-size:.8125rem}
 .r-bulk-section{margin:24px 0 44px}
-.r-reader-chapter-content>.r-bulk-target{margin-block:40px 14px}
-.r-reader-chapter-content>.r-entry{font:650 1.1875rem/1.35 var(--sans);letter-spacing:-.022em}
+.r-bulk-section>.r-entry{margin-bottom:14px;font:650 1.1875rem/1.35 var(--sans);letter-spacing:-.022em}
 .r-bulk-target,.r-paragraph[id],#section-contents{scroll-margin-top:24px}
 :is(.r-bulk-target,.r-paragraph[id]):focus-visible{outline:2px solid var(--r-accent);outline-offset:4px}
 .r-paragraph-originals{font-size:13px;line-height:1.7;color:var(--r-quiet)}
@@ -566,16 +567,16 @@
 /* Defer off-screen layout on fresh enhanced visits. History restoration and
    script-free reading use the complete layout. Native find, focus and fragment
    navigation keep every paragraph reachable, including the final citation. */
-.r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph>:last-child{margin-bottom:0}
+.r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph>:last-child{margin-bottom:0}
 @supports(content-visibility:auto){
  @media screen{
-  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph{content-visibility:auto;contain-intrinsic-block-size:auto 32rem}
-  .r-book-reader:has(:target) .r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph{content-visibility:visible;contain-intrinsic-size:none}
+  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph{content-visibility:auto;contain-intrinsic-block-size:auto 32rem}
+  .r-book-reader:has(:target) .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph{content-visibility:visible;contain-intrinsic-size:none}
   /* Pointer focus can change between press and click. Keep the link in place. */
-  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"]:has(:focus-visible)>.r-paragraph{content-visibility:visible}
+  html[data-reader-enhanced] .r-reader-chapter-content[aria-labelledby="technical-landscape"]:has(:focus-visible) .r-paragraph{content-visibility:visible}
  }
  @media print{
-  .r-reader-chapter-content[aria-labelledby="technical-landscape"]>.r-paragraph{content-visibility:visible;contain:none;contain-intrinsic-size:none}
+  .r-reader-chapter-content[aria-labelledby="technical-landscape"] .r-paragraph{content-visibility:visible;contain:none;contain-intrinsic-size:none}
  }
 }
 

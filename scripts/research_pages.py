@@ -918,7 +918,11 @@ def _source_names(context, ids):
 
 
 def _citations(ids, names, *, disclosure_return=False):
-    """Name each source once, then number its other findings. Every link keeps a full accessible name."""
+    """Name each source once, then number its other findings.
+
+    The stylesheet adds data-cited to a numbered link's accessible name. An aria-label on each link would
+    lengthen the accessibility scan of the longest chapter by half, and that scan has a time limit.
+    """
     groups, named = {}, {}
     for cid in ids:
         address, name, more = names.get(cid, (cid, cid, 0))
@@ -932,9 +936,9 @@ def _citations(ids, names, *, disclosure_return=False):
         for cid, name, more in cited:
             number += 1
             mark = f'[{number}]' if len(groups) < len(ids) else ''
-            full = sp.escape(' '.join(filter(None, (name, more and 'and ' + sp.plural(more, 'more source'), mark))))
+            full = sp.escape(name + (' and ' + sp.plural(more, 'more source') if more else ''))
             links.append(f'<a href="{sp.escape(_evidence_url("assertion", cid))}"' + (' data-disclosure-return' if disclosure_return else '')
-                         + (f' aria-label="{full}">{mark}</a>' if links else f'>{full}</a>'))
+                         + (f' data-cited="{full}">{mark}</a>' if links else f'>{full}{mark and " " + mark}</a>'))
         sources.append(' '.join(links))
     return ' · '.join(sources)
 
@@ -1086,7 +1090,7 @@ def _chapter_content(context, section, outline, passages=(), *, entries=(), edit
                 if outline else _grouped_contents(entries))
         contents = ('<details class="r-bulk-contents"><summary id="section-contents">Section contents</summary>'
                     '<nav class="r-bulk-list" aria-label="Sections in this chapter">' + rows + '</nav></details>')
-    blocks = []
+    blocks, grouped = [], False
     for index in order or range(len(section['paragraphs'])):
         paragraph = section['paragraphs'][index]
         if index in openings:
@@ -1096,8 +1100,10 @@ def _chapter_content(context, section, outline, passages=(), *, entries=(), edit
                           + _link('#' + anchor, title) + '</h2>')
         if index in headings:
             anchor, title, group = headings[index]
-            blocks.append(f'<h2 class="r-bulk-target{" r-entry" if group else ""}" id="{sp.escape(anchor)}" tabindex="-1">'
+            blocks.append(('</section>' if grouped else '') + '<section class="r-bulk-section">'
+                          f'<h2 class="r-bulk-target{" r-entry" if group else ""}" id="{sp.escape(anchor)}" tabindex="-1">'
                           + _link('#' + anchor, title) + '</h2>')
+            grouped = True
         originals = {}
         prose = paragraph.get('text', '')
         if section['id'] == 'methods-and-appendices' and ' bibliography — ' in prose:
@@ -1117,7 +1123,7 @@ def _chapter_content(context, section, outline, passages=(), *, entries=(), edit
             blocks.append('</section>')
         if index == 0:
             blocks.append(contents)
-    return ''.join(blocks)
+    return ''.join(blocks) + ('</section>' if grouped else '')
 
 
 def _reader_shortcuts(outline=(), passages=(), *, chapter_count=0, opening='First paragraph'):

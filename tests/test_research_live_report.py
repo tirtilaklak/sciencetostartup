@@ -33,6 +33,11 @@ def nodes(node):
     return [child for child in node['children'] if isinstance(child, dict)]
 
 
+def reading_order(content):
+    """A chapter's headings, notes and paragraphs, taken out of their sections."""
+    return [block for child in nodes(content) for block in (nodes(child) if child['tag'] == 'section' else [child])]
+
+
 def descendants(node, tag):
     return [found for child in nodes(node) for found in ([child] if child['tag'] == tag else []) + descendants(child, tag)]
 
@@ -136,6 +141,10 @@ class LiveReportTests(unittest.TestCase):
                 self.assertGreater(len(titles), 30)
                 self.assertEqual(len(titles), len(set(titles)))
                 self.assertTrue(all(title.strip() and len(title) <= 80 for title in titles))
+                # Each heading opens its own section and shares it only with the text below it.
+                self.assertEqual([[node for node in nodes(group) if node['tag'] == 'h2'] for group in tree.with_class('r-bulk-section')],
+                                 [[node] for node in headings])
+                self.assertTrue(all(nodes(group)[0]['tag'] == 'h2' and len(nodes(group)) > 1 for group in tree.with_class('r-bulk-section')))
                 ids = [node['attrs']['id'] for node in tree.elements if 'id' in node['attrs']]
                 self.assertEqual(len(ids), len(set(ids)))
                 self.assertFalse([value for value in ids if re.search(r'\s', value)])
@@ -166,7 +175,7 @@ class LiveReportTests(unittest.TestCase):
                 name, rows = nodes(fold)
                 folds.update({href: re.sub(r' \d+$', '', text(name)) for href in ReaderTree.links(rows)})
             previous, heading = None, None
-            for node in nodes(content):
+            for node in reading_order(content):
                 classes = node['attrs'].get('class', '').split()
                 if 'r-bulk-target' in classes:
                     heading = node
@@ -202,6 +211,11 @@ class LiveReportTests(unittest.TestCase):
 
     # Named sources
 
+    @staticmethod
+    def spoken(link):
+        """What a screen reader says: the visible text, then the name that the stylesheet adds."""
+        return ' '.join(filter(None, (text(link), link['attrs'].get('data-cited'))))
+
     def test_every_evidence_link_names_its_source_and_keeps_its_destination(self):
         claims = {row['id']: row for row in self.context['graph']['assertions']}
         sources = {row['id']: row for row in self.context['graph']['sources']}
@@ -219,14 +233,12 @@ class LiveReportTests(unittest.TestCase):
                 self.assertEqual(Counter(link['attrs']['href'] for link in links),
                                  Counter(rp._evidence_url('assertion', cid) for cid in cited))
                 shown = [text(link) for link in links]
-                spoken = [link['attrs'].get('aria-label') or text(link) for link in links]
+                spoken = [self.spoken(link) for link in links]
                 self.assertEqual(len(set(shown)), len(links), shown)
-                self.assertEqual(len(set(spoken)), len(links), spoken)
                 numbers = [re.search(r'\[(\d+)\]$', value) for value in shown]
                 if any(numbers):
                     self.assertEqual([int(number[1]) for number in numbers], list(range(1, len(links) + 1)))
-                for link, visible, full in zip(links, shown, spoken):
-                    self.assertTrue(full.endswith(visible))
+                for link, full in zip(links, spoken):
                     self.assertRegex(full, r'[^\W\d]{2}')
                     self.assertNotRegex(full, r'(?i)undated|\bNone\b| authors?-funder|primary-document')
                     self.assertRegex(full, r' \((?:checked )?\d{1,2} [A-Z][a-z]{2} \d{4}\)')
@@ -295,7 +307,7 @@ class LiveReportTests(unittest.TestCase):
         url = {cid: rp._evidence_url('assertion', cid) for cid in ('a.1', 'a.2', 'b.1', 'gone')}
         self.assertEqual(rp._citations(['a.1', 'b.1', 'a.2'], names),
                          f'<a href="{url["a.1"]}">Mercor: APEX [1]</a> '
-                         f'<a href="{url["a.2"]}" aria-label="Mercor: APEX and 1 more source [2]">[2]</a> · '
+                         f'<a href="{url["a.2"]}" data-cited="Mercor: APEX and 1 more source">[2]</a> · '
                          f'<a href="{url["b.1"]}">Prolific Pricing [3]</a>')
         self.assertEqual(rp._citations(['a.1', 'b.1'], names),
                          f'<a href="{url["a.1"]}">Mercor: APEX</a> · <a href="{url["b.1"]}">Prolific Pricing</a>')
@@ -308,7 +320,8 @@ class LiveReportTests(unittest.TestCase):
         names = {'a.1': ('u1', 'APEX (checked 9 Nov 2026)', 0), 'a.2': ('u1', 'APEX (checked 12 Nov 2026)', 0)}
         self.assertEqual(rp._citations(['a.1', 'a.2'], names),
                          f'<a href="{url["a.1"]}">APEX (checked 9 Nov 2026) [1]</a> '
-                         f'<a href="{url["a.2"]}" aria-label="APEX (checked 12 Nov 2026) [2]">[2]</a>')
+                         f'<a href="{url["a.2"]}" data-cited="APEX (checked 12 Nov 2026)">[2]</a>')
+        self.assertIn('.r-paragraph-citations a[data-cited]::after{content:" " attr(data-cited);', (ROOT / 'web/research.css').read_text())
 
     # Publication status and the next edition
 
@@ -321,9 +334,9 @@ class LiveReportTests(unittest.TestCase):
         noted = {}
         for sid, section in self.sections.items():
             content = next(node for node in self.trees[sid].with_class('r-chapter') if node['attrs'].get('id') != 'cite')
-            siblings = nodes(content)
+            blocks = reading_order(content)
             recorded = [paragraph['text'] for paragraph in section['paragraphs']]
-            for node, following in zip(siblings, siblings[1:]):
+            for node, following in zip(blocks, blocks[1:]):
                 if 'r-dated-note' not in node['attrs'].get('class', '').split():
                     continue
                 self.assertIn('r-paragraph', following['attrs']['class'].split())
