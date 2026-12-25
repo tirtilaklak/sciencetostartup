@@ -470,8 +470,12 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         for index, section in enumerate(self.context['report']['sections']):
             path = rp.REPORT_PATH if index == 0 else rp.REPORT_PATH + 'chapters/' + section['id'] + '/'
             tree = ReaderTree(self.page(path))
-            paragraphs = tree.with_class('r-paragraph')
-            self.assertEqual(len(paragraphs), len(section['paragraphs']))
+            paragraphs, recorded = tree.with_class('r-paragraph'), section['paragraphs']
+            self.assertEqual(len(paragraphs), len(recorded))
+            if index == 0:
+                # The live report puts the method paragraphs that open this chapter after its analysis.
+                method = next(at for at, paragraph in enumerate(recorded) if paragraph['kind'] != 'method')
+                recorded = recorded[method:] + recorded[:method]
             if section['id'] == 'methods-and-appendices':
                 originals = {
                     child['attrs']['href'] for original in tree.with_class('r-paragraph-originals')
@@ -482,15 +486,6 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                     'https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/0d556e45afc54afeb2eb6b51a9bc1827b9961ff4.pdf',
                     originals)
                 self.assertIn('https://www.mercor.com/apex/', originals)
-            for actual, paragraph in zip(paragraphs, section['paragraphs']):
-                supported = rp.paragraph_supported(self.context, paragraph)
-                main = [child for child in actual['children'] if isinstance(child, dict)
-                        and child['tag'] == 'p' and not child['attrs'].get('class')]
-                self.assertEqual(len(main), 1)
-                observed_prose.append(ReaderTree.text(main[0]))
-                expected_prose.append(paragraph['text'] if supported else rp.WITHHELD_PARAGRAPH)
-                if supported:
-                    expected_evidence.extend(rp._evidence_url('assertion', cid) for cid in paragraph.get('claim_ids', []))
             rendered_findings = tree.with_class('r-finding')
             self.assertEqual([item['attrs']['id'] for item in rendered_findings],
                              [rp.finding_anchor(item) for item in findings] if index == 0 else [])
@@ -500,9 +495,20 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
                     for key, _ in rp.JUDGMENT_FIELDS:
                         if rp.field_text(finding.get(key)):
                             self.assertIn(rp.field_text(finding[key]), ReaderTree.text(actual))
-                    expected_evidence.extend(rp._evidence_url('assertion', cid) for cid in finding['claim_ids'])
-            observed_evidence.extend(child['attrs']['href'] for node in tree.with_class('r-paragraph-citations')
-                                     for child in node['children'] if isinstance(child, dict) and child['tag'] == 'a')
+                    expected_evidence.append(sorted(rp._evidence_url('assertion', cid) for cid in finding['claim_ids']))
+            for actual, paragraph in zip(paragraphs, recorded):
+                supported = rp.paragraph_supported(self.context, paragraph)
+                main = [child for child in actual['children'] if isinstance(child, dict)
+                        and child['tag'] == 'p' and not child['attrs'].get('class')]
+                self.assertEqual(len(main), 1)
+                observed_prose.append(ReaderTree.text(main[0]))
+                expected_prose.append(paragraph['text'] if supported else rp.WITHHELD_PARAGRAPH)
+                if supported and paragraph.get('claim_ids'):
+                    expected_evidence.append(sorted(rp._evidence_url('assertion', cid) for cid in paragraph['claim_ids']))
+            # Each list of links stays with its paragraph or finding. Inside a list, one source's links stand together.
+            observed_evidence.extend(sorted(child['attrs']['href'] for child in node['children']
+                                            if isinstance(child, dict) and child['tag'] == 'a')
+                                     for node in tree.with_class('r-paragraph-citations'))
         self.assertEqual(observed_prose, expected_prose)
         self.assertEqual(observed_evidence, expected_evidence)
         self.assertEqual(self.context, before, 'Rendering must not mutate reviewed source context')

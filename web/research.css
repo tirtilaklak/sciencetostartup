@@ -132,7 +132,7 @@
 .r-paragraph-kind{display:block;color:var(--r-quiet);font-size:10px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:7px;font-weight:600}
 .r-paragraph>p{font-size:16px;line-height:1.85;margin-bottom:10px}
 .r-paragraph>.r-paragraph-citations{font-size:11px;line-height:1.7;overflow-wrap:anywhere}
-.r-paragraph-citations a[aria-label]{display:inline-block;min-width:24px;min-height:24px}
+.r-paragraph-citations a[aria-label]{display:inline-block;min-width:24px;min-height:24px;text-align:center}
 .r-paragraph.is-gap{border-left:2px solid #b9bfac;padding-left:18px}
 /* A dated note stays in view when its paragraph is the link target. */
 .r-dated-note{margin-bottom:14px;padding-left:18px;border-left:2px solid #7d8c6b;font-size:14px}
