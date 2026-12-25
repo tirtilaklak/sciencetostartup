@@ -113,17 +113,26 @@
     <form id="consulting-inquiry" class="consulting-form" aria-label="Project inquiry draft" aria-describedby="consulting-inquiry-hint" hidden>
       <p id="consulting-inquiry-hint">Prepare a draft here, then review and send it from your email app.</p>
       <label for="consulting-email">Your email</label>
-      <input id="consulting-email" name="email" type="email" autocomplete="email" required maxlength="160">
+      <input id="consulting-email" name="email" type="email" autocomplete="email" required>
       <label for="consulting-organization">Organization (optional)</label>
-      <input id="consulting-organization" name="organization" autocomplete="organization" maxlength="100">
+      <input id="consulting-organization" name="organization" autocomplete="organization">
       <label for="consulting-project">What are you evaluating?</label>
-      <textarea id="consulting-project" name="project" rows="4" required maxlength="500"></textarea>
+      <textarea id="consulting-project" name="project" rows="4" required aria-describedby="consulting-limit"></textarea>
+      <p class="consulting-count" id="consulting-count" aria-hidden="true"></p>
+      <span class="sr-only" id="consulting-limit">Up to 5,000 characters.</span>
+      <span class="sr-only" id="consulting-count-spoken" role="status"></span>
       <button class="cta" type="submit">Prepare email</button>
     </form>
     <div class="consulting-form consulting-draft" id="consulting-draft" hidden>
       <label for="consulting-draft-body">Your draft message</label>
       <textarea id="consulting-draft-body" rows="6" readonly></textarea>
-      <a class="cta" id="consulting-draft-link" href="{{PROJECT_CONTACT}}">Open email draft</a>
+      <p id="consulting-draft-help"><span id="consulting-draft-long" hidden>Some email apps cut off a message this long, so use “Copy message” if the draft is missing text. </span>If no email app opens, copy the message and paste it into a new email to <span id="consulting-draft-address">{{PROJECT_EMAIL}}</span>.</p>
+      <div class="consulting-draft-actions">
+        <a class="cta" id="consulting-draft-link" href="{{PROJECT_CONTACT}}" aria-describedby="consulting-draft-help">Open email draft</a>
+        <button class="cta consulting-copy" id="consulting-copy-message" type="button">Copy message</button>
+        <button class="cta consulting-copy" id="consulting-copy-address" type="button">Copy email address</button>
+      </div>
+      <p id="consulting-draft-status" role="status"></p>
     </div>
   </div>
 </section>

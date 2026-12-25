@@ -255,7 +255,14 @@
 }
 
 .consulting-form > textarea { resize: vertical; }
-.consulting-form > :is(button, a) { margin-top: 6px; }
+.consulting-form > .consulting-count { margin: 0; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.consulting-form > [aria-invalid="true"] { border-color: #9a3a1e; }
+.consulting-form > [aria-invalid="true"] + .consulting-count { color: #9a3a1e; font-weight: 600; }
+.consulting-form > :is(button, .consulting-draft-actions) { margin-top: 6px; }
+.consulting-draft-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.consulting .consulting-copy { border: 1px solid var(--print-control); background: none; color: var(--print-link); font-size: .875rem; }
+.consulting .consulting-copy:hover { background: var(--consult-paper); }
+.consulting-form > #consulting-draft-status { min-height: 1.5em; margin: 0; color: var(--ink); }
 .consulting-draft { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); }
 
 @media (max-width: 720px) {
