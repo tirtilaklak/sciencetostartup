@@ -964,8 +964,9 @@ def build(data, destination):
     from presentation import build_presentation, public_logo_provenance, work_search_titles, write_asset
     summary, summary_asset = build_presentation(data, destination, ROOT, sidecars, release, daily_context=daily_context)
     original_summary = destination / summary_asset["href"].lstrip("/")
-    from current_companies import company_path
-    directory_paths = {f"/company/{company['id']}/" for company in data["companies"]}
+    from current_companies import company_path, research_profiles
+    library_profiles = research_profiles(research_context, current_companies) if research_context is not None else []
+    directory_paths = {f"/company/{company['id']}/" for company in [*data["companies"], *library_profiles]}
     directory_paths.update(company_path(entry) for entry in (current_companies or {}).get("entries", []))
     research_paths = {entry["url"] for entry in sidecars.get("RESEARCH_SEARCH", [])
                       if re.fullmatch(r"/company/[^/?#]+/", entry.get("url", ""))}
@@ -1051,13 +1052,13 @@ def build(data, destination):
     landing = landing.replace("{{COMPANY_COUNT}}", str(len(data["companies"]))).replace("{{SOURCE_COUNT}}", str(len(data["sources"]))).replace("{{WORK_RECORD_COUNT}}", str(len(work_data["routes"])))
     landing = render_snapshot_metadata(landing, data)
     from home import render_home
-    landing = render_home(landing, data, sidecars, release, summary, current_companies=current_companies)
+    landing = render_home(landing, data, sidecars, release, summary, current_companies=current_companies, research_profiles=library_profiles)
     (destination / "index.html").write_text(landing)
     from static_pages import write_static_pages
     write_static_pages(data, destination, work_data, profile_content, editorial, events=company_events,
                        link_health=link_health, business_health=health, current_companies=current_companies,
                        work_results=summary["workResults"], work_script=summary["modules"]["nativeWork"],
-                       not_found_markdown="/404.md" if research_context is not None else None)
+                       not_found_markdown="/404.md" if research_context is not None else None, research_profiles=library_profiles)
     if research_context is not None:
         from research_graph import write_exports
         from research_citations import write_publication_assets, publication_asset_inventory

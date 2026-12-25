@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const registry = require('../../data/current-companies.json');
-const canonical = require('../../data/canonical.json');
 const profiles = require('../../data/profile-content.json');
+const { directoryCount } = require('./directory-count');
 
 function displayDate(value) {
   return new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(value + 'T00:00:00Z'));
@@ -101,7 +101,7 @@ test.describe('without JavaScript', () => {
     const batch = registry.entries.slice(start, start + noJsBatchSize);
     test(`current additions and their sources remain available without JavaScript: entries ${start + 1}-${start + batch.length}`, async ({ page }) => {
       await page.goto('/companies/');
-      await expect(page.locator('.directory-company')).toHaveCount(canonical.companies.length + registry.entries.length);
+      await expect(page.locator('.directory-company')).toHaveCount(directoryCount);
       await expect(page.locator('#company-filters')).not.toBeVisible();
       for (const entry of batch) {
         const card = page.locator('.directory-company[data-company="' + entry.entity_id + '"]');

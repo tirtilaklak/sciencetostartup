@@ -44,8 +44,10 @@ class ExperiencePresentationTests(unittest.TestCase):
         template = (ROOT / "web/landing.html").read_text().replace("{{COMPANY_COUNT}}", str(len(self.canonical["companies"]))).replace("{{DATASET_VERSION}}", self.canonical["dataset_version"])
         sidecars = {"EDITORIAL": {"entries": []}, "WORK_ROUTES": {"routes": []}}
         summary = {"schemaVersion": "test", "buildId": "test", "editorialReleaseId": "test", "datasetVersion": "2.5.0", "homeSearch": {"href": "/test-index.json"}}
-        html = home.render_home(template, self.canonical, sidecars, {}, summary, current_companies=self.current)
-        count = len(self.canonical["companies"]) + len(self.current["entries"])
+        # A profile that is both a current addition and a research profile counts once.
+        library = [{"id": "org.library_one"}, {"id": "org.library_two"}, {"id": self.current["entries"][0]["entity_id"]}]
+        html = home.render_home(template, self.canonical, sidecars, {}, summary, current_companies=self.current, research_profiles=library)
+        count = len(self.canonical["companies"]) + len(self.current["entries"]) + 2
         self.assertIn(f'data-count="companies">{count}</strong>', html)
         website = next(node for node in structured_nodes(html) if node.get("@type") == "WebSite")
         dataset = next(node for node in structured_nodes(html) if node.get("@type") == "Dataset")

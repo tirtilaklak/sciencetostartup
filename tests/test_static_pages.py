@@ -164,6 +164,8 @@ class StaticPageTests(unittest.TestCase):
         cls.editorial = {e["company_id"]: e for e in json.loads((ROOT / "data/editorial.json").read_text())["entries"]}
         current_path = ROOT / "data/current-companies.json"
         cls.current_companies = json.loads(current_path.read_text()) if current_path.exists() else {"entries": []}
+        # The directory also lists the 36 research profiles outside both sets.
+        cls.directory_count = len(cls.companies) + len(cls.current_companies["entries"]) + 36
         profiles = json.loads((ROOT / "data/profile-content.json").read_text())["entries"]
         overlay = ROOT / "data/profile-afterquery.json"
         if overlay.exists(): profiles = [e for e in profiles if e["company_id"] != "afterquery"] + [json.loads(overlay.read_text())]
@@ -407,8 +409,13 @@ class StaticPageTests(unittest.TestCase):
             self.assertIn(f'<h2 id="{slug}" tabindex="-1">{labels.get(group, group).replace("&", "&amp;")}</h2>', text)
             self.assertIn(f'<section class="directory-section" data-group="{slug}">', text)
         nonprofits = sum(1 for e in self.editorial.values() if e["primary_offering"] == "Nonprofit research")
-        total = len(self.companies) + len(self.current_companies["entries"])
-        self.assertIn(f"{sp.count_word(nonprofits)} of the {total} companies are nonprofit research groups.", text)
+        cards = re.findall(r'<li class="directory-company" data-company="([^"]+)"', text)
+        self.assertCountEqual(cards, [page.parent.name for page in (self.dist / "company").glob("*/index.html")])
+        self.assertEqual(len(cards), self.directory_count)
+        self.assertIn(f"{sp.count_word(nonprofits)} of the {len(cards)} companies are nonprofit research groups.", text)
+        self.assertIn(f'aria-live="polite">{len(cards)} companies</p>', text)
+        self.assertIn(f'<strong data-count="companies">{len(cards)}</strong>', (self.dist / "index.html").read_text())
+        self.assertIn(f"profiles of all {len(cards)} companies", (self.dist / "404.html").read_text())
 
     def test_index_states_coverage_limits(self):
         text = (self.dist / "companies/index.html").read_text()
@@ -432,8 +439,9 @@ class StaticPageTests(unittest.TestCase):
             for source in addition["sources"]:
                 self.assertIn(f'href="{html.escape(source["url"], quote=True)}"', card)
         missing = re.search(r"Firms not yet listed in this directory include ([^<]+)", text).group(1)
-        remaining = [name for name in sp.NOT_YET_PROFILED if not any(name.casefold() in entry["name"].casefold().split(" / ") for entry in self.current_companies["entries"])]
-        self.assertEqual(missing, sp.join_words(remaining) + ".")
+        self.assertEqual(missing, "Uber AI Solutions.")
+        listed = {part for name in re.findall(r' data-search-name="([^"]+)"', text) for part in html.unescape(name).casefold().split(" / ")}
+        self.assertFalse(listed & {name.casefold() for name in sp.NOT_YET_PROFILED})
         footer = self.footer(self.dist / "companies/index.html")
         self.assertIn("Company names and logos belong to their owners and identify them here.", footer)
         self.assertIn('<summary>Credits</summary>', footer)
@@ -561,8 +569,7 @@ class StaticPageTests(unittest.TestCase):
         nodes = ld_nodes(head)
         website = next(node for node in nodes if node.get("@type") == "WebSite")
         self.assertEqual((website["@type"], website["@id"], website["url"], website["name"]), ("WebSite", ORIGIN + "/#website", ORIGIN + "/", "ScienceToStartup"))
-        current_count = len(self.companies) + len(self.current_companies["entries"])
-        self.assertIn(f"{current_count} AI data companies", website["description"])
+        self.assertIn(f"{self.directory_count} AI data companies", website["description"])
         # One publisher, the Person, defined once on the page; every other node names it by @id.
         people = [node for node in nodes if node.get("@type") == "Person"] + [value for node in nodes for value in node.values() if isinstance(value, dict) and value.get("@type") == "Person"]
         self.assertEqual([(p["@id"], p["name"]) for p in people], [(sp.PUBLISHER["@id"], sp.PUBLISHER_NAME)])

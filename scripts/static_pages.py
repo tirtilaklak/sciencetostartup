@@ -119,7 +119,7 @@ WORK_DISCLOSURE = "The publisher has applied for paid work at some profiled comp
 VISITS_NOTE = "Visits are counted by Cloudflare Web Analytics, which sets no cookies."
 COVERAGE = "The guide covers selected companies."
 LOGO_NOTE = "Company names and logos belong to their owners and identify them here."
-NOT_YET_PROFILED = ("Uber AI Solutions", "TELUS Digital", "CloudFactory", "SuperAnnotate", "Encord", "Defined.ai", "LXT", "Welocalize")
+NOT_YET_PROFILED = ("Uber AI Solutions",)
 LINK_STATES = {"not_found": "page unavailable", "gone": "page unavailable", "sign_in": "sign-in required"}
 
 # ---------------------------------------------------------------------------
@@ -2077,34 +2077,58 @@ DIRECTORY_SUMMARIES = {
 }
 
 
-def render_index(research, companies, editorial_by_id, labels, work_count, modified, business_health=None, profile_by_id=None, current_entries=None, current_reviewed_on=""):
+def directory_card(cid, name, aliases, search_text, content, compare_link=""):
+    return (f'<li class="directory-company" data-company="{escape(cid)}" data-search="{escape(search_text)}" data-search-name="{escape(name)}" data-search-aliases="{escape(json.dumps(aliases, ensure_ascii=False))}">'
+            f'<div class="directory-company-heading"><h3><a href="{ORIGIN}/company/{escape(cid)}/">{escape(name)}{RIGHT_ARROW}</a></h3>{compare_link}</div>{content}</li>')
+
+
+def directory_section(slug, label, cards, columns=("Company", "What it does", "Evidence & sources"), note=""):
+    return (f'<section class="directory-section" data-group="{slug}"><div class="directory-section-heading"><h2 id="{slug}" tabindex="-1">{escape(label)}</h2><span>{plural(len(cards), "company", "companies")}</span></div>{note}'
+            f'<div class="directory-columns" aria-hidden="true">{"".join(f"<span>{escape(column)}</span>" for column in columns)}</div>'
+            f'<ul class="index-list directory-grid">{"".join(cards)}</ul></section>\n')
+
+
+def research_profile_card(row):
+    name, finding = clean(row["name"]), row["finding"]
+    content = f'<p class="directory-company-summary">{escape(finding)}</p>' if finding else ""
+    content += f'<div class="directory-company-evidence"><p class="company-research-snapshot">{plural(row["approved"], "approved finding")}</p></div>'
+    return directory_card(row["id"], name, row["aliases"], " ".join(filter(None, [name, finding, *row["aliases"]])), content)
+
+
+def render_index(research, companies, editorial_by_id, labels, work_count, modified, business_health=None, profile_by_id=None, current_entries=None, current_reviewed_on="", research_profiles=None):
     from presentation import company_search_aliases
 
-    current_entries = current_entries or []
+    current_entries, research_profiles = current_entries or [], research_profiles or []
     current_by_id = {row["entity_id"]: row for row in current_entries}
     sourced_companies = {source.get("company_id") for source in getattr(research, "sources", {}).values() if is_web_url(source.get("url"))}
     historical_count = len(companies)
-    companies = sorted([*companies, *[{"id": row["entity_id"], "name": row["name"]} for row in current_entries]], key=lambda c: (locale_key(clean(c["name"])), c["id"]))
+    by_name = lambda c: (locale_key(clean(c["name"])), c["id"])
+    companies = sorted([*companies, *[{"id": row["entity_id"], "name": row["name"]} for row in current_entries]], key=by_name)
+    listed = sorted([*companies, *research_profiles], key=by_name)
     editorial_by_id = {**editorial_by_id, **{row["entity_id"]: {"primary_offering": row["group"], "summary": row["wikipedia"]["description"]} for row in current_entries}}
-    canonical, count = f"{ORIGIN}/companies/", len(companies)
+    canonical, count = f"{ORIGIN}/companies/", len(listed)
     title = f"AI data companies: {count} sourced profiles{SUFFIX}"
-    description = f"Profiles of {count} AI data companies, grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
+    grouped = f"{len(companies)} of them grouped" if research_profiles else "grouped"
+    description = f"Profiles of {count} AI data companies, {grouped} by what they sell. Each figure links to its source and shows when we checked or recorded it."
     crumbs = [("Overview", f"{ORIGIN}/"), ("Companies", canonical)]
     groups = {}
     for c in companies: groups.setdefault((editorial_by_id.get(c["id"]) or {}).get("primary_offering") or "Other", []).append(c)
     order = group_order(groups)
+    sections = [(group_slug(g), labels.get(g, g), len(groups[g])) for g in order]
+    if research_profiles:
+        sections.append(("research-library", "Companies in the research library", len(research_profiles)))
     nonprofit = len(groups.get("Nonprofit research", []))
     compiled = f" · {'historical ' if current_entries else ''}research compiled {format_date(research.as_of)}" if research.as_of else ""
     body = ['<link rel="stylesheet" href="/companies-page.css">', crumb_nav(crumbs, "directory-crumbs"),
             '<header class="directory-intro"><h1>AI data companies</h1></header>',
-            '<form class="directory-filters" id="company-filters" role="search" hidden><label>Search companies<input type="search" id="company-query" name="q" placeholder="Name, offering, or specialty" autocomplete="off"></label><label>Business group<select id="company-group" name="group"><option value="">All groups</option>' + ''.join(f'<option value="{group_slug(g)}">{escape(labels.get(g, g))}</option>' for g in order) + '</select></label><button type="reset">Clear</button></form>',
+            '<form class="directory-filters" id="company-filters" role="search" hidden><label>Search companies<input type="search" id="company-query" name="q" placeholder="Name, offering, or specialty" autocomplete="off"></label><label>Business group<select id="company-group" name="group"><option value="">All groups</option>' + ''.join(f'<option value="{slug}">{escape(label)}</option>' for slug, label, _ in sections) + '</select></label><button type="reset">Clear</button></form>',
             f'<div class="directory-results-bar"><p class="directory-result" id="company-count" role="status" aria-live="polite">{count} companies</p>'
             '<div class="actions"><a class="directory-compare" href="/explore/#compare">Compare companies</a>'
             '<a class="text-link" href="/explore/#business-health">Revenue &amp; growth</a></div></div>',
             '<div id="company-empty" class="directory-empty" hidden><p data-directory-empty-message>No companies match this search.</p> '
             '<button type="button" data-directory-all-groups hidden>Search all groups</button>'
             '<a data-full-guide-search href="/?search=#browse-guide">Search the full guide</a></div>',
-            '<nav class="directory-groups" aria-label="Business groups"><ul class="chips">' + "".join(f'<li><a href="#{group_slug(g)}">{escape(labels.get(g, g))} <span>{len(groups[g])}</span></a></li>' for g in order) + "</ul></nav>\n"]
+            '<nav class="directory-groups" aria-label="Business groups"><ul class="chips">' + "".join(f'<li><a href="#{slug}">{escape(label)} <span>{size}</span></a></li>' for slug, label, size in sections) + "</ul></nav>\n"]
     for g in order:
         items = []
         for c in groups[g]:
@@ -2123,7 +2147,6 @@ def render_index(research, companies, editorial_by_id, labels, work_count, modif
             if display_summary != summary: search_terms.append(display_summary)
             if current_entry: search_terms.extend(row["label"] for row in current_entry["offerings"])
             search_text = " ".join(search_terms)
-            matching = ' data-search-name="' + escape(name) + '" data-search-aliases="' + escape(json.dumps(aliases, ensure_ascii=False)) + '"'
             if current_entry:
                 from current_companies import current_company_html
                 content = current_company_html(current_entry, current_reviewed_on, compact=True)
@@ -2137,11 +2160,14 @@ def render_index(research, companies, editorial_by_id, labels, work_count, modif
                 if evidence:
                     content += f'<div class="directory-company-evidence">{evidence}</div>'
                 compare_link = f'<a class="directory-compare" href="/explore/#compare/{escape(cid)}" aria-label="Compare {escape(name)}">Compare</a>'
-            items.append(f'<li class="directory-company" data-company="{escape(cid)}" data-search="{escape(search_text)}"{matching}><div class="directory-company-heading"><h3><a href="{ORIGIN}/company/{escape(cid)}/">{escape(name)}{RIGHT_ARROW}</a></h3>{compare_link}</div>{content}</li>')
-        body.append(f'<section class="directory-section" data-group="{group_slug(g)}"><div class="directory-section-heading"><h2 id="{group_slug(g)}" tabindex="-1">{escape(labels.get(g, g))}</h2><span>{plural(len(groups[g]), "company", "companies")}</span></div>'
-                    '<div class="directory-columns" aria-hidden="true"><span>Company</span><span>What it does</span><span>Evidence &amp; sources</span></div>'
-                    f'<ul class="index-list directory-grid">{"".join(items)}</ul></section>\n')
-    missing = [name for name in NOT_YET_PROFILED if not any(name.casefold() in row["name"].casefold().split(" / ") for row in current_entries)]
+            items.append(directory_card(cid, name, aliases, search_text, content, compare_link))
+        body.append(directory_section(group_slug(g), labels.get(g, g), items))
+    if research_profiles:
+        slug, label, _ = sections[-1]
+        body.append(directory_section(slug, label, [research_profile_card(row) for row in research_profiles], ("Company", "Selected finding", "Approved findings"),
+                                      '<p class="directory-section-note">These profiles list approved research findings. They have no company description.</p>'))
+    listed_names = {part for row in listed for part in row["name"].casefold().split(" / ")}
+    missing = [name for name in NOT_YET_PROFILED if name.casefold() not in listed_names]
     remaining = f' Firms not yet listed in this directory include {escape(join_words(missing))}.' if missing else ''
     scope = f'<p>Choose up to three of {plural(historical_count, "historical profile")} in Compare.</p>'
     if current_entries:
@@ -2151,7 +2177,7 @@ def render_index(research, companies, editorial_by_id, labels, work_count, modif
     if work_count:
         body.append(f'<p class="actions directory-next"><a href="{ORIGIN}/work/">See {plural(work_count, "paid work route")}</a></p>')
     body.append('<script src="/companies-page.js" data-page-enhancement-script defer></script>')
-    structured = page_node("CollectionPage", title, description, canonical, modified, crumbs, mainEntity={"@type": "ItemList", "numberOfItems": count, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": clean(c["name"]), "url": f"{ORIGIN}/company/{c['id']}/"} for i, c in enumerate(companies)]})
+    structured = page_node("CollectionPage", title, description, canonical, modified, crumbs, mainEntity={"@type": "ItemList", "numberOfItems": count, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": clean(c["name"]), "url": f"{ORIGIN}/company/{c['id']}/"} for i, c in enumerate(listed)]})
     return document(research, title, description, canonical, "".join(body), structured, current="companies", note=f"<p>{LOGO_NOTE}</p>")
 
 
@@ -2524,7 +2550,7 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8")) if Path(path).is_file() else None
 
 
-def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None, not_found_markdown=None):
+def write_static_pages(data, destination, work_data=None, profile_content=None, editorial=None, events=None, link_health=None, root=ROOT, business_health=None, current_companies=None, work_results=None, work_script=None, not_found_markdown=None, research_profiles=None):
     """Write /company/<id>/, /companies/, /work/, /method/, 404.html and sitemap.xml.
     `events` is the company events sidecar and `link_health` the link checks, both as the build validated them."""
     destination, root = Path(destination), Path(root)
@@ -2582,7 +2608,7 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
     institutions = read_json(root / "data/about-institutions.json")
     method_modified = latest(research.as_of, SITE_REVISED, institutions["reviewed_on"]) or research.as_of
     sizes = {path.name: file_size(path.stat().st_size) for path in sorted(destination.iterdir()) if path.is_file() and (path.suffix == ".csv" or path.name in {d[0] for d in DOWNLOADS})}
-    pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", "")), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
+    pages = {"companies": render_index(research, by_name, editorial_by_id, labels, sum(1 for r in routes if work_primary(r)), index_modified, business_health, profile_by_id, (current_companies or {}).get("entries", []), (current_companies or {}).get("reviewed_on", ""), research_profiles), "work": render_work(research, routes, names, work_modified, work_results, work_script), "method": render_method(research, sizes, method_modified, institutions["groups"])}
     for name in CONSULTING_PAGES:
         pages[name] = render_consulting(research, root, name)
         entries.append((f"{ORIGIN}/{name}/", CONSULTING_HUB_REVISED if name == "consulting" else CONSULTING_REVISED))
@@ -2594,7 +2620,7 @@ def write_static_pages(data, destination, work_data=None, profile_content=None, 
         (destination / name).mkdir(parents=True, exist_ok=True)
         (destination / name / "index.html").write_text(page, encoding="utf-8")
         written.append(destination / name / "index.html")
-    not_found = render_not_found(research, len(companies) + len((current_companies or {}).get("entries", [])), not_found_markdown)
+    not_found = render_not_found(research, len(companies) + len((current_companies or {}).get("entries", [])) + len(research_profiles or []), not_found_markdown)
     (destination / "404.html").write_text(not_found, encoding="utf-8")
     written.append(destination / "404.html")
     entries += [(f"{ORIGIN}/companies/", index_modified)] + company_entries + [(f"{ORIGIN}/work/", work_modified), (f"{ORIGIN}/method/", method_modified)]

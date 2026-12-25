@@ -1,6 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const registry = require('../../data/current-companies.json');
 const canonical = require('../../data/canonical.json');
+const { directoryCount } = require('./directory-count');
 
 async function datasetNodes(page) {
   return page.locator('script[type="application/ld+json"]').evaluateAll(nodes => nodes.flatMap(node => {
@@ -21,9 +22,8 @@ async function fitsViewport(locator) {
 }
 
 test('current discovery and historical downloads keep distinct identity and working links', async ({ page }) => {
-  const count = canonical.companies.length + registry.entries.length;
   await page.goto('/');
-  await expect(page.locator('[data-count="companies"]')).toHaveText(String(count));
+  await expect(page.locator('[data-count="companies"]')).toHaveText(String(directoryCount));
   const homeDataset = (await datasetNodes(page)).find(node => node['@id'].endsWith('/#dataset'));
   expect(homeDataset.version).toBe(canonical.dataset_version);
   expect(homeDataset.description).toContain('39 AI data companies');

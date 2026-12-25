@@ -380,6 +380,27 @@ def highlighted_finding(markup):
     return unescape(finding[1]).strip()
 
 
+def research_profiles(context, registry):
+    """Research-library profiles that are neither dataset companies nor current additions, by name.
+
+    The test for a profile is the one that writes its page, so a new page lists itself."""
+    import research_pages as rp
+    from static_pages import locale_key
+    added = {entry["entity_id"] for entry in registry["entries"]}
+    sources = rp._ledger_records(context)[2]
+    rows = []
+    for entity in context["graph"]["entities"]:
+        if entity["id"] in added or not rp._new_company(context, entity):
+            continue
+        _require(rp.entity_url(entity, context) == "/company/" + entity["id"] + "/", "research profile has an unexpected address: " + entity["id"])
+        approved = rp._assertions(context, entity)
+        # A closing note such as "(service)" describes the record; it is not part of the name.
+        aliases = [re.sub(r"\s*\([^()]*\)$", "", alias) for alias in entity.get("aliases", [])]
+        rows.append({"id": entity["id"], "name": entity["name"], "aliases": [alias for alias in dict.fromkeys(aliases) if alias != entity["name"]],
+                     "approved": len(approved), "finding": highlighted_finding(rp._company_highlight(context, entity, approved, sources))})
+    return sorted(rows, key=lambda row: (locale_key(row["name"]), row["id"]))
+
+
 def write_current_company_supplements(output, registry):
     """Append current content after research rendering, leaving archives untouched."""
     import static_pages as sp

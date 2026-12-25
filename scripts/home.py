@@ -156,7 +156,7 @@ def recorded_work_example(work):
             '<div class="example-actions"><a class="example-action" href="/work/">Browse paid work</a></div></article>')
 
 
-def render_home(html, data, sidecars, release, summary, current_companies=None):
+def render_home(html, data, sidecars, release, summary, current_companies=None, research_profiles=None):
     companies = {c["id"]: c for c in data["companies"]}
     company = company_example(companies, sidecars)
     work = recorded_work_example(sidecars["WORK_ROUTES"])
@@ -170,7 +170,7 @@ def render_home(html, data, sidecars, release, summary, current_companies=None):
         templates.append('<template id="' + template_id + '">' + work_promotion(candidate, companies) + '</template>')
         config["candidates"].append({"templateId": template_id, "reviewedAt": candidate["reviewedAt"], "expiresAt": candidate["expiresAt"], "routeId": candidate["route"]["id"]})
     primary = len(primary_routes(sidecars["WORK_ROUTES"]))
-    directory_count = len(companies.keys() | {row["entity_id"] for row in (current_companies or {}).get("entries", [])})
+    directory_count = len(companies.keys() | {row["entity_id"] for row in (current_companies or {}).get("entries", [])} | {row["id"] for row in research_profiles or []})
     html = (html.replace('{"@id":"{{PUBLISHER_IDENTITY}}"}', json_ld(PUBLISHER))
             .replace("{{HOME_COMPANY_EXAMPLE}}", company).replace("{{HOME_WORK_EXAMPLE}}", work)
             .replace("{{POSTAL_CONTACTS}}", postal_contacts())

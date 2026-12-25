@@ -384,6 +384,56 @@ class CurrentCompanyRenderingTests(unittest.TestCase):
             cc.search_entries(existing[:1], registry["entries"])
 
 
+class ResearchProfileDirectoryTests(unittest.TestCase):
+    profiles = [
+        {"id": "org.library_one", "name": "Library One / First", "aliases": ["One & Co."], "approved": 1, "finding": "Describes a “trial” on sample data & a review."},
+        {"id": "org.library_two", "name": "Library Two", "aliases": [], "approved": 5, "finding": ""},
+    ]
+
+    def directory(self, profiles):
+        entry = example()["entries"][0]
+        return sp.render_index(SimpleNamespace(as_of="2026-10-28", data={"dataset_version": "2.5.0"}), [], {}, {}, 0, "2026-11-17",
+                               current_entries=[entry], current_reviewed_on="2026-11-17", research_profiles=profiles)
+
+    def test_research_profiles_follow_the_business_groups_under_their_own_heading(self):
+        text = self.directory(self.profiles)
+        page = Page(text)
+        self.assertEqual([card["data-company"] for card in page.cards], ["org.example", "org.library_one", "org.library_two"])
+        self.assertEqual(page.cards[1]["data-search-name"], "Library One / First")
+        self.assertEqual(json.loads(page.cards[1]["data-search-aliases"]), ["One & Co."])
+        self.assertEqual(page.cards[1]["data-search"], "Library One / First Describes a “trial” on sample data & a review. One & Co.")
+        section = text.split('<section class="directory-section" data-group="research-library">', 1)[1].split("</section>", 1)[0]
+        self.assertTrue(section.startswith('<div class="directory-section-heading"><h2 id="research-library" tabindex="-1">Companies in the research library</h2><span>2 companies</span></div>'
+                                           '<p class="directory-section-note">These profiles list approved research findings. They have no company description.</p>'))
+        self.assertIn('<p class="directory-company-summary">Describes a “trial” on sample data &amp; a review.</p><div class="directory-company-evidence"><p class="company-research-snapshot">1 approved finding</p></div></li>', section)
+        # A profile without a highlighted finding shows its name and count only.
+        self.assertTrue(section.endswith('</a></h3></div><div class="directory-company-evidence"><p class="company-research-snapshot">5 approved findings</p></div></li></ul>'))
+        self.assertEqual(section.count("directory-company-summary"), 1)
+        self.assertNotIn("Compare", section)
+        for row in self.profiles:
+            self.assertIn(f'{sp.ORIGIN}/company/{row["id"]}/', page.links)
+        self.assertIn('<option value="research-library">Companies in the research library</option></select>', text)
+        self.assertIn('<li><a href="#research-library">Companies in the research library <span>2</span></a></li></ul></nav>', text)
+
+    def test_directory_counts_include_research_profiles(self):
+        text = self.directory(self.profiles)
+        self.assertIn('id="company-count" role="status" aria-live="polite">3 companies</p>', text)
+        self.assertIn("<title>AI data companies: 3 sourced profiles · ScienceToStartup</title>", text)
+        self.assertEqual(Page(text).meta["description"], "Profiles of 3 AI data companies, 1 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it.")
+        self.assertIn("<p>1 business groups", text)
+        items = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1])["mainEntity"]
+        self.assertEqual(items["numberOfItems"], 3)
+        self.assertEqual([(row["position"], row["name"]) for row in items["itemListElement"]], [(1, "Example"), (2, "Library One / First"), (3, "Library Two")])
+        self.assertIn("Firms not yet listed in this directory include Uber AI Solutions.", text)
+        listed = self.directory([{**self.profiles[0], "name": "Uber AI Solutions / Example brand"}])
+        self.assertNotIn("Firms not yet listed", listed)
+
+    def test_directory_without_research_context_keeps_its_groups_and_wording(self):
+        text = self.directory(None)
+        self.assertNotIn("research-library", text)
+        self.assertEqual(Page(text).meta["description"], "Profiles of 1 AI data companies, grouped by what they sell. Each figure links to its source and shows when we checked or recorded it.")
+
+
 class CurrentOnlyCompanyTests(unittest.TestCase):
     def test_source_bound_current_identity_does_not_add_research_entities(self):
         registry, graph = example(), {"graph": {"entities": [], "assertions": []}}
@@ -567,9 +617,10 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
     def test_actual_current_cards_keep_every_source_license_and_exact_sentence(self):
         research = sp.Research(self.data, {})
         editorial = {e["company_id"]: e for e in json.loads((ROOT / 'data/editorial.json').read_text())["entries"]}
-        text = sp.render_index(research, self.data["companies"], editorial, sp.read_js_object(ROOT / "web/editorial.js", "GROUP_LABELS"), 0, self.registry["reviewed_on"], current_entries=self.registry["entries"], current_reviewed_on=self.registry["reviewed_on"])
+        text = sp.render_index(research, self.data["companies"], editorial, sp.read_js_object(ROOT / "web/editorial.js", "GROUP_LABELS"), 0, self.registry["reviewed_on"], current_entries=self.registry["entries"], current_reviewed_on=self.registry["reviewed_on"],
+                               research_profiles=cc.research_profiles(self.context, self.registry))
         page = Page(text)
-        self.assertEqual(len(page.cards), 39 + len(self.registry["entries"]))
+        self.assertEqual(len(page.cards), 39 + len(self.registry["entries"]) + 36)
         self.assertEqual(set(page.current), {e["entity_id"] for e in self.registry["entries"]})
         for entry in self.registry["entries"]:
             self.assertIn(entry["wikipedia"]["description"], page.text)
@@ -582,6 +633,27 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
                 self.assertIn(f'{cc.source_publisher(entry, source)} · {day}' + (f' · {place}' if place else ''), page.text)
             for key in ("article_url", "revision_url", "history_url", "license_url"):
                 self.assertIn(entry["wikipedia"][key], page.links)
+
+    def test_directory_lists_every_other_research_profile_with_its_own_finding(self):
+        import research_pages
+        rows = cc.research_profiles(self.context, self.registry)
+        added = {entry["entity_id"] for entry in self.registry["entries"]}
+        published = {entity["id"]: entity for entity in self.context["graph"]["entities"] if research_pages._new_company(self.context, entity)}
+        self.assertEqual({row["id"] for row in rows}, published.keys() - added)
+        self.assertEqual(len(rows), 36)
+        self.assertEqual([row["name"] for row in rows], sorted((row["name"] for row in rows), key=sp.locale_key))
+        for row in rows:
+            with self.subTest(company=row["id"]):
+                profile = research_pages._detail(self.context, published[row["id"]])
+                self.assertIn(f'<p class="company-research-snapshot">{row["approved"]} approved findings · ', profile)
+                self.assertEqual(row["finding"], cc.highlighted_finding(profile))
+                self.assertNotIn("description", published[row["id"]])
+                self.assertFalse([alias for alias in row["aliases"] if "(" in alias or alias == row["name"]])
+        self.assertEqual([row["name"] for row in rows if not row["finding"]],
+                         ["Clickworker", "DataPure", "Datatang", "FutureBeeAI", "Globose Technology Solutions", "HabileData", "Nexdata", "SunTec.AI", "TagX", "Trupp Global"])
+        # A profile enters and leaves the list with its record; no second list needs an edit.
+        without_one = {**self.context, "graph": {**self.context["graph"], "entities": [row for row in self.context["graph"]["entities"] if row["id"] != "org.superannotate"]}}
+        self.assertEqual({row["id"] for row in rows} - {row["id"] for row in cc.research_profiles(without_one, self.registry)}, {"org.superannotate"})
 
     def test_dataforce_profile_has_its_own_finding_for_a_description(self):
         import research_pages
