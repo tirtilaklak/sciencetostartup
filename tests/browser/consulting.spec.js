@@ -390,6 +390,44 @@ test.describe('without JavaScript', () => {
   });
 });
 
+test.describe('late headline fonts', () => {
+  test.skip(({ browserName, isMobile }) => browserName !== 'chromium' || !isMobile, 'Mobile Chromium reports layout shifts');
+
+  test('leave the consulting pages in place', async ({ page }) => {
+    test.setTimeout(60_000);
+    let release;
+    let held;
+    await page.addInitScript(() => {
+      window.consultingShift = 0;
+      new PerformanceObserver(list => {
+        for (const entry of list.getEntries()) window.consultingShift += entry.value;
+      }).observe({ type: 'layout-shift', buffered: true });
+    });
+    await page.route('**/*.woff2', async route => { await held; await route.continue(); });
+    const settle = () => page.evaluate(async () => {
+      for (let frame = 0; frame < 4; frame++) await new Promise(requestAnimationFrame);
+    });
+    const loaded = () => page.evaluate(() => document.fonts.check('400 40px "Instrument Serif"'));
+
+    for (const width of [360, 390, 412]) {
+      await page.setViewportSize({ width, height: 823 });
+      for (const path of [hub, rlhf, ...services.map(([route]) => route)]) {
+        held = new Promise(resolve => { release = resolve; });
+        await page.goto(path, { waitUntil: 'domcontentloaded' });
+        await settle();
+        expect(await loaded()).toBe(false);
+        // Count only the movement that the fonts cause.
+        await page.evaluate(() => { window.consultingShift = 0; });
+        release();
+        await expect.poll(loaded).toBe(true);
+        await page.evaluate(() => document.fonts.ready);
+        await settle();
+        expect(await page.evaluate(() => window.consultingShift), `${path} at ${width} pixels`).toBeLessThanOrEqual(0.05);
+      }
+    }
+  });
+});
+
 test('pricing links the fixed-fee acceptance review and preserves prototype conditions', async ({ page }) => {
   await page.goto(hub);
   await page.getByRole('link', { name: 'Pricing', exact: true }).click();
