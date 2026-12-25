@@ -107,13 +107,13 @@
     return parts.every(word => entry.text.includes(word)) ? 4 : -1;
   }
   // One wrong, missing, extra or swapped letter.
-  function oneSlip(a, b) {
+  function oneSlip(a, b, swapOnly) {
     if (Math.abs(a.length - b.length) > 1) return false;
     let start = 0;
     while (start < a.length && a[start] === b[start]) start++;
     const left = a.slice(start), right = b.slice(start);
-    return left.slice(1) === right.slice(1) || left.slice(1) === right || left === right.slice(1)
-      || left[0] === right[1] && left[1] === right[0] && left.slice(2) === right.slice(2);
+    return left[0] === right[1] && left[1] === right[0] && left.slice(2) === right.slice(2)
+      || !swapOnly && (left.slice(1) === right.slice(1) || left.slice(1) === right || left === right.slice(1));
   }
   // The first of the best literal matches.
   function leader(entries, key) {
@@ -143,8 +143,8 @@
         if (name.short && kinds[start - 1] === 'work') continue; // "pay scale" is not Scale AI
         const exact = others.length && !name.short && name.text === text;
         const spaced = letters.length > 4 && name.letters === letters;
-        // "scales" and "purge" are words, so a slip in a name without its ending needs a sixth letter.
-        const close = loose && letters.length > 4 && name.letters.length > (name.short ? 5 : 4) && oneSlip(name.letters, letters);
+        // "scales" and "purge" are words, so "Scale" and "Surge" without their "AI" accept only swapped letters.
+        const close = loose && Math.min(letters.length, name.letters.length) > 4 && oneSlip(name.letters, letters, name.short && name.letters.length === 5);
         const rank = exact ? (asks ? 2.5 : 3.5) : spaced ? (name.own ? 3.5 : 4.5) : close ? 5 : 0;
         // Ordinary words that match other records first are not a company: "data annotation jobs" is not DataAnnotation.
         if (rank && (exact || !others.length || [entry, null].includes(leader(entries, text)))) {
