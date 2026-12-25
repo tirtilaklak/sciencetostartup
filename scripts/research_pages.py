@@ -52,7 +52,7 @@ BUYER_RECORDS = {
 }
 # Paragraphs in the three longest chapters open with the name of their section, paper or family.
 LONG_CHAPTERS = {'technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices'}
-SECTION_LABEL = re.compile(r'(.+?)(?: — |[.:] |[.:]?$)')
+SECTION_LABEL = re.compile(r'\s*(.+?)(?:\n| — |[.:] |[.:]?$)')
 WORK_LABEL = re.compile(r'(?:Reviewed-work atlas — (?P<group>[^:]+): |Study [a-z ]+ — )(?P<name>.+?)\. ')
 FAMILY_LABEL = re.compile(r'(?P<kind>Dataset|Benchmark)-family atlas — (?P<name>.+?): [a-z][^.:]*\. ')
 BIBLIOGRAPHY_LABEL = re.compile(r'(?P<group>[A-Z][a-z]+-[a-z]+ bibliography) — (?P<name>.+?)(?:\. Source: | \[(?P<id>[^\]]+)\]\. )')
@@ -78,6 +78,43 @@ SOURCE_CONTEXT = re.compile(r' primary (paper|dataset_card|provider_documentatio
 PUBLISHER_NOTE = re.compile(r'(?:\s*\([^()]*\)|,? creator .*| and (?:named|primary-document) .*| / author-funder'
                             r'|; (?:institutional PDF copy|HF card .*|.* creators))$')
 CHECKED_ON = re.compile(r' \(checked [^()]*\)$')
+# Words that a few stored titles, publishers and findings run together. The records keep their text.
+RUN_TOGETHER = {'andoffers': 'and offers', 'describes150': 'describes 150', 'CoT,forces': 'CoT, forces',
+                'Datatang2026H1': 'Datatang 2026 H1',
+                'WSDMCup2023': 'WSDM Cup 2023', 'CHI2021': 'CHI 2021',
+                'Translation22(1), Jan–Jun2010': 'Translation 22(1), Jan–Jun 2010'}
+# Pages recorded under a key alone, by the names the report uses for them.
+UNTITLED_PAGES = {
+    'https://api.github.com/repositories/1153976336/readme': 'SWE-Marathon README',
+    'https://claude.com/resources/articles/auto-mode-default-in-claude-code': 'article on auto mode in Claude Code',
+    'https://cognition.com/blog/frontier-code': 'FrontierCode post',
+    'https://elorian.ai/blog/decoycount': 'DecoyCount post',
+    'https://elorian.ai/blog/sciencevision': 'ScienceVision post',
+    'https://intelligence.crosby.ai/benchmark/': 'RedlineBench report',
+    'https://posttrain.com/': 'PostTrain Arena site',
+    'https://posttrain.com/docs/spec': 'PostTrain Arena specification',
+    'https://quesma.com/benchmarks/babaisbench/': 'BabaIsBench page',
+    'https://quesma.com/benchmarks/binaryaudit/': 'BinaryAudit page',
+    'https://quesma.com/blog/introducing-otel-bench/': 'OTelBench post',
+    'https://refresh.dev/blog/emr-bench': 'EMRBench post',
+    'https://refresh.dev/blog/pdf-bench': 'PDFBench post',
+    'https://surgehq.ai/blog/enterprisebench-corecraft': 'CoreCraft post',
+    'https://surgehq.ai/blog/gdp-pdf-can-100b-ai-models-master-the-documents-that-run-the-world': 'GDP.pdf post',
+    'https://surgehq.ai/blog/hemingway-bench-ai-writing-leaderboard': 'Hemingway-bench post',
+    'https://surgehq.ai/blog/introducing-antidote': 'Antidote post',
+    'https://surgehq.ai/blog/sudo-l7': 'sudo L7 post',
+    'https://www.hackerrank.com/bench/report': 'HackerRank Bench report',
+    'https://www.mercor.com/apex/methodology/': 'APEX methodology',
+}
+UNTITLED_FILES = (
+    (r'https://huggingface\.co/datasets/[^/]+/([^/]+)/(?:raw|resolve|blob)/[^/]+/README\.md', r'\1 dataset card'),
+    (r'https://api\.github\.com/repos/[^/]+/([^/]+)/readme', r'\1 README'),
+    (r'https://api\.github\.com/repos/[^/]+/([^/]+)/contents/(.+)', r'\1 \2'),
+    (r'https://(?:github\.com/[^/]+/([^/]+)/blob|raw\.githubusercontent\.com/[^/]+/([^/]+))/[^/]+/(.+)', r'\1\2 \3'),
+    (r'https://github\.com/[^/]+/([^/]+)', r'\1 repository'),
+    (r'https://arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{5}(?:v\d+)?)', r'arXiv paper \1'),
+    (r'https://www\.nexdata\.ai/datasets/[^/]+/(\d+)', r'product \1'),
+)
 COMPANY_SUFFIX = re.compile(r',? (?:Inc\.|PBC|Limited|Corporation|B\.V\.)$')
 # Status sentences in the edition's own text that its publication on the archive has overtaken.
 PRE_PUBLICATION_STATUS = ('archive not_published, DOI null', 'publication separately requires screening and all other gates',
@@ -823,24 +860,41 @@ def _source_title(source):
     return SOURCE_CONTEXT.sub(lambda match: ' ' + match.group(1).replace('_', ' '), title)
 
 
+def _spaced(text):
+    for joined, words in RUN_TOGETHER.items():
+        text = text.replace(joined, words)
+    return text
+
+
+def _untitled_name(url):
+    """What a page or file recorded without a title is: its name in the report, or its kind and repository."""
+    if url in UNTITLED_PAGES:
+        return UNTITLED_PAGES[url]
+    for address, name in UNTITLED_FILES:
+        if match := re.fullmatch(address, url):
+            return match.expand(name).replace('README.md', 'README')
+    return re.sub(r'^https://(?:www\.)?|/[0-9a-f]{40}(?=/)|/$', '', url)
+
+
 def _source_name(source, titled):
     """Publisher, title and date: when it was published or, with no recorded date, when we checked it.
 
-    A title that is only a record key gives way to another recorded title for the address, or to the address.
+    A title that is only a record key gives way to another recorded title for the address, or to what the address holds.
     """
+    checked_on = source.get('captured_on')
     if SOURCE_KEY.fullmatch(_source_title(source)):
         source = titled.get(source.get('url'), source)
-    title = _display_title(_source_title(source))
+    title = _display_title(_spaced(_source_title(source)))
     if SOURCE_KEY.fullmatch(title):
-        title = re.sub(r'^https://(?:www\.)?|/[0-9a-f]{40}(?=/)|/$', '', str(source.get('url')))
-    publisher = PUBLISHER_NOTE.sub('', str(source.get('publisher') or ''))
+        title = _untitled_name(str(source.get('url')))
+    publisher = PUBLISHER_NOTE.sub('', _spaced(str(source.get('publisher') or '')))
     if re.search(r'\barXiv\b', publisher):
         publisher = 'arXiv'
     known = COMPANY_SUFFIX.sub('', publisher)
     named = not known or re.search(r'(?<!\w)' + re.escape(known) + r'(?!\w)', title, re.IGNORECASE)
     return (('' if named else publisher + ': ') + sp.truncate(title, 100).replace(' --…', '…')
             + (f' ({_date(source["published_on"])})' if source.get('published_on')
-               else f' (checked {_date(source["captured_on"])})' if source.get('captured_on') else ''))
+               else f' (checked {_date(checked_on)})' if checked_on else ''))
 
 
 def _source_names(context, ids):
@@ -868,7 +922,10 @@ def _citations(ids, names, *, disclosure_return=False):
     groups, named = {}, {}
     for cid in ids:
         address, name, more = names.get(cid, (cid, cid, 0))
-        groups.setdefault(named.setdefault(address, CHECKED_ON.sub('', name)), []).append((cid, name, more))
+        shared = CHECKED_ON.sub('', name)
+        # One script file holds several of a site's pages, so its address does not name the page.
+        source = shared if address.endswith('.js') else named.setdefault(address, shared)
+        groups.setdefault(source, []).append((cid, name, more))
     number, sources = 0, []
     for cited in groups.values():
         links = []
@@ -2012,6 +2069,9 @@ def _search_line(text):
     if not line.endswith('…'):
         return line
     line = HANGING_WORDS.sub('', line.removesuffix('…'))
+    if re.search(r' (?:not|no|only|state|versus)$', line):
+        # The words that complete this clause are gone, so the line ends before it.
+        line = HANGING_WORDS.sub('', re.sub(r'(?:[,;]| and )(?:(?![,;]| and ).)*$', '', line)).rstrip(' ,;:–-')
     return line if line.endswith('.') else line + '…'
 
 
@@ -2031,8 +2091,6 @@ def _finding_statement(assertion):
 
 # A name that leaves the finding fewer characters than this gives way to it.
 FINDING_ROOM = 80
-# Words that two stored findings run together. The findings keep their recorded text.
-RUN_TOGETHER = {'andoffers': 'and offers', 'describes150': 'describes 150'}
 
 
 def _record_description(context, entity):
@@ -2054,8 +2112,7 @@ def _record_description(context, entity):
             # On another record, "Translated recruited for…" hides that Translated is a company.
             company = '' if approved[0].get('subject_id') == entity['id'] else 'The company '
             statement = company + statement.replace(' recruited for ', ' recruited people for ', 1)
-    for joined, words in RUN_TOGETHER.items():
-        statement = statement.replace(joined, words)
+    statement = _spaced(statement)
     arxiv = entity.get('identifiers', {}).get('arxiv') if entity['name'] == entity['id'] else None
     name = f'arXiv {arxiv}' if arxiv else _display_title(entity['name'])
 
@@ -2066,6 +2123,9 @@ def _record_description(context, entity):
             return f'{kind.capitalize()} record {state}: {name}'
         return statement if re.match(re.escape(name) + r'(?!\w)', statement, re.I) else f'{name}: {statement}'
 
+    if statement and re.search(r' @ \S*[0-9a-f]{4}', name):
+        # The page title gives the revision code; here it would only push the finding back.
+        return _search_line('This version: ' + statement)
     full = line(name)
     if len(full) <= sp.DESCRIPTION_LIMIT:
         return _search_line(full)

@@ -100,6 +100,18 @@ process.stdout.write(vm.runInContext("JSON.stringify(Object.fromEntries(rows.map
         for rid in ("turing.work.machine-learning", "rws_trainai.work.polaris-asr", "invisible.work.full-stack-trainer"):
             self.assertIn(html.escape(self.routes[rid]["availability_note"]), rendered)
         self.assertEqual(self.work, before)
+        # Only a listing re-read on 25 December has shortened source notes. Every other listing keeps its own dates and fields.
+        terms = lambda rid: rendered.split(f'data-work-route="{rid}"', 1)[1].split("<details", 1)[1].split("</details>", 1)[0]
+        for rid, recorded in (("invisible.work.meridial-network", "12 Oct 2026"), ("appen.work.sage-media", "12 Oct 2026"),
+                              ("g2i.work.senior-swe-training-7c54f48a", "22 Nov 2026")):
+            with self.subTest(listing=rid):
+                self.assertFalse(sp.reread_listing(self.routes[rid]))
+                self.assertIn("Terms recorded · " + recorded, terms(rid))
+                self.assertNotIn("Source for all terms", terms(rid))
+                self.assertRegex(terms(rid), r"ource for application destination, pay, location, requirements")
+        self.assertTrue(sp.reread_listing(self.routes["appen.work.crowdgen"]))
+        self.assertIn("Recorded 25 Dec 2026 · Source for all terms", terms("appen.work.crowdgen"))
+        self.assertNotIn("Terms recorded", terms("appen.work.crowdgen"))
 
 
 if __name__ == "__main__":

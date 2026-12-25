@@ -940,7 +940,8 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
             text, name = described[row['id']], rp._display_title(row['name'])
             # At this length the page head and the structured data carry the same words.
             self.assertEqual(rp.sp.truncate(text), text)
-            self.assertNotRegex(text, r'(?: (?:a|an|and|for|in|of|or|the|to|with)|[ ,;:(–-])…$')
+            self.assertNotRegex(text, r'(?: (?:a|an|and|for|in|no|not|of|only|or|state|the|to|versus|with)|[ ,;:(–-])…$')
+            self.assertNotRegex(text, r' @ \S*[0-9a-f]{4}')
             title = re.split(r': |\? | \(', name)[0].removeprefix('paper.arxiv.')
             approved = rp._assertions(live, row)
             if not approved:

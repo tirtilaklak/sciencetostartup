@@ -1799,7 +1799,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "Each role sets its own terms. One US role is open in 39 states to people who can work in the US. It needs a compatible phone and a head strap. You buy the strap; micro1 pays $20 toward it after 20 hours of work.",
+      "availability_note": "Each role sets its own terms. One US role is open in 39 states to people who can work in the US. It needs a compatible phone and a head strap. After 20 hours of work, micro1 pays $20 as a signing bonus and head strap reimbursement.",
       "last_link_check": {
         "date": "2026-10-28",
         "result": "reachable",
@@ -16668,7 +16668,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills. The listed expert roles are blocked in Kenya, Myanmar, Nigeria, Tanzania, and Venezuela.",
+      "availability_note": "CrowdGen’s address now leads to Appen Experts. Pay depends on location and skills.",
       "entry_point_reviewed_on": "2026-10-14",
       "entry_point_research": {
         "company_id": "appen",
@@ -16988,7 +16988,7 @@
           "source_ids": [
             "appen.work.crowdgen.page-2026-12-25"
           ],
-          "note": "Remote. Appen says pay depends on location. Its site blocks the listed expert roles in Kenya, Myanmar, Nigeria, Tanzania, and Venezuela."
+          "note": "Remote. Appen says pay depends on location."
         },
         "requirements": {
           "state": "sourced",
@@ -36908,7 +36908,7 @@
           "retrieval_status": "content_reviewed"
         }
       ],
-      "availability_note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting.",
+      "availability_note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.",
       "listed_on_current_company_board": false,
       "form_available": false,
       "application_submitted": false,
@@ -36923,7 +36923,7 @@
         "checked_on": "2026-12-25",
         "date": "2026-12-25",
         "result": "not_found",
-        "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting.",
+        "note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting.",
         "retrieval_reason": "http_not_found"
       },
       "pay_context": "The employer also offers equity and a bonus. Individual bonus amounts and eligibility are unspecified.",
@@ -37326,7 +37326,7 @@
             "afterquery.work.data-acquisition-lead.employer-board-2026-12-25",
             "afterquery.work.data-acquisition-lead.careers-2026-12-25"
           ],
-          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting."
+          "note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting."
         }
       },
       "field_reviews": {
@@ -37338,7 +37338,7 @@
             "afterquery.work.data-acquisition-lead.employer-board-2026-12-25",
             "afterquery.work.data-acquisition-lead.careers-2026-12-25"
           ],
-          "note": "The posting and application pages are gone. Neither AfterQuery’s careers page nor its job board listed this role. The earlier pay and requirements describe the past posting."
+          "note": "The posting and application returned 404. Neither AfterQuery’s careers page nor its job board listed this role ID. The earlier pay and requirements describe the past posting."
         },
         "pay": {
           "state": "sourced",

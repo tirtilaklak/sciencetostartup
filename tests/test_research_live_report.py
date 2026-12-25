@@ -270,6 +270,19 @@ class LiveReportTests(unittest.TestCase):
             ({'publisher': 'Example', 'title': 'atlas-paper-v2', 'url': 'https://example.org/atlas'}, 'Atlas House: The Atlas (1 Feb 2026)'),
             ({'publisher': 'Example', 'title': 'atlas-paper-v2', 'url': f'https://www.example.org/{sha}/README.md'}, 'example.org/README.md'),
             ({'publisher': 'Example', 'title': 'word ' * 40}, 'Example: ' + ' '.join(['word'] * 19) + '…'),
+            # A page recorded under a key alone goes by its name in the report, or by what the file is.
+            ({'publisher': 'Elorian', 'title': 'elorian-sciencevision', 'url': 'https://elorian.ai/blog/sciencevision'}, 'Elorian: ScienceVision post'),
+            ({'publisher': 'Scale AI', 'title': 'scale-hss-card', 'url': f'https://huggingface.co/datasets/ScaleAI/HSS/resolve/{sha}/README.md'},
+             'Scale AI: HSS dataset card'),
+            ({'publisher': 'Quesma', 'title': 'quesma-repo', 'url': 'https://api.github.com/repos/QuesmaOrg/CompileBench/readme'}, 'Quesma: CompileBench README'),
+            ({'publisher': 'Quesma', 'title': 'quesma-terms', 'url': 'https://api.github.com/repos/QuesmaOrg/CompileBench/contents/LICENSE'}, 'Quesma: CompileBench LICENSE'),
+            ({'publisher': 'Harvey', 'title': 'harvey-doc', 'url': 'https://github.com/harveyai/labs/blob/main/docs/eval.md'}, 'Harvey: labs docs/eval.md'),
+            ({'publisher': 'Atlas authors', 'title': 'atlas-paper-v1', 'url': 'https://arxiv.org/pdf/2504.02605v1'}, 'Atlas authors: arXiv paper 2504.02605v1'),
+            ({'publisher': 'Nexdata (catalog publisher; creator not established)', 'title': 'product2145-page',
+              'url': 'https://www.nexdata.ai/datasets/embodied-ai/2145'}, 'Nexdata: product 2145'),
+            # The stored record runs these words together.
+            ({'publisher': 'Ada Li; International Journal of Translation22(1), Jan–Jun2010', 'title': 'Corpus Annotation'},
+             'Ada Li; International Journal of Translation 22(1), Jan–Jun 2010: Corpus Annotation'),
             ({'title': 'Untracked page'}, 'Untracked page'),
         )
         titled = {'https://example.org/atlas': {'publisher': 'Atlas House', 'title': 'The Atlas', 'published_on': '2026-02-01'}}
@@ -287,6 +300,10 @@ class LiveReportTests(unittest.TestCase):
         self.assertEqual(rp._citations(['a.1', 'b.1'], names),
                          f'<a href="{url["a.1"]}">Mercor: APEX</a> · <a href="{url["b.1"]}">Prolific Pricing</a>')
         self.assertEqual(rp._citations(['gone'], names), f'<a href="{url["gone"]}">gone</a>')
+        # One script file holds several of a site's pages, so each page keeps its own name.
+        script = {'a.1': ('https://example.org/app.js', 'Security page', 0), 'a.2': ('https://example.org/app.js', 'Careers page', 0)}
+        self.assertEqual(rp._citations(['a.1', 'a.2'], script),
+                         f'<a href="{url["a.1"]}">Security page</a> · <a href="{url["a.2"]}">Careers page</a>')
         # A page checked on two days is still one source, and each link keeps its own day.
         names = {'a.1': ('u1', 'APEX (checked 9 Nov 2026)', 0), 'a.2': ('u1', 'APEX (checked 12 Nov 2026)', 0)}
         self.assertEqual(rp._citations(['a.1', 'a.2'], names),
@@ -323,7 +340,8 @@ class LiveReportTests(unittest.TestCase):
         if self.context['report']['release_id'] == 'research-2026-11-12.1':
             self.assertEqual({key: value.endswith(unset) for key, value in noted.items()}, {
                 ('weekly-developments', 0): True, ('executive-assessment', 0): False,
-                ('methods-and-appendices', 12): True, ('methods-and-appendices', 14): False})
+                ('methods-and-appendices', 12): True, ('methods-and-appendices', 14): False,
+                ('methods-and-appendices', 19): False})
 
     def test_dated_note_reads_the_release_record(self):
         paragraph = {'kind': 'method', 'text': 'Edition status: archive not_published, DOI null. Later editions target Monday 09:00.'}

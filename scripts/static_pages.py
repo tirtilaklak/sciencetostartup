@@ -1411,30 +1411,10 @@ WORK_SOURCE_PURPOSES = {
 }
 
 
-# Recorded notes about fetching a page, as company profiles word them. The Work page and the data keep the originals.
-RETRIEVAL_TITLE = "Public source retrieval for editorial calibration"
-PROFILE_CHECK_NOTES = {"Retrieval receipt only; it does not refresh any fact review date.": ""}
-OWN_FAILURE = "environment_proxy_failure"
-RECHECK_NOTE = re.compile(r" destination recheck \d{4}-\d{2}-\d{2}$")
-
-
-def source_title(source, directory):
-    title = clean(source.get("title"))
-    return title if directory else RECHECK_NOTE.sub("", title)
-
-
-def check_note(note, directory):
-    note = clean(note)
-    return note if directory else PROFILE_CHECK_NOTES.get(note, note)
-
-
-def check_outcome(check, directory):
-    """The fetch code and result of a check. A profile gives a code only for a page that failed to open."""
-    code, result = check.get("http_status"), readable(check.get("result"))
-    if not directory:
-        if code == 200: code = None
-        if check.get("result") == "unreadable_shell": result = "Page text did not load"
-    return f"HTTP {code}" if code else "", result
+def reread_listing(route):
+    """Whether the listing was read again on 25 December 2026. Only these listings have shortened source notes."""
+    history = (route.get("editorial_review") or {}).get("correction_history") or []
+    return any(clean(entry.get("id")).endswith(".source-review-2026-12-25") for entry in history)
 
 
 def work_action_name(label, route, employer):
@@ -1483,13 +1463,13 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
         grouped.setdefault(url, [])
     lines = []
     compact_profile = not detailed and not directory
-    # When one source now supports every field, the directory does not list what each older source once supported.
-    reread = directory and any(len(names) == len(WORK_FIELD_LABELS) for names in fields.values())
+    # When one source of a re-read listing supports every field, its line says so once.
+    covered = {sid for sid, names in fields.items() if len(names) == len(WORK_FIELD_LABELS)} if reread_listing(route) else set()
+    # The directory then leaves out what each older source once supported. The company's own record keeps it.
+    reread = directory and bool(covered)
     for url, sources in grouped.items():
         first = sources[0] if sources else {}
-        # A profile names the page, not our own failed connection to it.
-        named = first if directory else next((source for source in sources if source.get("purpose") != OWN_FAILURE), first)
-        label = secondary.get(url) or source_title(named, directory) or clean(named.get("publisher")) or ("Application checked" if url in applications else "Source")
+        label = secondary.get(url) or clean(first.get("title") or first.get("publisher")) or ("Application checked" if url in applications else "Source")
         if primary_action_url and first.get("purpose") == "terms" and url not in secondary and route.get("role"):
             # The surrounding card already identifies the role.
             label = label.removesuffix(" · " + clean(route["role"])) or label
@@ -1510,21 +1490,18 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 status = LINK_STATES[link_check["status"]].removeprefix("page ").capitalize()
                 observations.append(f'<small>{escape(status)} {escape(format_date(checked))}</small>')
         # A later full reading of the same page replaces its older checks in the directory. The company's own record keeps them all.
-        full_reading = max((source.get("accessed_on") or "" for source in sources if reread and len(fields.get(source.get("id"), ())) == len(WORK_FIELD_LABELS)), default="")
+        full_reading = max((source.get("accessed_on") or "" for source in sources if reread and source.get("id") in covered), default="")
         for index, source in enumerate(sources):
             sid = source.get("id")
             if source.get("accessed_on") and source["accessed_on"] < full_reading: continue
             published = next((source[k] for k in ("published_on", "source_publication_date", "published_at") if source.get(k) and source[k] != "undated"), None)
             published = published or (research.sources.get(sid) or {}).get("published_on")
-            title = source_title(source, directory)
+            title = clean(source.get("title"))
             recorded = format_date(source.get("accessed_on"))
             short_title = re.sub(r"([A-Z][a-z]{2})[a-z]+(?= \d{4}$)", r"\1", title)
             check_title = bool(recorded) and short_title == "Official listing checked " + recorded
-            # A retrieval record only dates the check; its title and publisher do not describe the page.
-            retrieval = not directory and title == RETRIEVAL_TITLE
-            details = [title] if index and not retrieval and (detailed or directory and not source.get("purpose") and not check_title and title != label) else []
-            if detailed and not retrieval and source.get("publisher"):
-                details.append(employer if source["publisher"] == route.get("company_id") else clean(source["publisher"]))
+            details = [title] if index and (detailed or directory and not source.get("purpose") and not check_title and title != label) else []
+            if detailed and source.get("publisher"): details.append(clean(source["publisher"]))
             if published and published != "undated": details.append("Published " + format_date(published))
             purpose = source.get("purpose")
             if not index and url == route.get("url"):
@@ -1541,9 +1518,7 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 verb = "URL checked" if any(r.get("scope") == "retrieval" for r in entry_receipts) else "Recorded"
                 if not detailed and index and check_title: verb = "Listing checked"
                 details.append(verb + " " + recorded)
-            # One source for every field needs no list here. The company's own record names each field.
-            covers_all = reread and len(fields.get(sid, ())) == len(WORK_FIELD_LABELS)
-            if covers_all: details.append("Source for all terms")
+            if sid in covered: details.append("Source for all terms")
             elif sid in fields: details.append(("Terms fields reviewed: " if terms_review else "Source for ") + ", ".join(fields[sid]))
             if sid in earlier_fields: details.append("Earlier source" if reread else "Earlier source for " + ", ".join(dict.fromkeys(earlier_fields[sid])))
             for check in entry_receipts:
@@ -1551,18 +1526,14 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
                 scope = check.get("scope")
                 # The source date and exact fields already describe this same terms review.
                 # For a listing re-read in full, the directory gives the fields and date of each approved review once.
-                repeated_scope = reviewed == source.get("accessed_on") and (
-                    terms_review and scope == "field_review"
-                    or reread and check.get("approved") and (sid in fields or sid in earlier_fields))
-                code, result = check_outcome(check, directory)
+                read_in_full = check.get("approved") and (sid in covered or reread and (sid in fields or sid in earlier_fields))
+                repeated_scope = reviewed == source.get("accessed_on") and (terms_review and scope == "field_review" or read_in_full)
                 summary = ["" if repeated_scope else WORK_SOURCE_PURPOSES.get(scope) or readable(scope),
                            format_date(reviewed) if reviewed and reviewed != source.get("accessed_on") else "",
-                           "" if reread and repeated_scope else code, result if check.get("result") != "readable" else "",
-                           check_note(check.get("note") or check.get("limits"), directory) if detailed else ""]
+                           f'HTTP {check["http_status"]}' if check.get("http_status") and not (read_in_full and repeated_scope) else "",
+                           readable(check.get("result")) if check.get("result") != "readable" else "",
+                           clean(check.get("note") or check.get("limits")) if detailed else ""]
                 details.extend(p for p in summary if p and not any(d.startswith(p) for d in details if d))
-            if not directory and purpose == OWN_FAILURE:
-                # The check says nothing about the page, so a profile gives no code or result.
-                details = ["Our connection failed " + recorded]
             if details:
                 # Compact cards keep the sources and dates. The detailed record
                 # also includes machine-readable IDs for each field review.
@@ -1587,8 +1558,9 @@ def work_source_lines(research, route, employer, detailed, primary_action_url=No
         for check in applications.get(url, []):
             if not detailed and check.get("result") == "readable" and sources:
                 continue
-            observation = " · ".join(p for p in (format_date(check.get("date") or check.get("checked_on")), *check_outcome(check, directory),
-                                                   check_note(check.get("note"), directory) if detailed else "") if p)
+            observation = " · ".join(p for p in (format_date(check.get("date") or check.get("checked_on")),
+                                                   f'HTTP {check["http_status"]}' if check.get("http_status") else "",
+                                                   readable(check.get("result")), clean(check.get("note")) if detailed else "") if p)
             observations.append(f'<small>Application check · {escape(observation)}</small>')
         if record_quote_html and not quote_source and url == quote_url:
             observations.append(record_quote_html)
@@ -1607,7 +1579,7 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
     if more_requirements:
         parts.append('<ul aria-label="Additional requirements">' + ''.join(f'<li>{escape(term)}' for term in more_requirements) + '</ul>')
     if detailed and route.get("summary"): parts.append('<p>' + escape(clean(route["summary"])))
-    availability_note = check_note(route.get("availability_note"), directory)
+    availability_note = clean(route.get("availability_note"))
     if not detailed:
         availability_note = {
             "Listed on the employer’s board. Selection and application acceptance are decided by the employer.": "",
@@ -1623,6 +1595,8 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
     if pay_note and not repeats_salary_unit and pay_note != work_pay_qualification(route) and pay_note not in availability_note:
         parts.append(f'<p>{escape(pay_note)}')
     reviews = {}
+    # In the directory, one date covers every term of a re-read listing. The company's own record keeps each date.
+    reread_on = str((work_approved_terms_receipt(route) or {}).get("checked_on") or "") if directory and reread_listing(route) else ""
     source_dates = {source.get("id"): source.get("accessed_on") for source in route.get("sources") or [] if is_web_url(source.get("url"))}
     for field, review in (route.get("field_reviews") or {}).items():
         if field not in WORK_FIELD_LABELS or review.get("state") not in WORK_FIELD_STATES: continue
@@ -1636,21 +1610,19 @@ def work_terms_html(research, route, employer, detailed=True, more_requirements=
         if reviewed_on:
             date_label = "Reviewed " + format_date(reviewed_on)
             if not detailed and state == "sourced": text = date_label
-            # The directory card already gives the date of a full terms check.
-            elif not (directory and reviewed_on == (work_approved_terms_receipt(route) or {}).get("checked_on")): text = date_label + " · " + text
+            elif reviewed_on != reread_on: text = date_label + " · " + text
         note = clean(review.get("note"))
         if detailed and note and note not in (availability_note, pay_note) and state != "conflicting":
             text += ". " + note
         reviews.setdefault(text, []).append(label.lower())
     if reviews:
         parts.append('<ul>' + "".join(f'<li>{escape(f"{text} ({join_words(labels)})")}' for text, labels in reviews.items()) + '</ul>')
-    # A later full check replaces the first recording date in the directory. The company record keeps both.
-    rechecked = directory and str((work_approved_terms_receipt(route) or {}).get("checked_on") or "") > str(route.get("as_of"))
-    if route.get("as_of") and (detailed or route["as_of"] != "undated") and not rechecked:
+    if route.get("as_of") and (detailed or route["as_of"] != "undated") and not reread_on > str(route["as_of"]):
         parts.append('<p>Terms recorded · ' + escape(format_date(route["as_of"]) if route["as_of"] != "undated" else "date not stated"))
     parts.append(work_source_lines(research, route, employer, detailed, primary_action_url, directory=directory))
     disposition = (route.get("editorial_review") or {}).get("disposition") or {}
-    if detailed and disposition.get("note") and clean(disposition["note"]) != availability_note: parts.append('<p>' + escape(clean(disposition["note"])))
+    closing_note = clean(disposition.get("note"))
+    if detailed and closing_note and not (closing_note == availability_note and reread_listing(route)): parts.append('<p>' + escape(closing_note))
     parts.append('</details>')
     return "".join(parts)
 

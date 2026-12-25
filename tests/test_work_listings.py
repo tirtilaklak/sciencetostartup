@@ -64,6 +64,7 @@ assert.deepEqual(pay('monthly').sort(),routes.filter(r=>r.pay_terms.unit==='mont
 assert.deepEqual(pay('yearly').sort(),routes.filter(r=>r.pay_terms.unit==='year').map(r=>r.id).sort());
 for(const v of ['task','hourly','monthly','yearly'])assert.ok(pay(v).length>0,'fixture lost '+v+' pay');
 assert.equal(pay('numeric').length+pay('undisclosed').length,routes.length);
+assert.deepEqual(pay('numeric').sort(),routes.filter(r=>r.numeric_pay||r.pay_indicator).map(r=>r.id).sort());
 // Arrangements can overlap when a source supports more than one; unknown stays distinct.
 const where=v=>{run(`resetWorkFilters();state.workEligibility=${JSON.stringify(v)}`);return ids('filteredWork().map(r=>r.id)');};
 assert.deepEqual([...new Set([...where('remote'),...where('onsite'),...where('varies')])].sort(),routes.map(r=>r.id).sort());

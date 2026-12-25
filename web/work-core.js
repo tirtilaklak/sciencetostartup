@@ -69,7 +69,8 @@ const S2SWork = (() => {
 
   function w4PayMatches(route,value){
     if(!value)return true;
-    if(value==='numeric'||value==='undisclosed')return (value==='numeric')===Boolean(route.numeric_pay);
+    // A program can advertise rates while each of its roles sets its own pay.
+    if(value==='numeric'||value==='undisclosed')return (value==='numeric')===Boolean(route.numeric_pay||route.pay_indicator);
     if(value==='hourly')return Boolean(w4HourlyRange(route));
     if(value==='task')return route.pay_terms?['task','hour_equivalent'].includes(route.pay_terms.unit):W4_TASK_PAY.has(route.pay_basis)||route.pay_basis==='hour_equivalent';
     if(value==='monthly')return route.pay_terms?route.pay_terms.unit==='month':['month_stipend','undisclosed_stipend'].includes(route.pay_basis);
