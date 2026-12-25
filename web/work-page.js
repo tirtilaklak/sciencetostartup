@@ -51,8 +51,10 @@
     if (records.length !== cards.size) throw new Error('Work selection does not match the page');
     let companies;
     // "snorkle" and "Mercor pay" match no listing; find the company they name.
+    // "at scale" does match one, so filters that hide it leave the list empty.
     const namedCompany = query => {
-      if (legacy || !globalThis.S2SSearch) return null;
+      const listed = S2SWork.select(records, S2SWork.normalizeCriteria({ q: query }), route => route.searchText).length;
+      if (listed || legacy || !globalThis.S2SSearch) return null;
       companies ??= [...new Map(records.map(({ company_name: name, company_aliases: aliases }) => [name, S2SSearch.compile({ name, aliases })])).values()];
       return S2SSearch.find(companies, query).company;
     };

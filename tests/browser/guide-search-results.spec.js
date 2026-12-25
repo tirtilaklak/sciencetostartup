@@ -79,4 +79,11 @@ test('a misspelled or spaced name finds the company on Companies and Paid work',
   }
   await page.locator('[data-work-filters] input[name=q]').fill('Mercor');
   await expect(records).toHaveText(/^\d+ matching records?$/);
+  // "at scale" is in a listing that this filter hides. It does not name Scale AI, which has contract work.
+  await page.goto('/work/?q=at+scale');
+  await expect(records).toHaveText(/^[1-9]\d* matching records?$/);
+  await page.goto('/work/?q=at+scale&type=contract');
+  await expect(records).toHaveText('0 matching records');
+  await page.goto('/work/?q=Scale+pay&type=contract');
+  await expect(records).toHaveText(/^[1-9]\d* records? from Scale AI$/);
 });
