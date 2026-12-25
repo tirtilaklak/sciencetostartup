@@ -31,11 +31,11 @@ function siteSearchPages(){
   ['downloads','Download the data','JSON, CSV and SQLite files','downloads csv json sqlite dataset export license reuse'],
   ['venture','The publisher’s proposed AI lab','The publisher’s proposal, separate from the research','venture neolab investor pitch proposal']
  ].map(([id,name,meta,keys,href,aliases=[]])=>({type:'page',id,name,meta,keys:keys.split(' '),aliases:aliases.map(siteSearchAlias),href:href||'#'+id})).concat(
-  (window.SEARCH_INDEX?.researchSearchEntries||[]).map(entry=>({
+  [...(window.SEARCH_INDEX?.researchSearchEntries||[]),...(window.SEARCH_INDEX?.sitePages||[])].map(entry=>({
    type:entry.kind==='company'?'company':'page',id:entry.url,name:entry.title,
    meta:(entry.kind==='paper'?(entry.recordKind==='paper_version'?'Paper version · ':'Paper · '):entry.kind==='company'?'Company profile · ':'')+entry.summary,
    keys:entry.keywords||[],aliases:(entry.aliases||[]).map(siteSearchAlias),
-   href:entry.url.replace(/^\/explore\/(?=#)/,''),recordKind:entry.recordKind,identifiers:siteSearchTools?.identifiers(entry.identifiers)||[]
+   href:entry.url.replace(/^\/explore\/(?=#)/,''),site:entry.kind==='site',recordKind:entry.recordKind,identifiers:siteSearchTools?.identifiers(entry.identifiers)||[]
   }))
  );
 }
@@ -75,6 +75,13 @@ function siteSearchDistance(a,b){const d=[...Array(a.length+1)].map((_,i)=>[i]);
 // Typo tolerance, used only when nothing matches exactly: names and aliases, same first letter,
 // one slip in a short word and two in a long one.
 function siteSearchNear(t,words){if(t.length<3)return words.some(w=>w.startsWith(t));const max=t.length>6?2:1;return words.some(w=>w[0]===t[0]&&[t.length-1,t.length,t.length+1].some(n=>siteSearchDistance(t,w.slice(0,n))<=max));}
+// "Mercor pay" names a company beside everyday words: the company leads, then its listings when the words ask for work.
+function siteSearchNamed(query,entries){
+ const rows=entries.filter(e=>e.type==='company'),found=siteSearchTools?.find?.(rows.map(row=>siteSearchTools.compile({name:row.name,aliases:row.aliases.map(a=>a.name),result:row})),query).company;
+ if(!found)return null;
+ const company=found.entry.row.result;
+ return {label:found.label,hits:entries.filter(e=>e===company||found.work&&company.company&&e.type==='work'&&e.company===company.company).map(e=>[found.close?6:e===company?4:5,e])};
+}
 // siteSearch('outlier') -> [{type:'company',id:'scale_ai',...}, ...]: results in display order, grouped by type.
 function siteSearch(query,opts={}){
  const o=typeof opts==='number'?{limit:opts}:opts||{},tokens=siteSearchWords(query);
@@ -89,15 +96,18 @@ function siteSearch(query,opts={}){
  // One or two letters match names, aliases and context only; descriptions join from three letters.
  const most=key.length<3?4:5;
  let hits=entries.map(e=>{let rank=siteSearchRank(e,tokens,key);if(e.type==='work')return [workMatches.has(e.id)?(rank<0?5:rank):-1,e];if(rank<0&&stems.join(' ')!==key&&siteSearchRank(e,stems,stems.join(' '))>=0)rank=5;return [rank,e];}).filter(([rank,e])=>rank>=0&&(e.type==='work'||rank<=most));
- if(!hits.length)hits=entries.filter(e=>e.type!=='work'&&tokens.every(t=>siteSearchNear(t,e.labelWords))).map(e=>[6,e]);
+ const named=hits.length?null:siteSearchNamed(query,entries);
+ if(!hits.length)hits=[...named?.hits||[],...entries.filter(e=>e.type!=='work'&&!named?.hits.some(hit=>hit[1]===e)&&tokens.every(t=>siteSearchNear(t,e.labelWords))).map(e=>[6,e])];
  // Groups follow their best match. On a tie the default order holds, except that listings lead
  // when only descriptions match (skill words such as "python" are usually a worker's search).
  const groups=Object.keys(SITE_SEARCH_GROUPS).map((type,order)=>{
   const rows=hits.filter(([,e])=>e.type===type).sort(([ra,a],[rb,b])=>ra-rb||(type==='work'?a.order-b.order||w4BestOrder(w4RouteById(a.id),w4RouteById(b.id)):a.name.length-b.name.length||a.name.localeCompare(b.name)));
-  return {type,order,best:rows[0]?.[0],total:rows.length,rows:rows.slice(0,o.limit||SITE_SEARCH_GROUPS[type][1])};
+  // Consulting, Contact and Privacy join the other pages without taking a place from them. Only an exact name moves the group up.
+  const limit=o.limit||SITE_SEARCH_GROUPS[type][1],others=rows.filter(([,e])=>!e.site).slice(0,limit);
+  return {type,order,best:(others.length&&rows[0][0]?others:rows)[0]?.[0],total:rows.length,rows:rows.filter((row,i)=>i<limit||others.includes(row))};
  }).filter(g=>g.total).sort((a,b)=>a.best-b.best||(a.best===5?(b.type==='work')-(a.type==='work'):0)||a.order-b.order);
  return groups.flatMap(g=>g.rows.map(([rank,e])=>{
-  const has=words=>tokens.every(t=>words.some(w=>w.startsWith(t))),alias=e.type==='company'&&!has(e.nameWords)?(e.aliases||[]).find(a=>has(siteSearchWords(a.name))):null;
+  const has=words=>tokens.every(t=>words.some(w=>w.startsWith(t))),alias=e.type==='company'&&!has(e.nameWords)?(e.aliases||[]).find(a=>has(siteSearchWords(a.name))||a.name===named?.label):null;
   return {type:e.type,id:e.id,name:e.name,meta:alias?`Also known as ${alias.name}${alias.note?' ('+alias.note+')':''}`:e.meta,badge:e.badge||'',href:e.href,company:e.company||'',product:e.product||'',rank,group:SITE_SEARCH_GROUPS[e.type][0],total:g.total};
  }));
 }

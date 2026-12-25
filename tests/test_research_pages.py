@@ -641,8 +641,8 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
             return source['publisher'] + ' · ' + dated
 
         def title(source):
-            # Two recorded titles end with the page's own address, which the link already gives.
-            return source['title'].removesuffix(f' ({source["url"]})')
+            # A few recorded titles end with the page's own address, which the link gives, or with a working name.
+            return re.sub(r' \(https?://\S+\)$| — (?:humanus-[a-z]+|official app-bundle article)$', '', source['title'])
 
         companies = [entity for entity in context['graph']['entities'] if rp._new_company(context, entity)]
         self.assertEqual(len(companies), 43)

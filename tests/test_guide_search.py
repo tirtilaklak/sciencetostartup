@@ -61,15 +61,22 @@ class GuideSearchTests(unittest.TestCase):
             self.assertIn(title, (self.rows[href]['name'], self.rows[href]['name'] + sp.SUFFIX), href)
             self.assertEqual(self.rows[href]['summary'], description, href)
 
-    def test_extra_words_name_real_pages_and_stay_out_of_the_explore_search(self):
+    def test_extra_words_name_real_pages(self):
         for href, words in GUIDE_SEARCH_ALIASES.items():
             self.assertLessEqual(set(words), set(self.rows[href]['aliases']), href)
         # The Daily scan answers to "RSS" because its page links the feed.
         self.assertIn('RSS', self.rows['/daily/']['aliases'])
         self.assertIn('type="application/rss+xml"', (ROOT / 'dist/daily/index.html').read_text())
-        explore = self.asset('fullSearch')['researchSearchEntries']
-        self.assertFalse(any('Newsletter' in row.get('aliases', []) for row in explore))
-        self.assertFalse(any(row['url'].startswith(('/consulting/', '/contact/', '/privacy/', '/method/')) for row in explore))
+
+    def test_explore_lists_the_same_publisher_pages_apart_from_its_research_entries(self):
+        explore = self.asset('fullSearch')
+        self.assertEqual({row['url']: (row['title'], row['summary'], row['aliases']) for row in explore['sitePages']},
+                         {href: (row['name'], row['summary'], row['aliases']) for href, row in self.rows.items()
+                          if row['group'] in ('consulting', 'site') and href != '/method/'})
+        self.assertEqual(len(explore['sitePages']), 11)
+        entries = explore['researchSearchEntries']
+        self.assertFalse(any('Newsletter' in row.get('aliases', []) for row in entries))
+        self.assertFalse(any(row['url'].startswith(('/consulting/', '/contact/', '/privacy/', '/method/')) for row in entries))
 
     def test_a_dataset_without_research_lists_no_unpublished_page(self):
         research = sp.Research(self.data, publication_as_of=self.release['publication_as_of'])

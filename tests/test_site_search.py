@@ -80,6 +80,57 @@ assert.equal(run('assignedNative'),'/company/org.lionbridge/','A native company 
         result = run_stub(checks)
         self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_publisher_pages_join_the_results_without_replacing_any(self):
+        checks = r'''
+run('initialize()');
+const page=(title,url,aliases=[])=>({title,url,summary:'Summary',kind:'site',aliases});
+const research=['Software agents','Software repair','Software tests'].map((title,i)=>({title,summary:'Research',url:`/research/${i}/`,kind:'research'}));
+const sitePages=[page('AI implementation','/consulting/',['Consulting']),page('Software','/consulting/software/'),page('Contact','/contact/')];
+run(`window.SEARCH_INDEX={researchSearchEntries:${JSON.stringify(research)},sitePages:${JSON.stringify(sitePages)}};siteSearchEntries=null`);
+const hrefs=q=>plain(run(`siteSearch(${JSON.stringify(q)},{types:['page']})`)).map(row=>row.href);
+assert.equal(hrefs('consulting')[0],'/consulting/');
+assert.equal(hrefs('contact')[0],'/contact/');
+assert.ok(hrefs('contact').includes('#about'),'The About view keeps its place');
+assert.deepEqual(hrefs('software'),['/consulting/software/','/research/2/','/research/0/','/research/1/'],'All three research results stay');
+// Only an exact name puts the pages before the other groups.
+const first=q=>plain(run(`siteSearch(${JSON.stringify(q)})`))[0].type;
+const exactFirst=first('consulting'),partFirst=first('managed');
+run(`window.SEARCH_INDEX.sitePages.push(${JSON.stringify(page('Managed services','/consulting/managed/'))});window.SEARCH_INDEX.researchSearchEntries.push(${JSON.stringify({title:'A long title for managed teams',summary:'Research',url:'/research/3/',kind:'research'})});siteSearchEntries=null`);
+assert.equal(exactFirst,'page');
+assert.equal(first('managed'),partFirst);
+// An index saved before this release has no publisher pages.
+run(`window.SEARCH_INDEX={researchSearchEntries:${JSON.stringify(research)}};siteSearchEntries=null`);
+assert.equal(hrefs('software').length,3);
+'''
+        result = run_stub(checks)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_a_company_named_beside_everyday_words_leads_its_paid_work(self):
+        checks = r'''
+run('initialize()');
+const search=q=>plain(run(`siteSearch(${JSON.stringify(q)})`));
+for(const q of ['Mercor pay','how much does Mercor pay']){
+ const rows=search(q);
+ assert.equal(rows[0].href,'#company/mercor',q);
+ const work=rows.filter(row=>row.type==='work');
+ assert.ok(work.length&&work.every(row=>row.company==='mercor'),q);
+ assert.ok(rows[0].rank<6,'An exact company name is not called a close match');
+}
+const outlier=search('outlier pay')[0];
+assert.equal(outlier.id,'scale_ai');
+assert.ok(outlier.meta.startsWith('Also known as Outlier'));
+// A question that names a company but asks for no work lists the company alone.
+assert.ok(search('is Mercor legit').every(row=>row.type!=='work'));
+assert.equal(search('is Mercor legit')[0].id,'mercor');
+// A misspelled name is still a close match, and other close matches stay.
+const slip=search('snorkle');
+assert.equal(slip[0].id,'snorkel_ai');
+assert.ok(slip.length>1&&slip.every(row=>row.rank===6));
+assert.equal(search('zzqx pay').length,0);
+'''
+        result = run_stub(checks)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_browse_actions_start_with_all_results(self):
         checks = r'''
 run('initialize()');

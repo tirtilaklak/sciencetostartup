@@ -760,8 +760,8 @@ def _cited_documents(context, evidence, assertion=None):
         else:
             dated = ('Published ' + _date(source['published_on']) if source.get('published_on')
                      else 'Checked ' + _date(source.get('captured_on')))
-            # A few recorded titles end with the address the link already carries.
-            title = source.get('title', source_id).removesuffix(f' ({source.get("url")})')
+            # A few recorded titles end with the address the link already carries, or with a working name for the passage.
+            title = SOURCE_PLACE.sub('', source.get('title', source_id))
             document = (source.get('url'), title, f'{source.get("publisher")} · {dated}',
                         _source_recheck_notice(rechecks.get(source_id)))
         documents.setdefault(document, []).append(_source_excerpt(assertion, pin, source) if assertion else '')
@@ -1275,8 +1275,9 @@ def _report(context, edition=False, base=REPORT_PATH):
         return (header + '<div class="r-report-layout r-book-reader">'
                 + _reader_toc(context, section['id'], base, legacy_targets=True)
                 + '<div class="r-report-body">' + body + '</div></div>')
+    status = " · ".join(filter(None, (sp.escape(_status(context)), _next_edition_link(context, 'Next edition date not set'))))
     header = ('<header class="r-editorial-cover">'
-              f'<p class="r-kicker">{sp.escape(_status(context))}</p>'
+              f'<p class="r-kicker">{status}</p>'
               f'<h1>{sp.escape(report["title"])}</h1>'
               '<p class="r-editorial-deck">The report compares AI data suppliers by what buyers pay for.</p>'
               + _reader_shortcuts(chapter_count=len(report['sections']), opening='About this report')

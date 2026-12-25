@@ -368,9 +368,11 @@ class LiveReportTests(unittest.TestCase):
                 self.assertFalse([fold for fold in tree.elements if fold['tag'] == 'details'
                                   and any(node['attrs'].get('id') == 'next-edition' for node in descendants(fold, 'section'))])
         hub = ReaderTree(pages['hub'])
-        kicker = hub.with_class('r-kicker')[0]
-        self.assertTrue(text(kicker).endswith(' · Next edition date not set'))
-        self.assertEqual(ReaderTree.links(kicker), ['#next-edition'])
+        # Both openings link the notice, which comes after the findings or the research index.
+        for tree in (hub, ReaderTree(pages['report'])):
+            kicker = tree.with_class('r-kicker')[0]
+            self.assertTrue(text(kicker).endswith(' · Next edition date not set'))
+            self.assertEqual(ReaderTree.links(kicker), ['#next-edition'])
         ids = [node['attrs']['id'] for node in hub.elements if node['attrs'].get('id') in ('browse', 'next-edition', 'coverage')]
         self.assertEqual(ids, ['browse', 'next-edition', 'coverage'])
         silent = {key: value for key, value in self.context.items() if key != operating.CONTEXT_KEY}

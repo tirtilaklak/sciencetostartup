@@ -575,6 +575,12 @@ def publisher_search_rows(research, reader_pages):
             for group, name, title, summary in found]
 
 
+def explore_site_pages(rows):
+    """The same pages for Explore's own search box. Explore already has an About view, so it keeps that one."""
+    return [{"url": row["href"], "title": row["name"], "summary": row["summary"], "kind": "site", "aliases": row["aliases"]}
+            for row in rows if row["href"] != "/method/"]
+
+
 EDITORIAL_RUNTIME_FIELDS = frozenset({'company_id', 'summary', 'primary_offering',
                                      'capability_tags', 'product_media'})
 
@@ -817,6 +823,7 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
         if entry["url"] in GUIDE_SEARCH_ALIASES:
             row["aliases"] = [*row.get("aliases", []), *GUIDE_SEARCH_ALIASES[entry["url"]]]
         search_rows.append(row)
+    publisher_rows = publisher_search_rows(research, bool(sidecars.get("RESEARCH_SEARCH")))
     search_rows.extend([
         {"id": "company-directory", "name": "Companies",
          "summary": "Browse AI data company profiles by name or business group.",
@@ -831,7 +838,7 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
          "aliases": ["Compare", "Company comparison", "Company comparisons", "Shortlist",
                      "Company shortlist", "Compare AI data companies"],
          "href": "/explore/#compare"},
-        *publisher_search_rows(research, bool(sidecars.get("RESEARCH_SEARCH"))),
+        *publisher_rows,
     ])
     summary["homeSearch"] = write_asset(destination, "search", dict(identity, entries=search_rows, workTitles=work_titles))
     company_map = {company["id"]: company for company in data["companies"]}
@@ -844,7 +851,7 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
         company_search[cid] = " ".join(str(value) for value in values if value).lower()
     summary["fullSearch"] = write_asset(destination, "full-search", dict(identity, data={"dataset_version": data["dataset_version"]}, companySearch=company_search,
                                                                      profileProducts=rooted_assets(current_products), editorialReadouts=copy.deepcopy(data["editorial_readouts"]),
-                                                                     researchSearchEntries=public_search_entries, workTitles=work_titles,
+                                                                     researchSearchEntries=public_search_entries, sitePages=explore_site_pages(publisher_rows), workTitles=work_titles,
                                                                      workSearch={route["id"]: work_search_text(route, company_map) for route in sidecars["WORK_ROUTES"]["routes"]}))
     source_updates = sidecars["SOURCE_UPDATES"]
     app_source_updates = {key: value for key, value in source_updates.items() if key != "source_locations"} if source_updates else None
