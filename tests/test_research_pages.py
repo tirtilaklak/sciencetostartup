@@ -1,8 +1,9 @@
 """Public rendering invariants; synthetic approval receipts stay inside tests."""
+from collections import Counter
 import copy
 import hashlib
 import json
-from html import escape
+from html import escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -510,13 +511,19 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         candidate = copy.deepcopy(next(a for a in self.context['graph']['assertions'] if a['status'] == 'approved'))
         candidate.update(id='fixture.unreviewed-candidate', status='candidate', review_ids=[], object_id=None, value={'type': 'text', 'value': 'FORBIDDEN-CANDIDATE-FINDING'})
         candidate['qualifications'] = ['FORBIDDEN-CANDIDATE-QUALIFICATION']
-        self.context['graph']['assertions'].append(candidate)
+        reviewed = {row[side] for row in self.context['graph']['assertions'] for side in ('subject_id', 'object_id')}
+        unreviewed = next(e for e in self.context['graph']['entities'] if e['kind'] == 'paper_version' and e['id'] not in reviewed)
+        only = {**copy.deepcopy(candidate), 'id': 'fixture.unreviewed-only', 'subject_id': unreviewed['id']}
+        self.context['graph']['assertions'] += [candidate, only]
         next(e for e in self.context['graph']['entities'] if e['id'] == candidate['subject_id'])['assertion_ids'].append(candidate['id'])
+        unreviewed['assertion_ids'].append(only['id'])
         self.context['report']['sections'][0]['paragraphs'].append({
             'kind': 'sourced_fact', 'claim_ids': [candidate['id']], 'text': 'FORBIDDEN-CANDIDATE-PARAGRAPH'})
         self.build()
         for path in self.output.rglob('*.html'):
             self.assertNotIn('FORBIDDEN-CANDIDATE', path.read_text(), str(path))
+        self.assertIn('<meta name="description" content="Paper version record awaiting review, with no approved finding yet: ',
+                      self.page(rp.entity_url(unreviewed)))
         self.assertNotIn('FORBIDDEN-CANDIDATE', str(rp.research_search_entries(self.context)))
         self.assertIn('withheld because its evidence is not approved', self.page(rp.REPORT_PATH))
 
@@ -894,7 +901,79 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
             self.assertEqual(set(entry), keys)
             self.assertIn(entry['url'], paths)
             self.assertLess(len(entry['summary']), 220)
+        # Search results, social cards and structured data describe each live page once, in the same words.
+        described = {}
+        for path in (path for path in paths if not path.startswith('/research/editions/')):
+            html = self.page(path)
+            copies = {unescape(text) for text in re.findall(r'<meta (?:name|property)="(?:og:|twitter:)?description" content="([^"]*)">', html)}
+            data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S).group(1))
+            node = next(node for node in data.get('@graph', [data]) if node['url'] == rp.sp.ORIGIN + path)
+            self.assertEqual(copies, {rp.sp.truncate(node['description'])}, path)
+            described.setdefault(copies.pop(), []).append(path)
+        self.assertEqual({text: shared for text, shared in described.items() if len(shared) > 1}, {})
         self.assertEqual((self.output / 'research.css').read_bytes(), (ROOT / 'web/research.css').read_bytes())
+
+    def test_current_research_descriptions_state_the_first_approved_finding(self):
+        live = self.live()
+        kinds = {kind for _, _, kinds, _ in rp.CATEGORIES for kind in kinds}
+        records = [row for row in live['graph']['entities'] if row.get('kind') in kinds or rp._new_company(live, row)]
+        self.assertEqual(len(records), 739 + 43)
+        described = {row['id']: rp._record_description(live, row) for row in records}
+        self.assertEqual(len(set(described.values())), len(described))
+        for row in records:
+            text, name = described[row['id']], rp._display_title(row['name'])
+            # At this length the page head and the structured data carry the same words.
+            self.assertEqual(rp.sp.truncate(text), text)
+            self.assertNotRegex(text, r'(?: (?:a|an|and|for|in|of|or|the|to|with)|[ ,;:(–-])…$')
+            title = re.split(r': |\? | \(', name)[0].removeprefix('paper.arxiv.')
+            approved = rp._assertions(live, row)
+            if not approved:
+                state = (' record with approved metadata and no approved finding of its own: ' if row['status'] == 'approved'
+                         else ' record awaiting review, with no approved finding yet: ')
+                kept = text.partition(state)[2].removesuffix('…').removeprefix('arXiv ')
+                self.assertTrue(kept and (kept.startswith(title) or title.startswith(kept)), text)
+                continue
+            # A bare relation between two records serves only where no finding has a sentence of its own.
+            finding = next((claim for claim in approved if claim.get('value') or
+                            any(q.startswith('Scoped source statement: ') for q in claim['qualifications'])), approved[0])
+            shown = ' '.join(unescape(re.sub(r'<[^>]+>', '', rp._claim_text(live, finding))).split())
+            shown += '\n' + shown.replace(row['name'] + '.', f'this {row["kind"].split("_")[0]}.')
+            # Only the name may stand before the words of that finding.
+            said = text.removesuffix('…')
+            starts = [0] + [mark.end() for mark in re.finditer(': ', said)]
+            lead = next((start for start in starts if said[start:] in shown), len(said))
+            self.assertLessEqual(lead, len(name) + 2, text)
+            self.assertTrue(text.casefold().startswith(title.casefold()), text)
+        for rid, text in {
+            # The finding already opens with the name.
+            'dataset.openmathinstruct': 'OpenMathInstruct-1 problems come from the GSM8K and MATH training subsets.',
+            # A bare relation is the only finding.
+            'cohort4.workflow.g2i-multiswe-typescript': 'G2i Multi-SWE-bench TypeScript verification workflow: G2i annotated for this workflow.',
+        }.items():
+            self.assertEqual(described[rid], text)
+
+    def test_current_ledger_parts_describe_what_they_hold(self):
+        live, frozen = self.live(), rp._render_context(self.context, rp._correction_records(self.context))
+        with patch.object(rp, '_assertion', return_value=''), patch.object(rp, '_source', return_value=''):
+            current, archived = ([text for _, _, text, *_ in rp._ledger_pages(context, base)] for context, base in (
+                (live, '/research/data/'), (frozen, '/research/editions/2026-11-12/data/')))
+        findings = live['graph']['assertions']
+        names = {'assertion': {row['id']: live['_render_entities'][row['subject_id']]['name'] for row in findings},
+                 'source': {pin['source_id']: live['_render_sources'][pin['source_id']]['publisher'] for row in findings for pin in row['evidence']}}
+        parts = [(kind, part, bucket) for kind in names for part, bucket in enumerate('0123456789abcdef', 1)]
+        for (kind, part, bucket), text in zip(parts, current, strict=True):
+            held = [name for rid, name in names[kind].items() if hashlib.sha256(rid.encode()).hexdigest()[0] == bucket]
+            detail, link = {'assertion': ('findings with their evidence', 'on'),
+                            'source': ('source records with original links and dates', 'from')}[kind]
+            opening = f'{kind.capitalize()} ledger, part {part} of 16: {len(held)} {detail}, {link} '
+            self.assertTrue(text.startswith(opening) and text.endswith(', and others.'), text)
+            self.assertLessEqual(len(text), rp.sp.DESCRIPTION_LIMIT)
+            listed = text.removeprefix(opening).removesuffix(', and others.').split(', ')
+            self.assertEqual(len(listed), 3)
+            self.assertLessEqual(set(listed), set(held))
+        self.assertEqual(Counter(archived), {
+            'Complete assertion records, precise evidence bindings and original review scope for this part of the versioned ledger.': 16,
+            'Source records and retained traceability identifiers for this part of the versioned ledger.': 16})
 
     def test_full_ledger_is_partitioned_once_with_thin_legacy_fragment_hub(self):
         records = self.build()

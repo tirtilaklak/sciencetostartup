@@ -13,6 +13,7 @@ from pathlib import Path
 from datetime import date, datetime, timedelta, timezone
 from email.utils import format_datetime
 import hashlib
+from html import unescape
 from itertools import groupby
 import json
 import re
@@ -644,6 +645,13 @@ def _claim_scope(assertion):
             + ''.join(rows) + '</dl></details>') if rows else ''
 
 
+def _scoped_statement(assertion):
+    prefix = "Scoped source statement: "
+    statements = [item[len(prefix):].strip() for item in assertion.get("qualifications", [])
+                  if isinstance(item, str) and item.startswith(prefix) and item[len(prefix):].strip()]
+    return statements[0] if len(statements) == 1 else ''
+
+
 def _claim_text(context, assertion):
     entities = _entities(context)
     subject = entities.get(assertion.get("subject_id"), {})
@@ -665,11 +673,8 @@ def _claim_text(context, assertion):
             value = 'Yes' if value else 'No'
         return f'{subject_html}{sp.escape(label)}: {sp.escape(value)}'
     if assertion.get("status") in {"approved", "historical"} and assertion.get("object_id"):
-        prefix = "Scoped source statement: "
-        statements = [item[len(prefix):].strip() for item in assertion.get("qualifications", [])
-                      if isinstance(item, str) and item.startswith(prefix) and item[len(prefix):].strip()]
-        if len(statements) == 1:
-            return sp.escape(statements[0])
+        if statement := _scoped_statement(assertion):
+            return sp.escape(statement)
     relation = str(assertion.get("predicate", "relationship")).replace("_", " ")
     object_html = _link(entity_url(obj, context), obj.get("name", "Unknown object")) if obj else "Unknown object"
     return f'{subject_html} {sp.escape(relation)} {object_html}.'
@@ -1483,11 +1488,22 @@ def _ledger_parts(kind, ids, current=None):
         for index, bucket in enumerate(LEDGER_BUCKETS)) + '</ol>'
 
 
+def _ledger_description(kind, part, names):
+    """Tell the parts apart: records are spread by a hash of their IDs, so no range describes one."""
+    held = Counter(name for name in names if len(name) <= 20 and ',' not in name)
+    leading = sorted(held, key=lambda name: (-held[name], name.casefold(), name))[:3]
+    detail, link = (('source records with original links and dates', 'from') if kind == 'source'
+                    else ('findings with their evidence', 'on'))
+    return _search_line(f'{kind.capitalize()} ledger, part {part} of {len(LEDGER_BUCKETS)}: {len(names)} {detail}'
+                        + (f', {link} {", ".join(leading)}, and others' if leading else '') + '.')
+
+
 def _ledger_pages(context, ledger_path='/research/data/'):
     """Thirty-two bounded static documents; no per-record pages or runtime API."""
     assertions, stubs, sources = _ledger_records(context)
     retired = _retired_assertions(context, assertions, stubs)
     rechecks = context.get('_render_source_rechecks', {}) if ledger_path == '/research/data/' else {}
+    entities = _entities(context)
     pages = []
     for kind, ids, label in (("assertion", sorted(assertions.keys() | stubs.keys() | retired), "Assertion"),
                              ("source", sorted(sources), "Source")):
@@ -1507,6 +1523,10 @@ def _ledger_pages(context, ledger_path='/research/data/'):
                               + str(compatibility) + ' earlier public identifiers. ')
             if kind == 'assertion' and (bookmarks := len(retired.intersection(selected))):
                 membership = f'{len(selected) - bookmarks} records and {sp.plural(bookmarks, "earlier bookmark")}. '
+            if ledger_path == '/research/data/':
+                description = _ledger_description(kind, index + 1, (
+                    [sources[sid]['publisher'] for sid in selected if not sources[sid].get('_withheld')] if kind == 'source' else
+                    [entities[assertions[aid]['subject_id']]['name'] for aid in selected if aid in assertions]))
             body = ('<header class="r-page-head"><p class="r-kicker">' + _status(context) + '</p><h1>'
                     + title + '</h1><p class="r-lede">' + membership +
                     'Read source bindings and review scope, use find in page, or print this complete part.</p>'
@@ -1971,6 +1991,62 @@ def _index(context, category):
                'A workflow must identify its inputs, work stages, output artifact, qualifications, and version-specific source evidence. '
                'Separate source verification and adversarial review precede approval.</p>'
                + _link(REPORT_PATH, 'Read the evidence standard →', 'r-text-link') + '</section>'))
+
+
+# Small words that leave a shortened line hanging.
+HANGING_WORDS = re.compile(
+    r'(?:[ ,;:–-]+(?:(?:and|but|or) not?|a|an|and|are|as|at|between|but|by|each|for|from|if|in|including|into|is|it|its'
+    r'|of|on|or|over|per|rather|than|that|the|their|they|this|to|under|using|via|was|were|when|where|which|while|whose|with))+$', re.I)
+
+
+def _search_line(text):
+    """One line for search results, cut at a word that can end it."""
+    line = sp.truncate(text)
+    if not line.endswith('…'):
+        return line
+    line = HANGING_WORDS.sub('', line.removesuffix('…'))
+    return line if line.endswith('.') else line + '…'
+
+
+def _short_name(name):
+    """A long title without its subtitle, keeping a version label such as (2304.12244v3)."""
+    title, mark, version = name.rpartition(' (') if name.endswith(')') else (name, '', '')
+    return re.split(r': |(?<=\?) ', title)[0] + mark + (version.split(';')[0].rstrip(')') + ')' if mark else '')
+
+
+def _finding_statement(assertion):
+    """A finding's own sentence, or '' when it only relates two records."""
+    if structured := _structured_claim_value(assertion):
+        return structured['statement']
+    value = assertion.get('value') or {}
+    return value['value'] if value.get('type') == 'text' else _scoped_statement(assertion)
+
+
+def _record_description(context, entity):
+    """The record's name with its first approved finding; a record without one says so.
+
+    The first finding with a statement wins, because a bare relation such as
+    "A documents B." says little in a search result.
+    """
+    kind = entity['kind'].removesuffix('_work').removesuffix('_family').replace('_', ' ')
+    approved = _assertions(context, entity)
+    statement = next(filter(None, map(_finding_statement, approved)), '')
+    if approved and not statement:
+        statement = unescape(re.sub(r'<[^>]+>', '', _claim_text(context, approved[0])))
+        if statement.endswith(f' {entity["name"]}.'):
+            statement = statement.removesuffix(entity['name'] + '.') + f'this {kind}.'
+    arxiv = entity.get('identifiers', {}).get('arxiv') if entity['name'] == entity['id'] else None
+    name = f'arXiv {arxiv}' if arxiv else _display_title(entity['name'])
+
+    def line(name):
+        if not statement:
+            state = {'approved': 'with approved metadata and no approved finding of its own',
+                     'candidate': 'awaiting review, with no approved finding yet'}.get(entity.get('status'), 'with no approved finding')
+            return f'{kind.capitalize()} record {state}: {name}'
+        return statement if re.match(re.escape(name) + r'(?!\w)', statement, re.I) else f'{name}: {statement}'
+
+    full = line(name)
+    return _search_line(full if len(full) <= sp.DESCRIPTION_LIMIT else line(_short_name(name)))
 
 
 def _company_highlight(context, entity, approved, sources):
@@ -2462,11 +2538,11 @@ def write_research_pages(output, context):
         pages.append(("/research/" + slug + "/", label, description, _index(context, category), "CollectionPage", None))
         for entity in sorted(context["graph"]["entities"], key=lambda row: row["id"]):
             if entity.get("kind") in kinds:
-                pages.append((entity_url(entity, context), entity["name"], _label(entity) + ". Evidence, source metadata, review status, and limitations.",
+                pages.append((entity_url(entity, context), entity["name"], _record_description(context, entity),
                               _detail(context, entity), "WebPage", category))
     for entity in sorted(context["graph"]["entities"], key=lambda row: row["id"]):
         if _new_company(context, entity):
-            pages.append((entity_url(entity, context), entity["name"], "Approved public research evidence and its qualifications.", _detail(context, entity), "WebPage", None))
+            pages.append((entity_url(entity, context), entity["name"], _record_description(context, entity), _detail(context, entity), "WebPage", None))
     records = []
     for path, title, description, body, page_type, parent in pages:
         target = output / path.lstrip('/') / 'index.html'
