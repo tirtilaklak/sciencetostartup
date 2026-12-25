@@ -1107,7 +1107,9 @@ class StaticPageTests(unittest.TestCase):
             if paid: self.assertEqual(lead, "Pay and availability may have changed. Check the current terms on the company’s website.", cid)
             else: self.assertEqual(lead, "No confirmed paid listing. Career pages and past records appear below.", cid)
         self.assertIn("No confirmed paid listing.", self.pages["quesma"])
-        self.assertIn("Pay not listed. Where:", self.pages["turing"] + self.pages["prolific"])
+        unlisted = {r["company_id"] for r in self.routes if sp.work_primary(r) and sp.work_pay(r) == "Pay not listed"}
+        self.assertTrue(unlisted)
+        for cid in unlisted: self.assertIn("Pay not listed. Where:", self.pages[cid], cid)
 
     def test_native_work_keeps_pay_qualifications_quotes_and_action_context(self):
         def cards(text):

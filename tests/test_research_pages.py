@@ -601,7 +601,7 @@ console.log(JSON.stringify({scenarios: scenarios.length, passed: true}));
         self.assertEqual(current.count('>Source record</a>'), len(pins))
         self.assertNotIn('>Source record</a>', archived)
         # The page writer must pass the later checks to the live ledger only.
-        self.assertEqual(current.count('Later AI checks'), 154 + 81)
+        self.assertEqual(current.count('Later AI checks'), 154 + 81 + 44)
         self.assertNotIn('Later AI checks', archived)
 
     def test_approved_subject_creates_only_its_new_company_page_with_receipts(self):
