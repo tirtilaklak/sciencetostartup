@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from daily_scan import (load_editions, render, write_daily_scan, load_daily_context,
+from daily_scan import (load_editions, load_pause, render, write_daily_scan, load_daily_context,
                         load_wikipedia_context, daily_search_entries, daily_search_scope,
                         daily_feed_records, edition_url, item_url)
 from static_pages import ORIGIN, format_date
@@ -323,6 +323,64 @@ class DailyScanTests(unittest.TestCase):
         self.assertEqual(archive["first_date"], "2026-11-16")
         self.assertEqual(archive["latest_date"], "2026-11-18")
         self.assertEqual([row["date"] for row in archive["snapshots"]], ["2026-11-18", "2026-11-16"])
+
+    def test_latest_page_explains_a_pause_until_a_newer_issue_exists(self):
+        notice = ('<p class="scan-pause" role="note">No Daily scan has come out since 18 Nov 2026, and the next date isn’t set. '
+                  'We have paused publishing while we fix the tool that releases new pages.</p>')
+        for day in ("2026-11-16", "2026-11-18"):
+            self.save(edition(day))
+        unpaused = self.output()
+        write_daily_scan(unpaused, self.root)
+        before = {path: path.read_bytes() for path in unpaused.rglob("*") if path.is_file()}
+        self.assertNotIn("scan-pause", (unpaused / "daily/index.html").read_text())
+        pause = self.source / "pause.json"
+        pause.write_text('{"last_issue": "2026-11-18", "recorded_on": "2026-11-20"}')
+        self.assertEqual([row["date"] for row in load_editions(self.root)], ["2026-11-16", "2026-11-18"])
+        write_daily_scan(self.output(), self.root)
+        latest = (unpaused / "daily/index.html").read_text()
+        # The notice follows the heading and comes before the navigation and selections.
+        self.assertIn('</header>' + notice + '<nav class="scan-edition-nav"', latest)
+        self.assertEqual(latest.replace(notice, "").encode(), before[unpaused / "daily/index.html"])
+        changed = {str(path.relative_to(unpaused)) for path, raw in before.items() if path.read_bytes() != raw}
+        self.assertEqual(changed, {"daily/index.html"})
+
+        recorded = pause.read_bytes()
+        self.save(edition("2026-11-23"))
+        write_daily_scan(self.output(), self.root)
+        for path in sorted((unpaused / "daily").rglob("index.html")):
+            self.assertNotIn("scan-pause", path.read_text(), path)
+        self.assertEqual(pause.read_bytes(), recorded)
+
+    def test_pause_record_must_match_an_existing_issue(self):
+        self.save(edition())
+        editions = load_editions(self.root)
+        self.assertIsNone(load_pause(self.root, editions))
+        valid = {"last_issue": "2026-11-16", "recorded_on": "2026-11-16"}
+        (self.source / "pause.json").write_text(json.dumps(valid))
+        self.assertEqual(load_pause(self.root, editions), valid)
+        for change in ({"last_issue": "2026-11-17"}, {"last_issue": "16 Nov 2026"}, {"recorded_on": "2026-11-15"},
+                       {"recorded_on": None}, {"reason": "unsupported"}):
+            with self.subTest(change=change):
+                (self.source / "pause.json").write_text(json.dumps({**valid, **change}))
+                with self.assertRaises(ValueError):
+                    load_daily_context(self.root)
+        # The published record stays valid after its pause ends.
+        load_pause(ROOT, load_editions(ROOT))
+
+    def test_latest_page_and_dated_issue_have_their_own_descriptions(self):
+        self.save(edition())
+        self.save(edition("2026-11-18"))
+        destination = self.output()
+        write_daily_scan(destination, self.root)
+        expected = {
+            "daily/index.html": "Research and company news on AI training, linked to the original sources. The latest Daily scan is dated 18 Nov 2026.",
+            "daily/2026-11-18/index.html": "10 sourced selections for 18 Nov 2026: RLHF, data, evaluation and AI company news. Original source dates and limits retained.",
+        }
+        for name, description in expected.items():
+            page = PageElements((destination / name).read_text())
+            found = [a["content"] for tag, a in page.elements if tag == "meta"
+                     and (a.get("name") or a.get("property")) in ("description", "og:description", "twitter:description")]
+            self.assertEqual(found, [description] * 3, name)
 
     def output(self):
         destination = self.root / "output"

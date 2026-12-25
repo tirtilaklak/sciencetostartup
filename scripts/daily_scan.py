@@ -26,6 +26,7 @@ class DailyContext:
     wikipedia: dict
     wikipedia_bytes: bytes
     edition_bytes: tuple = ()
+    pause: dict | None = None
 
 
 def _day(value):
@@ -121,11 +122,24 @@ def load_wikipedia_context(root=ROOT):
     return context, raw
 
 
+def load_pause(root, editions):
+    """The recorded pause in publishing, or None. A newer issue ends it without an edit to the file."""
+    path = Path(root) / "data/daily-scan/pause.json"
+    if not path.exists():
+        return None
+    pause = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(pause, dict) or set(pause) != {"last_issue", "recorded_on"}:
+        raise ValueError("Daily pause requires last_issue and recorded_on")
+    if _day(pause["last_issue"]) > _day(pause["recorded_on"]) or pause["last_issue"] not in {row["date"] for row in editions}:
+        raise ValueError("Daily pause must name an existing issue and cannot predate it")
+    return pause if pause["last_issue"] == editions[-1]["date"] else None
+
+
 def load_daily_context(root=ROOT):
     sources = tuple(_edition_sources(root))
+    editions = tuple(edition for edition, _ in sources)
     wikipedia, raw = load_wikipedia_context(root)
-    return DailyContext(tuple(edition for edition, _ in sources), wikipedia, raw,
-                        tuple(blob for _, blob in sources))
+    return DailyContext(editions, wikipedia, raw, tuple(blob for _, blob in sources), load_pause(root, editions))
 
 
 def load_editions(root=ROOT):
@@ -291,6 +305,9 @@ def render(edition, editions, canonical, root=ROOT, context=None):
         count = min(RECENT_EDITIONS, len(editions))
         scope = 'the latest ' if count < len(editions) else ''
         search_note = f'Site search covers {scope}{plural(count, "published snapshot")}.'
+    pause = context.pause if context is not None else load_pause(root, editions)
+    notice = (f'<p class="scan-pause" role="note">No Daily scan has come out since {format_date(pause["last_issue"])}, and the next date isn’t set. '
+              'We have paused publishing while we fix the tool that releases new pages.</p>') if latest_page and pause else ''
     current = next(i for i, row in enumerate(editions) if row["date"] == day)
     steps = "".join(
         f'<a class="scan-day-step" href="{_edition_path(editions[target])}" rel="{relation}">'
@@ -315,7 +332,7 @@ def render(edition, editions, canonical, root=ROOT, context=None):
     body = (f'<div class="daily-scan" data-edition="{day}"><header class="scan-heading">'
             f'<time class="scan-issue" datetime="{day}">{format_date(day)}</time>'
             '<h1>Daily scan</h1><p class="scan-deck">Research and company news on AI training.</p></header>'
-            f'<nav class="scan-edition-nav" aria-label="Snapshots">{steps}'
+            f'{notice}<nav class="scan-edition-nav" aria-label="Snapshots">{steps}'
             '<nav class="scan-follow" aria-label="Follow Daily scan"><a class="scan-rss" href="/daily/feed.xml">RSS</a></nav>'
             # Keep the links visible on a native history return even when the
             # browser recreates the document and loses its disclosure state.
@@ -339,6 +356,8 @@ def render(edition, editions, canonical, root=ROOT, context=None):
     latest_label = ' · Latest reading list' if latest_page else ''
     title = f'Daily scan: {format_date(day)}{latest_label} · ScienceToStartup'
     description = f'{len(edition["items"])} sourced selections for {format_date(day)}: RLHF, data, evaluation and AI company news. Original source dates and limits retained.'
+    if latest_page:
+        description = f'Research and company news on AI training, linked to the original sources. The latest Daily scan is dated {format_date(day)}.'
     page = document(SimpleNamespace(as_of="", data={}), title, description, canonical, body, current="daily")
     pending = '<script>document.documentElement.setAttribute("data-daily-pending","");addEventListener("error",function(event){if(event.error||event.target.hasAttribute&&event.target.hasAttribute("data-daily-script"))document.documentElement.removeAttribute("data-daily-pending")},true)</script>'
     return page.replace('<head>', '<head>' + pending).replace('</head>', '<link rel="alternate" type="application/rss+xml" title="Daily scan RSS" href="/daily/feed.xml">\n<link rel="alternate" type="application/feed+json" title="Daily scan JSON Feed" href="/daily/feed.json">\n<link rel="stylesheet" href="/daily-scan.css">\n<script src="/daily-scan.js" data-daily-script defer></script>\n</head>')
