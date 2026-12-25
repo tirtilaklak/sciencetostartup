@@ -112,6 +112,42 @@ class ExperiencePresentationTests(unittest.TestCase):
         self.assertNotIn('class="site-footer-meta"', empty)
         self.assertNotIn("2026-11-18", empty)
 
+    def test_every_live_footer_links_linkedin_and_the_daily_feed(self):
+        """Readers can follow the guide from any page. The published editions keep the footer they were released with."""
+        linkedin = next(row["url"] for row in sp.PUBLIC_IDENTITY["external_profiles"] if row["service"] == "LinkedIn")
+        rss = 'aria-label="RSS feed for the Daily scan">RSS</a></nav>'
+        research = sp.Research(self.canonical)
+        original = [sp.ORIGIN + path for path in (
+            "/method/#about", "/method/#downloads", "/research/data/", "/method/#corrections", "/method/#disclosures")]
+
+        def site_map(path):
+            page = sp.document(research, "Title", "Description.", sp.ORIGIN + path, "<h1>Title</h1>")
+            return re.search(r'<nav aria-label="Site map">.*?</nav>', page).group(0)
+
+        for path in ("/contact/", "/company/mercor/", "/research/", "/research/papers/", "/daily/2026-11-12/"):
+            with self.subTest(path=path):
+                nav = site_map(path)
+                self.assertEqual(re.findall(r'href="([^"]+)"', nav), [*original, linkedin, sp.ORIGIN + "/daily/feed.xml"])
+                self.assertIn(f'<a class="ext" href="{linkedin}">LinkedIn</a>', nav)
+                self.assertTrue(nav.endswith(rss), nav)
+        self.assertIn(site_map("/contact/"), sp.render_not_found(research))
+
+        edition = "/research/editions/2026-11-12/"
+        released = re.search(r'<nav aria-label="Site map">.*?</nav>', (ROOT / "dist" / edition.strip("/") / "index.html").read_text()).group(0)
+        # An edition points Research data at its own copy; everything else is the shared footer.
+        self.assertEqual(site_map(edition), released.replace(edition + "data/", "/research/data/"))
+        self.assertEqual(re.findall(r'href="([^"]+)"', site_map(edition)), original)
+
+        # The home page and the app keep their own footer markup.
+        shared = ["/method/#about", "/method/#downloads", "/method/#corrections", "/method/#disclosures"]
+        for filename, label, expected in (
+                ("web/landing.html", "Footer", [*shared, "/contact/", "/privacy/"]),
+                ("web/index.html", "Research and information", [*shared[:2], "/research/data/", *shared[2:]])):
+            with self.subTest(template=filename):
+                nav = re.search(rf'<nav\b[^>]*\baria-label="{label}">.*?</nav>', (ROOT / filename).read_text()).group(0)
+                self.assertEqual(re.findall(r'href="([^"]+)"', nav), [*expected, linkedin, "/daily/feed.xml"])
+                self.assertTrue(nav.endswith(rss), nav)
+
     def test_directory_heading_preserves_full_names_and_recorded_aliases(self):
         company = {**self.canonical["companies"][0], "name": "A deliberately long complete company name", "aliases": ["Recorded contributor brand"]}
         html = sp.render_index(sp.Research(self.canonical), [company], {}, {}, 0, "2026-11-18")

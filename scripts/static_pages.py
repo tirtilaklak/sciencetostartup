@@ -38,6 +38,7 @@ from public_identity import load_identity, publisher_node
 PUBLIC_IDENTITY = load_identity()
 PUBLISHER_NAME = PUBLIC_IDENTITY["publisher"]["name"]
 CORRECTION_EMAIL = "musa@sciencetostartup.com"
+LINKEDIN_PAGE = "https://www.linkedin.com/company/sciencetostartup"
 DESCRIPTION_LIMIT = 155
 # Search results show about 60 characters of a title, so every title stays under 60.
 TITLE_LIMIT = 59
@@ -1094,8 +1095,8 @@ def disclosure_html():
     return escape(DISCLOSURE).replace("overview page", f'<a href="{ORIGIN}/explore/#venture">overview page</a>', 1)
 
 
-def site_footer(research, note=""):
-    """Keep research release context separate from the historical company snapshot."""
+def site_footer(research, note="", *, follow=True):
+    """Keep research release context separate from the historical company snapshot. `follow` adds LinkedIn and RSS."""
     links = (("About", "/method/#about"), ("Historical company data", "/method/#downloads"),
              ("Research data", "/research/data/"),
              ("Corrections", "/method/#corrections"), ("Disclosures", "/method/#disclosures"))
@@ -1106,6 +1107,9 @@ def site_footer(research, note=""):
     parts = []
     if release.get("release_id"):
         parts.append("Research release " + str(release["release_id"]))
+    if follow:
+        nav += external_link(LINKEDIN_PAGE, "LinkedIn")
+        nav += f'<a href="{ORIGIN}/daily/feed.xml" aria-label="RSS feed for the Daily scan">RSS</a>'
     if release.get("evidence_as_of"):
         parts.append("Evidence as of " + format_date(release["evidence_as_of"]))
     if version:
@@ -1173,9 +1177,11 @@ def document(research, title, description, canonical, body, structured=None, cur
                  or path.startswith("/consulting/")
                  or path.startswith("/research/state-of-ai-data-labs/")
                  or bool(re.fullmatch(r"/company/[^/]+/", path)))
-    navigation = FROZEN_EDITION_NAV if path.startswith("/research/editions/") else NAV
+    # The frozen editions keep the header and footer published with them.
+    frozen = path.startswith("/research/editions/")
+    navigation = FROZEN_EDITION_NAV if frozen else NAV
     header = site_header(current, state, browse_fallback=browse_fallback, editorial=editorial, navigation=navigation)
-    return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note) + details_script + search_script + '</body>\n</html>\n'
+    return "".join(head) + "</head>\n<body class=\"static-page\">\n" + header + '<main id="main">\n' + body + "</main>\n" + site_footer(research, note, follow=not frozen) + details_script + search_script + '</body>\n</html>\n'
 
 # ---------------------------------------------------------------------------
 # Company pages

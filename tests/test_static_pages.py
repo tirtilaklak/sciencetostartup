@@ -514,6 +514,8 @@ class StaticPageTests(unittest.TestCase):
             self.assertIn(sp.PUBLISHER_NAME, text, path)
             self.assertIn(f'<a href="{ORIGIN}/method/#disclosures">Disclosures</a>', footer, path)
             self.assertIn(f'<a href="{ORIGIN}/method/#corrections">Corrections</a>', footer, path)
+            self.assertIn('<a class="ext" href="https://www.linkedin.com/company/sciencetostartup">LinkedIn</a>', footer, path)
+            self.assertIn(f'<a href="{ORIGIN}/daily/feed.xml" aria-label="RSS feed for the Daily scan">RSS</a>', footer, path)
         self.assertIn(sp.DISCLOSURE, html.unescape(re.sub(r"<[^>]+>", "", method_about)))
 
     def test_head_tags_make_every_page_share_ready(self):
