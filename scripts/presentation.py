@@ -542,7 +542,7 @@ def company_search_aliases(company_id, aliases=()):
 # Words readers and clients type for pages whose titles use others. Each page covers its words.
 GUIDE_SEARCH_ALIASES = {
     "/daily/": ("Newsletter", "RSS", "RSS feed"),
-    "/consulting/": ("Consulting", "Consulting services", "Consultant", "Services", "Hire",
+    "/consulting/": ("Consulting", "AI consulting", "Consulting services", "Consultant", "Services", "Hire",
                      "AI Acceptance Review", "Pricing", "Fees"),
     "/consulting/product-engineering/": ("Custom software",),
     "/consulting/systems-integration/": ("Systems integration",),
