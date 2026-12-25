@@ -298,7 +298,7 @@ class OperatingStatusTests(unittest.TestCase):
             "We have also paused publishing while we fix the tool that releases new pages."
             "For individual papers and company news, see the Daily scan.")
         self.assertNotIn("details", parsed.tags)
-        self.assertTrue(html.startswith('<section class="r-section r-operating-status" id="next-edition" aria-label="Next edition">'))
+        self.assertTrue(html.startswith('<section class="r-callout r-operating-status" id="next-edition" aria-label="Next edition">'))
         self.assertIn('<time datetime="2026-12-25T09:00:00Z">25 December 2026</time>', html)
         self.assertIn('<a href="/daily/">Daily scan</a>', html)
         self.assertEqual(html, operating.operating_status_notice({

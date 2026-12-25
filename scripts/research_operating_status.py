@@ -264,11 +264,17 @@ def _unscheduled_notice(status):
     reasons = [f"The {_series(OPEN_WORK[code] for code in work)} {'aren’t' if plural else 'isn’t'} finished."] if work else []
     if PAUSED in status.reason_codes:
         reasons.append(f"We have {'also ' if work else ''}paused publishing while we fix the tool that releases new pages.")
-    return (f'<section class="r-section r-operating-status" id="{NOTICE_ID}" aria-label="Next edition">'
+    return (f'<section class="r-callout r-operating-status" id="{NOTICE_ID}" aria-label="Next edition">'
             f'<p>As of <time datetime="{observed_iso}">{observed.day} {_MONTHS[observed.month]} {observed.year}</time>, '
             f'the next edition date isn’t set, and we have missed {editions}: '
             f'{_dates(status.missed_edition_dates, observed.year)}. {" ".join(reasons)}</p>'
             '<p>For individual papers and company news, see the <a href="/daily/">Daily scan</a>.</p></section>')
+
+
+def next_edition_unset(context):
+    """True while the open notice says that the next edition date isn't set."""
+    status = context.get(CONTEXT_KEY)
+    return isinstance(status, OperatingStatus) and status.state == "unscheduled"
 
 
 def operating_status_notice(context):

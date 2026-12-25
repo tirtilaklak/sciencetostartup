@@ -25,7 +25,7 @@ import static_pages as sp
 from research_citations import citation_formats, publication_metadata
 from research_corrections import correction_records as _correction_records
 from research_findings import executive_findings, finding_anchor, field_text, JUDGMENT_FIELDS, WITHHELD, paragraph_supported, WITHHELD_PARAGRAPH
-from research_operating_status import with_operating_status, operating_status_notice
+from research_operating_status import with_operating_status, operating_status_notice, next_edition_unset, NOTICE_ID
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT_PATH = "/research/state-of-ai-data-labs/"
@@ -49,6 +49,12 @@ BUYER_RECORDS = {
     'Common pilot record': 'buyer-common-pilot-record',
     'Proposed commercial acceptance record': 'buyer-commercial-acceptance-record',
 }
+# Paragraphs in the three longest chapters open with the name of their section, paper or family.
+LONG_CHAPTERS = {'technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices'}
+SECTION_LABEL = re.compile(r'(.+?)(?: — |[.:] )')
+WORK_LABEL = re.compile(r'(?:Reviewed-work atlas — (?P<group>[^:]+): |Study [a-z ]+ — )(?P<name>.+?)\. ')
+FAMILY_LABEL = re.compile(r'(?P<kind>Dataset|Benchmark)-family atlas — (?P<name>.+?): [a-z][^.:]*\. ')
+BIBLIOGRAPHY_LABEL = re.compile(r'(?P<group>[A-Z][a-z]+-[a-z]+ bibliography) — (?P<name>.+?)(?:\. Source: | \[(?P<id>[^\]]+)\]\. )')
 OVERSIGHT_TITLE = 'Measuring Progress on Scalable Oversight for Large Language Models'
 PASSAGE_SHORTCUTS = {
     'technical-landscape': (
@@ -64,6 +70,16 @@ PASSAGE_SHORTCUTS = {
         ('commercial-review-calculation', 'Reproducible review calculation', 'Reproducible review calculation:', ''),
     ),
 }
+# A source title or publisher can carry a record key, a page or a capture note. None of them is its name.
+SOURCE_KEY = re.compile(r'[a-z0-9]+(?:[-.][a-z0-9]+)+(?: pinned README\.md)?')
+SOURCE_PLACE = re.compile(r' — (?:[a-z0-9][a-z0-9 _-]*|\S+/\S+)$| at immutable [0-9a-f]{40}$| \(https?://\S+\)$')
+SOURCE_CONTEXT = re.compile(r' primary (paper|dataset_card|provider_documentation|repository) context: .*$')
+PUBLISHER_NOTE = re.compile(r'(?:\s*\([^()]*\)|,? creator .*)$')
+COMPANY_SUFFIX = re.compile(r',? (?:Inc\.|PBC|Limited|Corporation|B\.V\.)$')
+# Status sentences in the edition's own text that its publication on the archive has overtaken.
+PRE_PUBLICATION_STATUS = ('archive not_published, DOI null', 'publication separately requires screening and all other gates',
+                          'The first actual edition may follow only after all existing gates pass',
+                          'does not assert that the expanded matching package, DOI, Zenodo archive')
 EARLY_READER_SHORTCUTS = {'technical-landscape', 'datasets-and-benchmarks', 'methods-and-appendices',
                           'commercial-evidence'}
 PROVIDER_BRANDS = {'Nexdata': 'org.nexdata', 'Clickworker': 'org.clickworker'}
@@ -510,7 +526,9 @@ def _edition_item(path, snapshot):
 def _hub(context, editions=()):
     report = context["report"]
     dates = " · ".join(filter(None, (_publication_label(context),
-                                     f'Evidence snapshot {_date(context["graph"].get("as_of"))}')))
+                                     f'Evidence snapshot {_date(context["graph"].get("as_of"))}',
+                                     _next_edition_link(context, 'Next edition date not set'))))
+    brief = _brief_link(context)
     chapters = "".join(f'<li>{_link(_reader_path(section), section["title"], disclosure_return=True)}</li>'
                        for section in report["sections"])
     archive_links = ('<section class="r-section"><h2>Published editions</h2><ul class="r-entity-list">'
@@ -523,7 +541,8 @@ def _hub(context, editions=()):
             '<p class="r-editorial-deck">See what AI data suppliers sell. Check which claims buyers can verify.</p>'
             '<div class="r-report-actions r-editorial-actions">'
             f'{_link(REPORT_PATH, "Read the report →")} '
-            f'{_link("/research/data/", "Data & sources")}</div>'
+            f'{_link("/research/data/", "Data & sources")}'
+            + (f' <p>{brief}</p>' if brief else '') + '</div>'
             '<details class="r-disclosure" id="chapters">'
             f'<summary>Report contents <span>{len(report["sections"])} chapters</span></summary>'
             f'<ol class="r-chapter-list" role="list">{chapters}</ol></details></header>'
@@ -719,14 +738,97 @@ def _assertion(context, assertion, *, compact=False, correction='', focusable=Fa
     return f'<article class="r-assertion" data-status="{sp.escape(status)}" id="{sp.escape(_anchor("assertion", aid))}"{target}>{body}</article>'
 
 
-def _paragraph(context, paragraph, *, anchor='', original_sources=()):
+def _source_title(source):
+    title = SOURCE_PLACE.sub('', str(source.get('title') or ''))
+    return SOURCE_CONTEXT.sub(lambda match: ' ' + match.group(1).replace('_', ' '), title)
+
+
+def _source_name(source, titled):
+    """Publisher, title and any recorded date.
+
+    A title that is only a record key gives way to another recorded title for the address, or to the address.
+    """
+    if SOURCE_KEY.fullmatch(_source_title(source)):
+        source = titled.get(source.get('url'), source)
+    title = _display_title(_source_title(source))
+    if SOURCE_KEY.fullmatch(title):
+        title = re.sub(r'^https://(?:www\.)?|/[0-9a-f]{40}(?=/)|/$', '', str(source.get('url')))
+    publisher = PUBLISHER_NOTE.sub('', str(source.get('publisher') or ''))
+    if re.search(r'\barXiv\b', publisher):
+        publisher = 'arXiv'
+    known = COMPANY_SUFFIX.sub('', publisher)
+    named = not known or re.search(r'(?<!\w)' + re.escape(known) + r'(?!\w)', title, re.IGNORECASE)
+    return (('' if named else publisher + ': ') + sp.truncate(title, 100).replace(' --…', '…')
+            + (f' ({_date(source["published_on"])})' if source.get('published_on') else ''))
+
+
+def _source_names(context, ids):
+    """For each cited finding: the address and name of its first source, and the number of other sources."""
+    sources = {row['id']: row for row in context['graph'].get('sources', [])}
+    assertions = {row['id']: row for row in context['graph']['assertions']}
+    titled = {}
+    for row in sources.values():
+        if not SOURCE_KEY.fullmatch(_source_title(row)):
+            titled.setdefault(row.get('url'), row)
+    names = {}
+    for cid in ids:
+        cited = {}
+        for pin in assertions.get(cid, {}).get('evidence', []):
+            if source := sources.get(pin.get('source_id')):
+                cited.setdefault(_source_name(source, titled), source.get('url'))
+        if cited:
+            name, address = next(iter(cited.items()))
+            names[cid] = address, name, len(cited) - 1
+    return names
+
+
+def _citations(ids, names, *, disclosure_return=False):
+    """Name each source once, then number its other findings. Every link keeps a full accessible name."""
+    groups, named = {}, {}
+    for cid in ids:
+        address, name, more = names.get(cid, (cid, cid, 0))
+        groups.setdefault(named.setdefault(address, name), []).append((cid, more))
+    number, sources = 0, []
+    for name, cited in groups.items():
+        links = []
+        for cid, more in cited:
+            number += 1
+            mark = f'[{number}]' if len(groups) < len(ids) else ''
+            full = sp.escape(' '.join(filter(None, (name, more and 'and ' + sp.plural(more, 'more source'), mark))))
+            links.append(f'<a href="{sp.escape(_evidence_url("assertion", cid))}"' + (' data-disclosure-return' if disclosure_return else '')
+                         + (f' aria-label="{full}">{mark}</a>' if links else f'>{full}</a>'))
+        sources.append(' '.join(links))
+    return ' · '.join(sources)
+
+
+def _next_edition_link(context, label, page=''):
+    return _link(page + '#' + NOTICE_ID, label) if next_edition_unset(context) else ''
+
+
+def _published_note(context, paragraph):
+    """Date a status sentence written before publication. The paragraph below keeps its published words."""
+    text = paragraph.get('text', '')
+    if not any(status in text for status in PRE_PUBLICATION_STATUS) or not paragraph_supported(context, paragraph):
+        return ''
+    release = publication_metadata(context)
+    if not release.get('doi') or not release.get('published_on'):
+        return ''
+    day = date.fromisoformat(release['published_on'])
+    unset = 'Monday 09:00' in text and _next_edition_link(context, 'The next edition date isn’t set', REPORT_PATH)
+    return (f'<p class="r-dated-note">This edition was published on <time datetime="{day}">{day.day} {day:%B %Y}</time> '
+            f'(DOI {_link("https://doi.org/" + release["doi"], release["doi"])}). '
+            'The paragraph below was written before publication.' + (f' {unset}.' if unset else '') + '</p>')
+
+
+def _paragraph(context, paragraph, *, anchor='', original_sources=(), names=None):
     ids = paragraph.get("claim_ids", [])
     kind = paragraph.get("kind")
     target = f' id="{sp.escape(anchor)}" tabindex="-1"' if anchor else ''
     if not paragraph_supported(context, paragraph):
         return '<div class="r-paragraph is-gap"' + target + '><span class="r-paragraph-kind">Research gap</span><p>' + WITHHELD_PARAGRAPH + '</p></div>'
     label = "Historical example" if paragraph.get("historical") else KIND_LABELS.get(kind, "Research note")
-    links = ('<p class="r-paragraph-citations">Evidence: ' + ", ".join(_link(_evidence_url("assertion", cid), cid) for cid in ids) + "</p>") if ids else ""
+    cited = ", ".join(_link(_evidence_url("assertion", cid), cid) for cid in ids) if names is None else _citations(ids, names)
+    links = '<p class="r-paragraph-citations">Evidence: ' + cited + "</p>" if ids else ""
     originals = ('<div class="r-paragraph-originals">Original sources: ' + ' · '.join(
         _link(url, title) for url, title in original_sources) + '</div>') if original_sources else ''
     return (f'<div class="r-paragraph' + (' is-gap' if kind == "research_gap" else '') + '"' + target + '>'
@@ -769,6 +871,53 @@ def _chapter_outline(section, assertions):
                 yield rows[0][0], rows[-1][0] + 1, 'provider-' + stable_id, title
 
 
+def _long_chapter_outline(context, section):
+    """(start, anchor, title, group, heading) for each section and entry that a long chapter's own labels name.
+
+    Sections have no group. A bibliography entry is one paragraph, so it gets an anchor and no heading.
+    """
+    works = {row['name']: row['id'] for row in context['graph']['entities'] if row.get('kind') in {'paper', 'paper_work'}}
+    labelled = section['id'] == 'methods-and-appendices'
+    runs, current = Counter(), None
+    for index, paragraph in enumerate(section['paragraphs']):
+        text = paragraph['text']
+        # Chapters 4 and 6 open with unlabelled paragraphs that introduce the whole chapter.
+        labelled = labelled or ' — ' in text[:60]
+        if not labelled or not paragraph_supported(context, paragraph):
+            continue
+        entry = WORK_LABEL.match(text) or FAMILY_LABEL.match(text)
+        source = BIBLIOGRAPHY_LABEL.match(text)
+        name = entry['name'] if entry else source['group'] if source else SECTION_LABEL.match(text)[1]
+        if name != current:
+            current = name
+            if entry and entry.re is FAMILY_LABEL:
+                yield (index, f'{entry["kind"].lower()}-{sp.group_slug(name)}', name, f'{entry["kind"]} families', True)
+            elif entry:
+                yield index, works[name], sp.truncate(_display_title(name), 80), entry['group'], True
+            else:
+                runs[name] += 1
+                title = sp.truncate(name if runs[name] == 1 else f'{name}, part {runs[name]}', 80)
+                yield index, 'section-' + sp.group_slug(title), title, '', True
+        if source:
+            yield (index, 'bibliography-' + (source['id'] or works[source['name']]), _display_title(source['name']),
+                   source['group'], False)
+
+
+def _grouped_contents(entries):
+    """Contents of a long chapter, folded by group. Topics with a single paper share one group."""
+    groups = {'General sections': []}
+    for _, anchor, title, group, _ in entries:
+        groups.setdefault(group or 'General sections', []).append((title, anchor))
+    other = [row for rows in groups.values() if len(rows) == 1 for row in rows]
+    groups = {name: rows for name, rows in groups.items() if len(rows) > 1}
+    if other:
+        groups['Other topics'] = other
+    return ''.join(f'<details><summary>{sp.escape(name)} <span>{len(rows)}</span></summary><ol>'
+                   + ''.join('<li>' + _link('#' + anchor, title) + '</li>' for title, anchor in
+                             (rows if name == 'General sections' else sorted(rows, key=lambda row: row[0].casefold())))
+                   + '</ol></details>' for name, rows in groups.items())
+
+
 def _chapter_shortcuts(context, section, assertions):
     for anchor, label, lead_in, claim_id in PASSAGE_SHORTCUTS.get(section['id'], ()):
         if claim_id and assertions.get(claim_id, {}).get('status') != 'approved':
@@ -782,23 +931,32 @@ def _chapter_shortcuts(context, section, assertions):
                 yield index, anchor, label
 
 
-def _chapter_content(context, section, outline, passages=()):
+def _chapter_content(context, section, outline, passages=(), *, entries=(), edition=False, order=None):
+    names = None if edition else _source_names(context, {cid for p in section['paragraphs'] for cid in p.get('claim_ids', [])})
     assertions = {row['id']: row for row in context['graph']['assertions']}
     sources = {row['id']: row for row in context['graph']['sources']}
     openings = {start: (anchor, title) for start, _, anchor, title in outline}
     ends = {end for _, end, _, _ in outline}
-    passage_anchors = {index: anchor for index, anchor, _ in passages}
+    headings = {index: (anchor, title, group) for index, anchor, title, group, heading in entries if heading}
+    passage_anchors = {index: anchor for index, anchor, _, _, heading in entries if not heading}
+    passage_anchors.update((index, anchor) for index, anchor, _ in passages)
     contents = ''
-    if outline:
-        entries = ''.join('<li>' + _link('#' + anchor, title) + '</li>' for _, _, anchor, title in outline)
+    if outline or entries:
+        rows = ('<ol>' + ''.join('<li>' + _link('#' + anchor, title) + '</li>' for _, _, anchor, title in outline) + '</ol>'
+                if outline else _grouped_contents(entries))
         contents = ('<details class="r-bulk-contents"><summary id="section-contents">Section contents</summary>'
-                    '<nav class="r-bulk-list" aria-label="Sections in this chapter"><ol>' + entries + '</ol></nav></details>')
+                    '<nav class="r-bulk-list" aria-label="Sections in this chapter">' + rows + '</nav></details>')
     blocks = []
-    for index, paragraph in enumerate(section['paragraphs']):
+    for index in order or range(len(section['paragraphs'])):
+        paragraph = section['paragraphs'][index]
         if index in openings:
             anchor, title = openings[index]
             blocks.append(f'<section class="r-bulk-section" aria-labelledby="{sp.escape(anchor)}">'
                           f'<h2 class="r-bulk-target" id="{sp.escape(anchor)}" tabindex="-1">'
+                          + _link('#' + anchor, title) + '</h2>')
+        if index in headings:
+            anchor, title, group = headings[index]
+            blocks.append(f'<h2 class="r-bulk-target{" r-entry" if group else ""}" id="{sp.escape(anchor)}" tabindex="-1">'
                           + _link('#' + anchor, title) + '</h2>')
         originals = {}
         prose = paragraph.get('text', '')
@@ -811,8 +969,10 @@ def _chapter_content(context, section, outline, passages=()):
                     source = sources.get(pin.get('source_id'), {})
                     if (url := _safe_url(source.get('url'))) and re.search(re.escape(url) + r'(?=$|[\s;,.\)])', prose):
                         originals.setdefault(url, source.get('title') or url)
+        if not edition:
+            blocks.append(_published_note(context, paragraph))
         anchor = 'first-paragraph' if index == 0 else passage_anchors.get(index, '')
-        blocks.append(_paragraph(context, paragraph, anchor=anchor, original_sources=originals.items()))
+        blocks.append(_paragraph(context, paragraph, anchor=anchor, original_sources=originals.items(), names=names))
         if index + 1 in ends:
             blocks.append('</section>')
         if index == 0:
@@ -820,32 +980,37 @@ def _chapter_content(context, section, outline, passages=()):
     return ''.join(blocks)
 
 
-def _reader_shortcuts(outline=(), passages=(), *, chapter_count=0):
+def _reader_shortcuts(outline=(), passages=(), *, chapter_count=0, opening='First paragraph'):
     jumps = ''
     if passages:
         entries = ''.join('<li>' + _link('#' + anchor, label) + '</li>' for _, anchor, label in passages)
         jumps = '<div class="r-passage-shortcuts"><span>Jump to</span><ul>' + entries + '</ul></div>'
     return ('<nav class="r-bulk-shortcuts r-outline-early" aria-label="Reading shortcuts">'
-            + _link('#first-paragraph', 'First paragraph')
+            + _link('#first-paragraph', opening)
             + (_link('#contents', f'Browse {sp.plural(chapter_count, "chapter")}') if chapter_count else '')
             + (_link('#section-contents', 'Section contents') if outline else '') + jumps + '</nav>')
 
 
 def _findings(context, *, edition):
     findings, withheld = executive_findings(context)
+    names = None if edition else _source_names(context, {cid for finding in findings for cid in finding['claim_ids']})
     body = ''
     for finding in findings:
         title = finding['id'] if edition else finding['id'].replace('-', ' ').capitalize()
         body += (f'<article class="r-finding" id="{sp.escape(finding_anchor(finding))}">'
-                 '<p class="r-kicker">Analytical judgment</p><h3>'
+                 + ('<p class="r-kicker">Analytical judgment</p>' if edition else '') + '<h3>'
                  + _link('#' + finding_anchor(finding), title) + '</h3>'
                  + '<p>' + sp.escape(field_text(finding['text'])) + '</p><dl class="r-finding-fields">')
         for key, label in JUDGMENT_FIELDS:
             value = field_text(finding.get(key))
             if value:
                 body += f'<dt>{label}</dt><dd>{sp.escape(value)}</dd>'
-        body += '</dl><p class="r-paragraph-citations">Approved evidence: ' + ', '.join(
-            _link(_evidence_url('assertion', cid), cid) for cid in finding['claim_ids']) + '</p></article>'
+            if not edition and key == 'buyer_implication':
+                body += ('</dl><details class="r-disclosure"><summary>Analytical judgment '
+                         '<span>Confidence, limits, and evidence</span></summary><dl class="r-finding-fields">')
+        body += '</dl><p class="r-paragraph-citations">Approved evidence: ' + (', '.join(
+            _link(_evidence_url('assertion', cid), cid) for cid in finding['claim_ids']) if edition
+            else _citations(finding['claim_ids'], names, disclosure_return=True)) + '</p>' + ('' if edition else '</details>') + '</article>'
     if withheld:
         body += '<p class="r-callout">' + WITHHELD + '</p>'
     return body
@@ -907,6 +1072,16 @@ def _reader_downloads(context, *, edition=False):
     return '<p class="r-reader-downloads">' + prefix + links + note + '</p>' if links else ''
 
 
+def _brief_link(context):
+    """The archived brief calls its DOI unregistered, so the link says when it was prepared."""
+    url = '/publication/executive-brief.html'
+    if url[1:] not in context.get('publication_assets', []):
+        return ''
+    if _has_pre_registration_report(context['report'].get('archive', {})):
+        return _link(url, 'Read the archived executive brief') + '. Prepared before DOI registration.'
+    return _link(url, 'Read the executive brief')
+
+
 def _reader_navigation(context, section_id, base=REPORT_PATH):
     sections = context['report']['sections']
     index = next(i for i, section in enumerate(sections) if section['id'] == section_id)
@@ -937,10 +1112,18 @@ def _reader_citation(context, edition=False):
 def _report(context, edition=False, base=REPORT_PATH):
     report = context['report']
     section = report['sections'][0]
-    body = ('<section class="r-chapter" id="' + sp.escape(section['id']) + '" tabindex="-1"><h2>'
-            + sp.escape(section['title']) + '</h2>'
-            + _chapter_content(context, section, ())
-            + _findings(context, edition=edition) + '</section>'
+    findings, order = _findings(context, edition=edition), None
+    if not edition:
+        # The findings open the page, and the method paragraphs that open the chapter follow its analysis.
+        brief = _brief_link(context)
+        findings = ('<section class="r-report-findings" aria-labelledby="findings"><h2 id="findings">Findings</h2>'
+                    + (f'<p>{brief}</p>' if brief else '') + findings + '</section>' + operating_status_notice(context))
+        count = len(section['paragraphs'])
+        analysis = next((i for i, paragraph in enumerate(section['paragraphs']) if paragraph.get('kind') != 'method'), 0)
+        order = (*range(analysis, count), *range(analysis))
+    chapter = ('<section class="r-chapter" id="' + sp.escape(section['id']) + '" tabindex="-1"><h2>'
+               + sp.escape(section['title']) + '</h2>' + _chapter_content(context, section, (), edition=edition, order=order))
+    body = ((chapter + findings + '</section>' if edition else findings + chapter + '</section>')
             + _reader_navigation(context, section['id'], base) + _reader_citation(context, edition))
     if edition:
         header = ('<header class="r-page-head"><p class="r-kicker">Published edition</p>'
@@ -956,13 +1139,12 @@ def _report(context, edition=False, base=REPORT_PATH):
               f'<p class="r-kicker">{sp.escape(_status(context))}</p>'
               f'<h1>{sp.escape(report["title"])}</h1>'
               '<p class="r-editorial-deck">The report compares AI data suppliers by what buyers pay for.</p>'
-              + _reader_shortcuts(chapter_count=len(report['sections']))
+              + _reader_shortcuts(chapter_count=len(report['sections']), opening='About this report')
               + '<details class="r-editorial-edition"><summary>Edition details and downloads</summary>'
               + _meta(context) + f'<p>{sp.escape(report.get("subtitle"))}</p>'
               + f'<p>{sp.escape(report.get("summary"))}</p>'
               + f'<p>{sp.escape(report.get("review_statement"))}</p>'
-              + _reader_downloads(context) + '</details>'
-              + operating_status_notice(context) + '</header>')
+              + _reader_downloads(context) + '</details></header>')
     # Default open for script-free browsing and legacy chapter fragments. Close on
     # narrow initial visits, except when the location targets this chapter index.
     mobile_contents = (
@@ -982,7 +1164,8 @@ def _reader_chapter(context, section, base=REPORT_PATH, edition=False):
     outline = tuple(row for row in _chapter_outline(section, assertions)
                     if paragraph_supported(context, section['paragraphs'][row[0]]))
     passages = tuple(_chapter_shortcuts(context, section, assertions))
-    shortcuts = _reader_shortcuts(outline, passages)
+    entries = tuple(_long_chapter_outline(context, section)) if section['id'] in LONG_CHAPTERS and not edition else ()
+    shortcuts = _reader_shortcuts(outline or entries, passages)
     early_shortcuts = edition and (bool(outline or passages) or section['id'] in EARLY_READER_SHORTCUTS)
     head_class = 'r-page-head' if edition else 'r-page-head r-current-chapter-head'
     layout_class = 'r-report-layout r-book-reader'
@@ -1000,7 +1183,7 @@ def _reader_chapter(context, section, base=REPORT_PATH, edition=False):
               + '<h1 id="' + sp.escape(section['id']) + '" tabindex="-1">' + sp.escape(section['title']) + '</h1>'
               + ('' if early_shortcuts else shortcuts) + details + '</header>')
     body = ('<section class="r-chapter r-reader-chapter-content" aria-labelledby="' + sp.escape(section['id']) + '">'
-            + _chapter_content(context, section, outline, passages) + '</section>'
+            + _chapter_content(context, section, outline, passages, entries=entries, edition=edition) + '</section>'
             + _reader_navigation(context, section['id'], base) + _reader_citation(context, edition))
     return ((shortcuts if early_shortcuts else '') + header + f'<div class="{layout_class}">'
             + _reader_toc(context, section['id'], base, collapsible=not edition)
