@@ -73,5 +73,7 @@
   copyOnClick('consulting-copy-message', message, 'Message');
   copyOnClick('consulting-copy-address', address, 'Email address');
   showCount();
+  // Going back to the page can refill the message after this script has run.
+  addEventListener('pageshow', showCount);
   form.hidden = false;
 })();

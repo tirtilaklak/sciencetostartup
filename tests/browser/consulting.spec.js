@@ -151,6 +151,18 @@ test('the RLHF inquiry takes 5,000 characters and asks for longer text to be sho
   await expect(openDraft).toBeFocused();
 });
 
+test('the RLHF character count matches the message after a return to the page', async ({ page }) => {
+  const { project, count, prepare, openDraft } = await openInquiry(page);
+  await project.fill(inquiry(5120));
+  await page.goto(hub);
+  await page.goBack();
+  await expect(project).toHaveValue(inquiry(5120));
+  await expect(count).toHaveText('5,120 of 5,000 characters. Remove 120 characters.');
+  await prepare.click();
+  await expect(project).toBeFocused();
+  await expect(openDraft).toBeHidden();
+});
+
 test('screen readers hear the RLHF character count after a pause in typing', async ({ page }) => {
   await page.clock.install({ time: 0 });
   const { form, project, count } = await openInquiry(page);
