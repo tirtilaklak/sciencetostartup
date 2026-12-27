@@ -4,7 +4,7 @@ Musa Emin Ozdem · Sharp bounds from the published SREGym results · 27 December
 
 https://orcid.org/0009-0002-9130-9101
 
-Working paper. This summary covers a secondary analysis of published results. See page 10 for AI use. Author verification and peer review are pending. [Full paper](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf) · [Source and label sensitivity check](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/manuscript)
+Working paper. This summary covers a secondary analysis of published results. See page 10 for AI use. Published on [Zenodo](https://doi.org/10.5281/zenodo.25697234), version 1.0. This working paper has not been peer reviewed. [Full paper](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf) · [Source and label sensitivity check](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/manuscript)
 
 ### Abstract
 
@@ -121,7 +121,7 @@ A useful benchmark record would retain the first report, time of first mutation,
 
 The estimates describe published results. The subgroup was selected after observation. No allocation reveals hidden reasoning, proves a fault remained or prices a production decision. The accompanying controlled exercise assigns explicit costs to a check. Its expected losses are synthetic. The proposed agent comparison remains unrun.
 
-AI disclosure. ChatGPT and Claude reviewed the initial proposal. Codex and parallel AI reviewers extracted data, developed the bounds, inspected code and traces, wrote tests and prepared this draft. The author has yet to review the analysis and take responsibility for any formal submission. The two extraction paths share the same original evidence.
+AI disclosure. ChatGPT and Claude reviewed the initial proposal. Codex and parallel AI reviewers extracted data, developed the bounds, inspected code and traces, wrote tests and prepared this draft. Musa Emin Ozdem reviewed the paper, analysis and supporting materials before publication on Zenodo. The two extraction paths share the same original evidence.
 
 ### Sources and replication
 

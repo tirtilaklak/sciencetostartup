@@ -12,11 +12,11 @@ SRE and incident diagnosis
 
 
 
-[Musa Emin Ozdem](https://musaeminozdem.com/) · [ORCID](https://orcid.org/0009-0002-9130-9101) · 27 December 2026 · Working draft
+[Musa Emin Ozdem](https://musaeminozdem.com/) · [ORCID](https://orcid.org/0009-0002-9130-9101) · 27 December 2026 · Working paper
 
-[Read the draft (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)[Reproduce it](https://github.com/tirtilaklak/sre-incident-diagnosis)[Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)[Try the rollout decision](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
+[Read the paper (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)[Reproduce it](https://github.com/tirtilaklak/sre-incident-diagnosis)[Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)[Try the rollout decision](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
 
- Working paper. The analysis uses published results. Page 10 describes the use of AI. Author verification and peer review are pending.
+ [Zenodo · 10.5281/zenodo.25697234](https://doi.org/10.5281/zenodo.25697234) · Version 1.0 · This working paper has not been peer reviewed. Page 10 describes the use of AI.
 
 ## Abstract
 

@@ -19,6 +19,7 @@ TOPIC = "Long Horizon Coding"
 DOI = "10.5281/zenodo.25675714"
 REPO = "https://github.com/tirtilaklak/long-horizon-coding"
 SRE = "/research/sre-incident-diagnosis/"
+SRE_DOI = "10.5281/zenodo.25697234"
 SRE_TITLE = "What a Mitigation Pass Tells Us About Diagnosis"
 SRE_DATA = "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds"
 CHECKER = "swe-ci-test-transitions-1.1.0.zip"
@@ -125,26 +126,42 @@ class StudySnapshotTests(unittest.TestCase):
         summary = (root / "paper.md").read_text()
         citation = (root / "citation.bib").read_text()
         twin = (self.dist / "research/sre-incident-diagnosis.md").read_text()
+        doi_url = "https://doi.org/" + SRE_DOI
         for text in (html, summary, citation, twin):
             self.assertIn("Working paper", text)
-            self.assertIn("Author verification and peer review are pending.", text)
+            self.assertIn(doi_url, text)
+            self.assertNotIn("Author verification", text)
+        for text in (html, summary, twin):
+            self.assertIn("Zenodo", text)
+            self.assertRegex(text, r"[Vv]ersion 1\.0")
+            self.assertIn("has not been peer reviewed", text)
             self.assertRegex(text, r"[Pp]age 10 [^.]*AI")
-        self.assertIn("Working paper, version 1", citation)
+        self.assertIn('name="citation_doi" content="' + SRE_DOI + '"', html)
+        self.assertIn(doi_url, Links(self.dist, SRE).hrefs)
+        self.assertIn("institution = {ScienceToStartup}", citation)
+        self.assertIn("version = {1.0}", citation)
+        self.assertIn("doi = {" + SRE_DOI + "}", citation)
+        self.assertIn("url = {" + doi_url + "}", citation)
         article = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])
-        self.assertEqual((article["name"], article["version"], article["creativeWorkStatus"]), (SRE_TITLE, "1", "Draft"))
+        self.assertEqual((article["name"], article["version"], article["creativeWorkStatus"]), (SRE_TITLE, "1.0", "Published"))
+        self.assertEqual((article["identifier"], article["sameAs"]), (SRE_DOI, doi_url))
         self.assertEqual(article["abstract"], re.search(r'<p class="abstract">(.*?)</p>', html, re.S)[1])
         self.assertIn(article["abstract"], summary)
+        self.assertIn("Musa Emin Ozdem reviewed the paper, analysis and supporting materials before publication on Zenodo.", summary)
+        self.assertNotIn("The author has yet to review", summary)
         hub = (self.dist / "research/index.html").read_text()
         section = hub.split('id="sre-incident-diagnosis"')[1].split("</details>")[0]
         self.assertIn('class="study-date">Working paper ·', section)
         self.assertIn("Summary in Markdown", section)
 
-    def test_sre_downloads_match_the_revised_draft_and_original_simulation(self):
+    def test_sre_downloads_match_the_published_paper_and_original_simulation(self):
         root = self.dist / SRE.lstrip("/")
         for name, digest in {
+            # The build adds shared navigation and a link to the Markdown version.
+            "index.html": "c0f76f0e07db1f7cebb06a7f7205055a73d5a9cacc34a6a7b9add017a3c11f91",
             "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
-            "paper.md": "8d6512abf797566bc7eb07766076650285bff4ebfbf302719ee6d0ead527b3bf",
-            "citation.bib": "d572a81406c419c2344bb3bf48674e0e6c95a6161c8c02bfd4db791e5bdc3485",
+            "paper.md": "cbeeef8e811249d6e06863a62d452452c7f33ab49b12a0bdddc96651a60ab64f",
+            "citation.bib": "b02114982c2ed30d22fc830dfea77c011ba31e298d9d80cc19d4294860d96b2b",
             "dataset.jsonld": "867f111c36e9dabd3775f157d0515e4acaf8e2ef9ae53e717b5136c6e9e14ab4",
         }.items():
             self.assertEqual(sha256((root / name).read_bytes()).hexdigest(), digest, name)
@@ -190,7 +207,8 @@ class StudySnapshotTests(unittest.TestCase):
                 self.assertIn(DOI, paper["identifiers"])
                 self.assertIn(TOPIC, paper["aliases"])
                 self.assertIn("Musa Emin Ozdem", paper["aliases"])
-                incident, = [row for row in rows if row[url] == SRE]
+                incident, = [row for row in rows if row[url] == SRE or SRE_DOI in row.get("identifiers", [])]
+                self.assertIn(SRE_DOI, incident["identifiers"])
                 self.assertEqual((incident[name], incident[group]), (SRE_TITLE, "research"))
                 self.assertIn("SRE and Incident Diagnosis", incident["aliases"])
 

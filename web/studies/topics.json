@@ -13,6 +13,7 @@
       "sameAs": "https://orcid.org/0009-0002-9130-9101"
     },
     "date": "2026-12-27",
+    "doi": "10.5281/zenodo.25697234",
     "description": "How two hotel faults account for 39 of 63 joint passes in SREGym’s New group. Reproduce the bounds and decide when to resume a rollout.",
     "repository": "https://github.com/tirtilaklak/sre-incident-diagnosis",
     "external_dataset": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds",
@@ -32,10 +33,10 @@
     "replication": "https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new",
     "downloads": {
       "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
-      "paper.md": "8d6512abf797566bc7eb07766076650285bff4ebfbf302719ee6d0ead527b3bf",
-      "citation.bib": "d572a81406c419c2344bb3bf48674e0e6c95a6161c8c02bfd4db791e5bdc3485",
+      "paper.md": "cbeeef8e811249d6e06863a62d452452c7f33ab49b12a0bdddc96651a60ab64f",
+      "citation.bib": "b02114982c2ed30d22fc830dfea77c011ba31e298d9d80cc19d4294860d96b2b",
       "dataset.jsonld": "867f111c36e9dabd3775f157d0515e4acaf8e2ef9ae53e717b5136c6e9e14ab4",
-      "index.html": "4cf65decdd9cecf2440573a64cef2e7316fd5e1c25211c3dfe9724ebe76fea1f",
+      "index.html": "20f3af17aa751f60ffa1605b2bd540694ea8e2ea7602377565a5ce312adfd3fa",
       "demo/index.html": "af46d3c13c1fb57cd7dadf096641812aad3606709cb333c3ecc8670b2aaccd78"
     }
   },
