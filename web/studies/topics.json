@@ -1,5 +1,45 @@
 [
   {
+    "id": "sre-incident-diagnosis",
+    "slug": "sre-incident-diagnosis",
+    "title_id": "sre-incident-diagnosis-title",
+    "topic": "SRE and Incident Diagnosis",
+    "category": "SRE and incident diagnosis",
+    "title": "What a Mitigation Pass Tells Us About Diagnosis",
+    "author": {
+      "@type": "Person",
+      "name": "Musa Emin Ozdem",
+      "url": "https://musaeminozdem.com/",
+      "sameAs": "https://orcid.org/0009-0002-9130-9101"
+    },
+    "date": "2026-12-27",
+    "description": "How two hotel faults account for 39 of 63 joint passes in SREGym’s New group. Reproduce the bounds and decide when to resume a rollout.",
+    "repository": "https://github.com/tirtilaklak/sre-incident-diagnosis",
+    "external_dataset": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds",
+    "question": "An agent passes the mitigation check after its initial diagnosis fails. Is it safe to resume the rollout?",
+    "finding": "Two hotel image faults account for 39 of 63 attempts that passed both checks. At least 64 of the 72 attempts that passed mitigation alone occurred on the other 11 faults.",
+    "keywords": [
+      "SRE",
+      "site reliability engineering",
+      "SREGym",
+      "incident response",
+      "mitigation",
+      "diagnosis",
+      "rollout",
+      "on-call",
+      "agent evaluation"
+    ],
+    "replication": "https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new",
+    "downloads": {
+      "paper.pdf": "05a10c04ff9a48e814cc2ed2314a096543d6f0a00405ef1f9e71faad5095b376",
+      "paper.md": "e3f9fd1e46fe546cf6314a5b5a34429de7f809b305067772bd62d5278215ff35",
+      "citation.bib": "84b323443c887aba5198dc82de3820ce1130322fcb444a9037f491a4bb8d9e96",
+      "dataset.jsonld": "867f111c36e9dabd3775f157d0515e4acaf8e2ef9ae53e717b5136c6e9e14ab4",
+      "index.html": "16a3799177c105f1f24afc6b5e514a3764d69b57ef7ec06cb88b2682361e279d",
+      "demo/index.html": "af46d3c13c1fb57cd7dadf096641812aad3606709cb333c3ecc8670b2aaccd78"
+    }
+  },
+  {
     "id": "long-horizon-coding",
     "slug": "when-the-pass-count-holds",
     "topic": "Long Horizon Coding",

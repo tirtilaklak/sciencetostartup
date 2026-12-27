@@ -175,8 +175,10 @@ class PublicEntrypointTests(unittest.TestCase):
         studies = json.loads((ROOT / "web/studies/topics.json").read_bytes())
         paths = [f"/research/{row['slug']}/" for row in studies]
         self.assertIn("/research/when-the-pass-count-holds/", paths)
+        self.assertIn("/research/sre-incident-diagnosis/", paths)
         roots = tuple(ORIGIN + path for path in paths)
-        urls = [root + suffix for root in roots for suffix in ("", "data/", "demo/")]
+        urls = [root + suffix for root in roots for suffix in ("", "demo/")]
+        urls.extend(root + "data/" for root in roots if root != ORIGIN + "/research/sre-incident-diagnosis/")
         ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
         for name in ("sitemap.xml", "sitemap-studies.xml"):
             root = ET.parse(self.dist / name).getroot()

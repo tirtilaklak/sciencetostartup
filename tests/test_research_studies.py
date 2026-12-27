@@ -26,7 +26,7 @@ def edited_hub(context, editions, before, after):
 
 
 def make_fixtures(context, editions):
-    source = studies.records()[0]
+    source = next(row for row in studies.records() if row['id'] == 'long-horizon-coding')
     fake = copy.deepcopy(source)
     fake.update(id='fixture-topic', title_id='fixture-heading', slug='fixture-paper', title='Fixture only', topic='An independent fixture')
     rows = [source, fake]
@@ -85,7 +85,7 @@ class ResearchStudies(unittest.TestCase):
 
     def test_public_controls_and_rule_counts(self):
         with tempfile.TemporaryDirectory() as tmp:
-            row = studies.records()[0]
+            row = next(row for row in studies.records() if row['id'] == 'long-horizon-coding')
             studies.render_study(Path(tmp), row)
             root = Path(tmp) / studies.path(row).strip('/')
             with ZipFile(root / studies.ARCHIVE) as z:

@@ -62,6 +62,9 @@ test('native Search returns to document focus and preserves its reading position
   await input.fill('Long Horizon Coding');
   await expect(dialog.locator('a[role="option"][href="/research/when-the-pass-count-holds/"]'))
     .toContainText('When the Pass Count Holds');
+  await input.fill('SRE and Incident Diagnosis');
+  await expect(dialog.locator('a[role="option"][href="/research/sre-incident-diagnosis/"]'))
+    .toContainText('What a Mitigation Pass Tells Us About Diagnosis');
   await close.click();
   await expect(dialog).toBeHidden();
   await expect(opener).toBeFocused();

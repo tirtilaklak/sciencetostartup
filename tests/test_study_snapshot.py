@@ -18,6 +18,9 @@ TITLE = "When the Pass Count Holds"
 TOPIC = "Long Horizon Coding"
 DOI = "10.5281/zenodo.25675714"
 REPO = "https://github.com/tirtilaklak/long-horizon-coding"
+SRE = "/research/sre-incident-diagnosis/"
+SRE_TITLE = "What a Mitigation Pass Tells Us About Diagnosis"
+SRE_DATA = "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds"
 CHECKER = "swe-ci-test-transitions-1.1.0.zip"
 DATASET = "Long-Horizon-Coding-Dataset.zip"
 
@@ -92,6 +95,48 @@ class StudySnapshotTests(unittest.TestCase):
         self.assertEqual(self.manifest["sha256"][name], ref["sha256"], name)
         return json.loads(raw)
 
+    def test_sre_paper_and_exercise_are_reachable_without_a_separate_handler(self):
+        url = ORIGIN + SRE
+        hub = Links(self.dist, "/research/", "sre-incident-diagnosis")
+        self.assertEqual(hub.topics, 1)
+        self.assertEqual("".join(hub.label), "SRE and Incident Diagnosis")
+        for link in (url, url + "paper.pdf", url + "demo/", SRE_DATA):
+            self.assertIn(link, hub.hrefs)
+        landing = Links(self.dist, SRE)
+        for link in (ORIGIN + "/research/", url + "paper.pdf", url + "demo/", SRE_DATA):
+            self.assertIn(link, landing.hrefs)
+        self.assertIn(url, Links(self.dist, SRE + "demo/").hrefs)
+        for name in ["llms.txt", "research/llms.txt", "agents.md", "research.md"]:
+            text = (self.dist / name).read_text()
+            self.assertIn(SRE_TITLE, text, name)
+            self.assertIn(url + "demo/", text, name)
+            self.assertIn(SRE_DATA, text, name)
+            self.assertNotIn(url + "data/", text, name)
+        feed = ET.parse(self.dist / "research/feed.xml")
+        self.assertEqual([item.findtext("guid") for item in feed.findall(".//item")].count(url), 1)
+        atom = ET.parse(self.dist / "research/atom.xml")
+        entry, = [item for item in atom.findall("{*}entry") if item.findtext("{*}id") == url]
+        self.assertCountEqual([link.get("href") for link in entry.findall("{*}link")],
+                              [url, url + "paper.pdf", url + "demo/", SRE_DATA])
+
+    def test_sre_sources_keep_the_original_research_and_simulation(self):
+        root = self.dist / SRE.lstrip("/")
+        for name, digest in {
+            "paper.pdf": "05a10c04ff9a48e814cc2ed2314a096543d6f0a00405ef1f9e71faad5095b376",
+            "paper.md": "e3f9fd1e46fe546cf6314a5b5a34429de7f809b305067772bd62d5278215ff35",
+            "citation.bib": "84b323443c887aba5198dc82de3820ce1130322fcb444a9037f491a4bb8d9e96",
+            "dataset.jsonld": "867f111c36e9dabd3775f157d0515e4acaf8e2ef9ae53e717b5136c6e9e14ab4",
+        }.items():
+            self.assertEqual(sha256((root / name).read_bytes()).hexdigest(), digest, name)
+            self.assertEqual(self.manifest["sha256"][SRE.lstrip("/") + name], digest, name)
+        self.assertEqual(json.loads((root / "dataset.jsonld").read_bytes())["url"], SRE_DATA)
+        source = (ROOT / "web/studies/sre-incident-diagnosis/demo/index.html").read_bytes()
+        self.assertEqual(sha256(source).hexdigest(), "af46d3c13c1fb57cd7dadf096641812aad3606709cb333c3ecc8670b2aaccd78")
+        delivered = (root / "demo/index.html").read_bytes()
+        for pattern in [b'<script>.*?</script>', b'<meta http-equiv="Content-Security-Policy"[^>]*>']:
+            original, = re.findall(pattern, source, re.S)
+            self.assertEqual(re.findall(pattern, delivered, re.S), [original])
+
     def test_active_catalogs_include_the_study_and_keep_existing_records(self):
         # Older generations are retained. Follow the active pointers used by readers.
         summary = self.asset(self.manifest["summary"])
@@ -125,6 +170,9 @@ class StudySnapshotTests(unittest.TestCase):
                 self.assertIn(DOI, paper["identifiers"])
                 self.assertIn(TOPIC, paper["aliases"])
                 self.assertIn("Musa Emin Ozdem", paper["aliases"])
+                incident, = [row for row in rows if row[url] == SRE]
+                self.assertEqual((incident[name], incident[group]), (SRE_TITLE, "research"))
+                self.assertIn("SRE and Incident Diagnosis", incident["aliases"])
 
         # Include new records while allowing Daily to roll older editions out of search.
         indexed = Counter(row["href"] for row in home["entries"])

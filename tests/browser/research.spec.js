@@ -79,16 +79,39 @@ for (const [name, start, disclosureSelector, destination, redirectedDestination 
   });
 }
 
+test('the SRE exercise supports a decision and links back to the study', async ({ page }) => {
+  const paper = 'https://sciencetostartup.com/research/sre-incident-diagnosis/';
+  await page.goto('/research/sre-incident-diagnosis/demo/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Is it safe to resume?');
+  await expect(page.getByRole('link', { name: 'Read the paper' })).toHaveAttribute('href', paper);
+  await expect(page.getByRole('link', { name: 'Research library' })).toHaveAttribute('href', 'https://sciencetostartup.com/research/');
+  await page.locator('[data-pick="60"]').click();
+  await page.getByRole('button', { name: 'Save prediction' }).click();
+  await page.locator('[data-move="hold"]').click();
+  await page.locator('#next').click();
+  await expect(page.locator('[data-case="1"]')).toHaveAttribute('aria-current', 'step');
+});
+
 test.describe('research without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
   test('hub chapter contents are near the report actions and have a native bookmark', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 720 });
     await page.goto('/research/');
+    const incident = page.locator('#sre-incident-diagnosis');
+    const incidentURL = 'https://sciencetostartup.com/research/sre-incident-diagnosis/';
+    await expect(incident.locator('summary')).toHaveText('SRE and Incident Diagnosis');
+    await expect(incident.locator('summary')).toBeInViewport();
+    await expect(incident).toHaveAttribute('open', '');
+    await expect(incident.getByRole('link', { name: 'What a Mitigation Pass Tells Us About Diagnosis' })).toHaveAttribute('href', incidentURL);
+    await expect(incident.getByRole('link', { name: 'Interactive exercise' })).toHaveAttribute('href', incidentURL + 'demo/');
+    await expect(incident.getByRole('link', { name: 'Research paper (PDF)' })).toHaveAttribute('href', incidentURL + 'paper.pdf');
+    await incident.locator('summary').press('Enter');
     const study = page.locator('#long-horizon-coding');
     const studySummary = study.locator('summary');
     await expect(studySummary).toHaveText('Long Horizon Coding');
     await expect(studySummary).toBeInViewport();
+    await studySummary.press('Enter');
     await expect(study).toHaveAttribute('open', '');
     const paper = 'https://sciencetostartup.com/research/when-the-pass-count-holds/';
     const repo = 'https://github.com/tirtilaklak/long-horizon-coding';

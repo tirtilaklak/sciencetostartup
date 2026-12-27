@@ -222,7 +222,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/research/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/research/state-of-ai-data-labs/</loc>
@@ -3654,6 +3654,14 @@
   <url>
     <loc>https://sciencetostartup.com/research/editions/2026-11-12/data/sources/f/</loc>
     <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/research/sre-incident-diagnosis/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/research/sre-incident-diagnosis/demo/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/research/when-the-pass-count-holds/</loc>

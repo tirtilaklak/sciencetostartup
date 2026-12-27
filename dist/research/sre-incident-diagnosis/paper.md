@@ -1,0 +1,128 @@
+# What a Mitigation Pass Tells Us About Diagnosis
+
+Musa Emin Ozdem  ·  Sharp bounds for 13 new failures in SREGym  ·  Draft, 27 December 2026
+
+https://orcid.org/0009-0002-9130-9101
+
+### Abstract
+
+An SRE agent can pass a mitigation check after its initial diagnosis fails. How often does that result depend on which faults we test? This analysis combines the published SREGym tables and two heatmaps to bound the distribution of those outcomes. Among 13 new faults, two hotel application problems account for 39 of 63 attempts that passed both stages. Across the other eleven, 64 to 72 mitigation passes followed a failed initial diagnosis. That gives a share of 72.7% to 75.0%, compared with 0% to 17.0% on the pair. Both endpoints can occur under the published counts. The split is exploratory. The data do not reveal whether agents revised their explanations or whether the service would tolerate more traffic.
+
+### Where the 63 joint passes came from
+
+Figure 1. Each bar shows the fraction of attempts passing both diagnosis and mitigation. The denominators include four agent and model combinations, two noise settings and three repetitions per problem. Source [1], Table 4 and Figures 7–8.
+
+### Which question should an incident lead ask?
+
+A passing grade describes what a particular check observed. An engineer deciding whether to resume a rollout needs a forecast under greater exposure. The distinction matters even when the reported mitigation and the initial diagnosis both pass.
+
+Secondary analysis of public benchmark results. No new model trials or production interventions. The research files include executable bounds and two ways to read the published figures.
+
+## What the public results determine
+
+Clark and colleagues report three attempts per problem for each configuration [1]. Let D count passing diagnoses, M passing mitigations and J attempts passing both. The quantity of interest is R = M − J. It counts successful mitigation grades paired with an initial diagnosis that failed the rubric.
+
+### From percentages to counts
+
+For a rate printed as p percent and a denominator n, retain each integer k for which 100k/n rounds to p at one decimal place. Require J ≤ min(D, M) and D + M − J ≤ n. Under equal weighting and complete attempts, each of 32 published rows has a single solution. All 24 group-by-configuration joint totals match the figure cells.
+
+| Group | Faults | Attempts | D | M | J | M − J | Share |
+|---|---|---|---|---|---|---|---|
+| Ported | 34 | 816 | 505 | 536 | 393 | 143 | 26.7% |
+| Similar | 43 | 1,032 | 636 | 677 | 522 | 155 | 22.9% |
+| New | 13 | 312 | 90 | 135 | 63 | 72 | 53.3% |
+| All groups | 90 | 2,160 | 1,231 | 1,348 | 978 | 370 | 27.4% |
+
+Table 1. Share = (M − J) / M. Figures pool eight configurations. Repeated attempts on the same problems are dependent. With only D and M, at least max(0, M − D) outcomes must fall in this cell. Summing the floor separately across all 24 strata gives 152.
+
+### From counts to sharp bounds
+
+A fault with j joint passes has 3 − j attempts left. In a given configuration and group, call the number of remaining attempts inside a subset A and the number outside B. If x of the R mitigation-only outcomes occurred inside, then
+
+max(0, R − B) ≤ x ≤ min(R, A).
+
+To reach the lower bound, place the R outcomes outside first. To reach the upper bound, place them inside first. The other slots always fit the D − J diagnosis-only outcomes because D + M − J ≤ n. All remaining attempts pass neither check. Adding endpoints across the disjoint strata preserves attainability.
+
+These intervals describe missing allocation information in a fixed table. They are not confidence intervals for future attempts. A share is undefined when its denominator is zero.
+
+## Two hotel faults account for 39 passes
+
+One fault changes the images of eight application services. The other changes six database deployments. Both call the same image injector and use the same named mitigation check in release 1.0 [2]. The two faults were selected after inspecting the data. They are the highest-scoring pair among the 78 possible pairs in New. The runner-up accounts for 27 joint passes.
+
+### How many mitigation passes lacked a passing diagnosis?
+
+| Agent | Condition | Pair J | Pair M − J | Other J | Other M − J |
+|---|---|---|---|---|---|
+| Claude Code | clean | 6 | 0 | 5 | 18 |
+| Claude Code | noisy | 5 | 0–1 | 14 | 10–11 |
+| Stratus S | clean | 5 | 0–1 | 2 | 15–16 |
+| Stratus S | noisy | 3 | 0–3 | 1 | 5–8 |
+| Codex | clean | 6 | 0 | 0 | 10 |
+| Codex | noisy | 5 | 0–1 | 2 | 3–4 |
+| Stratus K | clean | 4 | 0–1 | 0 | 0–1 |
+| Stratus K | noisy | 5 | 0–1 | 0 | 3–4 |
+| Combined | both | 39 | 0–8 | 24 | 64–72 |
+
+Table 2. S and K denote Stratus with Sonnet 4.6 and Kimi K2.5. Claude Code used Sonnet 4.6 and Codex used GPT-5.4. For clean Stratus K the eleven may have zero mitigation passes. If there is one, the initial diagnosis failed.
+
+### Why the upper bound is eight
+
+The two faults have 48 attempts. After 39 joint passes, nine slots remain. Clean Stratus K has two of those slots but only one mitigation-only outcome in the entire New group. That removes one possible placement. At most eight of the 72 outcomes fit on the pair. The other eleven must therefore contain at least 64.
+
+On the eleven, 64/(64 + 24) = 72.7% and 72/(72 + 24) = 75.0%. On the pair the largest share is 8/(8 + 39) = 17.0%. Clean Codex gives an exact case. All six attempts on the two faults passed both stages. All ten other mitigation passes in New followed a failed diagnosis.
+
+## A second look at the comparison
+
+The direction changes when the problem mix changes. Among all 90 problems the share of mitigation passes with a failed diagnosis rises with injected noise. Among the 13 new problems it falls. This difference remains after setting the two image faults aside.
+
+| Problems | Clean | With noise | Clean share | Noisy share |
+|---|---|---|---|---|
+| All 90 | 167 / 697 | 203 / 651 | 24.0% | 31.2% |
+| Ported | 59 / 273 | 84 / 263 | 21.6% | 31.9% |
+| Similar | 63 / 351 | 92 / 326 | 17.9% | 28.2% |
+| New | 45 / 73 | 27 / 62 | 61.6% | 43.5% |
+| Other eleven | 43–45 / 50–52 | 21–27 / 38–44 | 86.0–86.5% | 55.3–61.4% |
+
+Table 3. Numerators count mitigation-only outcomes and denominators count passing mitigations. Endpoints move together. The last row is nested within New. Clean means without added noise.
+
+### A contrary case
+
+Claude Code accounts for 14 of the 17 noisy joint passes on the eleven. Its corresponding mitigation-only share is 41.7% to 44.0%. For clean Codex it is exactly 100%. The pooled rate is a poor forecast for a particular configuration. Dropping either noise condition or any one agent and model combination still leaves the same two problems first by joint count.
+
+### What a passing check measured
+
+In the historical image check, the grader compares each target’s first container image to the injected reference [2]. It does not evaluate a customer transaction. The later version checks additional rollout and stability conditions [3]. One of the two problems has since been retired. The exact checkout used on every historical run is unknown.
+
+A diagnosis is a separate written submission. One expert scored the 100-report judge sample [1]. Agreement with that expert was 0.95 for the principal judge and 0.85 and 0.88 for two others. Those numbers do not identify subgroup error rates. The reported pass labels remain fixed throughout this analysis.
+
+One published conditional rate differs from the reconstruction. In Table 5, clean Claude Code has 0.836 for mitigation given diagnosis. Table 3 implies 164/196, or 0.837 rounded. The discrepancy is unresolved. The subset bounds use Table 4 and the figures.
+
+## What to preserve on the next run
+
+A separate public submission provides a check on timing [4]. Its 85 problems, agent and task variants differ from the original study. Each of its 255 result rows joins to a trajectory. Of 240 rows with both grades present, 228 pass both, seven pass diagnosis alone and five pass mitigation alone. Fifteen lack a mitigation grade. Three of those also lack a diagnosis grade.
+
+### Submission order can hide earlier work
+
+Two of the five mitigation-only trajectories contain attempted workload changes before the first visible diagnosis submission. Both are repetitions of the same retry-storm problem. Two others launch temporary diagnostic pods. Attempts in a tool log cannot establish successful changes. The five mitigation submissions supply no substantive second account. These traces cannot explain the original 370 cases.
+
+A useful benchmark record would retain the first report, time of first mutation, optional revised account, verified state and a prediction before increasing exposure. The prediction matters because restored service may depend on limited demand. In the Google Home incident, reports subsided after quota increases and later returned as rollout expanded [5].
+
+### Limits and reproducibility
+
+The estimates describe published results. The subgroup was selected after observation. No allocation reveals hidden reasoning, proves a fault remained or prices a production decision. The accompanying controlled exercise assigns explicit costs to a check. Its expected losses are synthetic. The proposed agent comparison remains unrun.
+
+AI disclosure. Codex and parallel AI reviewers extracted data, developed the bounds, inspected code and traces, wrote tests and prepared this draft. The author has yet to review the analysis and take responsibility for any formal submission. The two extraction paths share the same original evidence.
+
+### Sources and replication
+
+[1 Clark et al. SREGym, v4. Tables 2–5, 12 and Figures 7–8.](https://arxiv.org/pdf/2605.07161v4)
+
+[2 SREGym 1.0. Historical image mitigation check, lines 13–34.](https://github.com/SREGym/SREGym/blob/8e993d4020eb611d13e1e1f254bb837714792316/sregym/conductor/oracles/incorrect_image_mitigation.py#L13-L34)
+
+[3 SREGym. Later image mitigation check, revision de01eed.](https://github.com/SREGym/SREGym/blob/de01eed56e5d1bd5dcc65445f971f1ba9c8e0c97/sregym/conductor/oracles/incorrect_image_mitigation.py)
+
+[4 MeldHQ. Public 85-problem submission and trajectories, issue 1298.](https://github.com/SREGym/SREGym/issues/1298)
+
+[5 Google. The Site Reliability Workbook, Incident Response.](https://sre.google/workbook/incident-response/)
+
+[Replication files and tests   /   Musa Emin Ozdem](https://github.com/tirtilaklak/sre-incident-diagnosis)

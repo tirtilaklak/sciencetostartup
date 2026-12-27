@@ -38,6 +38,32 @@ Use the [research index](https://sciencetostartup.com/research/llms.txt) to find
 
 The [Daily scan index (JSON)](https://sciencetostartup.com/daily/index.json) lists published snapshots by date. Follow a snapshot URL to read its selected items. Each item links to the source for the development it describes.
 
+## SRE and Incident Diagnosis
+
+### What a Mitigation Pass Tells Us About Diagnosis
+
+Working paper by Musa Emin Ozdem · 27 December 2026
+
+An agent passes the mitigation check after its initial diagnosis fails. Is it safe to resume the rollout?
+
+Two hotel image faults account for 39 of 63 attempts that passed both checks. At least 64 of the 72 attempts that passed mitigation alone occurred on the other 11 faults.
+
+#### Read the study
+
+- [Abstract](https://sciencetostartup.com/research/sre-incident-diagnosis/)
+- [Research paper (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)
+- [Paper in Markdown](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.md)
+- [BibTeX](https://sciencetostartup.com/research/sre-incident-diagnosis/citation.bib)
+
+#### Check the results
+
+- [Interactive exercise](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
+- [Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)
+- [GitHub repository](https://github.com/tirtilaklak/sre-incident-diagnosis)
+- [Dataset metadata](https://sciencetostartup.com/research/sre-incident-diagnosis/dataset.jsonld)
+
+[Report a replication](https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new). Omit private logs. [Read the discussion](https://github.com/tirtilaklak/sre-incident-diagnosis/issues).
+
 ## Long Horizon Coding
 
 ### When the Pass Count Holds

@@ -1,12 +1,46 @@
 ---
 title: "Research"
-description: "Musa Emin Ozdem’s research on long-horizon coding agents and the people who train and evaluate AI models."
+description: "Musa Emin Ozdem’s research on incident diagnosis, long-horizon coding agents and the people who train and evaluate AI models."
 canonical: "https://sciencetostartup.com/research/"
 url: "https://sciencetostartup.com/research/"
-last-updated: "2026-12-26"
+last-updated: "2026-12-27"
 ---
 
 # Research
+
+## SRE and Incident Diagnosis
+
+Working paper · 27 Dec 2026 · Musa Emin Ozdem
+
+### [What a Mitigation Pass Tells Us About Diagnosis](https://sciencetostartup.com/research/sre-incident-diagnosis/)
+
+An agent passes the mitigation check after its initial diagnosis fails. Is it safe to resume the rollout?
+
+Two hotel image faults account for 39 of 63 attempts that passed both checks. At least 64 of the 72 attempts that passed mitigation alone occurred on the other 11 faults.
+
+#### Read the study
+
+- [Abstract](https://sciencetostartup.com/research/sre-incident-diagnosis/)
+- [Research paper (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)
+- [Paper in Markdown](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.md)
+- [BibTeX](https://sciencetostartup.com/research/sre-incident-diagnosis/citation.bib)
+
+#### Check the results
+
+- [Interactive exercise](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
+- [Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)
+- [GitHub repository](https://github.com/tirtilaklak/sre-incident-diagnosis)
+- [Dataset metadata](https://sciencetostartup.com/research/sre-incident-diagnosis/dataset.jsonld)
+
+| Faults | Attempts | Passed both checks |
+| --- | --- | --- |
+| Two hotel image faults | 48 | 39 |
+| Other 11 faults | 264 | 24 |
+| All 13 faults | 312 | 63 |
+
+Each fault had three attempts in each of eight configurations. The two hotel faults were grouped after inspecting the results.
+
+Can you reproduce the result? [Share your command and what you found](https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new). Leave private logs out. [Read the discussion on GitHub](https://github.com/tirtilaklak/sre-incident-diagnosis/issues).
 
 ## Long Horizon Coding
 

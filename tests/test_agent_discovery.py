@@ -127,8 +127,12 @@ class AgentDiscoveryTests(unittest.TestCase):
                         approved = set()
                         for row in studies.records():
                             repo = row["repository"]
-                            approved.update([row["essay"], "https://doi.org/" + row["doi"], repo,
-                                             repo + "/tree/main/benchmark/swe-ci", repo + "/issues", row["replication"]])
+                            approved.update([repo, repo + "/issues", row["replication"]])
+                            if row["id"] == "sre-incident-diagnosis":
+                                approved.add("https://huggingface.co/datasets/muse26/sregym-mitigation-bounds")
+                            else:
+                                approved.update([row["essay"], "https://doi.org/" + row["doi"],
+                                                 repo + "/tree/main/benchmark/swe-ci"])
                         self.assertIn(url, approved)
                     else:
                         self.check_destination(url)
