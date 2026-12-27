@@ -110,8 +110,15 @@ test.describe('without JavaScript', () => {
         await card.locator('.company-current-context > summary').click();
         const details = card.locator('details.company-current-source-receipts');
         await details.locator('summary').click();
-        for (const source of entry.sources) {
-          await expect(details.locator('a[href="' + source.url + '"]')).toBeVisible();
+        const sourceRows = details.locator(':scope > ol > li');
+        await expect(sourceRows).toHaveCount(entry.sources.length);
+        // Different captured revisions can share a URL. Check each source in
+        // its own row so both receipts must remain available without scripts.
+        for (const [index, source] of entry.sources.entries()) {
+          const link = sourceRows.nth(index).locator('a');
+          await expect(link).toHaveAttribute('href', source.url);
+          await expect(link).toHaveText(source.title);
+          await expect(link).toBeVisible();
         }
         await checkCurrentFacts(card, entry);
       }
