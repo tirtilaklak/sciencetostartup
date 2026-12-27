@@ -61,7 +61,7 @@ def links(r):
     if 'external_dataset' in r:
         return [
             ('Read the study', [('Abstract', url), ('Research paper (PDF)', url + 'paper.pdf'),
-                                ('Paper in Markdown', url + 'paper.md'), ('BibTeX', url + 'citation.bib')]),
+                                ('Summary in Markdown', url + 'paper.md'), ('BibTeX', url + 'citation.bib')]),
             ('Check the results', [('Interactive exercise', url + 'demo/'), ('Dataset', r['external_dataset']),
                                    ('GitHub repository', repo), ('Dataset metadata', url + 'dataset.jsonld')]),
         ]

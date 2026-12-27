@@ -1,12 +1,14 @@
 # What a Mitigation Pass Tells Us About Diagnosis
 
-Musa Emin Ozdem  ·  Sharp bounds for 13 new failures in SREGym  ·  Draft, 27 December 2026
+Musa Emin Ozdem · Sharp bounds from the published SREGym results · 27 December 2026
 
 https://orcid.org/0009-0002-9130-9101
 
+Working paper. This summary covers a secondary analysis of published results. See page 10 for AI use. Author verification and peer review are pending. [Full paper](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf) · [Source and label sensitivity check](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/manuscript)
+
 ### Abstract
 
-An SRE agent can pass a mitigation check after its initial diagnosis fails. How often does that result depend on which faults we test? This analysis combines the published SREGym tables and two heatmaps to bound the distribution of those outcomes. Among 13 new faults, two hotel application problems account for 39 of 63 attempts that passed both stages. Across the other eleven, 64 to 72 mitigation passes followed a failed initial diagnosis. That gives a share of 72.7% to 75.0%, compared with 0% to 17.0% on the pair. Both endpoints can occur under the published counts. The split is exploratory. The data do not reveal whether agents revised their explanations or whether the service would tolerate more traffic.
+SREGym evaluates how well site reliability engineering agents diagnose and mitigate failures. Of 1,348 attempts that passed mitigation, 370 failed diagnosis. The published tables identify the count for each problem group but leave its distribution across faults unresolved. We combine those counts with the number of joint passes per fault to derive sharp bounds. Among 13 new faults, two hotel application problems account for 39 of the 63 attempts that passed both checks. At most eight of the 72 mitigation passes with a failed diagnosis can fall on those two problems. The share among passing mitigations is therefore 0–17.0% on the pair and 72.7–75.0% on the remaining eleven. We selected the pair after inspecting the results. A separate audit of later trajectories shows why the order of submissions cannot establish when an agent changed the system or revised its explanation.
 
 ### Where the 63 joint passes came from
 
@@ -97,6 +99,14 @@ A diagnosis is a separate written submission. One expert scored the 100-report j
 
 One published conditional rate differs from the reconstruction. In Table 5, clean Claude Code has 0.836 for mitigation given diagnosis. Table 3 implies 164/196, or 0.837 rounded. The discrepancy is unresolved. The subset bounds use Table 4 and the figures.
 
+## What if some diagnosis grades were wrong?
+
+Let X be the number of mitigation-only attempts on the two images. Hold the mitigation labels and group membership fixed. The pair’s share is X/(39+X), compared with (72−X)/(96−X) elsewhere. A diagnosis change on the pair has more effect because its denominator is smaller. To bring the first share up to the second, the minimum changes for X from 0 through 8 are respectively 30, 29, 29, 29, 28, 28, 27, 27 and 27. This is a sensitivity calculation. It does not estimate the number of grading errors.
+
+## A decision after recovery
+
+In a hypothetical checkout, background demand is 40 requests per second against a limit of 80. Twenty more orders can add 20 requests if a backlog has cleared or 60 if the client sends two retries per order. In a safe replay, count attempts by order identifier before deduplication. Hold if the forecast exceeds capacity or if one order creates more than one purchase. A real rollout also needs room for variation in demand.
+
 ## What to preserve on the next run
 
 A separate public submission provides a check on timing [4]. Its 85 problems, agent and task variants differ from the original study. Each of its 255 result rows joins to a trajectory. Of 240 rows with both grades present, 228 pass both, seven pass diagnosis alone and five pass mitigation alone. Fifteen lack a mitigation grade. Three of those also lack a diagnosis grade.
@@ -111,7 +121,7 @@ A useful benchmark record would retain the first report, time of first mutation,
 
 The estimates describe published results. The subgroup was selected after observation. No allocation reveals hidden reasoning, proves a fault remained or prices a production decision. The accompanying controlled exercise assigns explicit costs to a check. Its expected losses are synthetic. The proposed agent comparison remains unrun.
 
-AI disclosure. Codex and parallel AI reviewers extracted data, developed the bounds, inspected code and traces, wrote tests and prepared this draft. The author has yet to review the analysis and take responsibility for any formal submission. The two extraction paths share the same original evidence.
+AI disclosure. ChatGPT and Claude reviewed the initial proposal. Codex and parallel AI reviewers extracted data, developed the bounds, inspected code and traces, wrote tests and prepared this draft. The author has yet to review the analysis and take responsibility for any formal submission. The two extraction paths share the same original evidence.
 
 ### Sources and replication
 

@@ -119,12 +119,32 @@ class StudySnapshotTests(unittest.TestCase):
         self.assertCountEqual([link.get("href") for link in entry.findall("{*}link")],
                               [url, url + "paper.pdf", url + "demo/", SRE_DATA])
 
-    def test_sre_sources_keep_the_original_research_and_simulation(self):
+    def test_sre_status_and_abstract_agree_across_representations(self):
+        root = self.dist / SRE.lstrip("/")
+        html = (root / "index.html").read_text()
+        summary = (root / "paper.md").read_text()
+        citation = (root / "citation.bib").read_text()
+        twin = (self.dist / "research/sre-incident-diagnosis.md").read_text()
+        for text in (html, summary, citation, twin):
+            self.assertIn("Working paper", text)
+            self.assertIn("Author verification and peer review are pending.", text)
+            self.assertRegex(text, r"[Pp]age 10 [^.]*AI")
+        self.assertIn("Working paper, version 1", citation)
+        article = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])
+        self.assertEqual((article["name"], article["version"], article["creativeWorkStatus"]), (SRE_TITLE, "1", "Draft"))
+        self.assertEqual(article["abstract"], re.search(r'<p class="abstract">(.*?)</p>', html, re.S)[1])
+        self.assertIn(article["abstract"], summary)
+        hub = (self.dist / "research/index.html").read_text()
+        section = hub.split('id="sre-incident-diagnosis"')[1].split("</details>")[0]
+        self.assertIn('class="study-date">Working paper ·', section)
+        self.assertIn("Summary in Markdown", section)
+
+    def test_sre_downloads_match_the_revised_draft_and_original_simulation(self):
         root = self.dist / SRE.lstrip("/")
         for name, digest in {
-            "paper.pdf": "05a10c04ff9a48e814cc2ed2314a096543d6f0a00405ef1f9e71faad5095b376",
-            "paper.md": "e3f9fd1e46fe546cf6314a5b5a34429de7f809b305067772bd62d5278215ff35",
-            "citation.bib": "84b323443c887aba5198dc82de3820ce1130322fcb444a9037f491a4bb8d9e96",
+            "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
+            "paper.md": "8d6512abf797566bc7eb07766076650285bff4ebfbf302719ee6d0ead527b3bf",
+            "citation.bib": "d572a81406c419c2344bb3bf48674e0e6c95a6161c8c02bfd4db791e5bdc3485",
             "dataset.jsonld": "867f111c36e9dabd3775f157d0515e4acaf8e2ef9ae53e717b5136c6e9e14ab4",
         }.items():
             self.assertEqual(sha256((root / name).read_bytes()).hexdigest(), digest, name)

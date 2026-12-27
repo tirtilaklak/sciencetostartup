@@ -16,11 +16,11 @@ SRE and incident diagnosis
 
 [Read the draft (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)[Reproduce it](https://github.com/tirtilaklak/sre-incident-diagnosis)[Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)[Try the rollout decision](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
 
- AI-assisted secondary analysis. Author review is pending. No peer review or new agent trials.
+ Working paper. The analysis uses published results. Page 10 describes the use of AI. Author verification and peer review are pending.
 
 ## Abstract
 
-An SRE agent can pass a mitigation check after its initial diagnosis fails. How often does that result depend on which faults we test? This analysis combines the published SREGym tables and two heatmaps to bound the distribution of those outcomes. Among 13 new faults, two hotel application problems account for 39 of 63 attempts that passed both stages. Across the other eleven, 64 to 72 mitigation passes followed a failed initial diagnosis. That gives a share of 72.7% to 75.0%, compared with 0% to 17.0% on the pair. Both endpoints can occur under the published counts. The split is exploratory. The data do not reveal whether agents revised their explanations or whether the service would tolerate more traffic.
+SREGym evaluates how well site reliability engineering agents diagnose and mitigate failures. Of 1,348 attempts that passed mitigation, 370 failed diagnosis. The published tables identify the count for each problem group but leave its distribution across faults unresolved. We combine those counts with the number of joint passes per fault to derive sharp bounds. Among 13 new faults, two hotel application problems account for 39 of the 63 attempts that passed both checks. At most eight of the 72 mitigation passes with a failed diagnosis can fall on those two problems. The share among passing mitigations is therefore 0–17.0% on the pair and 72.7–75.0% on the remaining eleven. We selected the pair after inspecting the results. A separate audit of later trajectories shows why the order of submissions cannot establish when an agent changed the system or revised its explanation.
 
 ## Two hotel faults
 
@@ -38,6 +38,12 @@ There are nine places left after 39 joint passes in 48 attempts. Two of those pl
 
 The pair was selected after inspecting the published results. [Read the proof and limitations.](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a/bounds/)
 
+## How much would the grades have to change?
+
+Suppose a second reviewer could change the diagnosis grades while keeping the mitigation grades fixed. It would take at least 27 changes among the 135 passing mitigations to close the gap between the two groups. That tells us how much the comparison depends on the labels. It cannot tell us how many grades were wrong.
+
+[Check the calculation and read the source](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/manuscript)
+
 ## Which came first?
 
 A [separate submission](https://github.com/SREGym/SREGym/issues/1298) records 255 attempts on 85 problems. Five passed mitigation after failing diagnosis. In two of those five the agent tried to change a workload before its first visible submission. Both concerned the same fault. The records do not establish whether either action succeeded.
@@ -48,7 +54,7 @@ A [separate submission](https://github.com/SREGym/SREGym/issues/1298) records 25
 
 Checkout has recovered. The next twenty orders might bring the load to sixty requests a second, or to a hundred. The limit is eighty. Would you wait one minute for an exact replay? What if it took five?
 
-[Make your decision in the simulation](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
+[Make your decision in the simulation](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/) · [The next twenty customers](https://musaeminozdem.com/writing/the-next-twenty-customers)
 
 ## Help test the explanation
 
