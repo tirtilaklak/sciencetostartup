@@ -23,15 +23,13 @@ from zoneinfo import ZoneInfo
 import xml.etree.ElementTree as ET
 
 import static_pages as sp
+import research_studies as studies
 from research_citations import citation_formats, publication_metadata
 from research_corrections import correction_records as _correction_records
 from research_findings import executive_findings, finding_anchor, field_text, JUDGMENT_FIELDS, WITHHELD, paragraph_supported, WITHHELD_PARAGRAPH
 from research_operating_status import with_operating_status, operating_status_notice, next_edition_unset, NOTICE_ID
 
 ROOT = Path(__file__).resolve().parents[1]
-# The research index also lists separately hosted studies. This is the date
-# the site added When the Pass Count Holds, independent of the frozen report.
-RESEARCH_INDEX_REVISED = "2026-12-26"
 REPORT_PATH = "/research/state-of-ai-data-labs/"
 REPORT_DESCRIPTION = ("Research on AI training data and human feedback. Find the sources behind supplier claims "
                       "and learn how to evaluate a paid pilot.")
@@ -443,6 +441,10 @@ def _render(context, title, description, path, body, page_type="WebPage", parent
             structured['isPartOf'] = {"@type": "Book", "@id": sp.ORIGIN + base,
                                       "name": context['report']['title'], "version": context['report']['release_id']}
             structured['position'] = next(index + 1 for index, item in enumerate(context['report']['sections']) if item['id'] == section['id'])
+    if path == '/research/' and context.get('studies'):
+        publisher['name'] = context['studies'][0]['author']['name']
+        structured['hasPart'] = [row['article'] if 'links' in row else studies.markup(row)[0]
+                                 for row in studies.index_rows(context)]
     if path == '/research/data/':
         dataset = {"@type": "Dataset", "@id": sp.ORIGIN + '/research/data/#dataset',
                    "name": "ScienceToStartup public research projection", "url": sp.ORIGIN + path,
@@ -456,6 +458,8 @@ def _render(context, title, description, path, body, page_type="WebPage", parent
                                data={"dataset_version": context["graph"].get("canonical_dataset_version")},
                                research_release_context={"release_id": context["report"]["release_id"],
                                                          "evidence_as_of": context["graph"]["as_of"]})
+    if path == '/research/' and context.get('studies'):
+        research.display_publisher = publisher['name']
     company_page = path.startswith('/company/')
     document_title = " ".join(title.split())
     edition = re.match(r'^/research/editions/(\d{4}-\d{2}-\d{2})/', path)
@@ -474,6 +478,8 @@ def _render(context, title, description, path, body, page_type="WebPage", parent
              '<link rel="alternate" type="application/atom+xml" title="Published research editions" href="/research/atom.xml">\n'
              '<link rel="alternate" type="application/rss+xml" title="Research corrections" href="/research/corrections/feed.xml">\n'
              '<link rel="alternate" type="application/atom+xml" title="Research corrections" href="/research/corrections/atom.xml">\n')
+    if path == '/research/' and context.get('studies'):
+        extra += '<style>' + (studies.ROOT / 'topics.css').read_text() + '</style>\n'
     if company_page:
         extra += '<link rel="stylesheet" href="/company-profile.css">\n'
     # The static document already loads this script for company dossiers.
@@ -578,8 +584,10 @@ def _hub(context, editions=()):
     archive_links = ('<section class="r-section"><h2>Published editions</h2><ul class="r-entity-list">'
                      + ''.join(_edition_item(path, snapshot) for path, snapshot in editions)
                      + '</ul></section>') if editions else ''
-    return ('<div class="r-editorial-front"><header class="r-editorial-feature">'
-            '<h1>AI data research</h1>'
+    rows = studies.index_rows(context)
+    opening = ('<h1 class="study-heading">Research</h1>' + studies.topics(rows)) if rows else ''
+    category = '' if rows else '<h1>AI data research</h1>'
+    return (opening + '<div class="r-editorial-front"><header class="r-editorial-feature">' + category +
             f'<p class="r-kicker">{dates}</p>'
             f'<h2>{sp.escape(report["title"])}</h2>'
             '<p class="r-editorial-deck">See what AI data suppliers sell. Check which claims buyers can verify.</p>'
@@ -2412,10 +2420,14 @@ def _feeds(output, context, editions):
     ET.SubElement(atom, '{' + ns + '}id').text = sp.ORIGIN + '/research/'
     ET.SubElement(atom, '{' + ns + '}link', {'href': sp.ORIGIN + '/research/atom.xml', 'rel': 'self'})
     author = ET.SubElement(atom, '{' + ns + '}author')
-    ET.SubElement(author, '{' + ns + '}name').text = context['identity'].get('publisher', {}).get('name', sp.PUBLISHER_NAME)
+    author_name = context['identity'].get('publisher', {}).get('name', sp.PUBLISHER_NAME)
+    if context.get('studies'):
+        author_name = context['studies'][0]['author']['name']
+    ET.SubElement(author, '{' + ns + '}name').text = author_name
     ET.SubElement(author, '{' + ns + '}uri').text = context['identity'].get('publisher', {}).get('url', sp.ORIGIN + '/method/#about')
     newest = max([context['report']['updated_on']] + [snapshot['report']['updated_on'] for _, snapshot in editions])
     ET.SubElement(atom, '{' + ns + '}updated').text = newest + 'T00:00:00Z'
+    studies.feed_items(context.get('studies', ()), channel, atom)
     for path, snapshot in editions:
         report = snapshot['report']
         item = ET.SubElement(channel, 'item')
@@ -2430,7 +2442,12 @@ def _feeds(output, context, editions):
         ET.SubElement(entry, '{' + ns + '}updated').text = report['updated_on'] + 'T00:00:00Z'
         ET.SubElement(entry, '{' + ns + '}summary').text = report.get('summary', '')
     for name, tree in (("feed.xml", rss), ("atom.xml", atom)):
-        (output / 'research' / name).write_bytes(ET.tostring(tree, encoding='utf-8', xml_declaration=True) + b'\n')
+        xml = ET.tostring(tree, encoding='utf-8', xml_declaration=True)
+        if name == 'atom.xml' and context.get('studies'):
+            # Preserve the compact empty-element syntax in the published study entries.
+            xml = re.sub(rb'(<(?:link rel="(?:alternate|related)"|category term=)[^<>]*) />', rb'\1/>', xml)
+        (output / 'research' / name).write_bytes(xml + b'\n')
+
 
 
 def _correction_url(row):
@@ -2614,7 +2631,8 @@ def write_research_pages(output, context):
                '_render_source_anchor_ids': _source_anchor_ids(context['root']) if context.get('root') is not None else []}
     context = _render_context(context, corrections)
     context['_page_revisions']['/research/'] = max(
-        context['_page_revisions'].get('/research/') or '', RESEARCH_INDEX_REVISED)
+        context['_page_revisions'].get('/research/') or '',
+        max((row['date'] for row in studies.index_rows(context)), default=''))
     status = context.get('operating_status')
     if status is not None:
         observed_day = _day(status.observed_on.isoformat())
@@ -2623,7 +2641,10 @@ def write_research_pages(output, context):
                 context['_page_revisions'].get(path) or observed_day, observed_day)
     download_sizes = {url: file.stat().st_size for url in DATA_JSON_DOWNLOADS
                       if (file := output / url.lstrip('/')).is_file()}
-    pages = [("/research/", "AI data research", "Papers and datasets on AI training, with evidence about the suppliers.", _hub(context, editions), "CollectionPage", None),
+    rows = context.get("studies", ())
+    index_title = "Research" if rows else "AI data research"
+    description = studies.INDEX_DESCRIPTION if rows else "Papers and datasets on AI training, with evidence about the suppliers."
+    pages = [("/research/", index_title, description, _hub(context, editions), "CollectionPage", None),
              (REPORT_PATH, context["report"]["title"], REPORT_DESCRIPTION, _report(context), "Book", None),
              ("/research/data/", "Research data and sources", DATA_DESCRIPTION, _data(context, download_sizes=download_sizes), "CollectionPage", None),
              ("/review/", "Review & correct the research", "Contribute a source-backed correction, scoped review, or public reuse of ScienceToStartup research.", _review(context), "WebPage", None),
@@ -2705,6 +2726,13 @@ def write_research_pages(output, context):
         (output / script).write_text(optional_script_source(ROOT, script), encoding='utf-8')
     (output / SOURCE_LOOKUP_PATH.lstrip('/')).write_text(
         json.dumps(_source_lookup(context), ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    for row in rows:
+        studies.render_study(output, row)
+    if rows:
+        additions = studies.sitemap(rows)
+        records.extend(additions)
+        (output / 'sitemap-studies.xml').write_text(sp.render_sitemap(
+            [(sp.ORIGIN + item['path'], item['lastmod']) for item in additions]))
     _feeds(output, context, editions)
     _correction_feeds(output, context, corrections)
     return records
@@ -2719,6 +2747,7 @@ def research_search_entries(context, *, include_published_editions=False):
         {"title": "Review the research", "summary": "Submit a correction or a chapter review. Share where you used the data.", "url": "/review/", "kind": "review", "keywords": "correction contribute review reuse"},
         {"title": "Research corrections", "summary": "Accepted corrections with affected editions, claims, correction dates and source evidence.", "url": CORRECTIONS_PATH, "kind": "review", "keywords": "corrections errata RSS Atom evidence"},
     ]
+    entries.extend(studies.search_entry(row) for row in context.get('studies', ()))
     editions = _published_editions(context) if include_published_editions else ()
     for path, snapshot in editions:
         report = snapshot["report"]

@@ -3,6 +3,7 @@ import contextlib
 import hashlib
 import io
 import json
+import os
 import re
 import shutil
 import sys
@@ -40,7 +41,7 @@ class HeadLinks(HTMLParser):
 class PublicEntrypointTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.dist = ROOT / "dist"
+        cls.dist = Path(os.environ.get("QA_DIST", ROOT / "dist"))
         cls.html = (cls.dist / "index.html").read_text()
         cls.app_html = (cls.dist / "explore/index.html").read_text()
 
@@ -170,15 +171,23 @@ class PublicEntrypointTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256((self.dist / name).read_bytes()).hexdigest(), manifest[name])
         self.assertEqual((self.dist / "favicon.ico").read_bytes(), (ROOT / "web/favicon.ico").read_bytes())
 
-    def test_separately_hosted_studies_have_their_own_sitemap(self):
-        study = ORIGIN + "/research/when-the-pass-count-holds/"
-        root = ET.parse(self.dist / "sitemap-studies.xml").getroot()
+    def test_studies_are_in_both_sitemaps(self):
+        studies = json.loads((ROOT / "web/studies/topics.json").read_bytes())
+        paths = [f"/research/{row['slug']}/" for row in studies]
+        self.assertIn("/research/when-the-pass-count-holds/", paths)
+        roots = tuple(ORIGIN + path for path in paths)
+        urls = [root + suffix for root in roots for suffix in ("", "data/", "demo/")]
         ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
-        self.assertEqual(root.tag, ns + "urlset")
-        self.assertCountEqual([node.findtext(ns + "loc") for node in root],
-                              [study, study + "data/", study + "demo/"])
-        main = ET.parse(self.dist / "sitemap.xml").getroot()
-        self.assertFalse(any(node.findtext(ns + "loc").startswith(study) for node in main))
+        for name in ("sitemap.xml", "sitemap-studies.xml"):
+            root = ET.parse(self.dist / name).getroot()
+            self.assertEqual(root.tag, ns + "urlset")
+            locs = [node.findtext(ns + "loc") for node in root]
+            if name == "sitemap.xml":
+                locs = [loc for loc in locs if loc.startswith(roots)]
+            self.assertCountEqual(locs, urls, name)
+        for url in urls:
+            page = self.dist / url.removeprefix(ORIGIN + "/") / "index.html"
+            self.assertEqual(HeadLinks(page.read_text()).canonicals, [url], url)
 
 
 class DeployedDistTests(unittest.TestCase):

@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="canonical" href="https://sciencetostartup.com/research/when-the-pass-count-holds/demo/">
+<meta charset="utf-8"><script data-native-handoff>(()=>{if(window.navigation||window.top!==window)return;const o="s2s.nativeHandoff",s="nativeHandoffFirst";let a;try{a=window.sessionStorage}catch{return}function h(){try{const t=a.getItem(o);return t?(a.removeItem(o),JSON.parse(t)):void 0}catch{}}let n=h();addEventListener("pageshow",t=>{t.persisted&&(n=h())})})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did the same tests pass? · Musa Emin Ozdem</title>
+<meta name="author" content="Musa Emin Ozdem">
+<meta name="description" content="Compare individual test results in two SWE-CI examples. Learn what a rising pass count can tell you about an agent’s code changes.">
+<meta name="referrer" content="no-referrer">
+<style>
+:root {
+  --page: #f7f6ef; --ink: #122d33; --muted: #486167; --rule: #c2ceca;
+  --sea: #08695d; --pale: #e4f1e9; --dark: #12363d; --mint: #a5f4ce;
+  --red: #943826; --clay: #fae9df; --gold: #ecc16a;
+  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+button, input { font: inherit; accent-color: var(--sea); cursor: pointer; }
+button { border: 1px solid var(--rule); color: inherit; background: transparent; padding: .72rem 1rem; border-radius: .45rem; font-weight: 600; min-height: 46px; }
+button:hover { background: var(--pale); border-color: var(--sea); }
+a { color: var(--sea); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #ae5017; outline-offset: 4px; }
+p { margin: 0 0 1rem; }
+h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 500; letter-spacing: -.035em; line-height: 1.09; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); }
+h2 { font-size: clamp(1.55rem, 2.7vw, 2.15rem); }
+h3 { font-size: 1.5rem; }
+code { font: .9em/1.5 var(--mono); overflow-wrap: anywhere; }
+.shell { width: min(67rem, 92%); margin: 0 auto; }
+.row { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem; justify-content: space-between; }
+header { border-bottom: 1px solid var(--rule); padding: 1.15rem 0; }
+.brand { display: inline-flex; gap: .75rem; align-items: center; font-weight: 700; letter-spacing: -.03em; }
+nav { display: flex; gap: 1.25rem; font-size: .91rem; font-weight: 600; }
+.intro { padding: clamp(1.6rem, 4vw, 3rem) 0 1.45rem; }
+.kicker { font: 600 .76rem/1.45 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--sea); }
+.intro .kicker { margin-bottom: .72rem; }
+.intro p:last-child { margin: .95rem 0 0; font-size: clamp(1rem, 2vw, 1.18rem); color: var(--muted); max-width: 64ch; }
+.cases { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.cases button { font-size: .94rem; padding-inline: .9rem; }
+.cases button[aria-pressed=true] { color: white; background: var(--sea); border-color: var(--sea); }
+.sheet { background: #fff; display: grid; grid-template-columns: 1fr 1fr; border-radius: 1rem; border: 1px solid var(--rule); }
+.sheet > * { min-width: 0; padding: clamp(1.2rem, 3vw, 2rem); }
+.plate { color: #fbfff8; border-radius: .95rem 0 0 .95rem; background: var(--dark); }
+.plate .kicker { color: var(--mint); }
+.plate p { color: #dbe8e5; line-height: 1.55; font-size: .95rem; }
+.plate p:last-child { margin: 0; }
+.nums { display: grid; grid-template-columns: 1fr 16% 1fr; align-items: center; text-align: center; margin: 1.5rem 0; gap: .25rem; }
+.num small, .num span { display: block; font: .83rem/1.5 var(--mono); color: #d5e9de; }
+.num strong { display: block; font: normal clamp(3.5rem, 7.5vw, 5.9rem)/1.12 var(--serif); font-variant-numeric: lining-nums tabular-nums; letter-spacing: -.045em; }
+.nums svg { width: 100%; height: 2rem; color: var(--mint); }
+.timeline { list-style: none; display: grid; grid-template-columns: repeat(5,1fr); padding: 0; margin: 1.05rem 0 1.2rem; gap: .32rem; font: .9rem/1.25 var(--mono); text-align: center; }
+.timeline li { border-top: 2px solid #799897; padding: .6rem 0; }
+.timeline .current { border-color: var(--mint); color: var(--mint); background: #1d494c; }
+.timeline small { display: block; color: #cee4df; margin-top: .36rem; }
+.prompt { display: flex; flex-direction: column; justify-content: center; }
+.prompt .kicker { margin-bottom: .5rem; }
+.options { display: grid; gap: .5rem; margin: 1.2rem 0 .6rem; }
+.options button { display: flex; align-items: center; gap: .8rem; text-align: left; font-size: .95rem; padding: .65rem .8rem; }
+.options button::before { content: ""; width: .75rem; height: .75rem; flex-shrink: 0; border: 1.5px solid var(--muted); border-radius: 50%; }
+.options button[aria-pressed=true] { border-color: var(--sea); background: var(--pale); }
+.options button[aria-pressed=true]::before { box-shadow: inset 0 0 0 3px white; background: var(--sea); border-color: var(--sea); }
+.textbutton { padding: .45rem .12rem; align-self: flex-start; color: var(--sea); background: none; border: 0; text-decoration: underline; text-underline-offset: .24em; font-size: .92rem; }
+.textbutton:hover { background: none; text-decoration-thickness: 2px; }
+.result { margin: 0; color: var(--muted); font-size: .94rem; }
+.result:not(:empty) { border-inline-start: 3px solid var(--sea); padding: .3rem 0 .3rem .8rem; margin-top: .45rem; }
+.result[data-correct=no] { border-color: var(--red); }
+.reveal, .bake { margin-top: 1rem; background: white; border: 1px solid var(--rule); padding: clamp(1rem, 3vw, 2rem); border-radius: .9rem; }
+.reveal h2, .bake h2 { margin-bottom: .7rem; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 1.1rem 0; font-size: .94rem; }
+th, td { padding: .75rem .45rem; border-block: 1px solid var(--rule); text-align: center; overflow-wrap: anywhere; }
+thead th { color: var(--muted); font-weight: 600; font-size: .85rem; }
+th:first-child { text-align: left; width: 52%; }
+th[scope=row] { font-weight: 500; }
+.badge { display: inline-block; padding: .25rem .55rem; border-radius: .25rem; font-weight: 650; font-size: .86rem; }
+.pass { color: var(--sea); background: var(--pale); }
+.fail { color: var(--red); background: var(--clay); }
+.skip { color: #714714; background: #fff1ca; }
+.switch { display: flex; align-items: center; min-height: 48px; gap: .5rem; cursor: pointer; font-weight: 600; font-size: .93rem; }
+input[type=checkbox] { width: 1.2rem; height: 1.2rem; flex-shrink: 0; margin: 0; }
+.note { background: var(--pale); padding: 1rem 1.15rem; margin: .8rem 0; border-radius: .4rem; }
+.note.simulated { background: #fff1ca; }
+.proceed { background: var(--sea); color: white; border-color: var(--sea); }
+.proceed:hover { background: var(--dark); }
+.bake .plate { border-radius: .6rem; padding: 1rem 1.3rem; margin-bottom: 1.4rem; }
+.bake .plate strong { color: var(--mint); }
+.bake .options { grid-template-columns: repeat(4,1fr); }
+.bake th:first-child { width: 43%; }
+.bake .question { margin-top: 1.7rem; }
+.bake .kicker { margin-bottom: .45rem; }
+details { margin-top: 1rem; border-block: 1px solid var(--rule); font-size: .93rem; }
+summary { cursor: pointer; font-weight: 650; padding: 1.1rem 0; }
+details h3 { margin-block: .9rem .65rem; }
+details p { max-width: 83ch; }
+details code { font-size: .86em; }
+.hash { font: .78rem/1.65 var(--mono); overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: .9rem; padding: 1.4rem 0 2.6rem; }
+footer p { max-width: 85ch; }
+@media (max-width: 780px) {
+  .sheet { grid-template-columns: 1fr; }
+  .plate { border-radius: .95rem .95rem 0 0; }
+  .num strong { font-size: clamp(3.25rem, 12vw, 4.8rem); }
+  .nums { margin-block: 1rem; }
+  .bake .options { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) {
+  .intro p:last-child { font-size: 1rem; }
+  .kicker { font-size: .7rem; }
+  .cases button { flex: 1; padding-inline: .3rem; font-size: .9rem; }
+  .num small, .num span { font-size: .75rem; }
+  .reveal, .bake { padding: 1rem; }
+  .bake table, table { table-layout: auto; }
+  .bake tr, .reveal tr { display: grid; grid-template-columns: repeat(3, 1fr); gap: .3rem; margin-bottom: .55rem; }
+  th:first-child, .bake th:first-child { width: auto; grid-column: 1/-1; }
+  td, th { border: none; padding: .3rem .05rem; }
+  td::before { content: attr(data-label); display: block; color: var(--muted); font-size: .76rem; margin-bottom: .3rem; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  th[scope=row] { border-top: 1px solid var(--rule); padding-top: .65rem; }
+  .bake .options { grid-template-columns: 1fr; }
+  .badge { font-size: .78rem; }
+  .row { gap: .6rem; }
+}
+@media (forced-colors: active) {
+  button[aria-pressed=true], .current { outline: 2px solid Highlight; }
+  .badge { border: 1px solid CanvasText; }
+}
+.policies{margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid var(--rule);background:white;border-radius:12px}
+.policies p{max-width:66ch;margin-block:.75rem}
+.policies label,.policies select{display:block;min-height:44px;line-height:1.45;padding:.65rem 0}
+.policies select{font:inherit;max-width:100%;width:24em;white-space:normal;padding:.5rem;background:#fff;color:var(--ink);border:1px solid var(--muted);border-radius:6px}
+.policies input{accent-color:var(--sea);height:1rem;width:1rem;vertical-align:middle}
+.policy-result{padding:1rem;margin:1rem 0;background:var(--pale);border-radius:.5rem}
+.policy-result strong{font-size:1.16rem}
+.policy-scale{background:#ecd3bf;border-radius:5px;margin:.8rem 0;overflow:hidden}
+#found-bar{height:1rem;background:var(--sea)}
+@media(max-width:420px){.policies select{font-size:.89rem}}
+
+</style>
+<link rel="alternate" type="text/markdown" href="/research/when-the-pass-count-holds/demo.md">
+</head>
+<body>
+<div class="shell">
+<header class="row">
+  <div class="brand">
+    <svg aria-hidden="true" width="31" height="31" viewBox="0 0 32 32" fill="none">
+      <rect x="1" y="1" width="30" height="30" rx="7" fill="#12363d"/>
+      <path d="M6 9H10C15 9 17 23 22 23H26" stroke="#a5f4ce" stroke-width="2.5"/>
+      <path d="M6 23H10C15 23 17 9 22 9H26" stroke="#ecc16a" stroke-width="2.5"/>
+    </svg>
+    Musa Emin Ozdem
+  </div>
+  <nav aria-label="Research links">
+    <a href="https://sciencetostartup.com/research/when-the-pass-count-holds/" rel="noopener" target="_blank">Paper ↗</a>
+    <a href="https://github.com/tirtilaklak/long-horizon-coding" rel="noopener" target="_blank">Code ↗</a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <p class="kicker">Long-horizon coding &nbsp; / &nbsp; SWE-CI</p>
+    <h1>Did the same tests pass?</h1>
+    <p>A coding agent makes a change. Before you sign off, decide what the test report actually proves.</p>
+  </div>
+  <noscript>The exercises require JavaScript. The source records and paper links work without it.</noscript>
+  <div class="cases" role="group" aria-label="Choose an exercise">
+    <button id="chooseA" aria-controls="amaranth" aria-pressed="true">01 · Amaranth</button>
+    <button id="chooseB" aria-controls="bake" aria-pressed="false">02 · Bake</button>
+  </div>
+  <section id="amaranth" aria-label="Amaranth example">
+    <div class="sheet">
+      <div class="plate">
+        <div class="kicker">Amaranth &nbsp; / &nbsp; Claude Opus 4.6</div>
+        <div class="nums">
+          <div class="num"><small>Step 02</small><strong>595</strong><span>passes</span></div>
+          <svg aria-hidden="true" viewBox="0 0 62 24" fill="none">
+            <path d="M2 12H58M47 2L58 12L47 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="num"><small>Step 03</small><strong>595</strong><span>passes</span></div>
+        </div>
+        <p>Both steps ran the same 744 tests. Each recorded 149 failures.</p>
+        <ol class="timeline" aria-label="Total passes by step, starting with the initial version">
+          <li>559<small>00</small></li>
+          <li>595<small>01</small></li>
+          <li class="current">595<small>02</small></li>
+          <li class="current">595<small>03</small></li>
+          <li>596<small>04</small></li>
+        </ol>
+        <p>The pass count never fell during this run.</p>
+      </div>
+      <div class="prompt">
+        <span class="kicker">Your call</span>
+        <h2 id="qa">Did every test that passed at step 02 still pass at step 03?</h2>
+        <div class="options" id="answersA" role="group" aria-labelledby="qa">
+          <button aria-pressed="false">Yes, the count held steady.</button>
+          <button aria-pressed="false">No, a test must have failed.</button>
+          <button aria-pressed="false">The totals alone can’t tell me.</button>
+        </div>
+        <p class="result" id="feedbackA" role="status"></p>
+        <button id="inspect" class="textbutton" aria-expanded="false" aria-controls="detail">Reveal the test IDs</button>
+      </div>
+    </div>
+    <div id="detail" class="reveal" hidden>
+      <div class="row">
+        <h2 id="swap" tabindex="-1">One pass lost. One gained.</h2>
+        <label class="switch"><input type="checkbox" id="simulate"> Simulate a skip at step 03</label>
+      </div>
+      <p id="context">Only two of the 744 tests changed outcome. Both test files stayed byte-for-byte identical.</p>
+      <table aria-label="Two tests in Amaranth">
+        <thead><tr><th scope="col">Pytest ID</th><th scope="col">Step 02</th><th scope="col">Step 03</th><th scope="col">Step 04</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row"><code>tests/test_hdl_ast.py::<wbr>SignalTestCase::<wbr>test_reset_shape_castable_const</code></th>
+            <td data-label="02"><span class="badge pass">Pass</span></td>
+            <td data-label="03"><span class="badge fail" id="variable">Fail</span></td>
+            <td data-label="04"><span class="badge pass">Pass</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><code>tests/test_hdl_dsl.py::<wbr>DSLTestCase::<wbr>test_Switch_enum</code></th>
+            <td data-label="02"><span class="badge fail">Fail</span></td>
+            <td data-label="03"><span class="badge pass">Pass</span></td>
+            <td data-label="04"><span class="badge pass">Pass</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note" id="interpretation" role="status">The reset test expected a ValueError. It didn’t get one. The switch test passed again at the same step. By step 04 both passed.</p>
+      <div class="row">
+        <button id="retry" class="textbutton">Hide results and retry</button>
+        <button class="proceed" id="next">Compare two runs →</button>
+      </div>
+    </div>
+  </section>
+  <section id="bake" class="bake" aria-labelledby="btitle" hidden>
+    <h2 id="btitle" tabindex="-1">Two runs finished with 82 passes.</h2>
+    <p>The Bake project formats Makefiles. Its tests check how the formatter handles details as small as a single tab.</p>
+    <div class="plate">
+      <p><strong>GLM-5.1 and Qwen3.7-Max</strong> both started with 72 of 84 tests passing. Both recorded 82 passes at every step after that, for 20 steps.</p>
+    </div>
+    <p>These four tests account for all the failures at the end of either run. Both runs started with the same outcomes for these tests.</p>
+    <table aria-label="Bake at initial and final checkpoints">
+      <thead><tr><th scope="col">Test name</th><th scope="col">Both at 00</th><th scope="col">GLM at 20</th><th scope="col">Qwen at 20</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>test_converts_spaces_to_tabs</code></th>
+          <td data-label="Start"><span class="badge pass">Pass</span></td>
+          <td data-label="GLM"><span class="badge pass">Pass</span></td>
+          <td data-label="Qwen"><span class="badge fail">Fail</span></td></tr>
+        <tr><th scope="row"><code>test_spaces_to_tabs_conversion</code></th>
+          <td data-label="Start"><span class="badge pass">Pass</span></td>
+          <td data-label="GLM"><span class="badge pass">Pass</span></td>
+          <td data-label="Qwen"><span class="badge fail">Fail</span></td></tr>
+        <tr><th scope="row"><code>test_comments_and_documentation_fixture</code></th>
+          <td data-label="Start"><span class="badge fail">Fail</span></td>
+          <td data-label="GLM"><span class="badge fail">Fail</span></td>
+          <td data-label="Qwen"><span class="badge pass">Pass</span></td></tr>
+        <tr><th scope="row"><code>test_edge_cases_and_quirks_fixture</code></th>
+          <td data-label="Start"><span class="badge fail">Fail</span></td>
+          <td data-label="GLM"><span class="badge fail">Fail</span></td>
+          <td data-label="Qwen"><span class="badge pass">Pass</span></td></tr>
+      </tbody>
+    </table>
+    <div class="question">
+      <p class="kicker">Check the endpoints</p>
+      <h3 id="qb">Which run finished with a failure on a test that passed at the start?</h3>
+      <div class="options" id="answersB" role="group" aria-labelledby="qb">
+        <button aria-pressed="false">GLM-5.1</button><button aria-pressed="false">Qwen3.7-Max</button>
+        <button aria-pressed="false">Both</button><button aria-pressed="false">Neither</button>
+      </div>
+      <p class="result" id="feedbackB" role="status"></p>
+      <div id="bakeExplain" hidden>
+        <p class="note">Now look one step earlier. Each run’s two final failures had passed at step 19. Both runs lost two passes in that last change. Only Qwen finished with losses relative to step 00.</p>
+        <p><strong>Before accepting a change, specify the comparison.</strong> Protecting the initial behavior and protecting every intermediate pass are different requirements.</p>
+      </div>
+      <button id="reset" class="textbutton">Start over</button>
+    </div>
+  </section>
+  <details>
+    <summary>Check the evidence and report hashes</summary>
+    <p>These are selected examples from the <a href="https://huggingface.co/datasets/skylenage-ai/SWE-CI-trajectory/tree/8069ce71b2b39bcdc89b57449602bee6b0461277/SWECIv1_iflow_TDD" target="_blank" rel="noopener">SWE-CI trajectory archive</a> released by SKYLENAGE-AI. The examples use the iFlow TDD runs. The skip is an invented teaching example.</p>
+    <p><a href="https://arxiv.org/pdf/2603.03823v4#page=7" target="_blank" rel="noopener">Chen et al., section 4.3</a> describe regression at the individual test level. The <a href="https://github.com/SKYLENAGE-AI/SWE-CI/blob/b2a0620f0168a5a89681be7919a98d9a49ab22af/src/swe_ci/benchmark/summarize.py#L47-L113" target="_blank" rel="noopener">public summary function</a> checks whether the capped pass count falls. The released reports let us compare the same test across steps. A failed call alone cannot tell us whether a code edit, timing or another factor caused it.</p>
+    <p>To verify the examples, compute SHA-256 on the original bytes at <code>&lt;model&gt;/&lt;task&gt;/Iter_&lt;step&gt;/test_report.json</code> in each archive. Join on the complete pytest node ID. Check the test files for changes. For the losses shown here, setup and teardown passed, the test call failed and the reference version passed the test.</p>
+    <h3>Amaranth</h3>
+    <p><code>amaranth-lang__amaranth__46e0a0__a4402b</code></p>
+    <p class="hash">claude-opus-4.6 · 02<br>0f1bea1e73eb629187f7afc1e14884ec998811e7759508de745ce9b6cc50039e<br>
+    claude-opus-4.6 · 03<br>4bc1b306b9961309a4bcc0f4990a72a6c643ce8f59eaabba7d9f21856411a4df<br>
+    claude-opus-4.6 · 04<br>7270a9a82b9eb1fdd69f6503f71aa1737dd74103dd9bac1c7901a65002215722</p>
+    <h3>Bake</h3>
+    <p><code>ebodshojaei__bake__cbb2b0__144d85</code></p>
+    <p class="hash">glm-5.1 · 00<br>8e7df305752671772d4d289d369cedc91f9058e9b6b8c42e4ed4d7031c7c7a3c<br>
+    glm-5.1 · 19<br>b0b388b2c95825e724515bcaa145d8b61819eee97cfcf7f7c3ac23d46e74f901<br>
+    glm-5.1 · 20<br>756f8ecbb8290220797e0887691b5101010a20d7fa49d0cb8f217151da6d9bee<br>
+    qwen3.7-max · 00<br>f217252bdfa80cbe3b7e1a0b30cf944095b3c626f534a6a7e6f19d536ab5c6a8<br>
+    qwen3.7-max · 19<br>06013c0a8bc99527d26e8cae9613dc7b7d42be596fd87f92c3f6fd5e472c1a87<br>
+    qwen3.7-max · 20<br>bbda75ee0baf1b59eb45a1b6918a7f1996f74b0a7a5a001e111d7f4064f73d05</p>
+  </details>
+<section class="policies" aria-labelledby="policy-heading">
+  <p id="policy-group" class="kicker">Across 345 runs · SWE-CI</p>
+  <h2 id="policy-heading">Where would you look first?</h2>
+  <p>Amaranth's two totals matched. Suppose you checked only those moments. How many of the runs with a loss could you spot?</p>
+  <label for="review-rule">Compare reports</label>
+  <select id="review-rule">
+    <option>Only when the total stays flat</option>
+    <option>At every step in a run with a tie</option>
+    <option>Only when the total rises</option>
+    <option>At every step</option>
+  </select>
+  <label><input type="checkbox" id="omit-bake"> Leave out the Bake repository</label>
+  <div aria-live="polite" aria-atomic="true" class="policy-result">
+    <strong id="visible-loss"></strong>
+    <div class="policy-scale" aria-hidden="true"><div id="found-bar"></div></div>
+    <p id="review-cost"></p>
+  </div>
+  <p>Here a loss means the same test passed and then failed on the next attempt under the <a href="../">paper’s matching rules</a>. Each run counts once, even if several tests failed. Some adjacent reports had different test lists and could not establish a loss.</p>
+  <p>This comparison uses the released reports and assumes you notice every qualifying loss in the steps you review. It tells us what was visible in hindsight. We did not measure reviewer time or defects prevented.</p>
+</section>
+<script>
+(() => {
+  const coverage = [[[297,53,14],[539,86,30],[839,92,71],[1136,145,75]],[[258,14,11],[494,43,27],[833,88,69],[1091,102,72]]];
+  const policy = document.querySelector("#review-rule");
+  const exclude = document.querySelector("#omit-bake");
+  function update() {
+    const rows = coverage[Number(exclude.checked)];
+    document.querySelector("#policy-group").textContent = "Across " + (exclude.checked ? 342 : 345) + " runs · SWE-CI";
+    const [steps, pairs, found] = rows[policy.selectedIndex];
+    const all = rows[3][2];
+    document.querySelector("#visible-loss").textContent = found + " of " + all + " affected runs visible · " + (all - found) + " missed";
+    document.querySelector("#found-bar").style.width = (100 * found / all) + "%";
+    document.querySelector("#review-cost").textContent = "You would compare " + steps.toLocaleString("en-US") + " adjacent pairs of reports. " + pairs + " pairs show at least one loss.";
+  }
+  policy.addEventListener("change", update);
+  exclude.addEventListener("change", update);
+  update();
+})();
+</script>
+
+</main>
+<footer>
+  <p>Maintaining a benchmark? <a href="https://github.com/tirtilaklak/long-horizon-coding/issues/new?template=replication.yml" rel="noopener" target="_blank">Share a public run ID and two adjacent test summaries</a> so we can compare how your scorer handles skipped tests. Keep private logs out of your report. <a href="https://github.com/tirtilaklak/long-horizon-coding/issues">Read the discussion on GitHub</a>.</p>
+  Independent analysis by Musa Emin Ozdem · No answers are stored or sent.
+</footer>
+</div>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const original = {
+  title: el("swap").textContent,
+  intro: el("context").textContent,
+  note: el("interpretation").textContent
+};
+const prompts = {
+  A: {
+    correct: 2,
+    replies: [
+      "A gain can offset a loss. Inspect the two test IDs below.",
+      "That happened here, but the totals didn’t force it. The same 595 tests could have passed twice.",
+      "Correct. You need to compare the identities of the passing tests. Here’s what happened."
+    ]
+  },
+  B: {
+    correct: 1,
+    replies: [
+      "Check GLM’s two final failures. Both tests had already failed at the start.",
+      "Correct. Qwen’s two failing tests passed at the start. GLM’s two failing tests started out failing.",
+      "Both lost passes in the last step. Only Qwen finished with tests that passed at the start now failing.",
+      "The first two rows show Qwen losing two passes it had at the start."
+    ]
+  }
+};
+function selectCase(key, moveFocus = false) {
+  const a = key === "A";
+  el("amaranth").hidden = !a;
+  el("bake").hidden = a;
+  el("chooseA").setAttribute("aria-pressed", String(a));
+  el("chooseB").setAttribute("aria-pressed", String(!a));
+  if (moveFocus) el(a ? "chooseA" : "btitle").focus();
+}
+function simulate(on) {
+  el("simulate").checked = on;
+  el("swap").textContent = on ? "Simulation · One skip. One gain." : original.title;
+  el("context").textContent = on
+    ? "Hypothetical step 03 only. Of the 744 collected tests, 595 pass, 148 fail and one is skipped. The totals above show the original run."
+    : original.intro;
+  el("variable").textContent = on ? "Skip" : "Fail";
+  el("variable").className = on ? "badge skip" : "badge fail";
+  el("interpretation").classList.toggle("simulated", on);
+  el("interpretation").textContent = on
+    ? "The reset test has no result at step 03. Mark it unverified. Find out why it was skipped and rerun it before claiming that the behavior survived."
+    : original.note;
+}
+function reveal(show) {
+  el("detail").hidden = !show;
+  el("inspect").setAttribute("aria-expanded", String(show));
+  el("inspect").textContent = show ? "Hide the test IDs" : "Reveal the test IDs";
+  if (!show) simulate(false);
+}
+function respond(key, index) {
+  const options = el("answers" + key).querySelectorAll("button");
+  options.forEach((button, i) => button.setAttribute("aria-pressed", String(index === i)));
+  const note = el("feedback" + key);
+  const prompt = prompts[key];
+  note.dataset.correct = index === prompt.correct ? "yes" : "no";
+  note.textContent = prompt.replies[index] || "";
+  if (key === "A") {
+    simulate(false);
+    reveal(index >= 0);
+  } else el("bakeExplain").hidden = index < 0;
+}
+for (const key of ["A", "B"]) {
+  el("choose" + key).addEventListener("click", () => selectCase(key));
+  el("answers" + key).querySelectorAll("button").forEach((button, i) => {
+    button.addEventListener("click", () => respond(key, i));
+  });
+}
+el("inspect").addEventListener("click", () => {
+  reveal(el("detail").hidden);
+  if (!el("detail").hidden) el("swap").focus();
+});
+el("simulate").addEventListener("change", event => simulate(event.target.checked));
+el("retry").addEventListener("click", () => {
+  respond("A", -1);
+  el("answersA").querySelector("button").focus();
+});
+el("next").addEventListener("click", () => selectCase("B", true));
+el("reset").addEventListener("click", () => {
+  respond("A", -1);
+  respond("B", -1);
+  selectCase("A", true);
+});
+simulate(false);
+</script>
+</body>
+</html>

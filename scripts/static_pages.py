@@ -1127,7 +1127,7 @@ def site_footer(research, note="", *, follow=True):
         if snapshot:
             parts.append("Snapshot " + format_date(snapshot))
     line = " · ".join(parts)
-    return (f'<footer class="site-footer"><div class="footer-line"><p>{SITE_NAME} <span>by {PUBLISHER_NAME}</span></p>'
+    return (f'<footer class="site-footer"><div class="footer-line"><p>{SITE_NAME} <span>by {escape(getattr(research, "display_publisher", PUBLISHER_NAME))}</span></p>'
             f'<nav aria-label="Site map">{nav}</nav></div>'
             + (f'<p class="site-footer-meta">{escape(line)}</p>' if line else "")
             + (f'<details class="footer-note"><summary>Credits</summary>{note}</details>' if note else "") + "</footer>\n")

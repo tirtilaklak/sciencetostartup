@@ -1,0 +1,22 @@
+{
+  "claude-opus-4.7.tar.zst": {
+    "sha256": "4eb58c49567f6d952eda67ed62422816ce16fda2489b16425a4312bc77e4b053",
+    "bytes": 660159402
+  },
+  "glm-5.1.tar.zst": {
+    "sha256": "114f0508cfd332006663d94790b82e8c0df65d0e2cc30dbf0ad6ba2e2b0ada63",
+    "bytes": 769769578
+  },
+  "qwen3.7-max.tar.zst": {
+    "sha256": "80e91432dbca2a3eeb4706649a465decb07d24f5fc8fe9e6ea0b464e7c292cd2",
+    "bytes": 861209351
+  },
+  "claude-opus-4.6.tar.zst": {
+    "sha256": "c7636e4348a8d0a29f8c7ccffef4270b0f0c4b84bbc4abd0e9909fb18e833106",
+    "bytes": 946603799
+  },
+  "gpt-5.5.tar.zst": {
+    "sha256": "0aafead3e6a4694445dfb223466c168da1adaddf7e9d0acd9977e2e352da8fe6",
+    "bytes": 1042138036
+  }
+}

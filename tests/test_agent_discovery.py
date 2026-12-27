@@ -15,6 +15,7 @@ from test_internal_links import Document, served_asset
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import research_studies as studies
 from agent_discovery import DISCOVERY_FILES, REPORT_PAGE, write_discovery_files
 
 
@@ -51,10 +52,10 @@ class AgentDiscoveryTests(unittest.TestCase):
                 if name == "index.md":
                     self.assertIn("# The business of AI training data", (self.dist / name).read_text())
                     continue
-                self.assertEqual(
-                    (self.dist / name).read_bytes(),
-                    (ROOT / "web/discovery" / name).read_bytes(),
-                )
+                expected = (ROOT / "web/discovery" / name).read_bytes()
+                if name in {"llms.txt", "research/llms.txt", "agents.md"}:
+                    expected = studies.guide_file(name, expected.decode(), studies.records()).encode()
+                self.assertEqual((self.dist / name).read_bytes(), expected)
 
     def test_entry_pages_advertise_their_reader_guide_and_catalog(self):
         for section in ("", "companies/", "work/", "daily/", "method/", "research/", "research/data/",
@@ -122,6 +123,13 @@ class AgentDiscoveryTests(unittest.TestCase):
                 with self.subTest(name=name, url=url):
                     if url == "https://github.com/tirtilaklak/sciencetostartup":
                         self.assertTrue((ROOT / "AGENTS.md").is_file())
+                    elif name in {"llms.txt", "research/llms.txt", "agents.md"} and urlsplit(url).netloc != "sciencetostartup.com":
+                        approved = set()
+                        for row in studies.records():
+                            repo = row["repository"]
+                            approved.update([row["essay"], "https://doi.org/" + row["doi"], repo,
+                                             repo + "/tree/main/benchmark/swe-ci", repo + "/issues", row["replication"]])
+                        self.assertIn(url, approved)
                     else:
                         self.check_destination(url)
 

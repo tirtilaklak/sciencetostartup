@@ -440,9 +440,18 @@ class PublicResearchSourceControls(unittest.TestCase):
                     routes.append(route)
                 self.assertEqual(len(snapshot["report"]["sections"]), 12)
             self.assertEqual(len(routes), 36)
-            for name, tag in (("feed.xml", "item"), ("atom.xml", "{http://www.w3.org/2005/Atom}entry")):
+            # The independent papers and the two frozen fixture editions each
+            # need one feed entry, even in a clean checkout with no private data.
+            topics = json.loads((root / "web/studies/topics.json").read_bytes())
+            origin = "https://sciencetostartup.com"
+            urls = [origin + "/research/" + row["slug"] + "/" for row in topics]
+            urls.extend(origin + "/research/editions/" + snapshot["report"]["edition_date"] + "/"
+                        for snapshot in current["edition_snapshots"].values())
+            self.assertEqual(len(urls), len(topics) + 2)
+            atom = "{http://www.w3.org/2005/Atom}"
+            for name, tag, key in (("feed.xml", "item", "guid"), ("atom.xml", atom + "entry", atom + "id")):
                 feed = ET.parse(output / "research" / name)
-                self.assertEqual(len(feed.findall(".//" + tag)), 2)
+                self.assertCountEqual([entry.findtext(key) for entry in feed.findall(".//" + tag)], urls)
                 for descriptor in (self.current, self.old):
                     self.assertIn(descriptor["release_id"], (output / "research" / name).read_text())
             manifest = json.loads((output / "manifest.json").read_text())

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "long-horizon-coding",
+    "slug": "when-the-pass-count-holds",
+    "topic": "Long Horizon Coding",
+    "title": "When the Pass Count Holds",
+    "author": {
+      "@type": "Person",
+      "name": "Musa Emin Ozdem",
+      "url": "https://musaeminozdem.com/",
+      "sameAs": "https://orcid.org/0009-0002-9130-9101"
+    },
+    "date": "2026-12-26",
+    "doi": "10.5281/zenodo.25675714",
+    "description": "An audit of 500 SWE-CI runs finds when a rising pass count hides a failed test, and how often the affected tests recover.",
+    "repository": "https://github.com/tirtilaklak/long-horizon-coding",
+    "essay": "https://musaeminozdem.com/writing/which-test-failed",
+    "question": "A coding agent passed 595 tests. After its next edit, it passed 595 again. Did the same tests pass?",
+    "finding": "In 75 of 345 SWE-CI runs where the capped pass count never fell, a previously passing test failed. In 73 of those runs, every affected test passed again by the end.",
+    "replication": "https://github.com/tirtilaklak/long-horizon-coding/issues/new?template=replication.yml",
+    "downloads": {
+      "paper.md": "92501c67b5584bfb4fc8751595deffa3981c1ae44b7b0072fe237dcadbf3587a",
+      "citation.bib": "301b7ab64fe7cd77e1d1eb2e0ba3d0bcc6a7a03cabfe0ea9820cb719b9c371a5",
+      "CITATION.cff": "a70842d402b2d6fcea8f55703ada6b4ec5f80a7f536538db0eaf70d12cc1fb37",
+      "paper.pdf": "4d4d4c54ad57931b3d2fe8ae291852162993c105c96e3582459ec7f6f40136ee",
+      "data/Long-Horizon-Coding-Dataset.zip": "10b8afe4dc6f8b6588b153f750be42b62a6cab2d0cc9c663b283c2d01bed9dac",
+      "data/README.md": "9fb725ff3c4f0b2888ff8df9b6af6e87c64d90951ceda8c7797ee449e6957606",
+      "data/fields.md": "fe6fb64c731b9bddf7d31725ba6cd37d6f6c9da699fde247d853d38ba9738932",
+      "data/swe-ci-test-transitions-1.1.0.zip": "05f05bdadf82946e0146f1474cc59707ae36f03a194533b721c25020bcaea53e",
+      "data/swe-ci-test-transitions-1.1.0.zip.sha256": "16f9b0294bdea7caae30bae450693a7917c2ad216fa1c83f95c92c4b7b94da97",
+      "data/dataset.jsonld": "3d60d2e4057ed9eb2041c27d7569dcf430cdec8a6a6ddb9bd1a9c5279a01be0b"
+    },
+    "article": {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "alternativeHeadline": "A test-level audit of long-horizon coding agents in SWE-CI",
+      "abstract": "A coding agent's pass count can hold steady or rise while a previously passing test fails. How often would a reviewer miss such a failure by inspecting only the counts or the final test report? We reconstruct SWE-CI's public scoring rule for 500 runs on 100 tasks in five released archives. Of the 345 runs whose capped pass count never declined, 75 (21.7%) contained a pass followed by a failed call on the same test at the next step. We required identical adjacent test rosters, an unchanged test file and a passing result in the target revision. In 73 of the 75 runs, every affected test passed at the end. Even among 280 runs with strictly increasing raw counts, 45 contained a loss. We also compared isolated indentation rules from two Bake snapshots whose reports each showed 84 passes. On two of four extensions to a Makefile, one rule changed the indentation of an earlier command and the other preserved it. Separately, assuming fixed test groups, the published SWE-Chain counts imply at least one scored loss in 13 of 584 repairs with flat or rising totals. These observations describe test outcomes in selected histories. They do not establish which edits caused defects.",
+      "dateModified": "2026-12-26",
+      "version": "2.0",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "isBasedOn": "https://huggingface.co/datasets/skylenage-ai/SWE-CI-trajectory/tree/8069ce71b2b39bcdc89b57449602bee6b0461277/SWECIv1_iflow_TDD",
+      "keywords": "long-horizon coding, coding agents, test regressions, SWE-CI, SWE-Chain, benchmark validity",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "dataset": {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Test transitions in 500 SWE-CI runs",
+      "description": "Follow the individual tests behind the pass count. This dataset links 500 long-horizon coding runs to 322 pass-to-fail observations across 100 tasks.",
+      "version": "1.0",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "SWE-CI",
+        "long-horizon coding",
+        "agent evaluation",
+        "pytest",
+        "software testing"
+      ],
+      "isBasedOn": "https://huggingface.co/datasets/skylenage-ai/SWE-CI-trajectory/tree/8069ce71b2b39bcdc89b57449602bee6b0461277/SWECIv1_iflow_TDD",
+      "measurementTechnique": "Adjacent matching by full pytest node ID, test roster and source digest with target-pass validation.",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Run records",
+          "contentUrl": "https://sciencetostartup.com/research/when-the-pass-count-holds/data/runs.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "66198 bytes",
+          "sha256": "64121fb24ad7af4b42bd46685e8501a09804d5d0c306b3696e8f77235c271047"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Test transitions",
+          "contentUrl": "https://sciencetostartup.com/research/when-the-pass-count-holds/data/witnesses.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "75198 bytes",
+          "sha256": "3957ec8936d57384c5a8aa620c73abd54d8b1c72e917f5e551191d4885d2db30"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Sensitivity by repository",
+          "contentUrl": "https://sciencetostartup.com/research/when-the-pass-count-holds/data/leave_one_out.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "2000 bytes",
+          "sha256": "dff6cae8b54a5e6ed710d5e583f54c2f9e64716393b81e4898a28ad803904dea"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Study summary",
+          "contentUrl": "https://sciencetostartup.com/research/when-the-pass-count-holds/data/summary.json",
+          "encodingFormat": "application/json",
+          "contentSize": "4038 bytes",
+          "sha256": "766152262bb212818adf1c071bcd56c2fe4eb5637a3dd15b0403cd4e5120053c"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Complete dataset",
+          "contentUrl": "https://sciencetostartup.com/research/when-the-pass-count-holds/data/Long-Horizon-Coding-Dataset.zip",
+          "encodingFormat": "application/zip",
+          "contentSize": "32921 bytes",
+          "sha256": "10b8afe4dc6f8b6588b153f750be42b62a6cab2d0cc9c663b283c2d01bed9dac"
+        }
+      ]
+    },
+    "supplement": "swe-ci-test-transitions-1.1.0.zip",
+    "title_id": "pass-count-title",
+    "category": "Long-horizon coding"
+  }
+]

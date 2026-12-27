@@ -123,6 +123,16 @@ def render(node, canonical):
         # The publisher's email is deliberately confined to the existing corrections card.
         return ("\n\n" + link("Contact the publisher", "/method/#corrections", canonical) + " · "
                 + link("Read accepted corrections", "/research/corrections/", canonical) + "\n\n")
+    if canonical == ORIGIN + "/research/":
+        if tag == "summary" and next(node.descendants("h2"), None):
+            return "".join(render(child, canonical) for child in node.children)
+        if "study-access" in node.attrs.get("class", "").split():
+            sections = []
+            for group in node.descendants("div"):
+                title = next(group.descendants("h4"))
+                links = ["- " + render(a, canonical) for a in group.descendants("a")]
+                sections.append(render(title, canonical) + "\n".join(links))
+            return "\n".join(sections) + "\n\n"
     if tag == "table":
         rows = []
         for row in node.descendants("tr"):

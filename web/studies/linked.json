@@ -1,0 +1,130 @@
+[
+  {
+    "id": "sre-incident-diagnosis",
+    "slug": "sre-incident-diagnosis",
+    "topic": "SRE and Incident Diagnosis",
+    "title_id": "sre-incident-diagnosis-title",
+    "repository": "https://github.com/tirtilaklak/sre-incident-diagnosis",
+    "replication": "https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new",
+    "question": "An agent passes the mitigation check after its initial diagnosis fails. Is it safe to resume the rollout?",
+    "finding": "Two hotel image faults account for 39 of 63 attempts that passed both checks. At least 64 of the 72 attempts that passed mitigation alone occurred on the other 11 faults.",
+    "links": [
+      [
+        "Read the study",
+        [
+          [
+            "Abstract",
+            "https://sciencetostartup.com/research/sre-incident-diagnosis/"
+          ],
+          [
+            "Research paper (PDF)",
+            "https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf"
+          ],
+          [
+            "Paper in Markdown",
+            "https://sciencetostartup.com/research/sre-incident-diagnosis/paper.md"
+          ],
+          [
+            "BibTeX",
+            "https://sciencetostartup.com/research/sre-incident-diagnosis/citation.bib"
+          ]
+        ]
+      ],
+      [
+        "Check the results",
+        [
+          [
+            "Interactive exercise",
+            "https://sciencetostartup.com/research/sre-incident-diagnosis/demo/"
+          ],
+          [
+            "Dataset",
+            "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds"
+          ],
+          [
+            "GitHub repository",
+            "https://github.com/tirtilaklak/sre-incident-diagnosis"
+          ],
+          [
+            "Dataset metadata",
+            "https://sciencetostartup.com/research/sre-incident-diagnosis/dataset.jsonld"
+          ]
+        ]
+      ]
+    ],
+    "article": {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "abstract": "An SRE agent can pass a mitigation check after its initial diagnosis fails. How often does that result depend on which faults we test? This analysis combines the published SREGym tables and two heatmaps to bound the distribution of those outcomes. Among 13 new faults, two hotel application problems account for 39 of 63 attempts that passed both stages. Across the other eleven, 64 to 72 mitigation passes followed a failed initial diagnosis. That gives a share of 72.7% to 75.0%, compared with 0% to 17.0% on the pair. Both endpoints can occur under the published counts. The split is exploratory. The data do not reveal whether agents revised their explanations or whether the service would tolerate more traffic.",
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Musa Emin Ozdem",
+        "sameAs": [
+          "https://orcid.org/0009-0002-9130-9101"
+        ],
+        "url": "https://musaeminozdem.com"
+      },
+      "creativeWorkStatus": "Draft",
+      "datePublished": "2026-12-27",
+      "headline": "What a Mitigation Pass Tells Us About Diagnosis",
+      "isBasedOn": [
+        "https://arxiv.org/abs/2605.07161v4",
+        "https://github.com/SREGym/SREGym/issues/1298"
+      ],
+      "mainEntityOfPage": "https://sciencetostartup.com/research/sre-incident-diagnosis/",
+      "mentions": [
+        {
+          "@type": "SoftwareSourceCode",
+          "codeRepository": "https://github.com/tirtilaklak/sre-incident-diagnosis",
+          "version": "27db2a068aac2396a0875d8192720ce07300222a"
+        },
+        {
+          "@type": "Dataset",
+          "name": "SREGym mitigation bounds",
+          "url": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds"
+        }
+      ],
+      "name": "What a Mitigation Pass Tells Us About Diagnosis",
+      "subjectOf": {
+        "@type": "Dataset",
+        "creator": {
+          "@type": "Person",
+          "name": "Musa Emin Ozdem",
+          "sameAs": [
+            "https://orcid.org/0009-0002-9130-9101"
+          ],
+          "url": "https://musaeminozdem.com"
+        },
+        "description": "Feasible integer allocations for mitigation-only outcomes on the 13 New faults in SREGym v4.",
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/7d95d80503c71f28baa5c09faae8ce9145081f14/all_pairs.csv",
+            "encodingFormat": "text/csv"
+          },
+          {
+            "@type": "DataDownload",
+            "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/7d95d80503c71f28baa5c09faae8ce9145081f14/image_split.csv",
+            "encodingFormat": "text/csv"
+          },
+          {
+            "@type": "DataDownload",
+            "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/7d95d80503c71f28baa5c09faae8ce9145081f14/sensitivity.csv",
+            "encodingFormat": "text/csv"
+          }
+        ],
+        "isBasedOn": "https://arxiv.org/abs/2605.07161v4",
+        "name": "SREGym mitigation bounds",
+        "url": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds",
+        "version": "7d95d80503c71f28baa5c09faae8ce9145081f14"
+      },
+      "url": "https://sciencetostartup.com/research/sre-incident-diagnosis/",
+      "version": "0.1"
+    }
+  }
+]

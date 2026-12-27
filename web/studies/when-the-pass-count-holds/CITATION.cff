@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this working paper and the exact commit used for the analysis."
+title: "When the Pass Count Holds"
+type: software
+version: "2.0"
+date-released: "2026-12-26"
+authors:
+  - family-names: Ozdem
+    given-names: Musa Emin
+    orcid: "https://orcid.org/0009-0002-9130-9101"
+repository-code: "https://github.com/tirtilaklak/long-horizon-coding"
+keywords: [long-horizon coding, SWE-CI, software testing, coding agents, SWE-Chain]
+preferred-citation:
+  type: report
+  title: "When the Pass Count Holds"
+  authors:
+    - family-names: Ozdem
+      given-names: Musa Emin
+      orcid: "https://orcid.org/0009-0002-9130-9101"
+  institution:
+    name: ScienceToStartup
+  year: 2026
+  version: "2.0"
+  doi: "10.5281/zenodo.25675714"
+  url: "https://sciencetostartup.com/research/when-the-pass-count-holds/"

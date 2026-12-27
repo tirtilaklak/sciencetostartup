@@ -2,6 +2,8 @@
 Every file in dist/ is read: text files whole, the SQLite database cell by cell, and images and icons as the
 printable text inside them (metadata such as EXIF, XMP or PNG text chunks can carry an address)."""
 import contextlib
+import csv
+from hashlib import sha256
 import io
 import json
 import re
@@ -19,7 +21,7 @@ from consulting_contract import CONSULTING_PAGES
 
 
 ROOT = Path(__file__).resolve().parents[1]
-TEXT = {".html", ".json", ".csv", ".xml", ".txt", ".js", ".svg", ".css", ".md", ".cff", ".bib", ".ris", ".py"}
+TEXT = {".html", ".json", ".csv", ".xml", ".txt", ".js", ".svg", ".css", ".md", ".cff", ".bib", ".ris", ".py", ".sha256", ".jsonld"}
 # Host config files such as _headers and _redirects have no suffix and are text.
 BINARY = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".ico", ".avif", ".pdf", ".woff", ".woff2", ".ttf"}
 PRINTABLE = re.compile(rb"[\x20-\x7e]{6,}")
@@ -154,6 +156,32 @@ def docx_text(content):
     return "\n".join(strings)
 
 
+# Consecutive SWE-CI totals such as "985 997 1020" resemble a US phone number.
+# Only split numerical series in the exact reviewed files. All other fields and
+# any altered bytes still go through the complete scan, including inside ZIPs.
+COUNT_SERIES = {
+    "64121fb24ad7af4b42bd46685e8501a09804d5d0c306b3696e8f77235c271047": "counts",
+    "582c0d600eeafdb64d516585ac580598850fe5b86a3a4e938747a3431fef51bc": "raw_counts",
+}
+
+
+def csv_scan_text(content):
+    text = content.decode("utf-8")
+    field = COUNT_SERIES.get(sha256(content).hexdigest())
+    if not field:
+        return text
+    source = csv.reader(io.StringIO(text))
+    header = next(source)
+    column = header.index(field)
+    lines = [",".join(header)]
+    for row in source:
+        if not re.fullmatch(r"[0-9]+(?: [0-9]+)*", row[column]):
+            raise AssertionError("Non-numeric pass total")
+        row[column] = "|".join(row[column].split())
+        lines.append(",".join(row))
+    return "\n".join(lines)
+
+
 def places(dist):
     for path in sorted(p for p in dist.rglob("*") if p.is_file()):
         name = stable_name(path.relative_to(dist).as_posix())
@@ -170,6 +198,8 @@ def places(dist):
                             extracted.write(content)
                             extracted.flush()
                             collected.extend(sqlite_text(Path(extracted.name)))
+                    elif suffix == ".csv":
+                        collected.append(csv_scan_text(content))
                     elif suffix in TEXT or not suffix:
                         collected.append(content.decode("utf-8"))
                     elif suffix == ".docx":
@@ -191,6 +221,8 @@ def places(dist):
             yield name, font_text(path.read_bytes())
         elif path.suffix in BINARY:
             yield name, printable_text(path)
+        elif path.suffix == ".csv":
+            yield name, csv_scan_text(path.read_bytes())
         elif path.suffix in TEXT or not path.suffix:
             text = path.read_text()
             if name == "explore/index.html":
@@ -204,6 +236,17 @@ def places(dist):
 
 
 class PrivacySectionTests(unittest.TestCase):
+    def test_only_reviewed_numeric_series_are_split(self):
+        released = ROOT / "web/studies/when-the-pass-count-holds/data/Long-Horizon-Coding-Dataset.zip"
+        with zipfile.ZipFile(released) as archive:
+            data = archive.read("results/runs.csv")
+        self.assertRegex(data.decode(), PHONE)
+        self.assertNotRegex(csv_scan_text(data), PHONE)
+        changed = data.replace(b"985 997 1020", b"415 555 0123", 1)
+        self.assertIn("415 555 0123", csv_scan_text(changed))
+        self.assertRegex(csv_scan_text(changed), PHONE)
+        self.assertRegex(csv_scan_text(b"counts\n415 555 0123\n"), PHONE)
+
     def test_native_contact_allowlist_stays_within_the_correction_card(self):
         """The public publisher contact must not make the rest of Method an allowed email location."""
         address = "musa@sciencetostartup.com"

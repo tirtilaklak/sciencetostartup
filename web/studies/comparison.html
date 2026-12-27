@@ -1,0 +1,39 @@
+<section class="policies" aria-labelledby="policy-heading">
+  <p id="policy-group" class="kicker">Across 345 runs · SWE-CI</p>
+  <h2 id="policy-heading">Where would you look first?</h2>
+  <p>Amaranth's two totals matched. Suppose you checked only those moments. How many of the runs with a loss could you spot?</p>
+  <label for="review-rule">Compare reports</label>
+  <select id="review-rule">
+    <option>Only when the total stays flat</option>
+    <option>At every step in a run with a tie</option>
+    <option>Only when the total rises</option>
+    <option>At every step</option>
+  </select>
+  <label><input type="checkbox" id="omit-bake"> Leave out the Bake repository</label>
+  <div aria-live="polite" aria-atomic="true" class="policy-result">
+    <strong id="visible-loss"></strong>
+    <div class="policy-scale" aria-hidden="true"><div id="found-bar"></div></div>
+    <p id="review-cost"></p>
+  </div>
+  <p>Here a loss means the same test passed and then failed on the next attempt under the <a href="../">paper’s matching rules</a>. Each run counts once, even if several tests failed. Some adjacent reports had different test lists and could not establish a loss.</p>
+  <p>This comparison uses the released reports and assumes you notice every qualifying loss in the steps you review. It tells us what was visible in hindsight. We did not measure reviewer time or defects prevented.</p>
+</section>
+<script>
+(() => {
+  const coverage = {{counts}};
+  const policy = document.querySelector("#review-rule");
+  const exclude = document.querySelector("#omit-bake");
+  function update() {
+    const rows = coverage[Number(exclude.checked)];
+    document.querySelector("#policy-group").textContent = "Across " + (exclude.checked ? {{withoutbake}} : 345) + " runs · SWE-CI";
+    const [steps, pairs, found] = rows[policy.selectedIndex];
+    const all = rows[3][2];
+    document.querySelector("#visible-loss").textContent = found + " of " + all + " affected runs visible · " + (all - found) + " missed";
+    document.querySelector("#found-bar").style.width = (100 * found / all) + "%";
+    document.querySelector("#review-cost").textContent = "You would compare " + steps.toLocaleString("en-US") + " adjacent pairs of reports. " + pairs + " pairs show at least one loss.";
+  }
+  policy.addEventListener("change", update);
+  exclude.addEventListener("change", update);
+  update();
+})();
+</script>

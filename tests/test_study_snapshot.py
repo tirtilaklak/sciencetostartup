@@ -1,0 +1,180 @@
+"""Check the shipped study without calling its renderer or an edge override."""
+from collections import Counter
+from hashlib import sha256
+from html.parser import HTMLParser
+import json
+import os
+from pathlib import Path
+import re
+import unittest
+from urllib.parse import urljoin
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+ORIGIN = "https://sciencetostartup.com"
+PATH = "/research/when-the-pass-count-holds/"
+TITLE = "When the Pass Count Holds"
+TOPIC = "Long Horizon Coding"
+DOI = "10.5281/zenodo.25675714"
+REPO = "https://github.com/tirtilaklak/long-horizon-coding"
+CHECKER = "swe-ci-test-transitions-1.1.0.zip"
+DATASET = "Long-Horizon-Coding-Dataset.zip"
+
+
+class Links(HTMLParser):
+    """On the hub, a related link outside the topic must not satisfy the test."""
+
+    def __init__(self, dist, path, topic=None):
+        super().__init__()
+        self.url = ORIGIN + path
+        self.topic = topic
+        self.depth = self.topics = 0
+        self.capture = None
+        self.label, self.titles = [], []
+        self.hrefs = set()
+        self.feed((dist / path.lstrip("/") / "index.html").read_text())
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "details" and self.topic:
+            match = attrs.get("id") == self.topic
+            self.topics += int(match)
+            if match or self.depth:
+                self.depth += 1
+        if self.topic and not self.depth:
+            return
+        if tag == "summary":
+            self.capture = self.label
+        if tag == "a" and attrs.get("href"):
+            href = urljoin(self.url, attrs["href"])
+            self.hrefs.add(href)
+            if self.topic and href == ORIGIN + PATH:
+                self.capture = []
+                self.titles.append(self.capture)
+
+    def handle_data(self, text):
+        if self.capture is not None:
+            self.capture.append(text)
+
+    def handle_endtag(self, tag):
+        if tag in ("summary", "a"):
+            self.capture = None
+        if tag == "details" and self.depth:
+            self.depth -= 1
+
+
+class StudySnapshotTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.dist = Path(os.environ.get("QA_DIST", ROOT / "dist"))
+        cls.manifest = json.loads((cls.dist / "manifest.json").read_bytes())
+
+    def test_topic_and_paper_link_to_the_published_materials(self):
+        hub = Links(self.dist, "/research/", "long-horizon-coding")
+        self.assertEqual(hub.topics, 1)
+        self.assertEqual(" ".join("".join(hub.label).split()), TOPIC)
+        self.assertIn(TITLE, [" ".join("".join(text).split()) for text in hub.titles])
+        direct = {ORIGIN + PATH + suffix for suffix in ("paper.pdf", "data/", "demo/")}
+        direct.update({REPO, REPO + "/tree/main/benchmark/swe-ci", REPO + "/issues/new?template=replication.yml",
+                       "https://musaeminozdem.com/writing/which-test-failed", "https://doi.org/" + DOI})
+        self.assertFalse(direct - hub.hrefs)
+        self.assertFalse(direct - Links(self.dist, PATH).hrefs)
+        files = {ORIGIN + PATH + "data/" + name for name in (CHECKER, CHECKER + ".sha256", DATASET)}
+        self.assertFalse(files - Links(self.dist, PATH + "data/").hrefs)
+
+    def asset(self, ref):
+        name = ref["href"].lstrip("/")
+        raw = (self.dist / name).read_bytes()
+        self.assertEqual(len(raw), ref["bytes"], name)
+        self.assertEqual(sha256(raw).hexdigest(), ref["sha256"], name)
+        self.assertEqual(self.manifest["sha256"][name], ref["sha256"], name)
+        return json.loads(raw)
+
+    def test_active_catalogs_include_the_study_and_keep_existing_records(self):
+        # Older generations are retained. Follow the active pointers used by readers.
+        summary = self.asset(self.manifest["summary"])
+        self.assertEqual(summary["buildId"], self.manifest["build_id"])
+        home = self.asset(summary["homeSearch"])
+        explore = self.asset(summary["fullSearch"])
+        page = (self.dist / "index.html").read_text()
+        config = json.loads(re.search(r'<script\b[^>]*\bid="home-config"[^>]*>(.*?)</script>', page, re.S)[1])
+        shell = (self.dist / "guide-search-shell.js").read_text()
+        guide = json.JSONDecoder().raw_decode(re.split(r"\bconst shell\s*=\s*", shell, 1)[1])[0]["config"]
+        for source in (config, guide):
+            self.assertEqual(source["search"], summary["homeSearch"])
+
+        # Explore reads the bootstrap in its own active JavaScript bundle.
+        app = (self.dist / "explore/index.html").read_text()
+        bundle, = set(re.findall(r'"/(js/data\.[a-f0-9]+\.js)"', app))
+        script = (self.dist / bundle).read_text()
+        active = json.JSONDecoder().raw_decode(script.removeprefix("window.SUMMARY_INDEX="))[0]
+        self.assertEqual(active["fullSearch"], summary["fullSearch"])
+        for source in (config, guide, home, explore, active):
+            for key in ("schemaVersion", "datasetVersion", "buildId", "editorialReleaseId"):
+                self.assertEqual(source[key], summary[key], key)
+
+        for rows, url, name, group in ((home["entries"], "href", "name", "group"),
+                                       (explore["researchSearchEntries"], "url", "title", "kind")):
+            with self.subTest(catalog="home and guide" if name == "name" else "Explore"):
+                matches = [r for r in rows if r[url] == PATH or DOI in r.get("identifiers", [])]
+                self.assertEqual(len(matches), 1, PATH)
+                paper = matches[0]
+                self.assertEqual((paper[url], paper[name], paper[group]), (PATH, TITLE, "research"))
+                self.assertIn(DOI, paper["identifiers"])
+                self.assertIn(TOPIC, paper["aliases"])
+                self.assertIn("Musa Emin Ozdem", paper["aliases"])
+
+        # Include new records while allowing Daily to roll older editions out of search.
+        indexed = Counter(row["href"] for row in home["entries"])
+        home_only = {"/companies/", "/work/", "/method/", "/explore/#compare"}
+        shared = Counter("/company/" + key + "/" for key in explore["companySearch"])
+        shared.update(row["url"] for row in explore["researchSearchEntries"] + explore["sitePages"])
+
+        # Catch omissions shared by both indexes. A retired page can leave the sitemap.
+        legacy = "presentation/search.b5198ca94ddf3e23.json"
+        self.assertTrue(legacy in self.manifest["sha256"], legacy)
+        old = (self.dist / legacy).read_bytes()
+        self.assertEqual(sha256(old).hexdigest(), "b5198ca94ddf3e23a008a7c461402ceb91727346e1013062c3d4823e60888c76")
+        sitemap = ET.parse(self.dist / "sitemap.xml")
+        locations = sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
+        canonical = {node.text.removeprefix(ORIGIN) for node in locations}
+        carried = {row["href"] for row in json.loads(old)["entries"] if row["href"] in canonical}
+        carried.add("/explore/#business-health")
+        self.assertFalse({url: shared[url] for url in carried - home_only if shared[url] != 1})
+        self.assertFalse({url: indexed[url] for url in set(shared) | home_only if indexed[url] != 1})
+
+    def test_downloads_match_the_archived_release(self):
+        # The paper and both public ZIPs have already been cited by these URLs.
+        frozen = {
+            "paper.pdf": "4d4d4c54ad57931b3d2fe8ae291852162993c105c96e3582459ec7f6f40136ee",
+            "data/" + DATASET: "10b8afe4dc6f8b6588b153f750be42b62a6cab2d0cc9c663b283c2d01bed9dac",
+            "data/" + CHECKER: "05f05bdadf82946e0146f1474cc59707ae36f03a194533b721c25020bcaea53e",
+        }
+        topics = json.loads((ROOT / "web/studies/topics.json").read_bytes())
+        downloads = next(r["downloads"] for r in topics if r["id"] == "long-horizon-coding")
+        self.assertLessEqual(frozen.items(), downloads.items())
+        for name, digest in downloads.items():
+            asset = PATH.lstrip("/") + name
+            self.assertTrue((self.dist / asset).is_file(), asset)
+            self.assertEqual(sha256((self.dist / asset).read_bytes()).hexdigest(), digest, name)
+            self.assertEqual(self.manifest["sha256"][asset], digest, name)
+        data = self.dist / PATH.lstrip("/") / "data"
+        self.assertEqual((data / (CHECKER + ".sha256")).read_text().split(), [frozen["data/" + CHECKER], CHECKER])
+        with ZipFile(data / DATASET) as original, ZipFile(data / CHECKER) as checker:
+            for name in original.namelist():
+                if name == "verify.py":  # The original verifier is distributed only inside the ZIP.
+                    continue
+                self.assertEqual((data / name).read_bytes(), original.read(name), name)
+                if name.startswith("results/"):
+                    self.assertEqual((data / Path(name).name).read_bytes(), original.read(name), name)
+                    self.assertEqual(checker.read(name), original.read(name), name)
+            for name in checker.namelist():
+                self.assertEqual((data / "1.1.0" / name).read_bytes(), checker.read(name), name)
+            raw = "supplement/raw_counts.csv"
+            self.assertEqual((data / raw).read_bytes(), checker.read(raw), raw)
+
+
+if __name__ == "__main__":
+    unittest.main()
