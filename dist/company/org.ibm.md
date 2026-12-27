@@ -1,6 +1,6 @@
 ---
 title: "IBM"
-description: "International Business Machines Corporation (IBM) is an American multinational technology company headquartered in Armonk, New York, and present in over 175 countries."
+description: "IBM · watsonx.governance model and prompt evaluation. Sources checked 28 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.ibm/"
 url: "https://sciencetostartup.com/company/org.ibm/"
 last-updated: "2026-11-28"

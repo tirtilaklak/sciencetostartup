@@ -1,6 +1,6 @@
 ---
 title: "Zensar Technologies"
-description: "Zensar Technologies Limited is an Indian publicly traded software and services company."
+description: "Zensar Technologies · Text, image, audio, video and tabular annotation. Sources checked 17 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.zensar_technologies/"
 url: "https://sciencetostartup.com/company/org.zensar_technologies/"
 last-updated: "2026-11-17"

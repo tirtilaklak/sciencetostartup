@@ -115,6 +115,7 @@ class PublicEntrypointTests(unittest.TestCase):
             rss = ET.parse(self.dist / path).getroot()
             self.assertEqual((rss.tag, rss.get("version")), ("rss", "2.0"))
         self.assertEqual(feeds, ["daily/feed.xml", "research/feed.xml", "research/corrections/feed.xml"])
+        self.assertIn(ORIGIN + "/schemamap.xml", (self.dist / "auth.md").read_text())
         with tempfile.TemporaryDirectory() as folder:
             write_feed_map(Path(folder), ORIGIN)
             self.assertFalse((Path(folder) / "schemamap.xml").exists())
@@ -125,7 +126,7 @@ class PublicEntrypointTests(unittest.TestCase):
         directives = [line.strip() for line in robots.splitlines() if line.strip()]
         self.assertEqual(directives,
                          ["User-agent: *", "Allow: /", "Sitemap: " + ORIGIN + "/sitemap.xml",
-                          "schemamap: " + ORIGIN + "/schemamap.xml"])
+                          "Sitemap: " + ORIGIN + "/sitemap-studies.xml"])
         root = ET.parse(self.dist / "sitemap.xml").getroot()
         namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
         self.assertEqual(root.tag, namespace + "urlset")
@@ -164,10 +165,20 @@ class PublicEntrypointTests(unittest.TestCase):
                 self.assertRegex(modified, r'^\d{4}-\d{2}-\d{2}$', loc)
         manifest = json.loads((self.dist / "manifest.json").read_text())["sha256"]
         robots_raw = (self.dist / "robots.txt").read_bytes()
-        self.assertTrue(robots_raw.startswith((ROOT / "web/robots.txt").read_bytes()))
-        for name in ("robots.txt", "sitemap.xml", "favicon.ico", "404.html"):
+        self.assertEqual(robots_raw, (ROOT / "web/robots.txt").read_bytes())
+        for name in ("robots.txt", "sitemap.xml", "sitemap-studies.xml", "favicon.ico", "404.html"):
             self.assertEqual(hashlib.sha256((self.dist / name).read_bytes()).hexdigest(), manifest[name])
         self.assertEqual((self.dist / "favicon.ico").read_bytes(), (ROOT / "web/favicon.ico").read_bytes())
+
+    def test_separately_hosted_studies_have_their_own_sitemap(self):
+        study = ORIGIN + "/research/when-the-pass-count-holds/"
+        root = ET.parse(self.dist / "sitemap-studies.xml").getroot()
+        ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+        self.assertEqual(root.tag, ns + "urlset")
+        self.assertCountEqual([node.findtext(ns + "loc") for node in root],
+                              [study, study + "data/", study + "demo/"])
+        main = ET.parse(self.dist / "sitemap.xml").getroot()
+        self.assertFalse(any(node.findtext(ns + "loc").startswith(study) for node in main))
 
 
 class DeployedDistTests(unittest.TestCase):

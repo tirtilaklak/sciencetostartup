@@ -1,6 +1,6 @@
 ---
 title: "Mphasis"
-description: "Mphasis Limited is an Indian multinational information technology service and consulting company based in Bengaluru."
+description: "Mphasis · LLM evaluation services. Sources checked 26 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.mphasis/"
 url: "https://sciencetostartup.com/company/org.mphasis/"
 last-updated: "2026-11-26"

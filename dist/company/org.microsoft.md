@@ -1,6 +1,6 @@
 ---
 title: "Microsoft"
-description: "Microsoft Corporation is an American multinational technology conglomerate headquartered in Redmond, Washington."
+description: "Microsoft · Microsoft Foundry software for model and agent evaluation. Sources checked 26 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.microsoft/"
 url: "https://sciencetostartup.com/company/org.microsoft/"
 last-updated: "2026-11-26"

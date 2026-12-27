@@ -1,6 +1,6 @@
 ---
 title: "HCLTech"
-description: "HCL Technologies Limited (HCLTech) is an Indian multinational technology company headquartered in Noida, Uttar Pradesh."
+description: "HCLTech · Training data annotation and human-in-the-loop labeling. Sources checked 18 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.hcltech/"
 url: "https://sciencetostartup.com/company/org.hcltech/"
 last-updated: "2026-11-18"

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sciencetostartup.com/sitemap.xml
-schemamap: https://sciencetostartup.com/schemamap.xml
+Sitemap: https://sciencetostartup.com/sitemap-studies.xml

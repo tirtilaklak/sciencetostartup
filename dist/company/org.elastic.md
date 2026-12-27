@@ -1,6 +1,6 @@
 ---
 title: "Elastic"
-description: "Elastic is publicly traded on the New York Stock Exchange under the symbol ESTC."
+description: "Elastic · Elasticsearch data frame analytics evaluation API (ML software). Sources checked 29 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.elastic/"
 url: "https://sciencetostartup.com/company/org.elastic/"
 last-updated: "2026-11-29"

@@ -1,6 +1,6 @@
 ---
 title: "LILT"
-description: "LILT was founded in 2015 by Spence Green and John DeNero."
+description: "LILT · Multilingual supervised fine-tuning data. Sources checked 22 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.lilt/"
 url: "https://sciencetostartup.com/company/org.lilt/"
 last-updated: "2026-11-22"

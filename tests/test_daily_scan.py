@@ -10,6 +10,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from datetime import date, timedelta
 from unittest.mock import patch
+from urllib.parse import urljoin
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -380,6 +381,49 @@ class DailyScanTests(unittest.TestCase):
             found = [a["content"] for tag, a in page.elements if tag == "meta"
                      and (a.get("name") or a.get("property")) in ("description", "og:description", "twitter:description")]
             self.assertEqual(found, [description] * 3, name)
+
+    def test_structured_daily_lists_follow_visible_navigation_and_dated_permalinks(self):
+        first, latest = edition(), edition("2026-11-18")
+        latest["items"][0]["title"] = 'Research on "</script>" & HTML'
+        latest["workers"] = {"receipt": "PRIVATE-RECEIPT"}
+        self.save(first)
+        self.save(latest)
+        destination = self.output()
+        write_daily_scan(destination, self.root)
+        hub = ORIGIN + "/daily/"
+        for canonical, snapshot in ((hub, latest), (edition_url(first), first), (edition_url(latest), latest)):
+            with self.subTest(canonical=canonical):
+                html = (destination / canonical.removeprefix(ORIGIN + "/") / "index.html").read_text()
+                page = PageElements(html)
+                block, = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+                node = json.loads(block)
+                self.assertEqual(node["@type"], "CollectionPage")
+                self.assertEqual(node["@id"], canonical)
+                self.assertEqual(node["url"], canonical)
+                self.assertIn(format_date(snapshot["date"]), node["name"])
+                self.assertEqual(node["description"], next(attrs["content"] for tag, attrs in page.elements
+                                                          if tag == "meta" and attrs.get("name") == "description"))
+                self.assertNotIn("datePublished", node)
+                self.assertNotIn("dateModified", node)
+                self.assertNotIn("PRIVATE-RECEIPT", block)
+                expected = [("ScienceToStartup", ORIGIN + "/"), ("Daily scan", hub)]
+                if canonical != hub:
+                    expected.append((format_date(snapshot["date"]), canonical))
+                self.assertEqual(node["breadcrumb"]["@type"], "BreadcrumbList")
+                self.assertEqual(node["breadcrumb"]["itemListElement"], [
+                    {"@type": "ListItem", "position": i, "name": name, "item": url}
+                    for i, (name, url) in enumerate(expected, 1)])
+                for name, url in expected:
+                    self.assertTrue(any(link["text"].startswith(name) and urljoin(canonical, link["attributes"]["href"]) == url
+                                        for link in page.links))
+                headlines = [PageElements(h).links[0]["text"] for h in re.findall(r'<h2>(<a .*?</a>)</h2>', html, re.S)]
+                links = [ORIGIN + link["attributes"]["href"] for link in page.links
+                         if link["attributes"].get("class") == "scan-permalink"]
+                self.assertEqual(links, [item_url(snapshot, item) for item in snapshot["items"]])
+                self.assertEqual(node["mainEntity"], {
+                    "@type": "ItemList", "numberOfItems": len(links),
+                    "itemListElement": [{"@type": "ListItem", "position": i, "name": name, "url": url}
+                                        for i, (name, url) in enumerate(zip(headlines, links, strict=True), 1)]})
 
     def output(self):
         destination = self.root / "output"

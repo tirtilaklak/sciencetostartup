@@ -1,6 +1,6 @@
 ---
 title: "Genpact"
-description: "Genpact was founded in 1997 as a unit of General Electric."
+description: "Genpact · AI safety data annotation and labeling. Sources checked 23 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.genpact/"
 url: "https://sciencetostartup.com/company/org.genpact/"
 last-updated: "2026-11-23"

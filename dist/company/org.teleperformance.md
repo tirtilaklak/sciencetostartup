@@ -1,6 +1,6 @@
 ---
 title: "TP / Teleperformance"
-description: "TP, formerly Teleperformance, is a French multinational business process outsourcing company founded in 1978 with headquarters in France."
+description: "TP / Teleperformance · TP.ai Dataservices: data collection and annotation. Sources checked 16 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.teleperformance/"
 url: "https://sciencetostartup.com/company/org.teleperformance/"
 last-updated: "2026-11-21"

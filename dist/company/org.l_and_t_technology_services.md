@@ -1,6 +1,6 @@
 ---
 title: "L&T Technology Services"
-description: "LTTS is a subsidiary of the conglomerate Larsen & Toubro (L&T), and listed on both NSE and BSE."
+description: "L&T Technology Services · AnnotAI: multi-sensor data annotation software. Sources checked 22 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.l_and_t_technology_services/"
 url: "https://sciencetostartup.com/company/org.l_and_t_technology_services/"
 last-updated: "2026-11-22"

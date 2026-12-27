@@ -1,6 +1,6 @@
 ---
 title: "Databricks"
-description: "Databricks, Inc. is an American data software and artificial intelligence company headquartered in San Francisco, California."
+description: "Databricks · MLflow Review App for expert feedback and evaluation datasets. Sources checked 29 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.databricks/"
 url: "https://sciencetostartup.com/company/org.databricks/"
 last-updated: "2026-12-19"

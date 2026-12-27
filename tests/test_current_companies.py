@@ -538,7 +538,11 @@ class CurrentOnlyCompanyTests(unittest.TestCase):
             self.assertIn('Current company profile', text)
             self.assertIn(entry["wikipedia"]["description"], page.text)
             self.assertIn(entry["wikipedia"]["license_url"], page.links)
-            self.assertIn('"@type":"ProfilePage"', text)
+            node = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1])
+            self.assertEqual(node["@type"], "WebPage")
+            self.assertEqual(node["mainEntity"], {"@type": "Organization", "name": "Example", "url": entry["website"]})
+            self.assertEqual(node["name"], "Example · Managed AI & data services · ScienceToStartup")
+            self.assertEqual(node["description"], "Example · Data annotation. Sources checked 16 Nov 2026.")
             self.assertIn('"dateModified":"2026-11-16"', text)
             self.assertIn("Current directory addition · Offering sources checked 16 Nov 2026", " ".join(page.text))
             self.assertNotIn('Research compiled', text)
@@ -548,6 +552,29 @@ class CurrentOnlyCompanyTests(unittest.TestCase):
 
 class ActualCurrentCompanySourceTests(unittest.TestCase):
     entries = json.loads((ROOT / "data/current-companies.json").read_text())["entries"]
+
+    def test_current_only_metadata_preserves_offering_conditions(self):
+        entries = [e for e in self.entries if e.get("current_identity", {}).get("scope") == "current_only"]
+        self.assertTrue(entries)
+        with tempfile.TemporaryDirectory() as folder:
+            cc.write_current_company_supplements(folder, {"entries": entries})
+            for entry in entries:
+                with self.subTest(company=entry["entity_id"]):
+                    text = (Path(folder) / cc.company_path(entry).strip("/") / "index.html").read_text()
+                    title = unescape(re.search(r"<title>(.*?)</title>", text)[1])
+                    self.assertIn(entry["name"] + " · " + entry["group"], title)
+                    self.assertLessEqual(len(title), sp.TITLE_LIMIT)
+                    meta = Page(text).meta
+                    node = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1])
+                    self.assertEqual(node["@type"], "WebPage")
+                    self.assertEqual(node["url"], sp.ORIGIN + cc.company_path(entry))
+                    self.assertEqual({node["name"], meta["og:title"], meta["twitter:title"]}, {title})
+                    description = node["description"]
+                    self.assertLessEqual(len(description), sp.DESCRIPTION_LIMIT)
+                    self.assertIn(entry["offerings"][0]["label"], description)
+                    self.assertIn(entry["name"], description)
+                    for key in ("description", "og:description", "twitter:description"):
+                        self.assertEqual(meta[key], description)
 
     def test_publisher_table_covers_the_registry_without_unused_rows(self):
         outside, used = {}, set()

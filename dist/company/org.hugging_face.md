@@ -1,6 +1,6 @@
 ---
 title: "Hugging Face"
-description: "Its online platform allows users to share datasets and machine learning models. It also develops open-source machine learning libraries, notably the Transformers library."
+description: "Hugging Face · Lighteval LLM evaluation toolkit (open-source; customer-operated). Sources checked 1 Dec 2026."
 canonical: "https://sciencetostartup.com/company/org.hugging_face/"
 url: "https://sciencetostartup.com/company/org.hugging_face/"
 last-updated: "2026-12-01"

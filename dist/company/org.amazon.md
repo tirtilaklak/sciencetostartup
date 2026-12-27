@@ -1,6 +1,6 @@
 ---
 title: "Amazon"
-description: "In May 1997, Amazon went public."
+description: "Amazon · Amazon Bedrock tools for automated model evaluation. Sources checked 26 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.amazon/"
 url: "https://sciencetostartup.com/company/org.amazon/"
 last-updated: "2026-11-26"

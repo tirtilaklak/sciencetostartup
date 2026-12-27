@@ -1,6 +1,6 @@
 ---
 title: "Lionbridge"
-description: "Lionbridge was founded in 1996."
+description: "Lionbridge · AI data annotation and collection. Sources checked 16 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.lionbridge/"
 url: "https://sciencetostartup.com/company/org.lionbridge/"
 last-updated: "2026-11-16"

@@ -1,6 +1,6 @@
 ---
 title: "Tata Consultancy Services"
-description: "Tata Consultancy Services Limited (TCS) is an Indian multinational technology company specialising in information technology services and consulting."
+description: "Tata Consultancy Services · Data Annotation Studio: autonomous vehicle training-data curation. Sources checked 19 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.tata_consultancy_services/"
 url: "https://sciencetostartup.com/company/org.tata_consultancy_services/"
 last-updated: "2026-11-19"

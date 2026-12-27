@@ -1,6 +1,6 @@
 ---
 title: "IQVIA"
-description: "IQVIA Holdings, Inc. is an American health information technology and clinical research company headquartered in Durham, North Carolina."
+description: "IQVIA · HART: clinical text annotation and gold-standard training data. Sources checked 21 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.iqvia/"
 url: "https://sciencetostartup.com/company/org.iqvia/"
 last-updated: "2026-11-21"

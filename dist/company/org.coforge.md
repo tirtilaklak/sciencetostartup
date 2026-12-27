@@ -1,6 +1,6 @@
 ---
 title: "Coforge"
-description: "In 2020, NIIT Technologies was re-branded as Coforge."
+description: "Coforge · AI model and agent validation services. Sources checked 26 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.coforge/"
 url: "https://sciencetostartup.com/company/org.coforge/"
 last-updated: "2026-11-26"
