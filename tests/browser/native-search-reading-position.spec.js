@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const { nativeTabKey } = require('./native-keyboard');
 
 test.use({ reducedMotion: 'reduce' });
 
@@ -15,7 +16,7 @@ function settledScrollY(page) {
   }));
 }
 
-test('native Search returns to document focus and preserves its reading position on dismissal', async ({ page }) => {
+test('native Search returns to document focus and preserves its reading position on dismissal', async ({ page, browserName }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto('/research/');
   const opener = page.locator('#home-search-open');
@@ -44,7 +45,7 @@ test('native Search returns to document focus and preserves its reading position
     expect(await settledScrollY(page)).toBe(readingOffset);
   }
 
-  await page.keyboard.press('Tab');
+  await page.keyboard.press(nativeTabKey(browserName));
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
   expect(await settledScrollY(page)).toBe(readingOffset);
 
