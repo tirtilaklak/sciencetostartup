@@ -207,8 +207,8 @@ sanitized public deployment settings; credentials never enter the repository.
 The current `/companies/` directory also reads `data/current-companies.json`.
 This additive registry selects existing research organization profiles and
 source-bound current-only profiles without changing canonical v2.5.0, the
-published research graph or archived packages. Its 56 current additions and the
-36 other research organization profiles bring the directory to 131 entries; the
+published research graph or archived packages. Its 69 current additions bring the directory to 108 entries. There are
+143 organization profiles in total, including research organizations outside the directory; the
 historical research cohort and financial model coverage remain 39. Current cards and profile
 supplements retain exact Wikipedia sentences, permanent revisions, author-history
 links, CC BY-SA 4.0 attribution, and separately sourced current offering labels.
@@ -224,7 +224,11 @@ those fields; cited evidence cannot be newer than the field review.
 An explicit `current_identity` binds each new current-only profile to its
 official identity sources, names and website. It cannot replace an existing
 profile or research identity. A `website_supplement` can fill a missing official
-website on an approved organization while retaining its reviewed names. Current
+website on an approved organization while retaining its reviewed names. A
+`website_update` records a changed current domain for an approved organization.
+It preserves the recorded `previous_website`, requires the same reviewed names
+and cited sources on both official domains, and leaves the research identity
+and historical source claims unchanged. Current
 profiles are included in native search and the sitemap, with no additions to
 the frozen research graph or its coverage counts.
 Homepage coverage follows the current directory. **Historical company data**

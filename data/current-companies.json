@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-12-19",
+  "reviewed_on": "2026-12-27",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -204,34 +204,34 @@
       "entity_id": "org.hive",
       "name": "Deploy / Hive",
       "group": "Managed AI & data services",
-      "website": "https://thehive.ai/",
+      "website": "https://deploy.com/",
       "wikipedia": {
         "title": "Hive (artificial intelligence company)",
         "article_url": "https://en.wikipedia.org/wiki/Hive_(artificial_intelligence_company)",
-        "revision_url": "https://en.wikipedia.org/w/index.php?title=Hive_%28artificial_intelligence_company%29&oldid=1384328828",
-        "history_url": "https://en.wikipedia.org/w/index.php?title=Hive_%28artificial_intelligence_company%29&action=history",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Hive_(artificial_intelligence_company)&oldid=1393132783",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Hive_(artificial_intelligence_company)&action=history",
         "page_id": 70637274,
-        "revision_id": 1384328828,
-        "revision_timestamp": "2026-11-07T19:22:46Z",
-        "observed_on": "2026-11-16",
-        "response_sha256": "52d953c9e271a41796823ab8c25c3f8b2f18c0cb993181195cbda93a5a84175a",
+        "revision_id": 1393132783,
+        "revision_timestamp": "2026-12-24T13:05:28Z",
+        "response_sha256": "9752cb6c270c91982ca27fb59e2224e4554c07eaa0f60800dee73ba33644f635",
         "content_kind": "mediawiki_revision_wikitext",
-        "description": "Hive is an American artificial intelligence company offering machine learning models via APIs to enterprise customers.",
+        "observed_on": "2026-12-24",
+        "description": "Deploy, formerly known as Hive, is an American artificial intelligence company based in San Francisco.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       },
       "offerings": [
         {
-          "label": "Data annotation and sourcing using Hive Workers",
+          "label": "Content tagging and labeling services",
           "source_indexes": [
-            0
+            5
           ]
         },
         {
           "label": "Machine learning model APIs",
           "source_indexes": [
-            0,
-            1
+            2,
+            4
           ]
         }
       ],
@@ -253,8 +253,67 @@
           "response_sha256": "f22fee1698f9c935f9defdc6df0dcc7a45ec75912bc9e323a5c21608e61dfd0f",
           "locator": "Homepage rebrand banner; AI models and API access sections.",
           "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://deploy.com/",
+          "title": "AI inference platform | Deploy",
+          "published_on": null,
+          "observed_on": "2026-12-26",
+          "response_sha256": "9f2c75483e5f85558d44fddd6defc4d0e9d1a542456e45fbd0dc5b7d60c8261f",
+          "locator": "Current official homepage: Deploy branding, model access and API products.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://deploy.com/about-us",
+          "title": "About Deploy",
+          "published_on": null,
+          "observed_on": "2026-12-26",
+          "response_sha256": "58f0328c100046d4e01a3a988e09474c046e11af9052397648e028a1d055cd4d",
+          "locator": "Our Story identifies the evolution from Hive to Deploy. This corroborates brand continuity, without asserting the legal identity history.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://deploy.com/terms-of-use",
+          "title": "Terms of Use | Deploy",
+          "published_on": null,
+          "observed_on": "2026-12-26",
+          "response_sha256": "2fc9a3e2c3e317065b64208c9d193132b2637f2ae9f83ff5da04ebaa498a266e",
+          "locator": "Last revised December 14, 2026; introduction names Deploy AI Inc. and AI services through websites, APIs and other interfaces. Does not independently establish the legal transition from Castle Global, Inc.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://deploy.com/privacy",
+          "title": "Privacy Policy | Deploy",
+          "published_on": null,
+          "observed_on": "2026-12-26",
+          "response_sha256": "b3549db127fb9c922b1a5e2db833d5a54400f8d95de00599857825db7ef69aeb",
+          "locator": "Last updated December 14, 2026; text lines 59–67 names Deploy AI Inc., a San Francisco mailing address, and content tagging/labeling and AI classification services.",
+          "content_kind": "raw_http_body"
+        },
+        {
+          "url": "https://thehive.ai/blog/hive-is-now-deploy",
+          "title": "Hive is now Deploy",
+          "published_on": "2026-11-02",
+          "observed_on": "2026-12-26",
+          "response_sha256": "2f386aa531d8742d780824ed8d876aed4b09ba5d63d2b3d747db6baa743f2777",
+          "locator": "Existing November 2, 2026 rebrand announcement, already reflected in the November 16 Deploy / Hive registry name; fresh raw body unchanged from December 24. Opening explicitly says Hive is now Deploy; no December 26 rename inferred.",
+          "content_kind": "raw_http_body"
         }
-      ]
+      ],
+      "current_identity": {
+        "scope": "website_update",
+        "name": "Deploy / Hive",
+        "aliases": [
+          "Hive",
+          "Deploy"
+        ],
+        "website": "https://deploy.com/",
+        "previous_website": "https://thehive.ai/",
+        "source_indexes": [
+          2,
+          6
+        ]
+      }
     },
     {
       "entity_id": "org.digital_divide_data",
@@ -509,6 +568,30 @@
         "website": "https://www.lionbridge.com/",
         "source_indexes": [
           4
+        ]
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-24",
+        "rows": [
+          {
+            "label": "Ownership transition announced",
+            "value": "2 Feb 2026 · transition to funds and accounts managed by KKR; H.I.G. Capital Management to have no remaining ownership interest",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-24"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.lionbridge.com/press-release/lionbridge-announces-strategic-ownership-transition-to-kkr/",
+            "title": "Lionbridge Announces Strategic Ownership Transition to KKR",
+            "published_on": "2026-02-02",
+            "observed_on": "2026-12-24",
+            "response_sha256": "de779e8572cc3e747b58746928f873a4d5bba8964b745a610fafe9447fc3bef9",
+            "locator": "Issuer release, 2 Feb 2026 dateline, text.txt lines 330–345. Opening states transition of ownership to funds/accounts managed by KKR and that H.I.G. will no longer have an ownership interest. No separate legal closing date or financial consideration is disclosed; no later transaction timing is inferred.",
+            "content_kind": "raw_http_body"
+          }
         ]
       }
     },
@@ -806,42 +889,55 @@
         ]
       },
       "current_facts": {
-        "reviewed_on": "2026-11-22",
+        "reviewed_on": "2026-12-24",
         "rows": [
           {
             "label": "Reporting period",
             "value": "Fiscal Q3 2026 · 1 Jun–31 Aug",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
           },
           {
             "label": "Consolidated revenue",
             "value": "US$2,453.7 million · −1.2% year over year",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
           },
           {
             "label": "GAAP net loss",
             "value": "US$988.1 million",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
           },
           {
             "label": "Non-cash goodwill impairment",
             "value": "US$1,050.0 million · included in GAAP loss",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
           },
           {
             "label": "Evidence basis",
             "value": "Company earnings release · unaudited",
             "source_indexes": [
               0
-            ]
+            ],
+            "reviewed_on": "2026-11-22"
+          },
+          {
+            "label": "Chief financial officer",
+            "value": "Chinnu Susan Varghese · assumed role 1 Dec 2026, succeeding Andre Valentine",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-24"
           }
         ],
         "sources": [
@@ -852,6 +948,15 @@
             "observed_on": "2026-11-22",
             "response_sha256": "ee83ee5f27997a99bd51ad32fd3bc0f75ebdd4e1fb8fd35323b8c8d82e611916",
             "locator": "Opening quarter results table, text.txt L13–107; fiscal-quarter highlights L111–127; unaudited consolidated statements L309–478. Headline quarter values rounded as issuer reports; goodwill charge is non-cash.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001803599/bef74015-a9ca-473f-aa69-82e8177fddbc.pdf",
+            "title": "Concentrix Corporation Form 8-K: officer and director changes, signed 3 December 2026",
+            "published_on": "2026-12-03",
+            "observed_on": "2026-12-24",
+            "response_sha256": "b7709a8795bc677ef14e7472230f94f56ca556c4f91e2ae9bee365de99fd5801",
+            "locator": "Issuer Form 8-K, report date 1 Dec 2026, signed 3 Dec 2026. PDF p. 3, Item 5.02 Chief Financial Officer; text.txt lines 70–76 confirms that Varghese assumed the role on 1 Dec, distinct from the earlier announcement. SEC HTML independently read at https://www.sec.gov/Archives/edgar/data/1803599/000180359926000164/cnxc-20261201.htm, lines 87–89; signature line 97.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -1061,7 +1166,7 @@
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       },
       "current_facts": {
-        "reviewed_on": "2026-12-02",
+        "reviewed_on": "2026-12-21",
         "rows": [
           {
             "label": "Acquired company",
@@ -1158,6 +1263,30 @@
               2
             ],
             "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "Ohpen acquisition closed",
+            "value": "15 Dec 2026 · closing date disclosed by Cognizant · purchase price undisclosed in the announcement",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Rabobank investment status",
+            "value": "Minority investment in Cognizant’s Mortgage Utility agreed · expected to close in 2027, subject to regulatory and other closing conditions",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Agent Optimization for Gemini for CX",
+            "value": "Announced 16 Dec 2026 · initially healthcare · designed for labeling customer conversations and specialist evaluation",
+            "source_indexes": [
+              4
+            ],
+            "reviewed_on": "2026-12-21"
           }
         ],
         "sources": [
@@ -1186,6 +1315,24 @@
             "observed_on": "2026-12-02",
             "response_sha256": "bd7f0c8d9a096235905fa7ea5e5c715efc2dcb3d40b9a98c23d05d07fb26bf97",
             "locator": "Release body text97-131: 2 Dec 2026 dateline and completed-acquisition statement at102-107; undisclosed financial terms115. No separate legal closing date is stated in the body.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://news.cognizant.com/2026-12-15-Cognizant-Launches-AI-Enabled-Mortgage-Utility-for-European-Financial-Institutions",
+            "title": "Cognizant Launches AI-Enabled Mortgage Utility for European Financial Institutions",
+            "published_on": "2026-12-15",
+            "observed_on": "2026-12-21",
+            "response_sha256": "ceaef736a55ab697412c70f1571d427910a2cba51b0dc7e7582b711dc064dd11",
+            "locator": "Issuer newsroom release, opening, acquisition and investment paragraphs, locally captured text lines 3–16. Closing date explicit. Acquisition price and minority stake size are not stated.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://news.cognizant.com/2026-12-16-Cognizant-collaborates-with-Google-Cloud-to-bring-industry-specific-intelligence-to-customer-experience-AI-agents",
+            "title": "Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents",
+            "published_on": "2026-12-16",
+            "observed_on": "2026-12-21",
+            "response_sha256": "5e901edd4710cfb26b5961bb847184bd3abaa2120ec71efd3d8b67d8b6619a72",
+            "locator": "Issuer newsroom release, announcement and Model-in-a-Box and industry specialists paragraphs, captured text lines 3–20. Initial scope and intended evaluation work, with no measured outcomes stated.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -1256,7 +1403,7 @@
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       },
       "current_facts": {
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-21",
         "rows": [
           {
             "label": "Reporting period",
@@ -1305,6 +1452,22 @@
             "source_indexes": [
               1
             ]
+          },
+          {
+            "label": "Dutch subsidiary deregistered",
+            "value": "Wipro CRM Services B.V. · voluntary deregistration effective 15 Dec 2026 · Wipro step-down subsidiary",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "German subsidiary merger",
+            "value": "Wipro Business Solutions GmbH merged into Wipro Technologies GmbH · effective 18 Dec 2026 · internal group restructuring",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-21"
           }
         ],
         "sources": [
@@ -1325,6 +1488,24 @@
             "response_sha256": "6a07681d773ce7d9fc10d2378a5edf1efd6d3bc61d2c7060ee71b8bec1b512b8",
             "content_kind": "raw_http_body",
             "locator": "text.txt lines217–225: announcement, planned employee transfer and conditional 2027 operating model"
+          },
+          {
+            "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/intimation-under-regulation-30-of-sebi-listing-obligations-and-disclosure-requirements-regulations-2015-15-dec-2026.pdf",
+            "title": "Wipro Ltd. Regulation 30 notice: Wipro CRM Services B.V. deregistration",
+            "published_on": "2026-12-15",
+            "observed_on": "2026-12-21",
+            "response_sha256": "f4d1d6daa028297741dab4702e03eda821d01a2897c03b3e666197dc0f984a64",
+            "locator": "Issuer filing pp. 1–2. The notice names the Netherlands step-down subsidiary and the effective date. Annexure A lists FY2026 revenue contribution and net worth, each under 0.01% of Wipro.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/intimation-under-regulation-30-of-sebi-listing-obligations-and-disclosure-requirements-regulations-2015-18-dec-2026.pdf",
+            "title": "Wipro Ltd. Regulation 30 notice: German step-down subsidiary merger",
+            "published_on": "2026-12-18",
+            "observed_on": "2026-12-21",
+            "response_sha256": "a6be300cf96b5451749832cd23cdb7236f148432a3aa7f7dccdecb2de700bdc4",
+            "locator": "Issuer filing pp. 1–2. The notice identifies the absorbed subsidiary, surviving subsidiary and the effective date. Annexure A reports group consolidation as rationale and marks cash consideration or exchange ratio as not applicable.",
+            "content_kind": "raw_http_body"
           }
         ]
       }
@@ -1734,6 +1915,30 @@
         "description": "HCL Technologies Limited (HCLTech) is an Indian multinational technology company headquartered in Noida, Uttar Pradesh.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-22",
+        "rows": [
+          {
+            "label": "AMD AI Factory Hub",
+            "value": "Launch announced 22 Dec 2026 · Chennai, India · enterprise testing and validation of joint HCLTech and AMD AI Factory solutions before deployment",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-22"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hcltech.com/press-releases/hcltech-launches-amd-ai-factory-hub",
+            "title": "HCLTech launches AMD AI Factory Hub",
+            "published_on": "2026-12-22",
+            "observed_on": "2026-12-22",
+            "response_sha256": "b21c5604954d83d72c076a0bc2350a9bc241f98d7b800c09e7966d1b48018a35",
+            "locator": "Dated issuer release: text lines 173-180; launch announced 22 Dec 2026, Chennai location and pre-deployment test/validation scope. No independent outcome or performance measurement is claimed.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -2566,6 +2771,54 @@
           2,
           3
         ]
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-21",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q3 2026 · three months ended 30 Sep 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Consolidated net revenue",
+            "value": "US$1,385.400 million · up 7.3% year over year · prior-year quarter US$1,291.257 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Consolidated GAAP net income",
+            "value": "US$151.657 million · prior-year quarter US$145.831 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Reporting scope",
+            "value": "Whole company · unaudited consolidated statements · source tables in US$ thousands",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1398659/000139865926000017/genpactltdexhibit991q326.htm",
+            "title": "Genpact Reports Third Quarter 2026 Results",
+            "published_on": "2026-11-05",
+            "observed_on": "2026-12-21",
+            "response_sha256": "c6d83f10e302bf2285cf0504e84157ed31211ed395eac1d9840c05f909da58f8",
+            "locator": "Issuer SEC Exhibit 99.1, 5 Nov 2026 dateline. Consolidated statements of income, text lines 216–311: unaudited, USD thousands; three-month 2026 and 2025 columns. Whole company. Growth from issuer opening highlights.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -2801,7 +3054,7 @@
         }
       ],
       "current_facts": {
-        "reviewed_on": "2026-12-19",
+        "reviewed_on": "2026-12-23",
         "rows": [
           {
             "label": "Reporting period",
@@ -2834,6 +3087,22 @@
               0
             ],
             "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "GSX tender offer and expected closing",
+            "value": "15 Dec 2026 disclosure · tender offer completed · transaction closing expected early Q3 FY2027, subject to closing conditions · sole ownership and delisting still planned in that disclosure",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-23"
+          },
+          {
+            "label": "GSX stated acquisition consideration",
+            "value": "Approx. ¥108.1 billion · issuer equivalent US$667 million at ¥161.99 per US$1 on 15 Dec 2026",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-23"
           }
         ],
         "sources": [
@@ -2844,6 +3113,15 @@
             "observed_on": "2026-12-19",
             "response_sha256": "56b5d3500804a26342296197e3165dcd1024d0f5c913dd88524316f98365536a",
             "locator": "Financial review on pages 2 and 3. Unaudited consolidated income statements on page 8. US dollar growth and consolidated net income before attribution.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan",
+            "title": "Accenture to Acquire Global Security Experts in Japan",
+            "published_on": "2026-12-15",
+            "observed_on": "2026-12-23",
+            "response_sha256": "45b6fa4701df3f5e1b8892dba46200bc0c049a64d2be51c13b7c6ced2cde139c",
+            "locator": "Issuer release text lines5-9: tender-offer success, stated consideration and expected closing. Lines24-26: tender offer vs sole-ownership/delisting steps and exchange-rate basis. Forward-looking closing-condition qualification in line37. The row dates the disclosure and does not infer a completed legal acquisition.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -4455,6 +4733,54 @@
         "description": "Elastic is publicly traded on the New York Stock Exchange under the symbol ESTC.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-21",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q2 FY2027 · three months ended 31 Oct 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$495.947 million · up 17% year over year · prior-year quarter US$423.481 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Consolidated GAAP net income",
+            "value": "US$0.171 million · prior-year quarter net loss of US$51.284 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Reporting scope",
+            "value": "Whole company · unaudited condensed consolidated financial statements",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/estc-20261031.htm",
+            "title": "Elastic N.V. Form 10-Q for the quarter ended October 31, 2026",
+            "published_on": "2026-11-20",
+            "observed_on": "2026-12-21",
+            "response_sha256": "23d057a3e7d356e07393f70f66b53c38f2c7281da6c24fa6bf9a1778db952972",
+            "locator": "Form 10-Q condensed consolidated statements of operations, captured text lines 1760–1868. Unaudited, in thousands. MD&A names FY2027 and confirms the year-over-year revenue change. Filed 20 Nov 2026 per EDGAR index.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -5074,6 +5400,62 @@
         "description": "Palantir Technologies Inc. (/ˈpælənˌtɪər/ PAL-ən-TEER) is an American publicly traded company that develops data integration and analytics software.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-21",
+        "rows": [
+          {
+            "label": "Reporting period",
+            "value": "Q3 2026 · three months ended 30 Sep 2026",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Consolidated revenue",
+            "value": "US$2,313.411 million · up 96% year over year · prior-year quarter US$1,181.092 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Consolidated GAAP net income",
+            "value": "US$1,134.441 million · prior-year quarter US$476.748 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Net income attributable to common stockholders",
+            "value": "US$1,128.012 million · prior-year quarter US$475.599 million",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Reporting scope",
+            "value": "Whole company · unaudited condensed consolidated financial statements",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-21"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
+            "title": "Palantir Technologies Inc. Form 10-Q for the quarter ended September 30, 2026",
+            "published_on": "2026-11-03",
+            "observed_on": "2026-12-21",
+            "response_sha256": "19331ea60c4cc1aa6729452c0943005e593b700b95919a08422075057ed971c8",
+            "locator": "Form 10-Q condensed consolidated statements of operations, captured text lines 1255–1346, and MD&A Revenue; consolidated figures in thousands, unaudited. EDGAR filing index lists 3 Nov 2026, accepted 2 Nov after market close.",
+            "content_kind": "raw_http_body"
+          }
+        ]
       }
     },
     {
@@ -5281,6 +5663,1319 @@
         "content_kind": "mediawiki_revision_wikitext",
         "observed_on": "2026-12-02",
         "description": "Cloudera, Inc. is an American data lake software company.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.guidepoint",
+      "name": "Guidepoint",
+      "group": "Expert data & evaluation",
+      "website": "https://www.guidepoint.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Guidepoint",
+        "aliases": [
+          "Guidepoint Global, LLC"
+        ],
+        "website": "https://www.guidepoint.com/",
+        "source_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Guidepoint Labs expert training data and preference data",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "Guidepoint Labs domain-specific RL environments and grading rubrics",
+          "source_indexes": [
+            0
+          ]
+        },
+        {
+          "label": "Guidepoint Labs model evaluations and expert benchmarks",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.guidepoint.com/pressreleases/guidepoint-unveils-guidepoint-labs-to-power-the-next-frontier-of-ai-training-and-evaluation/",
+          "title": "Guidepoint Unveils Guidepoint Labs to Power the Next Frontier of AI Training and Evaluation",
+          "published_on": "2026-11-18",
+          "observed_on": "2026-12-20",
+          "response_sha256": "c53f3959cf259a8f0994c97ba207d58d4696205583e4f097843158d8f764c064",
+          "content_kind": "raw_http_body",
+          "locator": "Opening paragraphs and list under “Guidepoint Labs provides a wide range of services”: dedicated business unit publicly launched on November 18, 2026. Lists expert demonstrations, preference data, RL tasks and grading rubrics, agent trajectories, and model evaluation."
+        },
+        {
+          "url": "https://www.guidepoint.com/company/",
+          "title": "About Guidepoint | Expert Network & Research Solutions",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "cd50e86a9d0bd80a43d0afbda707b7699fccaa40657f025338bbfa8b32b39906",
+          "content_kind": "raw_http_body",
+          "locator": "Founder endorsement and company narrative identify the expert network and describe how it connects research clients to subject-matter experts."
+        },
+        {
+          "url": "https://www.guidepoint.com/privacy-policy/",
+          "title": "Privacy Policy | Guidepoint",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "db5e0b8c5ae9aa076598b4b68949d140977035e8a39fd6349372476bd3be0793",
+          "content_kind": "raw_http_body",
+          "locator": "Section 1, Overview, ties the Guidepoint brand and website to Guidepoint Global, LLC. August 5, 2026 is the effective date."
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/102817-2026",
+          "title": "UK National Wealth Fund: Expert Networks Long Term Provision",
+          "published_on": "2026-10-29",
+          "observed_on": "2026-12-20",
+          "response_sha256": "05abbd60b038482e846f4c61623f54043d9c37ec21ca08010310e6c64a795bd0",
+          "content_kind": "raw_http_body",
+          "locator": "The OCDS release identifies National Wealth Fund Limited as buyer and Guidepoint Global, LLC as the primary supplier for expert-network consultations."
+        }
+      ],
+      "wikipedia": {
+        "title": "Guidepoint",
+        "article_url": "https://en.wikipedia.org/wiki/Guidepoint",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Guidepoint&oldid=1390934149",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Guidepoint&action=history",
+        "page_id": 46985218,
+        "revision_id": 1390934149,
+        "revision_timestamp": "2026-12-11T14:45:55Z",
+        "response_sha256": "17b469b65b7da611ba1470ea3395be7cc67e79445c06bbc110ac3e2201829d84",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-20",
+        "description": "Guidepoint is an expert network, providing business & government professionals with opportunities to communicate with industry and subject-matter experts to answer research questions.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.braintrust_data",
+      "name": "Braintrust",
+      "group": "AI evaluation & safety",
+      "website": "https://www.braintrust.dev/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Braintrust",
+        "aliases": [
+          "Braintrust Data, Inc."
+        ],
+        "website": "https://www.braintrust.dev/",
+        "source_indexes": [
+          0,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Online and offline evaluation software for AI applications",
+          "source_indexes": [
+            1
+          ]
+        },
+        {
+          "label": "Human review and annotation for evaluation datasets (customer-operated)",
+          "source_indexes": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.braintrust.dev/legal/terms-of-service",
+          "title": "Terms of Service | Braintrust",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "cde2e5c8504fe14ce8a41dad63af104a4fc88b984f49d0f857cade4e045f6190",
+          "content_kind": "raw_http_body",
+          "locator": "Opening paragraphs name Braintrust Data, Inc. as provider of the site and its software, APIs and services. The terms show a July 7, 2026 last-updated date."
+        },
+        {
+          "url": "https://docs.braintrust.dev/reference/glossary",
+          "title": "Glossary | Braintrust",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "903c245e2f2b110d3a2281ce7c54edc8d5910b6e405edd25019a076d737def1e",
+          "content_kind": "raw_http_body",
+          "locator": "“Evaluation / Eval” defines online scoring on production or test requests and offline scoring on static datasets. “Experiment” specifies comparison over a given dataset."
+        },
+        {
+          "url": "https://docs.braintrust.dev/annotate",
+          "title": "Annotate and curate data | Braintrust",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "d13b5049dffffb2c8428dd09ed403e69a9b546506c694fd1d603f6d9eb058fd6",
+          "content_kind": "raw_http_body",
+          "locator": "“Gather human feedback,” “Build datasets” and “Export data” describe human review scores, labels, corrections and versioned evaluation datasets. Reviewers are the customer’s users."
+        },
+        {
+          "url": "https://www.braintrust.dev/blog/announcing-series-b",
+          "title": "Braintrust’s series B: building the infrastructure for production AI",
+          "published_on": "2026-02-17",
+          "observed_on": "2026-12-20",
+          "response_sha256": "c2655e6b3d5da220a52f7f84f04d853f891215568dc3bb7440b584098693faf5",
+          "content_kind": "raw_http_body",
+          "locator": "Ankur Goyal’s founder account identifies Braintrust’s evaluation and observability work. The date and round are evidence for identifying the publisher."
+        }
+      ],
+      "wikipedia": {
+        "title": "Braintrust",
+        "article_url": "https://en.wikipedia.org/wiki/Braintrust",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Braintrust&oldid=1390993383",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Braintrust&action=history",
+        "page_id": 73416675,
+        "revision_id": 1390993383,
+        "revision_timestamp": "2026-12-11T20:58:01Z",
+        "response_sha256": "45fce8bb7d213ac91f2768e65ddff23a63cc13eeb0fe18267bd100c6aa54f48c",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-20",
+        "description": "Braintrust is an American artificial intelligence software company that develops evaluation and observability tools for large language model (LLM) applications and AI systems.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.coreweave",
+      "name": "CoreWeave",
+      "group": "AI evaluation & safety",
+      "website": "https://www.coreweave.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "CoreWeave",
+        "aliases": [
+          "CoreWeave, Inc."
+        ],
+        "website": "https://www.coreweave.com/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Weights & Biases Weave evaluation and scoring in CoreWeave Forge (customer-operated)",
+          "source_indexes": [
+            0,
+            2
+          ]
+        },
+        {
+          "label": "Weights & Biases experiment tracking in CoreWeave Forge",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.coreweave.com/companies/weights-and-biases",
+          "title": "Weights & Biases is now part of CoreWeave",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "4087bc284928a21a72b255ea80f36612f9e5fae9dd4907a9af0c373a9f14b64d",
+          "content_kind": "raw_http_body",
+          "locator": "“The acquisition, in plain terms” and “What the acquisition opens up for CoreWeave customers” give the May 5, 2025 closing and current Weights & Biases experiment tracking and evaluation available within Forge."
+        },
+        {
+          "url": "https://www.coreweave.com/blog/coreweave-completes-acquisition-of-weights-biases",
+          "title": "CoreWeave Completes Acquisition of Weights & Biases",
+          "published_on": "2025-05-05",
+          "observed_on": "2026-12-20",
+          "response_sha256": "cebd644f39c52d0f6da4b794b56a28b3d262377d47814d633099ec96f296fd5d",
+          "content_kind": "raw_http_body",
+          "locator": "Opening paragraph confirms transaction completion. The corporate forward-looking statement identifies CoreWeave, Inc."
+        },
+        {
+          "url": "https://docs.coreweave.com/products/wandb/weave/guides/evaluation/scorers",
+          "title": "Scoring overview | CoreWeave Docs",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "d05c6453f4a096ada1f509c04723d762ef4597bb8be70c1168ced51f4a4cfa4e",
+          "content_kind": "raw_http_body",
+          "locator": "“Scoring overview” and “Create your own scorers” describe how customers evaluate model and agent outputs in Weave."
+        }
+      ],
+      "wikipedia": {
+        "title": "CoreWeave",
+        "article_url": "https://en.wikipedia.org/wiki/CoreWeave",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=CoreWeave&oldid=1392476250",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=CoreWeave&action=history",
+        "page_id": 77192694,
+        "revision_id": 1392476250,
+        "revision_timestamp": "2026-12-20T03:28:11Z",
+        "response_sha256": "fe0ca438b2fbae5afb621f3813ba77df55460c4c580e6f32a5f62715a1502c9b",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-20",
+        "description": "CoreWeave, Inc. is an American neocloud company based in Livingston, New Jersey.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-20",
+        "rows": [
+          {
+            "label": "Acquired company",
+            "value": "Weights & Biases",
+            "source_indexes": [
+              0,
+              1
+            ]
+          },
+          {
+            "label": "Acquisition completed",
+            "value": "2025-05-05",
+            "source_indexes": [
+              0,
+              1
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.coreweave.com/companies/weights-and-biases",
+            "title": "Weights & Biases is now part of CoreWeave",
+            "published_on": null,
+            "observed_on": "2026-12-20",
+            "response_sha256": "4087bc284928a21a72b255ea80f36612f9e5fae9dd4907a9af0c373a9f14b64d",
+            "content_kind": "raw_http_body",
+            "locator": "“The acquisition, in plain terms” and “What the acquisition opens up for CoreWeave customers” give the May 5, 2025 closing and current Weights & Biases experiment tracking and evaluation available within Forge."
+          },
+          {
+            "url": "https://www.coreweave.com/blog/coreweave-completes-acquisition-of-weights-biases",
+            "title": "CoreWeave Completes Acquisition of Weights & Biases",
+            "published_on": "2025-05-05",
+            "observed_on": "2026-12-20",
+            "response_sha256": "cebd644f39c52d0f6da4b794b56a28b3d262377d47814d633099ec96f296fd5d",
+            "content_kind": "raw_http_body",
+            "locator": "Opening paragraph confirms transaction completion. The corporate forward-looking statement identifies CoreWeave, Inc."
+          },
+          {
+            "url": "https://docs.coreweave.com/products/wandb/weave/guides/evaluation/scorers",
+            "title": "Scoring overview | CoreWeave Docs",
+            "published_on": null,
+            "observed_on": "2026-12-20",
+            "response_sha256": "d05c6453f4a096ada1f509c04723d762ef4597bb8be70c1168ced51f4a4cfa4e",
+            "content_kind": "raw_http_body",
+            "locator": "“Scoring overview” and “Create your own scorers” describe how customers evaluate model and agent outputs in Weave."
+          }
+        ]
+      }
+    },
+    {
+      "entity_id": "org.dynatrace",
+      "name": "Dynatrace",
+      "group": "AI evaluation & safety",
+      "website": "https://www.dynatrace.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Dynatrace",
+        "aliases": [
+          "Dynatrace, Inc."
+        ],
+        "website": "https://www.dynatrace.com/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Arize AX evaluations and regression experiments (customer-operated)",
+          "source_indexes": [
+            0,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/",
+          "title": "Dynatrace Completes Acquisition of Arize",
+          "published_on": "2026-10-01",
+          "observed_on": "2026-12-20",
+          "response_sha256": "8008c44b909f64e2b9915354e99cfc7b90d0c7df827c8b876c43d20244097852",
+          "content_kind": "raw_http_body",
+          "locator": "Opening paragraphs give the October 1, 2026 closing and direct users to the Arize offering for trials. “About Arize” describes evaluation and observability for models and agents."
+        },
+        {
+          "url": "https://ir.dynatrace.com/sec-filings/all-sec-filings/content/0001773383-26-000070/dt-20260930.htm",
+          "title": "Dynatrace, Inc. quarterly report for September 30, 2026",
+          "published_on": "2026-11-03",
+          "observed_on": "2026-12-20",
+          "response_sha256": "6453b72742de3ed6b5b2426ef1bda6fab9d080c3786e185f8e3ab99beec4f5e3",
+          "content_kind": "raw_http_body",
+          "locator": "Cover page gives the legal registrant. Note 15, “Acquisition of Arize AI, Inc.,” records the acquisition of all outstanding Arize equity on October 1, 2026."
+        },
+        {
+          "url": "https://arize.com/docs/ax/improve/code-experiments",
+          "title": "Code experiments | Arize AX Docs",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "bf9e33892f5fddfec20e38862479df9511a76abc9469c4729573813babb6bb84",
+          "content_kind": "raw_http_body",
+          "locator": "“Evaluate a remote experiment” and the hosted evaluation workflow explain scoring model or agent experiment outputs with user-defined and platform evaluators. Arize AX is the currently documented evaluation product."
+        }
+      ],
+      "wikipedia": {
+        "title": "Dynatrace",
+        "article_url": "https://en.wikipedia.org/wiki/Dynatrace",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Dynatrace&oldid=1390928412",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Dynatrace&action=history",
+        "page_id": 44743280,
+        "revision_id": 1390928412,
+        "revision_timestamp": "2026-12-11T14:05:06Z",
+        "response_sha256": "fbebad9433dd8ae559f5ef85af3581eebaf6c1d2e73050b737e430968ca1c066",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-20",
+        "description": "Dynatrace, Inc. is an American multinational technology company that provides an AI-powered observability platform.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      },
+      "current_facts": {
+        "reviewed_on": "2026-12-20",
+        "rows": [
+          {
+            "label": "Acquired company",
+            "value": "Arize AI, Inc.",
+            "source_indexes": [
+              0,
+              1
+            ]
+          },
+          {
+            "label": "Acquisition completed",
+            "value": "2026-10-01",
+            "source_indexes": [
+              0,
+              1
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/",
+            "title": "Dynatrace Completes Acquisition of Arize",
+            "published_on": "2026-10-01",
+            "observed_on": "2026-12-20",
+            "response_sha256": "8008c44b909f64e2b9915354e99cfc7b90d0c7df827c8b876c43d20244097852",
+            "content_kind": "raw_http_body",
+            "locator": "Opening paragraphs give the October 1, 2026 closing and direct users to the Arize offering for trials. “About Arize” describes evaluation and observability for models and agents."
+          },
+          {
+            "url": "https://ir.dynatrace.com/sec-filings/all-sec-filings/content/0001773383-26-000070/dt-20260930.htm",
+            "title": "Dynatrace, Inc. quarterly report for September 30, 2026",
+            "published_on": "2026-11-03",
+            "observed_on": "2026-12-20",
+            "response_sha256": "6453b72742de3ed6b5b2426ef1bda6fab9d080c3786e185f8e3ab99beec4f5e3",
+            "content_kind": "raw_http_body",
+            "locator": "Cover page gives the legal registrant. Note 15, “Acquisition of Arize AI, Inc.,” records the acquisition of all outstanding Arize equity on October 1, 2026."
+          },
+          {
+            "url": "https://arize.com/docs/ax/improve/code-experiments",
+            "title": "Code experiments | Arize AX Docs",
+            "published_on": null,
+            "observed_on": "2026-12-20",
+            "response_sha256": "bf9e33892f5fddfec20e38862479df9511a76abc9469c4729573813babb6bb84",
+            "content_kind": "raw_http_body",
+            "locator": "“Evaluate a remote experiment” and the hosted evaluation workflow explain scoring model or agent experiment outputs with user-defined and platform evaluators. Arize AX is the currently documented evaluation product."
+          }
+        ]
+      }
+    },
+    {
+      "entity_id": "org.langchain",
+      "name": "LangChain",
+      "group": "AI evaluation & safety",
+      "website": "https://www.langchain.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "LangChain",
+        "aliases": [
+          "LangChain Inc."
+        ],
+        "website": "https://www.langchain.com/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "LangSmith online and offline evaluations (customer-operated)",
+          "source_indexes": [
+            1,
+            2
+          ]
+        },
+        {
+          "label": "LangSmith human review and annotation queues (customer-operated)",
+          "source_indexes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.langchain.com/terms-of-service",
+          "title": "Enterprise Terms of Service | LangChain",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "89e524fcffdda1f853aa5ad8976c39bb4d4ecae8fa22543e50e033b43dfe9232",
+          "content_kind": "raw_http_body",
+          "locator": "Introduction identifies LangChain Inc. as Delaware corporation and operator of LangSmith. Sections 2 and 4 describe proprietary platform access and use restrictions."
+        },
+        {
+          "url": "https://www.langchain.com/resources/what-is-langsmith",
+          "title": "What is LangSmith?",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "5d7622423ae832a4dff266c8c69841bad0e86d94a1af2421d726563b4a6de4a2",
+          "content_kind": "raw_http_body",
+          "locator": "Company and product section distinguishes LangChain Inc.’s software from LangSmith. The product table lists offline and online evaluation, and the shared workflow lists human annotation queues."
+        },
+        {
+          "url": "https://docs.langchain.com/langsmith/evaluation",
+          "title": "LangSmith Evaluation | Docs by LangChain",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "645ed2b41c85ec53eb0966f677c1a5b627697ab44060f15f5de4e403050c90e5",
+          "content_kind": "raw_http_body",
+          "locator": "Evaluation overview, offline and online links, and human feedback and annotation queue links establish a documented self-service evaluation workflow."
+        },
+        {
+          "url": "https://www.langchain.com/blog/langsmith-ga",
+          "title": "Announcing the General Availability of LangSmith and Our Series A Led By Sequoia Capital",
+          "published_on": "2024-02-15",
+          "observed_on": "2026-12-20",
+          "response_sha256": "9882b80a09676a93c4fbaf7a4e9fa11a91490129c9b649ccb6571e8ec2b60569",
+          "content_kind": "raw_http_body",
+          "locator": "February 15, 2024 release of LangSmith from closed beta to general availability and announcement of the $25 million Series A led by Sequoia Capital."
+        }
+      ],
+      "wikipedia": {
+        "title": "LangChain",
+        "article_url": "https://en.wikipedia.org/wiki/LangChain",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=LangChain&oldid=1391353563",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=LangChain&action=history",
+        "page_id": 73577626,
+        "revision_id": 1391353563,
+        "revision_timestamp": "2026-12-13T21:02:37Z",
+        "response_sha256": "3428ebf7a488dfb5181a2d14a4b5a66c75951194ab5866f4a143aec0f193de73",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-20",
+        "description": "In February 2024, LangChain released LangSmith, a closed-source observability and evaluation platform for LLM applications, and announced a US $25 million Series A led by Sequoia Capital.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.clickhouse",
+      "name": "ClickHouse",
+      "group": "AI evaluation & safety",
+      "website": "https://clickhouse.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "ClickHouse",
+        "aliases": [
+          "ClickHouse, Inc."
+        ],
+        "website": "https://clickhouse.com/",
+        "source_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Langfuse production and dataset evaluation software (customer-operated)",
+          "source_indexes": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "label": "Langfuse human review and annotation queues (customer-operated)",
+          "source_indexes": [
+            3,
+            4,
+            6
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://clickhouse.com/company/our-story",
+          "title": "Our Story | ClickHouse",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "04dceb8e80585f5f5d8297da21fb3b7e7796802b586d44b620a2d5bb7600870f",
+          "content_kind": "raw_http_body",
+          "locator": "2021 company history names ClickHouse, Inc. and its San Francisco Bay Area headquarters. The 2022 milestone describes opening European offices in Amsterdam."
+        },
+        {
+          "url": "https://clickhouse.com/blog/clickhouse-appoints-mike-scarpelli-to-board-of-directors",
+          "title": "ClickHouse appoints Mike Scarpelli to Board of Directors",
+          "published_on": "2026-09-22",
+          "observed_on": "2026-12-20",
+          "response_sha256": "9b47e311dd3422dc668f9df8225b02fc83653e468ff665d4c4a2f0ebce087718",
+          "content_kind": "raw_http_body",
+          "locator": "“About ClickHouse” identifies the legal company and its San Francisco Bay Area headquarters and Amsterdam office."
+        },
+        {
+          "url": "https://www.tweedekamer.nl/downloads/document?id=2025D48882",
+          "title": "Beleidsevaluatie NFIA 2019–2023 | Tweede Kamer",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "0560e3a5dd08cdc4aceca11e63fa2a854c330604962c8762c8fcdc4e4c0c7550",
+          "content_kind": "raw_http_body",
+          "locator": "PDF page 121, printed page 109, case study heading “Waarom is voor Nederland gekozen?” identifies ClickHouse Inc. as Bay Area parent and ClickHouse B.V. as Amsterdam-based subsidiary."
+        },
+        {
+          "url": "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability",
+          "title": "ClickHouse welcomes Langfuse: The future of open-source LLM observability",
+          "published_on": "2026-01-16",
+          "observed_on": "2026-12-20",
+          "response_sha256": "028f57c5bb2cbae128e121f152fd5ad3f5255b2bd39debdc33b267403e42ebfa",
+          "content_kind": "raw_http_body",
+          "locator": "January 16, 2026 opening announcement records completed acquisition and identifies Langfuse as an LLM evaluation platform."
+        },
+        {
+          "url": "https://clickhouse.com/blog/cursor-agents-with-langfuse",
+          "title": "Trace and evaluate Cursor agents with Langfuse, powered by ClickHouse",
+          "published_on": "2026-10-22",
+          "observed_on": "2026-12-20",
+          "response_sha256": "664c34c97403bc5a4d19990f4d490e462fecf6fdb73fc80171ce137a2c55d360",
+          "content_kind": "raw_http_body",
+          "locator": "October 22, 2026 introduction describes Langfuse as ClickHouse’s platform for agent observability and evaluation. The evaluation section documents review and scoring workflows."
+        },
+        {
+          "url": "https://langfuse.com/docs/evaluation/overview",
+          "title": "Evaluation of LLM Applications | Langfuse",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "09c831cc3b6ee336b5b0809ac2dcdc1dd5c6e6e322130de5d35e6111e1819896",
+          "content_kind": "raw_http_body",
+          "locator": "“Evaluation Overview” and “Getting Started” describe scoring production traffic and evaluating experiments on datasets."
+        },
+        {
+          "url": "https://langfuse.com/docs/evaluation/evaluation-methods/annotation-queues",
+          "title": "Annotation Queues | Langfuse",
+          "published_on": null,
+          "observed_on": "2026-12-20",
+          "response_sha256": "68e6701eac508162f8e46dabcb0efe6add2068f17582ff91f4691cdf92686be3",
+          "content_kind": "raw_http_body",
+          "locator": "Opening and “Why use Annotation Queues?” describe routing items to domain experts to assign scores, comments or corrected outputs."
+        }
+      ],
+      "wikipedia": {
+        "title": "ClickHouse",
+        "article_url": "https://en.wikipedia.org/wiki/ClickHouse",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=ClickHouse&oldid=1390897041",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=ClickHouse&action=history",
+        "page_id": 52244550,
+        "revision_id": 1390897041,
+        "revision_timestamp": "2026-12-11T10:00:59Z",
+        "response_sha256": "9518a6b6388401aec4a942f12ba5786d4c6209563ac5da88dd2f1af4ec118cf1",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-20",
+        "description": "ClickHouse Inc. is headquartered in the San Francisco Bay Area with the subsidiary, ClickHouse B.V., based in Amsterdam, Netherlands.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.splunk",
+      "name": "Splunk",
+      "group": "AI evaluation & safety",
+      "website": "https://www.splunk.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Splunk",
+        "aliases": [
+          "Splunk LLC"
+        ],
+        "website": "https://www.splunk.com/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Agent Observability agent and LLM evaluation software (customer-operated)",
+          "source_indexes": [
+            4
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.splunk.com/en_us/legal/splunk-general-terms.html",
+          "title": "Splunk General Terms",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "fdadfc1f2a0db987a73fe9c4ff5135b226808dd5205cab414da1f8be7d0ddc67",
+          "content_kind": "raw_http_body",
+          "locator": "General Terms updated November 2026; opening identifies Splunk LLC as a Delaware limited liability company with principal place of business in San Jose."
+        },
+        {
+          "url": "https://www.splunk.com/en_us/about-splunk/contact-us.html",
+          "title": "Contact Us | Splunk",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "fa2b296b11261f24e91902e423d7d735d18318019c0ec806cddd633fc54c7eb9",
+          "content_kind": "raw_http_body",
+          "locator": "Office locations, Splunk LLC Headquarters, 3098 Olsen Drive, San Jose, California. Confirms current legal name."
+        },
+        {
+          "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html",
+          "title": "Cisco Completes Acquisition of Splunk",
+          "published_on": "2024-03-18",
+          "observed_on": "2026-12-21",
+          "response_sha256": "a1406529f47025e26ab44b8326083db069f3d5bf1a00339e31c0007c025257ae",
+          "content_kind": "raw_http_body",
+          "locator": "March 18, 2024 dateline and opening completion statement establish Cisco ownership; distinct from the September 2023 agreement."
+        },
+        {
+          "url": "https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/galileo/index.html",
+          "title": "Cisco completes Galileo acquisition",
+          "published_on": "2026-05-22",
+          "observed_on": "2026-12-21",
+          "response_sha256": "25668642c1e9555c94f3e99616a6f238e45ac886b0df6c06f1ffc4236d56a23d",
+          "content_kind": "raw_http_body",
+          "locator": "May 22, 2026 overview and first FAQ explicitly establish completed acquisition of Galileo Technologies, Inc. by Cisco. Integration plans are separated from completion."
+        },
+        {
+          "url": "https://www.splunk.com/en_us/blog/observability/observe-evaluate-and-guardrail-your-ai-agents-with-agent-observability.html",
+          "title": "Observe, Evaluate, and Guardrail Your AI Agents With Agent Observability",
+          "published_on": "2026-09-18",
+          "observed_on": "2026-12-21",
+          "response_sha256": "1e8960b15f2da39cf73cd21e77ed9b2213a24f7b027c08c8ce83484bf764c1be",
+          "content_kind": "raw_http_body",
+          "locator": "September 18, 2026 opening and evaluator/SDK sections document agent evaluation in Splunk Observability Cloud and on premises, including out-of-the-box and custom LLM-as-a-judge evaluators. Eval G-1 models are described as forthcoming."
+        },
+        {
+          "url": "https://www.splunk.com/en_us/products/splunk-enterprise-explainer.html",
+          "title": "Splunk Enterprise: About, Use Cases, Benefits, Reviews, and More",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "f00c3d7be891b007a9cdc208c8f5d070436f491506c8a7c39533901efde2c505",
+          "content_kind": "raw_http_body",
+          "locator": "What is Splunk Enterprise? and Core functionality describe searching and analyzing machine-generated data at scale and collection from infrastructure sources."
+        }
+      ],
+      "current_facts": {
+        "reviewed_on": "2026-12-21",
+        "rows": [
+          {
+            "label": "Current legal entity",
+            "value": "Splunk LLC",
+            "source_indexes": [
+              0,
+              1
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Parent company",
+            "value": "Cisco",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Cisco’s Splunk acquisition completed",
+            "value": "18 Mar 2024",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Cisco’s Galileo acquisition completed",
+            "value": "22 May 2026 · Galileo Technologies, Inc.",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-21"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.splunk.com/en_us/legal/splunk-general-terms.html",
+            "title": "Splunk General Terms",
+            "published_on": null,
+            "observed_on": "2026-12-21",
+            "response_sha256": "fdadfc1f2a0db987a73fe9c4ff5135b226808dd5205cab414da1f8be7d0ddc67",
+            "content_kind": "raw_http_body",
+            "locator": "General Terms updated November 2026; opening identifies Splunk LLC as a Delaware limited liability company with principal place of business in San Jose."
+          },
+          {
+            "url": "https://www.splunk.com/en_us/about-splunk/contact-us.html",
+            "title": "Contact Us | Splunk",
+            "published_on": null,
+            "observed_on": "2026-12-21",
+            "response_sha256": "fa2b296b11261f24e91902e423d7d735d18318019c0ec806cddd633fc54c7eb9",
+            "content_kind": "raw_http_body",
+            "locator": "Office locations, Splunk LLC Headquarters, 3098 Olsen Drive, San Jose, California. Confirms current legal name."
+          },
+          {
+            "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html",
+            "title": "Cisco Completes Acquisition of Splunk",
+            "published_on": "2024-03-18",
+            "observed_on": "2026-12-21",
+            "response_sha256": "a1406529f47025e26ab44b8326083db069f3d5bf1a00339e31c0007c025257ae",
+            "content_kind": "raw_http_body",
+            "locator": "March 18, 2024 dateline and opening completion statement establish Cisco ownership; distinct from the September 2023 agreement."
+          },
+          {
+            "url": "https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/galileo/index.html",
+            "title": "Cisco completes Galileo acquisition",
+            "published_on": "2026-05-22",
+            "observed_on": "2026-12-21",
+            "response_sha256": "25668642c1e9555c94f3e99616a6f238e45ac886b0df6c06f1ffc4236d56a23d",
+            "content_kind": "raw_http_body",
+            "locator": "May 22, 2026 overview and first FAQ explicitly establish completed acquisition of Galileo Technologies, Inc. by Cisco. Integration plans are separated from completion."
+          }
+        ]
+      },
+      "wikipedia": {
+        "title": "Splunk",
+        "article_url": "https://en.wikipedia.org/wiki/Splunk",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Splunk&oldid=1392486086",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Splunk&action=history",
+        "page_id": 19135734,
+        "revision_id": 1392486086,
+        "revision_timestamp": "2026-12-20T05:14:21Z",
+        "response_sha256": "8fccd25ce61219a8d0da53b2d619c677df327d9239e6618b0112b042a8d62cae",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-21",
+        "description": "Splunk's main product collects and analyzes large amounts of machine-generated data.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.datadog",
+      "name": "Datadog",
+      "group": "AI evaluation & safety",
+      "website": "https://www.datadoghq.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Datadog",
+        "aliases": [
+          "Datadog, Inc."
+        ],
+        "website": "https://www.datadoghq.com/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Agent Observability automated evaluation software (customer-operated)",
+          "source_indexes": [
+            3
+          ]
+        },
+        {
+          "label": "Agent Observability datasets and human annotation queues (customer-operated)",
+          "source_indexes": [
+            4,
+            5
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.datadoghq.com/legal/msa/",
+          "title": "Subscription Agreement | Datadog",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "24fea7212815ace515821772012357390f8dc876ff17a72f5bc77d8a0c7ed8f5",
+          "content_kind": "raw_http_body",
+          "locator": "Opening agreement identifies Datadog, Inc. as the service contracting entity."
+        },
+        {
+          "url": "https://www.datadoghq.com/about/",
+          "title": "About Datadog",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "0c3cd9ad590feeb154c70d2cd8903b04d9161df6093efa8d9f1cae83e955b99d",
+          "content_kind": "raw_http_body",
+          "locator": "Company introduction identifies its observability and security platform across applications, infrastructure, data and models."
+        },
+        {
+          "url": "https://www.datadoghq.com/legal/data-transfer-impact-assessment/2026-11-24/",
+          "title": "Data Transfer Impact Assessment | Datadog",
+          "published_on": "2026-11-24",
+          "observed_on": "2026-12-21",
+          "response_sha256": "9c2c6eccadaef690b1238844d8e271d0fdbdf40cf6d987723deda921f9458307",
+          "content_kind": "raw_http_body",
+          "locator": "Current as of November 24, 2026; Datadog Services section explicitly identifies SaaS-based products used to collect, view, manage and analyze computing infrastructure and software-application data."
+        },
+        {
+          "url": "https://docs.datadoghq.com/llm_observability/investigate/evaluations/",
+          "title": "Evaluations | Datadog Docs",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "37a7efdeed8c37083679a3b92c5e4423a2831a3a51ec80a2a673d881a904173d",
+          "content_kind": "raw_http_body",
+          "locator": "Agent Observability overview describes Datadog-provided, custom LLM-as-a-judge, code and managed evaluators, external evaluation results and end-user feedback. Evaluators are configured in the application."
+        },
+        {
+          "url": "https://docs.datadoghq.com/llm_observability/improve/datasets/",
+          "title": "Datasets | Datadog Docs",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "fe709a9eb6ef6f0d3b93f7ad2fd0bbb3ab341f35a5a284a93863dbbd9b2c832d",
+          "content_kind": "raw_http_body",
+          "locator": "Datasets introduction and creating-a-dataset sections describe agent test inputs, expected outputs and metadata for offline experiments; creation from production data, CSV or code."
+        },
+        {
+          "url": "https://docs.datadoghq.com/llm_observability/investigate/annotation_queues/",
+          "title": "Annotation Queues | Datadog Docs",
+          "published_on": null,
+          "observed_on": "2026-12-21",
+          "response_sha256": "5cedec2b2d8519e8cd04fcb413352eab8ca8175d2d712f4234c1ce37254e3770",
+          "content_kind": "raw_http_body",
+          "locator": "Overview and Creating an annotation queue document human review of LLM traces, structured labels, validation of judge accuracy and human-verified golden datasets. Users create and configure review queues."
+        }
+      ],
+      "wikipedia": {
+        "title": "Datadog",
+        "article_url": "https://en.wikipedia.org/wiki/Datadog",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Datadog&oldid=1390482880",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Datadog&action=history",
+        "page_id": 40075229,
+        "revision_id": 1390482880,
+        "revision_timestamp": "2026-12-09T15:29:00Z",
+        "response_sha256": "9436b73aa1f21f3d4eecab7321ef8eda11c020a8e8887af8bba8cb8327de7dd1",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-21",
+        "description": "Datadog, Inc. is an American company that provides an observability service for cloud-scale applications, providing monitoring of servers, databases, tools, and services, through a SaaS-based data analytics platform.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.atos",
+      "name": "Atos",
+      "group": "AI evaluation & safety",
+      "website": "https://www.atos.ai/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Atos",
+        "aliases": [
+          "Atos SE"
+        ],
+        "website": "https://www.atos.ai/",
+        "source_indexes": [
+          0,
+          1
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Eval Engineer AI evaluation software",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pages.atos.net/autonomous-quality-engineering-platform",
+          "title": "Quality Engineering built for the AI era | Atos",
+          "published_on": null,
+          "observed_on": "2026-12-23",
+          "response_sha256": "1c850e6dadeff1a41fc9af1e71409d9977376655b2873f5602ded3362808cc31",
+          "content_kind": "raw_http_body",
+          "locator": "Eval Engineer, Testing of AI systems, extracted lines 18-20. The AI-system testing platform uses predefined evaluation workflows; the footer names Atos SE. Product page is undated; no launch date or vendor performance metric is inferred."
+        },
+        {
+          "url": "https://www.atos.ai/en/terms-and-conditions",
+          "title": "Terms and conditions | Atos",
+          "published_on": null,
+          "observed_on": "2026-12-23",
+          "response_sha256": "984c64a83fd537cf641601264d2a54d561d87677f862aa195d854bb7663ea0a2",
+          "content_kind": "raw_http_body",
+          "locator": "Legal notices, extracted lines 58-69: Atos SE, Societas Europaea, registered office in Bezons, France, and company number 323623603. The official Atos.net terms URL redirects to Atos.ai."
+        }
+      ],
+      "wikipedia": {
+        "title": "Atos",
+        "article_url": "https://en.wikipedia.org/wiki/Atos",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Atos&oldid=1390435364",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Atos&action=history",
+        "page_id": 895299,
+        "revision_id": 1390435364,
+        "revision_timestamp": "2026-12-09T09:22:02Z",
+        "response_sha256": "fe5751c295702a7d3d7b8f4df2ce2314a36196dd8198dad5f8b3d20fa5460319",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-23",
+        "description": "Atos SE is a European multinational information technology (IT) service and consulting company with headquarters in Bezons suburb of Paris, France, and offices worldwide.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.telus_digital",
+      "name": "TELUS Digital",
+      "group": "Managed AI & data services",
+      "website": "https://www.telusdigital.com/",
+      "offerings": [
+        {
+          "label": "Expert post-training data and model evaluation",
+          "source_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Multimodal data collection and annotation",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.telusdigital.com/solutions/data-for-ai-training",
+          "title": "Data for AI Training | TELUS Digital",
+          "published_on": null,
+          "observed_on": "2026-12-23",
+          "response_sha256": "db854fe9b1becf0b7b28016369dd949b6a149905ba5dcba14bd0fb8de2a768d5",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Official web-tool source lines 11-48: current AI-data offerings include expert post-training data, data annotation and model evaluation. Direct HTTP returned 403; this hash identifies the saved web-tool text excerpt."
+        },
+        {
+          "url": "https://www.telusdigital.com/about/newsroom/telus-digital-expands-in-asia-and-argentina-to-meet-growing-demand-for-ai-and-cx-solutions",
+          "title": "TELUS Digital expands in Asia-Pacific and Argentina",
+          "published_on": "2026-05-06",
+          "observed_on": "2026-12-23",
+          "response_sha256": "48f1cfa6600930d3c690267d34c9a2bd86873dbdeb3db70eeb392dfd11fac1e5",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Official web-tool source lines 15-39: the dated expansion confirms AI-data services and Fine-Tune Studio/Ground Truth Studio operations. Selected scope excludes workforce performance claims. Direct HTTP returned 403."
+        },
+        {
+          "url": "https://www.telusdigital.com/about/newsroom/telus-completes-acquisition-of-telus-digital",
+          "title": "TELUS completes privatization of TELUS Digital",
+          "published_on": "2025-10-31",
+          "observed_on": "2026-12-23",
+          "response_sha256": "337354a24419eb118431b1f7ba95e920bacf65d431223f02ff3896ee93cd9d50",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Official web-tool source lines 21-22 and 47: completed privatization, legal name TELUS International (Cda) Inc., and TELUS ownership of 100 percent following closing. This establishes completed ownership, distinct from the earlier agreement. Direct HTTP returned 403."
+        },
+        {
+          "url": "https://assets.ctfassets.net/3viuren4us1n/7Ln8kGgUosBHvvsnvGd9ix/d77ae63d69b9c20bc63055357c59a122/TIXT_Q2_2025_6-K.pdf",
+          "title": "TELUS International (Cda) Inc. Form 6-K interim report for June 30, 2025",
+          "published_on": null,
+          "observed_on": "2026-12-23",
+          "response_sha256": "93921fc629ecb4d6cfcad7092423d48ed447eaf752996b7a4509a0c8a1070cd6",
+          "content_kind": "raw_http_body",
+          "locator": "Issuer interim report company-description section, extracted text lines 265-287: legal name, incorporation under British Columbia law on January 2, 2016, subsidiary of TELUS, and Vancouver registered office. Historical corporate evidence is paired with the later completed-privatization release."
+        }
+      ],
+      "wikipedia": {
+        "title": "Telus Digital",
+        "article_url": "https://en.wikipedia.org/wiki/Telus_Digital",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Telus_Digital&oldid=1343024180",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Telus_Digital&action=history",
+        "page_id": 33319308,
+        "revision_id": 1343024180,
+        "revision_timestamp": "2026-03-11T20:55:52Z",
+        "response_sha256": "8c5f6ed07a52c49ba9d43f885112bf4cd41a624d83b4defbb2ff5d24996a3a3b",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-23",
+        "description": "Telus Digital (stylized TELUS Digital) is a Canadian business process outsourcing and technology company and arm of Telus Corporation.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.ltm",
+      "name": "LTM",
+      "group": "AI evaluation & safety",
+      "website": "https://www.ltm.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "LTM",
+        "aliases": [
+          "LTM Limited",
+          "LTIMindtree",
+          "LTIMindtree Limited"
+        ],
+        "website": "https://www.ltm.com/",
+        "source_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Canvas.ai response evaluation software (customer-operated)",
+          "source_indexes": [
+            1
+          ]
+        },
+        {
+          "label": "BlueVerse automated LLM evaluation services",
+          "source_indexes": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ltm.com/uploads/investors/2026/03/se-intimation-change-of-name-to-LTM-fy26.pdf",
+          "title": "Receipt of fresh Certificate of Incorporation pursuant to change of name",
+          "published_on": "2026-03-17",
+          "observed_on": "2026-12-24",
+          "response_sha256": "f81e1305464bea98b5cae3fe341d9eafb6470a853e2d2d04947dfe22ff038037",
+          "content_kind": "raw_http_body",
+          "locator": "Issuer notice, PDF page 1, extracted text lines 18–28, and attached certificate on page 2, lines 72–84: LTIMindtree Limited became LTM Limited effective March 17, 2026."
+        },
+        {
+          "url": "https://www.ltm.com/offerings/innovation/data-analytics/ltimindtree-canvas-ai",
+          "title": "Canvas AI Solutions | Data Analytics & AI | LTM",
+          "published_on": null,
+          "observed_on": "2026-12-24",
+          "response_sha256": "774b34ae3aec9ceab6b0cdd7a6679a312de9eb61a73073cf0477e82e93793d12",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 145–148, “Response Evaluation”: automates testing to validate prompts across use cases. Current Canvas.ai product page on LTM’s official site."
+        },
+        {
+          "url": "https://www.ltm.com/insights/case-studies/smarter-chatbots-seamless-support-with-automated-llm-evaluation",
+          "title": "Smarter Chatbots with Automated LLM Evaluation | LTM",
+          "published_on": "2024-06-03",
+          "observed_on": "2026-12-24",
+          "response_sha256": "5693978bd86d88a103ecc378a1561dc19e770b6e85ec7943af45035f36c5b253",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 120–127, “LTM Solution”: BlueVerse automatically scores LLM responses and supports comparison with expected human results or alternative LLMs. The page shows June 3, 2024 at lines 147–148; no launch date or independently reproduced savings is asserted."
+        }
+      ],
+      "current_facts": {
+        "reviewed_on": "2026-12-24",
+        "rows": [
+          {
+            "label": "Legal name",
+            "value": "LTM Limited (formerly LTIMindtree Limited)",
+            "source_indexes": [
+              0
+            ]
+          },
+          {
+            "label": "Legal name change effective",
+            "value": "2026-03-17",
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ltm.com/uploads/investors/2026/03/se-intimation-change-of-name-to-LTM-fy26.pdf",
+            "title": "Receipt of fresh Certificate of Incorporation pursuant to change of name",
+            "published_on": "2026-03-17",
+            "observed_on": "2026-12-24",
+            "response_sha256": "f81e1305464bea98b5cae3fe341d9eafb6470a853e2d2d04947dfe22ff038037",
+            "content_kind": "raw_http_body",
+            "locator": "Issuer notice, PDF page 1, extracted text lines 18–28, and attached certificate page 2, lines 72–84. Legal rename effective March 17, 2026."
+          }
+        ]
+      },
+      "wikipedia": {
+        "title": "LTIMindtree",
+        "article_url": "https://en.wikipedia.org/wiki/LTIMindtree",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=LTIMindtree&oldid=1390904248",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=LTIMindtree&action=history",
+        "page_id": 35391005,
+        "revision_id": 1390904248,
+        "revision_timestamp": "2026-12-11T10:48:43Z",
+        "response_sha256": "dd3b3b79e51ca6c045c632f1923e796d446f720563f987c4cbb59364214a7765",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-24",
+        "description": "LTM Limited (formerly LTIMindtree Limited) is an Indian multinational information technology services and consulting company based in Mumbai.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.thoughtworks",
+      "name": "Thoughtworks",
+      "group": "AI evaluation & safety",
+      "website": "https://www.thoughtworks.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Thoughtworks",
+        "aliases": [
+          "Thoughtworks, Inc."
+        ],
+        "website": "https://www.thoughtworks.com/",
+        "source_indexes": [
+          1,
+          2
+        ]
+      },
+      "offerings": [
+        {
+          "label": "AI/works Evals for AI-generated code against requirements (customer-operated)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thoughtworks.com/ai/works/release/august-2026-V2-release",
+          "title": "AI/works 2.0: Agentic Development Platform Updates | Thoughtworks",
+          "published_on": "2026-08-04",
+          "observed_on": "2026-12-26",
+          "response_sha256": "5939b8f0ef2bc61ab61800e329b50f798618972f0e5146aec2901bcf618aa6a0",
+          "content_kind": "raw_http_body",
+          "locator": "Dated product release, extracted text lines 8–12 and 27–30: Evals traces requirements through to generated code and checks AI-generated outputs against defined requirements. Client platform workflow; no independent performance guarantee."
+        },
+        {
+          "url": "https://www.thoughtworks.com/about-us",
+          "title": "About us | Thoughtworks",
+          "published_on": null,
+          "observed_on": "2026-12-26",
+          "response_sha256": "3c1b96e4cb6a4c70e4f21f2a534c4b031e61a20acde92d80261835e73208dcc3",
+          "content_kind": "raw_http_body",
+          "locator": "Current company About page, extracted text lines 146–162: global technology consultancy with design and engineering services; current AI/works and Agent/works platforms. No office, employee or country counts adopted."
+        },
+        {
+          "url": "https://www.thoughtworks.com/privacy-policy",
+          "title": "Privacy Policy | Thoughtworks",
+          "published_on": null,
+          "observed_on": "2026-12-26",
+          "response_sha256": "b405537e09a860de00b9bb5d69d8c8a6e368e7cb56938735d259eea3e22e2481",
+          "content_kind": "raw_http_body",
+          "locator": "Current privacy policy, extracted text lines 163–168: Thoughtworks, Inc. is the global website data controller; global headquarters in Chicago. Regional contracting entities remain distinct. No ownership or public-market status inferred."
+        }
+      ],
+      "wikipedia": {
+        "title": "Thoughtworks",
+        "article_url": "https://en.wikipedia.org/wiki/Thoughtworks",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Thoughtworks&oldid=1390453905",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Thoughtworks&action=history",
+        "page_id": 1608987,
+        "revision_id": 1390453905,
+        "revision_timestamp": "2026-12-09T12:12:21Z",
+        "response_sha256": "3e3ab37239ef4d912f488b6e14622fda7630a6cc44f0b972f6aaeb7d86904ed0",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-26",
+        "description": "Thoughtworks' business includes enterprise platforms modernization and AI first software delivery.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.teradata",
+      "name": "Teradata",
+      "group": "AI evaluation & safety",
+      "website": "https://www.teradata.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Teradata",
+        "aliases": [
+          "Teradata Corporation"
+        ],
+        "website": "https://www.teradata.com/",
+        "source_indexes": [
+          3,
+          4
+        ]
+      },
+      "offerings": [
+        {
+          "label": "ModelOps evaluation software for AI/ML models (customer-operated)",
+          "source_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.teradata.com/r/VMware/Teradata-VantageCore-VMware-Base-Advanced-Enterprise-Tiers-Getting-Started-Guide-4.2/Teradata-VantageCore-VMware-Overview/Supported-Software-for-Teradata-VantageCore-VMware",
+          "title": "Supported Software for Teradata VantageCore VMware",
+          "published_on": null,
+          "observed_on": "2026-12-27",
+          "response_sha256": "7c168332aee4f1b3c14cac0e0795cec73a54be54f09136b2df4db59e2231469e",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Current official documentation, ModelOps row in supported software table. Describes AI/ML training, evaluation and model comparison. Deployer 4.2 documentation is dated December 2025; no new launch date inferred. Direct curl returned only the application shell; this hash identifies the saved official web-tool excerpt."
+        },
+        {
+          "url": "https://docs.teradata.com/r/Teradata-AI-Studio-Model-Management/ModelOps/Using-ModelOps/Model-Lifecycle/Evaluating-a-Trained-Model",
+          "title": "Evaluating a Trained Model | Teradata AI Studio",
+          "published_on": "2026-12-02",
+          "observed_on": "2026-12-27",
+          "response_sha256": "d7b6c02bf7de6a7378bfd046d0a920221af31bbe21ddb9bec00159e09849e5d3",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Official current page metadata: release 8.1, publication and last-edition date 2 December 2026. Evaluate workflow uses customer-selected datasets and produces evaluation reports and model comparisons. BYOM model evaluation is conditional on Enable Model Evaluation. Hash identifies the saved web-tool excerpt; stale search snippets dated June 2026 are excluded."
+        },
+        {
+          "url": "https://docs.teradata.com/r/VMware/Teradata-VantageCore-VMware-Base-Advanced-Enterprise-Tiers-Getting-Started-Guide-4.2/Teradata-VantageCore-VMware-Overview/Teradata-Vantage-License-Tiers?contentId=8tGRbFXRuGLROY~ORiTNvA",
+          "title": "Teradata Vantage License Tiers",
+          "published_on": null,
+          "observed_on": "2026-12-27",
+          "response_sha256": "bd2d5cd860a508f2cb7d6b0f2488c13311149a399093e91461b07e532db4b592",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Current official license-tier table, Applications Sold, Deployed, and Supported Separately: optional ModelOps for Base, Advanced and Enterprise, with a change request for VM deployment. December 2025 documentation; no date of new availability inferred. Saved excerpt discloses its table-cell normalization."
+        },
+        {
+          "url": "https://www.teradata.com/privacy/introduction",
+          "title": "Teradata Global Privacy Statement | Introduction",
+          "published_on": null,
+          "observed_on": "2026-12-27",
+          "response_sha256": "fa9165b61728de2c7b0bcfe35e7c39a08ca084608f494d56cb273f49b0deb7d0",
+          "content_kind": "raw_http_body",
+          "locator": "Current privacy statement, extracted text lines 42-51. Identifies Teradata Corporation and subsidiaries, U.S. Delaware incorporation and California headquarters. Last-change date 9 June 2026 is not a product launch date."
+        },
+        {
+          "url": "https://www.teradata.com/platform",
+          "title": "Autonomous Knowledge Platform for Enterprise AI | Teradata",
+          "published_on": null,
+          "observed_on": "2026-12-27",
+          "response_sha256": "1a69a9003a6bb32ddf074d279ad61cba9ce08e095d5e71c64b3a2209b7b08d7f",
+          "content_kind": "raw_http_body",
+          "locator": "Current official platform page, extracted text lines 125-143 and platform introduction. Establishes cloud, on-premises and hybrid software deployment plus database and analytics products. No marketing performance number adopted."
+        }
+      ],
+      "wikipedia": {
+        "title": "Teradata",
+        "article_url": "https://en.wikipedia.org/wiki/Teradata",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Teradata&oldid=1390395047",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Teradata&action=history",
+        "page_id": 168680,
+        "revision_id": 1390395047,
+        "revision_timestamp": "2026-12-09T05:43:37Z",
+        "observed_on": "2026-12-27",
+        "response_sha256": "aca3f8e5ee74632a9da6dfcf695975a12a51a59a5560aff32df245b6519b9794",
+        "content_kind": "mediawiki_revision_wikitext",
+        "description": "Teradata Corporation is an American software company that provides cloud database and analytics-related software, products, and services.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }

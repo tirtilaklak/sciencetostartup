@@ -173,7 +173,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-21",
         "rows": [
           {
             "label": "CDAO agreement (company announcement)",
@@ -222,6 +222,30 @@
               1
             ],
             "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Incoming chief financial officer",
+            "value": "Paul Vogel · announced 1 Dec 2026 · appointment effective 11 Jan 2027",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "Google Cloud partnership",
+            "value": "Announced 10 Dec 2026 · Scale to build, deploy and evaluate agents for Gemini business customers",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "PSI Bench released",
+            "value": "17 Dec 2026 · Scale Labs benchmark for AI assistants on long-running personal tasks in simulated environments",
+            "source_indexes": [
+              4
+            ],
+            "reviewed_on": "2026-12-21"
           }
         ],
         "sources": [
@@ -242,6 +266,33 @@
             "response_sha256": "c281b2adb103b91ed460fac10275e3c24005eec9fb1bae51a35612cbddd10987",
             "content_kind": "raw_http_body",
             "locator": "Visible 20 April 2026 date; opening acquisition announcement and final body paragraph stating initial wholly owned subsidiary operation. Retained text.txt lines 10–25."
+          },
+          {
+            "url": "https://scale.com/blog/scale-appoints-paul-vogel-as-chief-financial-officer",
+            "title": "Scale Appoints Paul Vogel as Chief Financial Officer",
+            "published_on": "2026-12-01",
+            "observed_on": "2026-12-21",
+            "response_sha256": "a4b383dbb2b340d79893d8e2502c6d9c58af30bf240201ea00272bed46147f13",
+            "locator": "Dated issuer announcement, opening paragraph, captured text lines 8–20. Names appointee and future effective date.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://scale.com/blog/scale-google-cloud-gemini-for-business",
+            "title": "Scale Partners with Google Cloud to Deliver Enterprise AI Agents for Gemini for Business Customers",
+            "published_on": "2026-12-10",
+            "observed_on": "2026-12-21",
+            "response_sha256": "4965112484702b0ce3c0eb2458d59eb9584754ee87be4f29f7e2bf7214e4de6d",
+            "locator": "Dated issuer announcement, opening paragraph and How the Partnership Works. Scope is build, deploy and evaluate Gemini agents for business customers.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://labs.scale.com/blog/psi-bench",
+            "title": "Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)?",
+            "published_on": "2026-12-17",
+            "observed_on": "2026-12-21",
+            "response_sha256": "12495afa6611299060812c18df4e6ef124298d9f21a33480303fefd4b4e8d224",
+            "locator": "Scale Labs dated release, lead and What PSI Bench Tests. Tests multi-step personal tasks over simulated days or weeks.",
+            "content_kind": "raw_http_body"
           }
         ]
       }
@@ -652,7 +703,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-12-19",
+        "reviewed_on": "2026-12-21",
         "rows": [
           {
             "label": "Funding announced",
@@ -701,6 +752,14 @@
               1
             ],
             "reviewed_on": "2026-12-19"
+          },
+          {
+            "label": "Mercor Safety Index released",
+            "value": "18 Dec 2026 · 17 open-weight models assessed across 10 public safety benchmarks in five risk domains",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-21"
           }
         ],
         "sources": [
@@ -720,6 +779,15 @@
             "observed_on": "2026-12-19",
             "response_sha256": "8cabe366cb307b072c9926627a848200d3272f04c23b8eba43ce3af97794d57c",
             "locator": "CEO statement on customer projects during the security review. The direct request returned HTTP 403. The indexed company statement was reviewed.",
+            "content_kind": "web_tool_text_excerpt"
+          },
+          {
+            "url": "https://www.mercor.com/blog/mercor-safety-index/",
+            "title": "Mercor Safety Index (MSI)",
+            "published_on": "2026-12-18",
+            "observed_on": "2026-12-21",
+            "response_sha256": "71cc7c91f9e61c9ce478284292d79631ddffa723238aceca54f92f8c5856b61d",
+            "locator": "Mercor post dated 18 Dec 2026. Fresh web-tool reading on 21 Dec: source lines 10, 19 and 26–28. Saved excerpt contains only the date and coverage fragments. Direct HTTP retrieval returned 403; the saved hash identifies the web-tool excerpt, not the issuer HTML.",
             "content_kind": "web_tool_text_excerpt"
           }
         ]
@@ -2176,7 +2244,7 @@
         }
       ],
       "current_facts": {
-        "reviewed_on": "2026-12-02",
+        "reviewed_on": "2026-12-27",
         "rows": [
           {
             "label": "Q3 2026 consolidated net income",
@@ -2209,6 +2277,22 @@
               0
             ],
             "reviewed_on": "2026-12-02"
+          },
+          {
+            "label": "AI management system certification",
+            "value": "ISO/IEC 42001 · announced 15 Dec 2026 · reported by TaskUs",
+            "source_indexes": [
+              1
+            ],
+            "reviewed_on": "2026-12-27"
+          },
+          {
+            "label": "AiPrise partnership announced",
+            "value": "3 Dec 2026 release · planned KYC, KYB and AML workflows combining AiPrise technology with TaskUs human review",
+            "source_indexes": [
+              2
+            ],
+            "reviewed_on": "2026-12-27"
           }
         ],
         "sources": [
@@ -2219,6 +2303,24 @@
             "observed_on": "2026-12-02",
             "response_sha256": "20514d2fc7bdcb82a5f294bfb324a6a13f02447830f1f85e84d05b955c39f49a",
             "locator": "4 Nov release date at119-122; unaudited income table319-401: 2026 Q3 and nine-month net income columns; unaudited balance sheet432-445: USD-thousands September30 cash column.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.taskus.com/press-release/taskus-achieves-iso-iec-42001-certification-reinforces-commitment-to-secure-ai/",
+            "title": "TaskUs Achieves ISO/IEC 42001 Certification, Reinforces Commitment to Secure AI",
+            "published_on": "2026-12-15",
+            "observed_on": "2026-12-27",
+            "response_sha256": "ba1556b648317788340241736a272347c6328a1106a10637452c49df64c4f1f6",
+            "locator": "Issuer release, published 15 Dec 2026; locally captured text.txt lines 119–125. The opening reports certification of the AI management system. This row records the issuer announcement; no claim is made about universal operational compliance or an independently examined certificate.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.prnewswire.com/news-releases/aiprise-and-taskus-partner-to-advance-ai-powered-compliance-verification-302952848.html",
+            "title": "AiPrise and TaskUs Partner to Advance AI-Powered Compliance Verification",
+            "published_on": "2026-12-03",
+            "observed_on": "2026-12-27",
+            "response_sha256": "c498e414ba2624213e4e136ebbcfd0bbf8ec8d7792a0415f9fedf3e02eac816a",
+            "locator": "Original release provided by AiPrise through PR Newswire; 3 Dec 2026 dateline, locally captured text.txt lines 440–456. Opening announces the partnership. Proposed-solution paragraph uses would and distinguishes planned workflow from measured operational results. AiPrise own newsroom labels the item 2 Dec; this row explicitly dates the 3 Dec distributed release.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -5156,7 +5258,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-21",
         "rows": [
           {
             "label": "Reporting entity",
@@ -5199,7 +5301,16 @@
             "value": "Formerly AI Task Builder · app/API availability announced 16 Nov 2026 (company stated)",
             "source_indexes": [
               3
-            ]
+            ],
+            "reviewed_on": "2026-11-27"
+          },
+          {
+            "label": "Task Builder voice recording",
+            "value": "Announced 17 Dec 2026 · participants record in the browser for data collection and evaluation tasks · setup through app, API or CLI",
+            "source_indexes": [
+              4
+            ],
+            "reviewed_on": "2026-12-21"
           }
         ],
         "sources": [
@@ -5238,6 +5349,15 @@
             "response_sha256": "a3b72df4c8bded1020b616e6d4e1e45bb2692a35a694cb5fc1f4543e8cca091d",
             "content_kind": "raw_http_body",
             "locator": "Introduction; A new name; concluding app and API availability statement. Visible publication date: 16 November 2026."
+          },
+          {
+            "url": "https://www.prolific.com/resources/what-s-new-ai-chat-for-participant-search-new-personality-filters-voice-recording-and-more",
+            "title": "What’s New: AI chat for participant search, new personality filters, voice recording and more",
+            "published_on": "2026-12-17",
+            "observed_on": "2026-12-21",
+            "response_sha256": "f57863805c1d137f32a8e390e633857775c27858ebd8902f59a9b0ad072eb43a",
+            "locator": "Issuer product update, heading Collect speech data with voice recording in Task Builder, captured text lines 36–51. Browser recording, data collection and evaluation, and app/API/CLI setup are explicit.",
+            "content_kind": "raw_http_body"
           }
         ]
       }
@@ -5318,7 +5438,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-12-19",
+        "reviewed_on": "2026-12-24",
         "rows": [
           {
             "label": "Reporting scope",
@@ -5376,6 +5496,30 @@
               1,
               2
             ]
+          },
+          {
+            "label": "Acogroup / Acolad legal closing date",
+            "value": "30 Oct 2026 · after regulatory approval · disclosed in 15 Dec 2026 FY2026 results",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-24"
+          },
+          {
+            "label": "Acogroup / Acolad cash consideration",
+            "value": "£35.7 million (€42.8 million) · financed through expanded borrowing facilities",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-24"
+          },
+          {
+            "label": "Acogroup / Acolad net consideration",
+            "value": "£9.5 million (€11.4 million) · after acquired cash",
+            "source_indexes": [
+              3
+            ],
+            "reviewed_on": "2026-12-24"
           }
         ],
         "sources": [
@@ -5412,7 +5556,7 @@
             "published_on": "2026-12-15",
             "observed_on": "2026-12-19",
             "response_sha256": "4a9e25625c8929b18ab49aa3dbfa9259ae309f8a9e431f95e592fb8f7cef6cf1",
-            "locator": "Financial overview on page 1. Generate segment on page 9. Reported growth and organic constant currency growth on page 17. Segment revenue on page 32.",
+            "locator": "Financial overview on page 1. Generate segment on page 9. Reported growth and organic constant currency growth on page 17. Segment revenue on page 32. Acogroup closing and consideration: “Post-balance sheet events: Strategic acquisition of Acolad,” PDF page 21; Note 14, “Post balance sheet events,” PDF page 49.",
             "content_kind": "raw_http_body"
           }
         ]
