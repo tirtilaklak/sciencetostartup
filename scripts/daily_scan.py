@@ -9,7 +9,8 @@ from types import SimpleNamespace
 from urllib.parse import parse_qsl, unquote, urlsplit, urlunsplit
 import xml.etree.ElementTree as ET
 
-from static_pages import document, escape as e, external_link, format_date, ORIGIN, plural, PUBLISHER_NAME, render_sitemap
+from static_pages import (document, escape as e, external_link, format_date, ORIGIN, page_node, plural,
+                          PUBLISHER_NAME, render_sitemap, SITE_NAME)
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = ("RLHF", "Data", "Evaluation", "Companies")
@@ -358,7 +359,17 @@ def render(edition, editions, canonical, root=ROOT, context=None):
     description = f'{len(edition["items"])} sourced selections for {format_date(day)}: RLHF, data, evaluation and AI company news. Original source dates and limits retained.'
     if latest_page:
         description = f'Research and company news on AI training, linked to the original sources. The latest Daily scan is dated {format_date(day)}.'
-    page = document(SimpleNamespace(as_of="", data={}), title, description, canonical, body, current="daily")
+    crumbs = [(SITE_NAME, ORIGIN + "/"), ("Daily scan", ORIGIN + "/daily/")]
+    if not latest_page:
+        crumbs.append((format_date(day), canonical))
+    # The hub changes with each scan. Its item links always point to the dated snapshot.
+    selections = [{"@type": "ListItem", "position": index, "name": item["title"], "url": item_url(edition, item)}
+                  for index, item in enumerate(edition["items"], 1)]
+    structured = page_node("CollectionPage", title, description, canonical, None, crumbs,
+                           mainEntity={"@type": "ItemList", "numberOfItems": len(selections), "itemListElement": selections})
+    # The selection day and the sources' dates do not establish when this page was edited.
+    structured.pop("dateModified")
+    page = document(SimpleNamespace(as_of="", data={}), title, description, canonical, body, structured, current="daily")
     pending = '<script>document.documentElement.setAttribute("data-daily-pending","");addEventListener("error",function(event){if(event.error||event.target.hasAttribute&&event.target.hasAttribute("data-daily-script"))document.documentElement.removeAttribute("data-daily-pending")},true)</script>'
     return page.replace('<head>', '<head>' + pending).replace('</head>', '<link rel="alternate" type="application/rss+xml" title="Daily scan RSS" href="/daily/feed.xml">\n<link rel="alternate" type="application/feed+json" title="Daily scan JSON Feed" href="/daily/feed.json">\n<link rel="stylesheet" href="/daily-scan.css">\n<script src="/daily-scan.js" data-daily-script defer></script>\n</head>')
 

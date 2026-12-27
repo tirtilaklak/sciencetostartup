@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow, Inc. is an American software company that supplies cloud computing platforms for the creation and management of automated business workflows."
+description: "ServiceNow · Agentic Evaluations (customer-operated; admin role and execution logs required). Sources checked 1 Dec 2026."
 canonical: "https://sciencetostartup.com/company/org.servicenow/"
 url: "https://sciencetostartup.com/company/org.servicenow/"
 last-updated: "2026-12-01"

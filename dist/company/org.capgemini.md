@@ -1,6 +1,6 @@
 ---
 title: "Capgemini"
-description: "Capgemini SE is a French multinational information technology (IT) services and consulting company."
+description: "Capgemini · Data Labeling Services: managed data annotation. Sources checked 19 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.capgemini/"
 url: "https://sciencetostartup.com/company/org.capgemini/"
 last-updated: "2026-11-19"

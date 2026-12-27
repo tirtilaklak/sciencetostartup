@@ -320,6 +320,11 @@ class StaticPageTests(unittest.TestCase):
         for url in urls:
             loc = url.find(NAMESPACE + "loc").text
             lastmod = url.findtext(NAMESPACE + "lastmod")
+            latest_change = newest
+            if loc == ORIGIN + '/research/':
+                from research_pages import RESEARCH_INDEX_REVISED
+                self.assertGreaterEqual(lastmod, RESEARCH_INDEX_REVISED)
+                latest_change = max(newest, RESEARCH_INDEX_REVISED)
             if lastmod is None:
                 from artifact_verification import verify_undated_research_metadata
                 verify_undated_research_metadata(self.dist, loc, context['graph'])
@@ -330,7 +335,7 @@ class StaticPageTests(unittest.TestCase):
                 self.assertGreaterEqual(lastmod, self.data["meta"]["as_of"], loc)
             if loc in notice_locs:
                 self.assertGreaterEqual(lastmod, observed_day, loc)
-                self.assertLessEqual(lastmod, max(newest, observed_day), loc)
+                self.assertLessEqual(lastmod, max(latest_change, observed_day), loc)
                 page = self.dist / loc.removeprefix(ORIGIN).lstrip('/') / 'index.html'
                 self.assertIn(f'"dateModified":"{lastmod}"', page.read_text(), loc)
             elif loc in consulting_locs:
@@ -350,7 +355,7 @@ class StaticPageTests(unittest.TestCase):
                 self.assertEqual(lastmod, sp.PRIVACY_REVISED)
                 self.assertIn(f'"dateModified":"{lastmod}"', (self.dist / 'privacy/index.html').read_text())
             else:
-                self.assertLessEqual(lastmod, newest, loc)
+                self.assertLessEqual(lastmod, latest_change, loc)
         self.assertEqual(lastmods[ORIGIN + "/"], home_modified)
         self.assertIn(f'last-updated: "{home_modified}"', (self.dist / "index.md").read_text().splitlines())
         # Events reviewed after the dataset change the pages that show them, and dateModified agrees with lastmod.

@@ -1,6 +1,6 @@
 ---
 title: "Palantir"
-description: "Palantir Technologies Inc. (/ˈpælənˌtɪər/ PAL-ən-TEER) is an American publicly traded company that develops data integration and analytics software."
+description: "Palantir · AIP Evals (customer-operated; AIP access and usage permissions required). Sources checked 1 Dec 2026."
 canonical: "https://sciencetostartup.com/company/org.palantir/"
 url: "https://sciencetostartup.com/company/org.palantir/"
 last-updated: "2026-12-01"

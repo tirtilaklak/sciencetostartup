@@ -1,6 +1,6 @@
 ---
 title: "Accenture"
-description: "Accenture plc is a technology consulting company headquartered in Dublin, Ireland."
+description: "Accenture · Expert-created AI training data and model evaluation. Sources checked 25 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.accenture/"
 url: "https://sciencetostartup.com/company/org.accenture/"
 last-updated: "2026-12-19"

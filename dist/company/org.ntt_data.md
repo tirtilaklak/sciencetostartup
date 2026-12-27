@@ -1,6 +1,6 @@
 ---
 title: "NTT DATA"
-description: "NTT DATA Group Corporation (株式会社NTTデータグループ, Kabushiki-kaisha NTT Dēta Gurūpu) is a Japanese multinational information technology (IT) service and consulting company headquartered in Tokyo, Japan."
+description: "NTT DATA · AI support services: data annotation for AI and machine learning. Sources checked 19 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.ntt_data/"
 url: "https://sciencetostartup.com/company/org.ntt_data/"
 last-updated: "2026-11-19"

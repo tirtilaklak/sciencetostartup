@@ -1,6 +1,6 @@
 ---
 title: "Luxoft"
-description: "In June 2019, DXC Technology completed the 100% acquisition of Luxoft."
+description: "Luxoft · Visual dataset creation and synthetic data injection. Sources checked 25 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.luxoft/"
 url: "https://sciencetostartup.com/company/org.luxoft/"
 last-updated: "2026-11-25"

@@ -1,6 +1,6 @@
 ---
 title: "Concentrix"
-description: "Concentrix Corporation is an American business process outsourcing company headquartered in Newark, California."
+description: "Concentrix · AI training data and annotation. Sources checked 16 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.concentrix/"
 url: "https://sciencetostartup.com/company/org.concentrix/"
 last-updated: "2026-11-22"

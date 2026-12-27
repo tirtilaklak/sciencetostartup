@@ -1,6 +1,6 @@
 ---
 title: "DataArt"
-description: "DataArt is a New York City-based IT consultancy company."
+description: "DataArt · LLM safety testing with adversarial prompts. Sources checked 23 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.dataart/"
 url: "https://sciencetostartup.com/company/org.dataart/"
 last-updated: "2026-11-23"

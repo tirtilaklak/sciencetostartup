@@ -1,6 +1,6 @@
 ---
 title: "Hitachi"
-description: "It began operating as an independent company under its current name in 1920."
+description: "Hitachi · Specialized LLM data preparation and ongoing evaluation. Sources checked 28 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.hitachi/"
 url: "https://sciencetostartup.com/company/org.hitachi/"
 last-updated: "2026-11-28"

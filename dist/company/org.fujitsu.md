@@ -1,6 +1,6 @@
 ---
 title: "Fujitsu"
-description: "In 1967, the company's name was officially changed to the contraction Fujitsū (富士通)."
+description: "Fujitsu · Kozuchi LLM Vulnerability Scanner and Guardrails software. Sources checked 27 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.fujitsu/"
 url: "https://sciencetostartup.com/company/org.fujitsu/"
 last-updated: "2026-11-27"

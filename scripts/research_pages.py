@@ -29,6 +29,9 @@ from research_findings import executive_findings, finding_anchor, field_text, JU
 from research_operating_status import with_operating_status, operating_status_notice, next_edition_unset, NOTICE_ID
 
 ROOT = Path(__file__).resolve().parents[1]
+# The research index also lists separately hosted studies. This is the date
+# the site added When the Pass Count Holds, independent of the frozen report.
+RESEARCH_INDEX_REVISED = "2026-12-26"
 REPORT_PATH = "/research/state-of-ai-data-labs/"
 REPORT_DESCRIPTION = ("Research on AI training data and human feedback. Find the sources behind supplier claims "
                       "and learn how to evaluate a paid pilot.")
@@ -2610,6 +2613,8 @@ def write_research_pages(output, context):
                '_render_source_rechecks': _source_rechecks(context),
                '_render_source_anchor_ids': _source_anchor_ids(context['root']) if context.get('root') is not None else []}
     context = _render_context(context, corrections)
+    context['_page_revisions']['/research/'] = max(
+        context['_page_revisions'].get('/research/') or '', RESEARCH_INDEX_REVISED)
     status = context.get('operating_status')
     if status is not None:
         observed_day = _day(status.observed_on.isoformat())

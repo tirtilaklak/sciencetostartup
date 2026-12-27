@@ -1,6 +1,6 @@
 ---
 title: "WNS"
-description: "WNS (Holdings) Limited is a global business process management (BPM) company and a subsidiary of Capgemini."
+description: "WNS · Text, audio, image and video data annotation. Sources checked 21 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.wns/"
 url: "https://sciencetostartup.com/company/org.wns/"
 last-updated: "2026-11-21"

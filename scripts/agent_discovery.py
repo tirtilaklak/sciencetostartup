@@ -136,7 +136,7 @@ def write_data_catalog(destination):
 
 
 def write_feed_map(destination: Path, origin: str) -> None:
-    """Advertise only RSS 2.0 feeds included in this snapshot."""
+    """List the published RSS feeds. The feed map is linked from the data guide."""
     feeds = [name for name in ("daily/feed.xml", "research/feed.xml", "research/corrections/feed.xml")
              if (destination / name).is_file()]
     if not feeds:
@@ -148,5 +148,3 @@ def write_feed_map(destination: Path, origin: str) -> None:
         ET.SubElement(entry, "loc").text = f"{origin}/{name}"
         ET.SubElement(entry, "sf:contentType").text = "structuredData/rss"
     ET.ElementTree(listing).write(destination / "schemamap.xml", encoding="utf-8", xml_declaration=True)
-    with (destination / "robots.txt").open("a", encoding="utf-8") as robots:
-        robots.write(f"schemamap: {origin}/schemamap.xml\n")

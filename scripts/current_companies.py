@@ -417,7 +417,19 @@ def write_current_company_supplements(output, registry):
         if (entry.get("current_identity") or {}).get("scope") == "current_only":
             _require(not target.exists(), "current-only profile would overwrite an existing page: " + path)
             from types import SimpleNamespace
-            description = entry["wikipedia"]["description"]
+            title = f'{entry["name"]} · {entry["group"]}'
+            if len(title) > sp.TITLE_LIMIT:
+                title = entry["name"]
+            if len(title + sp.SUFFIX) <= sp.TITLE_LIMIT:
+                title += sp.SUFFIX
+            # Keep the full offering label, including any limits on access or pricing.
+            offering = entry["offerings"][0]
+            label = offering["label"].removesuffix(".")
+            dates = sorted({entry["sources"][i]["observed_on"] for i in offering["source_indexes"]})
+            observed = sp.format_date(dates[0])
+            if len(dates) > 1:
+                observed += " to " + sp.format_date(dates[-1])
+            description = f'{entry["name"]} · {label}. Sources checked {observed}.'
             canonical = sp.ORIGIN + path
             crumbs = [("Companies", sp.ORIGIN + "/companies/"), (entry["name"], canonical)]
             body = ('<link rel="stylesheet" href="/company-profile.css">' + sp.crumb_nav(crumbs, "company-crumbs")
@@ -427,10 +439,11 @@ def write_current_company_supplements(output, registry):
                     + '<details class="company-fold"><summary><span>Paid work</span></summary><div class="company-fold-body">'
                     + f'<h2 id="work" tabindex="-1">Paid work at {escape(entry["name"])}</h2>'
                     + '<p>No public work listing is recorded for this company.</p></div></details></div></article>')
-            node = sp.page_node("ProfilePage", entry["name"], description, canonical, reviewed_on, crumbs,
+            # ProfilePage is reserved for people or organizations affiliated with the site.
+            node = sp.page_node("WebPage", title, description, canonical, reviewed_on, crumbs,
                                 mainEntity={"@type": "Organization", "name": entry["name"], "url": entry["website"]})
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(sp.document(SimpleNamespace(as_of=None, data={}), entry["name"] + " · " + sp.SITE_NAME,
+            target.write_text(sp.document(SimpleNamespace(as_of=None, data={}), title,
                                           description, canonical, body, node, current="companies", state="location"), encoding="utf-8")
             records.append({"path": path, "lastmod": reviewed_on})
             continue

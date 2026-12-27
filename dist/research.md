@@ -3,7 +3,7 @@ title: "AI data research"
 description: "Papers and datasets on AI training, with evidence about the suppliers."
 canonical: "https://sciencetostartup.com/research/"
 url: "https://sciencetostartup.com/research/"
-last-updated: "2026-12-25"
+last-updated: "2026-12-26"
 ---
 
 # AI data research

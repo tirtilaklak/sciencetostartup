@@ -17,5 +17,6 @@ Read these resources with an ordinary HTTPS GET. The site serves them without a 
 
 - [Daily index](https://sciencetostartup.com/daily/index.json) lists dated snapshots. Use the snapshot URL to retrieve the items for a particular date, or subscribe to the [Daily RSS feed](https://sciencetostartup.com/daily/feed.xml).
 - [Research editions](https://sciencetostartup.com/research/atom.xml) and [accepted corrections](https://sciencetostartup.com/research/corrections/feed.xml) have separate feeds.
+- The [RSS feed index](https://sciencetostartup.com/schemamap.xml) lists the feeds in XML.
 
 The [catalog of data endpoints](https://sciencetostartup.com/.well-known/api-catalog) lists the public collections and feeds available in this snapshot. To suggest a change, use the [correction process](https://sciencetostartup.com/method/#corrections).

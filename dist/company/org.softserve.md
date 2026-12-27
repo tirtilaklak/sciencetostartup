@@ -1,6 +1,6 @@
 ---
 title: "SoftServe"
-description: "SoftServe was founded in 1993 in Lviv, Ukraine."
+description: "SoftServe · Synthetic data for model training and testing. Sources checked 24 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.softserve/"
 url: "https://sciencetostartup.com/company/org.softserve/"
 last-updated: "2026-11-24"

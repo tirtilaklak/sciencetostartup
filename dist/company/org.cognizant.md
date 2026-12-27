@@ -1,6 +1,6 @@
 ---
 title: "Cognizant"
-description: "Cognizant Technology Solutions Corporation is an American multinational information technology consulting and outsourcing company, headquartered in Teaneck, New Jersey."
+description: "Cognizant · Multimodal training-data preparation and human review. Sources checked 17 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.cognizant/"
 url: "https://sciencetostartup.com/company/org.cognizant/"
 last-updated: "2026-12-02"

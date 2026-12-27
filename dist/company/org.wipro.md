@@ -1,6 +1,6 @@
 ---
 title: "Wipro"
-description: "Wipro Limited is an Indian multinational corporation that provides information technology, consulting and business process services."
+description: "Wipro · Data annotation and labeling. Sources checked 17 Nov 2026."
 canonical: "https://sciencetostartup.com/company/org.wipro/"
 url: "https://sciencetostartup.com/company/org.wipro/"
 last-updated: "2026-11-28"
