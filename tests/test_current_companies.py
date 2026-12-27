@@ -699,7 +699,7 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
         text = sp.render_index(research, self.data["companies"], editorial, sp.read_js_object(ROOT / "web/editorial.js", "GROUP_LABELS"), 0, self.registry["reviewed_on"], current_entries=self.registry["entries"], current_reviewed_on=self.registry["reviewed_on"],
                                research_profiles=cc.research_profiles(self.context, self.registry))
         page = Page(text)
-        self.assertEqual(len(page.cards), 39 + len(self.registry["entries"]) + 36)
+        self.assertEqual(len(page.cards), 39 + len(self.registry["entries"]) + 35)
         self.assertEqual(set(page.current), {e["entity_id"] for e in self.registry["entries"]})
         for entry in self.registry["entries"]:
             self.assertIn(entry["wikipedia"]["description"], page.text)
@@ -719,7 +719,7 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
         added = {entry["entity_id"] for entry in self.registry["entries"]}
         published = {entity["id"]: entity for entity in self.context["graph"]["entities"] if research_pages._new_company(self.context, entity)}
         self.assertEqual({row["id"] for row in rows}, published.keys() - added)
-        self.assertEqual(len(rows), 36)
+        self.assertEqual(len(rows), 35)
         self.assertEqual([row["name"] for row in rows], sorted((row["name"] for row in rows), key=sp.locale_key))
         unhighlighted = []
         for row in rows:

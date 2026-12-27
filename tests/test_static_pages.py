@@ -164,8 +164,8 @@ class StaticPageTests(unittest.TestCase):
         cls.editorial = {e["company_id"]: e for e in json.loads((ROOT / "data/editorial.json").read_text())["entries"]}
         current_path = ROOT / "data/current-companies.json"
         cls.current_companies = json.loads(current_path.read_text()) if current_path.exists() else {"entries": []}
-        # The directory also lists the 36 research profiles outside both sets.
-        cls.directory_count = len(cls.companies) + len(cls.current_companies["entries"]) + 36
+        # TELUS Digital joins the current registry; 35 other research profiles remain.
+        cls.directory_count = len(cls.companies) + len(cls.current_companies["entries"]) + 35
         profiles = json.loads((ROOT / "data/profile-content.json").read_text())["entries"]
         overlay = ROOT / "data/profile-afterquery.json"
         if overlay.exists(): profiles = [e for e in profiles if e["company_id"] != "afterquery"] + [json.loads(overlay.read_text())]
