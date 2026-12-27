@@ -67,12 +67,17 @@ def omit_unpublished_daily(destination: Path) -> None:
     path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def write_discovery_files(root: Path, destination: Path) -> None:
+def write_discovery_files(root: Path, destination: Path, *, studies=()) -> None:
     source = root / "web/discovery"
     for name in DISCOVERY_FILES:
         target = destination / name
         target.parent.mkdir(parents=True, exist_ok=True)
         copyfile(source / name, target)
+    if studies:
+        from research_studies import guide_file
+        for name in ("llms.txt", "research/llms.txt", "agents.md"):
+            target = destination / name
+            target.write_text(guide_file(name, target.read_text(), studies))
     # write_daily_scan emits its index only when the build contains published snapshots.
     if not (destination / "daily/index.json").is_file():
         omit_unpublished_daily(destination)

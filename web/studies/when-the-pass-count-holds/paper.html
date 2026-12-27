@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}} | SWE-CI test-level audit · {{author}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{url}}">
+<meta name="citation_title" content="{{title}}">
+<meta name="citation_author" content="{{author}}">
+<meta name="citation_author_orcid" content="0009-0002-9130-9101">
+<meta name="citation_publication_date" content="{{stamp}}">
+<meta name="citation_pdf_url" content="{{url}}paper.pdf">
+<meta name="citation_abstract_html_url" content="{{url}}">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="{{doi}}">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta name="citation_keywords" content="long-horizon coding; coding agents; SWE-CI; software testing; regressions">
+<meta property="og:title" content="{{title}}"><meta property="og:url" content="{{url}}">
+<meta property="og:type" content="article"><meta property="og:description" content="{{description}}">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<script type="application/ld+json">{{article}}</script>
+<style>
+*{box-sizing:border-box}body{color:#142e37;background:#fff;font:1.08rem/1.65 system-ui,sans-serif;margin:0}
+nav,main,footer{width:min(90%,53rem);margin:auto}nav,footer{display:flex;gap:1.5rem;justify-content:space-between;align-items:center;padding:1.4rem 0;font-size:.96rem;border-bottom:1px solid #bed3d5}nav a:first-child{font-weight:750;color:#102f3c;text-decoration:none}a{color:#006459;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{color:#843212}a:focus-visible{outline:3px solid #167869;outline-offset:4px}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.035em}h1{font-size:clamp(3rem,6.5vw,5.3rem);margin:.2em 0}h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:1.3em 0 .5em}.deck{font-size:1.28rem;line-height:1.4;color:#34525b}.over{font-size:.83rem;text-transform:uppercase;letter-spacing:.1em;color:#006459;font-weight:700;margin-top:3.5rem}
+p{max-width:45rem}.bar{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem;margin:2rem 0}.button{display:inline-block;color:white;background:#00584e;font-weight:650;padding:.68rem 1.1rem;border-radius:.3rem;text-decoration:none}.button:hover{background:#12313c;color:white}
+table{width:100%;border-collapse:collapse;font-size:clamp(.88rem,2.2vw,1.03rem);font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.8rem .5rem;border-bottom:1px solid #ccdadb}thead{background:#163742;color:white}td.ok{background:#e8f6f1;color:#005044}td.bad{background:#fff1e9;color:#812e0b}
+aside{padding:1.25rem 1.5rem;background:#eff6f5;border-left:4px solid #006459;margin-top:2.5rem}aside h2{margin:.2em 0 .5em;font-size:1.7rem}aside p{margin-bottom:.3em}footer{margin-top:3.2rem;border-top:1px solid #bed3d5;border-bottom:0}.note{font-size:.94rem;color:#425c64}
+@media(max-width:480px){body{font-size:1rem}th,td{padding:.65rem .3rem}nav,footer{gap:.75rem;flex-wrap:wrap}h1{font-size:2.85rem}.bar{gap:.8rem}}
+</style><link rel="alternate" type="text/markdown" href="/research/when-the-pass-count-holds/paper.md">
+</head>
+<body><nav aria-label="Main"><a href="/">ScienceToStartup</a><a href="/research/">Research library</a></nav>
+<main>
+<p class="over">Long-horizon coding · Working paper</p>
+<h1>{{title}}</h1>
+<p class="deck">{{subtitle}}</p>
+<p><a href="https://musaeminozdem.com/">{{author}}</a> · <a href="{{orcid}}">ORCID</a> · {{date}} · v2.0 · <a href="https://doi.org/{{doi}}">Zenodo</a></p>
+<div class="bar"><a class="button" href="{{url}}paper.pdf">Read the paper (PDF)</a><a href="{{repo}}">Reproduce the results</a><a href="data/">Explore the dataset</a><a href="demo/">Try the exercise</a></div>
+<h2>Abstract</h2><p>{{abstract}}</p>
+<h2>What changed at 595?</h2>
+<p>Two consecutive reports for the Amaranth library show 595 passes and 149 failures. The developer looking after the reset logic had a reason to care about the difference.</p>
+<table aria-label="Two test outcomes in the Opus 4.6 Amaranth run"><thead><tr><th scope="col">Check</th><th scope="col">Step 02</th><th scope="col">Step 03</th><th scope="col">Step 04</th></tr></thead><tbody>
+<tr><th scope="row">Enum switch</th><td class="bad">Failed</td><td class="ok">Passed</td><td class="ok">Passed</td></tr>
+<tr><th scope="row">Reset shape</th><td class="ok">Passed</td><td class="bad">Failed</td><td class="ok">Passed</td></tr>
+<tr><th scope="row">Total passes</th><td>595</td><td>595</td><td>596</td></tr></tbody></table>
+<p class="note">The same 744 test IDs ran each time. <a href="{{repo}}/blob/main/case.py">Reconstruct these rows</a> using the <a href="https://huggingface.co/datasets/skylenage-ai/SWE-CI-trajectory/tree/8069ce71b2b39bcdc89b57449602bee6b0461277/SWECIv1_iflow_TDD">released SWE-CI archives</a>.</p>
+<p><a href="data/">Download all 500 run records and 322 test transitions</a> with the verification code. Our <a href="{{repo}}/tree/main/benchmark/swe-ci">proposed SWE-CI changes</a> include an optional test comparison and a separate fix for unreadable logs.</p><h2>What the evidence supports</h2>
+<p>The run label tracks whether the total falls. If you need to know whether a particular test stayed green, keep its ID. Some failed calls involved timeouts. We did not replay the code to determine cause. The five archives share tasks and were selected by file size, so the percentages describe this sample.</p>
+<p>With <a href="{{repo}}/tree/main/chain">SWE-Chain</a>, we could ask a narrower question. Among 584 repairs whose totals held or improved, group counts force a loss in at least 13 under fixed test assignments. They leave 477 unresolved.</p>
+<aside><h2>Help test the result</h2><p>Maintainers with a sixth SWE-CI archive or a repeatable test environment can <a href="{{form}}">report a replication</a>. Include the release, environment, command, result and any discrepancy. Keep private logs out of the issue. <a href="{{repo}}/issues">Read the discussion on GitHub</a>.</p></aside>
+<h2 id="additional-test">The 85th test</h2>
+<p>Two versions of the Bake formatter passed all 84 tests. We took an example that prints <em>hello</em> and <em>world</em>, then added a separate command group to print <em>goodbye</em>. In the version written by Claude Opus 4.6, the earlier <em>world</em> line moved one tab to the left. In the reference version it stayed put.</p>
+<p>Section 5 compares the two tab rules in isolation. Adding just a target name or adding the command to the original group left the indentation alone. The original SWE-CI scores stand.</p>
+<p><a href="{{essay}}">Read the essay and try the example</a> · <a href="{{repo}}/tree/47139cfa5fe3d4da0ab30adb0dda48228267f275/examples/bake/probe">Reproduce the five comparisons</a></p>
+<h2>How to cite this work</h2><p>{{author}} (2026). <em>{{title}}.</em> ScienceToStartup, working paper, version 2.0. <a href="https://doi.org/{{doi}}">doi:{{doi}}</a>.</p>
+<p><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="{{repo}}/blob/main/CITATION.cff">Citation file</a> · <a href="citation.bib">BibTeX</a>.</p>
+<p class="note">{{author}} set the research direction, analyzed the evidence with Claude Code and OpenAI Codex, and takes responsibility for the findings. Codex agents designed and ran the analyses and drafted the manuscript. Claude reviewed earlier proposals. This working paper has not undergone peer review.</p>
+</main><footer><a href="/research/">Research library</a><a href="{{form}}">Report a replication</a></footer></body></html>

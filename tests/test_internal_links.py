@@ -19,12 +19,6 @@ EXPLORE_ROUTES = {
 }
 HTML_LINK_FIELDS = {"a": "href", "area": "href", "link": "href", "form": "action"}
 XML_LINK_TAGS = {"comments", "enclosure", "link", "loc"}
-# These three pages have a separate origin handler and no static file here.
-# Recognize only their canonical URLs in the dedicated study sitemap.
-STUDY_URLS = {
-    ORIGIN + "/research/when-the-pass-count-holds/" + suffix
-    for suffix in ("", "data/", "demo/")
-}
 
 
 class Document(HTMLParser):
@@ -84,8 +78,6 @@ def unresolved_links(dist):
             continue
         source = ORIGIN + document_path(asset)
         for href in links:
-            if asset == "sitemap-studies.xml" and href in STUDY_URLS:
-                continue
             target = urlsplit(urljoin(source, href))
             if target.scheme in {"http", "https"} and target.hostname in HOSTS:
                 destinations[(target.path, target.fragment)].add(asset)
@@ -107,24 +99,18 @@ def unresolved_links(dist):
 
 
 class InternalLinksTests(unittest.TestCase):
-    def test_only_canonical_study_sitemap_entries_are_separately_hosted(self):
+    def test_study_sitemap_cannot_refer_to_missing_pages(self):
         import tempfile
         root = ORIGIN + "/research/when-the-pass-count-holds/"
         with tempfile.TemporaryDirectory() as tmp:
             dist = Path(tmp)
-            (dist / "manifest.json").write_text(json.dumps({"sha256": {"sitemap-studies.xml": "", "sitemap.xml": ""}}))
-            def listing(name, urls):
-                (dist / name).write_text("<urlset>" + "".join(f"<url><loc>{url}</loc></url>" for url in urls) + "</urlset>")
-            listing("sitemap.xml", [])
-            listing("sitemap-studies.xml", [root, root + "demo/", root + "data/"])
-            self.assertEqual(list(unresolved_links(dist)), [])
-            for url in (root + "data", root + "typo/", root + "#unknown", root + "?x=1", root.replace("https:", "http:")):
-                with self.subTest(url=url):
-                    listing("sitemap-studies.xml", [url])
-                    self.assertEqual(len(list(unresolved_links(dist))), 1)
-            listing("sitemap-studies.xml", [root])
-            listing("sitemap.xml", [root])
-            self.assertEqual(len(list(unresolved_links(dist))), 1)
+            name = "sitemap-studies.xml"
+            (dist / "manifest.json").write_text(json.dumps({"sha256": {name: ""}}))
+            urls = [root, root + "demo/", root + "data/"]
+            (dist / name).write_text("<urlset>" + "".join(f"<url><loc>{url}</loc></url>" for url in urls) + "</urlset>")
+            self.assertCountEqual(list(unresolved_links(dist)), [
+                f"missing document or download: {url.removeprefix(ORIGIN)} (linked from {name})" for url in urls
+            ])
 
     def test_delivered_links_reach_existing_paths_and_static_fragments(self):
         dist = Path(os.environ.get("QA_DIST", ROOT / "dist"))

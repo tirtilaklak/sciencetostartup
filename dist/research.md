@@ -1,12 +1,46 @@
 ---
-title: "AI data research"
-description: "Papers and datasets on AI training, with evidence about the suppliers."
+title: "Research"
+description: "Musa Emin Ozdem’s research on long-horizon coding agents and the people who train and evaluate AI models."
 canonical: "https://sciencetostartup.com/research/"
 url: "https://sciencetostartup.com/research/"
 last-updated: "2026-12-26"
 ---
 
-# AI data research
+# Research
+
+## Long Horizon Coding
+
+Working paper · 26 Dec 2026 · Musa Emin Ozdem
+
+### [When the Pass Count Holds](https://sciencetostartup.com/research/when-the-pass-count-holds/)
+
+A coding agent passed 595 tests. After its next edit, it passed 595 again. Did the same tests pass?
+
+In 75 of 345 SWE-CI runs where the capped pass count never fell, a previously passing test failed. In 73 of those runs, every affected test passed again by the end.
+
+#### Read the study
+
+- [Abstract](https://sciencetostartup.com/research/when-the-pass-count-holds/)
+- [Research paper (PDF)](https://sciencetostartup.com/research/when-the-pass-count-holds/paper.pdf)
+- [Companion essay](https://musaeminozdem.com/writing/which-test-failed)
+- [Zenodo record](https://doi.org/10.5281/zenodo.25675714)
+
+#### Check the results
+
+- [Interactive demo](https://sciencetostartup.com/research/when-the-pass-count-holds/demo/)
+- [Dataset](https://sciencetostartup.com/research/when-the-pass-count-holds/data/)
+- [GitHub repository](https://github.com/tirtilaklak/long-horizon-coding)
+- [SWE-CI patches](https://github.com/tirtilaklak/long-horizon-coding/tree/main/benchmark/swe-ci)
+
+| Test | Step 2 | Step 3 | Step 4 |
+| --- | --- | --- | --- |
+| Enum switch | Fail | Pass | Pass |
+| Reset shape | Pass | Fail | Pass |
+| Total passes | 595 | 595 | 596 |
+
+Only these two tests changed between steps 2 and 3. One gain offset one loss.
+
+Can you reproduce the result? [Share your command and what you found](https://github.com/tirtilaklak/long-horizon-coding/issues/new?template=replication.yml). Leave private logs out. [Read the discussion on GitHub](https://github.com/tirtilaklak/long-horizon-coding/issues).
 
 Published 15 Nov 2026 · Evidence snapshot 12 Nov 2026 · [Next edition date not set](https://sciencetostartup.com/research/#next-edition)
 

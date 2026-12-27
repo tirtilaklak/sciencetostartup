@@ -30,3 +30,9 @@ docs/*
 data/medalists.json
 
 node_modules/
+
+# Track the two reviewed archives and their exact published copies.
+!/web/studies/when-the-pass-count-holds/data/Long-Horizon-Coding-Dataset.zip
+!/web/studies/when-the-pass-count-holds/data/swe-ci-test-transitions-1.1.0.zip
+!/dist/research/when-the-pass-count-holds/data/Long-Horizon-Coding-Dataset.zip
+!/dist/research/when-the-pass-count-holds/data/swe-ci-test-transitions-1.1.0.zip

@@ -316,15 +316,20 @@ class StaticPageTests(unittest.TestCase):
         notice_locs = {ORIGIN + path for path in (
             '/research/', '/research/state-of-ai-data-labs/', '/research/data/')} if operating else set()
         observed_day = operating.observed_on.astimezone(ZoneInfo('America/Los_Angeles')).date().isoformat() if operating else None
+        from research_studies import records, sitemap
+        study_dates = {ORIGIN + row["path"]: row["lastmod"] for row in sitemap(records())}
         lastmods = {}
         for url in urls:
             loc = url.find(NAMESPACE + "loc").text
             lastmod = url.findtext(NAMESPACE + "lastmod")
             latest_change = newest
             if loc == ORIGIN + '/research/':
-                from research_pages import RESEARCH_INDEX_REVISED
-                self.assertGreaterEqual(lastmod, RESEARCH_INDEX_REVISED)
-                latest_change = max(newest, RESEARCH_INDEX_REVISED)
+                latest_study = max(study_dates.values())
+                self.assertGreaterEqual(lastmod, latest_study)
+                latest_change = max(newest, latest_study)
+            elif loc in study_dates:
+                self.assertEqual(lastmod, study_dates[loc])
+                latest_change = max(newest, study_dates[loc])
             if lastmod is None:
                 from artifact_verification import verify_undated_research_metadata
                 verify_undated_research_metadata(self.dist, loc, context['graph'])

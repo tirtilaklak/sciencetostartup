@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { readFileSync } from 'node:fs';
 import worker, { prefersMarkdown } from '../worker/representations.mjs';
 
 const files = new Map([
@@ -17,6 +18,13 @@ const files = new Map([
   ['/publication/report.md', ['text/markdown', '# Export']],
   ['/records.csv', ['text/csv', 'name\nCompany']],
 ]);
+const study = '/research/when-the-pass-count-holds/';
+const pages = ['/research/', study, study + 'demo/', study + 'data/'];
+const reader = page => page.slice(0, -1) + '.md';
+for (const page of pages) {
+  files.set(page, ['text/html', '<h1>' + page + '</h1>']);
+  files.set(reader(page), ['text/plain', '# ' + page]);
+}
 const ASSETS = {
   async fetch(request) {
     const path = new URL(request.url).pathname;
@@ -108,4 +116,143 @@ test('negotiated exports preserve document policies and use the Markdown validat
   assert.equal(response.headers.get('X-Robots-Tag'), 'noindex');
   assert.equal(response.headers.get('Link'), '</research/>; rel="related"');
   assert.equal(response.headers.get('ETag'), '"/publication/report.md"');
+});
+
+test('published research aliases redirect once, preserve queries and stay on the preview host', async () => {
+  const query = '?utm_source=chatgpt.com&term=two%20words&tag=a&tag=b';
+  const aliases = pages.map(page => [page + 'index.html', page]);
+  for (const page of pages.slice(1)) aliases.push([page.slice(0,-1), page]);
+  for (const [alias, page] of aliases) {
+    for (const method of ['GET', 'HEAD']) {
+      const result = await get(alias + query, 'text/markdown', {}, method);
+      assert.equal(result.status, 301, alias);
+      assert.equal(result.headers.get('Location'), 'https://guide.example' + page + query);
+      assert.equal(await result.text(), '');
+      assert.equal((await get(page + query, 'text/markdown', {}, method)).status, 200);
+    }
+  }
+  for (const other of ['/research/another-study', study + 'data/1.1.0', study + 'dataset', study + 'missing/index.html']) {
+    assert.equal((await get(other, 'text/html')).status, 404, other);
+  }
+  assert.equal((await get(study + 'data', 'text/html', {}, 'POST')).status, 405);
+});
+
+test('research reader links and validators refer to the selected representation', async () => {
+  const origin = 'https://sciencetostartup.com';
+  for (const page of pages) {
+    const twin = reader(page);
+    for (const [path, accept, expected] of [
+      [page, 'text/html', page], [page, 'text/markdown', twin], [twin, 'text/html', twin],
+    ]) {
+      const url = path + '?utm_source=google';
+      const target = '<' + origin + page + '>; rel="canonical"';
+      const link = expected === twin ? target : target + ', <' + origin + twin + '>; rel="alternate"; type="text/markdown"';
+      const result = await get(url, accept);
+      assert.equal(result.status, 200);
+      assert.equal(result.headers.get('Link'), link);
+      assert.equal(result.headers.get('ETag'), '"' + expected + '"');
+      assert.equal(result.headers.get('X-Content-Type-Options'), 'nosniff');
+      assert.equal(await result.text(), files.get(expected)[1]);
+      const head = await get(url, accept, {}, 'HEAD');
+      assert.equal(head.headers.get('Link'), link);
+      assert.equal(await head.text(), '');
+      const conditional = await get(url, accept, {'If-None-Match': result.headers.get('ETag')});
+      assert.equal(conditional.status, 304);
+      assert.equal(conditional.headers.get('Link'), link);
+      assert.equal(await conditional.text(), '');
+    }
+  }
+  assert.equal((await get('/research/papers/paper.acl.1/', 'text/html')).headers.get('Link'), null);
+});
+
+test('release downloads retain MIME, attachment names, bytes and conditional behavior', async () => {
+  const filesToCheck = [
+    ['paper.pdf', 'application/pdf', 'inline; filename="When-the-Pass-Count-Holds.pdf"'],
+    ['citation.bib', 'application/x-bibtex', 'attachment'],
+    ['CITATION.cff', 'text/plain'],
+    ['paper.md', 'text/markdown'],
+    ['data/README.md', 'text/markdown'],
+    ['data/dataset.jsonld', 'application/ld+json'],
+    ['data/Long-Horizon-Coding-Dataset.zip', 'application/zip', 'attachment'],
+    ['data/swe-ci-test-transitions-1.1.0.zip', 'application/zip', 'attachment'],
+    ['data/swe-ci-test-transitions-1.1.0.zip.sha256', 'text/plain', 'attachment'],
+    ['data/1.1.0/LICENSE', 'text/plain'],
+    ['data/1.1.0/verify.py', 'text/plain', 'attachment'],
+    ['data/1.1.0/results/runs.csv', 'text/csv', 'attachment'],
+    ['data/results/summary.json', 'application/json'],
+    ['data/results/witnesses.csv', 'text/csv', 'attachment'],
+    ['data/runs.csv', 'text/csv', 'attachment'],
+  ];
+  for (const [name, type, mode] of filesToCheck) {
+    const path = study + name;
+    const payload = Uint8Array.of(0, 10, 13, 127, 128, 255);
+    files.set(path, ['application/octet-stream', payload]);
+    const disposition = mode === 'attachment' ? 'attachment; filename="' + name.split('/').pop() + '"' : mode || null;
+    for (const method of ['GET', 'HEAD']) {
+      const reply = await get(path + '?source=reader', 'text/markdown', {}, method);
+      assert.equal(reply.status, 200);
+      assert.equal(reply.headers.get('Content-Type').split(';')[0], type, name);
+      assert.equal(reply.headers.get('Content-Disposition'), disposition, name);
+      assert.equal(reply.headers.get('X-Content-Type-Options'), 'nosniff');
+      assert.deepEqual(new Uint8Array(await reply.arrayBuffer()), method === 'HEAD' ? new Uint8Array() : payload);
+      const conditional = await get(path, 'text/html', {'If-None-Match': reply.headers.get('ETag')}, method);
+      assert.equal(conditional.status, 304);
+      assert.equal(conditional.headers.get('Content-Disposition'), disposition);
+      assert.equal(await conditional.text(), '');
+    }
+  }
+  for (const unrelated of [study + 'data/unknown.zip', study + 'missing.pdf', '/records.csv']) {
+    const r = await get(unrelated, 'text/html');
+    assert.equal(r.headers.get('Content-Disposition'), null);
+    assert.equal(r.status, unrelated === '/records.csv' ? 200 : 404);
+  }
+});
+
+test('study CSV downloads use the site-wide cache rule, including nested and conditional requests', async () => {
+  const rules = readFileSync(new URL('../web/_headers', import.meta.url), 'utf8');
+  const csvCache = rules.match(/^\/\*\.csv\n  Cache-Control: (.+)$/m)?.[1];
+  assert.equal(csvCache, 'public, max-age=3600');
+  for (const name of ['data/runs.csv', 'data/results/witnesses.csv', 'data/1.1.0/supplement/raw_counts.csv', 'paper.pdf']) {
+    const path = study + name;
+    files.set(path, ['application/octet-stream', 'file']);
+    const expected = name.endsWith('.csv') ? csvCache : 'public, max-age=0, must-revalidate';
+    for (const method of ['GET', 'HEAD']) {
+      const reply = await get(path + '?ref=study', 'text/html', {}, method);
+      assert.equal(reply.status, 200);
+      assert.equal(reply.headers.get('Cache-Control'), expected, name);
+      const cached = await get(path, 'text/html', { 'If-None-Match': reply.headers.get('ETag') }, method);
+      assert.equal(cached.status, 304);
+      assert.equal(cached.headers.get('Cache-Control'), expected, name);
+    }
+  }
+});
+
+test('the asset manifest gives each research feed its published media type', () => {
+  const rules = readFileSync(new URL('../web/_headers', import.meta.url), 'utf8').split('\n');
+  for (const [name, mime] of [['feed','rss'], ['atom','atom']]) {
+    const path = '/research/' + name + '.xml';
+    assert.equal(rules.filter(line => line === path).length, 1);
+    assert.equal(rules[rules.indexOf(path)+1].trim(), 'Content-Type: application/' + mime + '+xml; charset=utf-8');
+  }
+});
+
+test('partial downloads retain their byte range and a missing page never advertises an existing one', async () => {
+  const pdf = new Request('https://guide.example' + study + 'paper.pdf', { headers: { Range: 'bytes=2-4' } });
+  const partial = await worker.fetch(pdf, { ASSETS: { fetch: async request => {
+    assert.equal(request.headers.get('Range'), 'bytes=2-4');
+    return new Response('PDF', { status: 206, headers: { 'Content-Range': 'bytes 2-4/128', 'Content-Length': '3' } });
+  } } });
+  assert.equal(partial.status, 206);
+  assert.equal(partial.headers.get('Content-Type'), 'application/pdf');
+  assert.equal(partial.headers.get('Content-Range'), 'bytes 2-4/128');
+  assert.equal(partial.headers.get('Content-Length'), '3');
+  assert.equal(await partial.text(), 'PDF');
+  const missing = new Request('https://guide.example' + study, { headers: { Accept: 'text/markdown' } });
+  const error = await worker.fetch(missing, { ASSETS: { fetch: async request =>
+    new URL(request.url).pathname === '/404.md' ? ASSETS.fetch(request) :
+      new Response(null, { status: 404, headers: { 'Content-Type': 'text/html' } }),
+  } });
+  assert.equal(error.status, 404);
+  assert.equal(error.headers.get('Link'), null);
+  assert.equal(error.headers.get('X-Robots-Tag'), 'noindex');
 });

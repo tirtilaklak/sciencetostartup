@@ -37,3 +37,29 @@ Use the [research index](https://sciencetostartup.com/research/llms.txt) to find
 ## Find a dated update
 
 The [Daily scan index (JSON)](https://sciencetostartup.com/daily/index.json) lists published snapshots by date. Follow a snapshot URL to read its selected items. Each item links to the source for the development it describes.
+
+## Long Horizon Coding
+
+### When the Pass Count Holds
+
+Working paper by Musa Emin Ozdem · 26 December 2026
+
+A coding agent passed 595 tests. After its next edit, it passed 595 again. Did the same tests pass?
+
+In 75 of 345 SWE-CI runs where the capped pass count never fell, a previously passing test failed. In 73 of those runs, every affected test passed again by the end.
+
+#### Read the study
+
+- [Abstract](https://sciencetostartup.com/research/when-the-pass-count-holds/)
+- [Research paper (PDF)](https://sciencetostartup.com/research/when-the-pass-count-holds/paper.pdf)
+- [Companion essay](https://musaeminozdem.com/writing/which-test-failed)
+- [Zenodo record](https://doi.org/10.5281/zenodo.25675714)
+
+#### Check the results
+
+- [Interactive demo](https://sciencetostartup.com/research/when-the-pass-count-holds/demo/)
+- [Dataset](https://sciencetostartup.com/research/when-the-pass-count-holds/data/)
+- [GitHub repository](https://github.com/tirtilaklak/long-horizon-coding)
+- [SWE-CI patches](https://github.com/tirtilaklak/long-horizon-coding/tree/main/benchmark/swe-ci)
+
+[Report a replication](https://github.com/tirtilaklak/long-horizon-coding/issues/new?template=replication.yml). Omit private logs. [Read the discussion](https://github.com/tirtilaklak/long-horizon-coding/issues).

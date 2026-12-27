@@ -85,6 +85,36 @@ test.describe('research without JavaScript', () => {
   test('hub chapter contents are near the report actions and have a native bookmark', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 720 });
     await page.goto('/research/');
+    const study = page.locator('#long-horizon-coding');
+    const studySummary = study.locator('summary');
+    await expect(studySummary).toHaveText('Long Horizon Coding');
+    await expect(studySummary).toBeInViewport();
+    await expect(study).toHaveAttribute('open', '');
+    const paper = 'https://sciencetostartup.com/research/when-the-pass-count-holds/';
+    const repo = 'https://github.com/tirtilaklak/long-horizon-coding';
+    const title = study.getByRole('link', { name: 'When the Pass Count Holds', exact: true });
+    await expect(title).toHaveAttribute('href', paper);
+    const materials = study.getByRole('group', { name: 'Paper and supporting materials' }).getByRole('link');
+    const links = await materials.evaluateAll(links => links.map(link => ({
+      label: link.textContent, url: link.href, box: link.getBoundingClientRect().toJSON(),
+    })));
+    expect(links.map(({ label, url }) => [label, url])).toEqual([
+      ['Abstract', paper], ['Research paper (PDF)', paper + 'paper.pdf'],
+      ['Companion essay', 'https://musaeminozdem.com/writing/which-test-failed'],
+      ['Zenodo record', 'https://doi.org/10.5281/zenodo.25675714'],
+      ['Interactive demo', paper + 'demo/'], ['Dataset', paper + 'data/'],
+      ['GitHub repository', repo], ['SWE-CI patches', repo + '/tree/main/benchmark/swe-ci'],
+    ]);
+    for (const { label, box } of links) {
+      expect(box.height, label).toBeGreaterThanOrEqual(44);
+      expect(box.left, label).toBeGreaterThanOrEqual(0);
+      expect(box.right, label).toBeLessThanOrEqual(320);
+    }
+    await expect(study.getByRole('link', { name: 'Share your command and what you found' }))
+      .toHaveAttribute('href', repo + '/issues/new?template=replication.yml');
+
+    await studySummary.press('Enter');
+    await expect(title).toBeHidden();
     const chapters = page.locator('.r-editorial-actions + #chapters');
     const summary = chapters.locator('summary');
     await expect(summary).toBeInViewport();
@@ -126,7 +156,7 @@ test.describe('research without JavaScript', () => {
 
   test('hub opens all twelve complete native chapters without JavaScript', async ({ page }) => {
     await page.goto('/research/');
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('AI data research');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Research');
     const sections = await page.locator('main [aria-labelledby="browse"], main .r-operating-status')
       .evaluateAll(nodes => nodes.map(node => node.getAttribute('aria-labelledby') || 'edition update'));
     expect(sections[0]).toBe('browse');

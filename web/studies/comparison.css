@@ -1,0 +1,10 @@
+.policies{margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid var(--rule);background:white;border-radius:12px}
+.policies p{max-width:66ch;margin-block:.75rem}
+.policies label,.policies select{display:block;min-height:44px;line-height:1.45;padding:.65rem 0}
+.policies select{font:inherit;max-width:100%;width:24em;white-space:normal;padding:.5rem;background:#fff;color:var(--ink);border:1px solid var(--muted);border-radius:6px}
+.policies input{accent-color:var(--sea);height:1rem;width:1rem;vertical-align:middle}
+.policy-result{padding:1rem;margin:1rem 0;background:var(--pale);border-radius:.5rem}
+.policy-result strong{font-size:1.16rem}
+.policy-scale{background:#ecd3bf;border-radius:5px;margin:.8rem 0;overflow:hidden}
+#found-bar{height:1rem;background:var(--sea)}
+@media(max-width:420px){.policies select{font-size:.89rem}}

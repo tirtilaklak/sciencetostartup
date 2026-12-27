@@ -51,13 +51,16 @@ test('native Search returns to document focus and preserves its reading position
   await page.keyboard.press('Control+k');
   await input.fill('AI data research');
   await dialog.locator('a[role="option"][href="/research/"]').click();
-  const title = page.getByRole('heading', { name: 'AI data research', exact: true });
+  const title = page.getByRole('heading', { level: 1, name: 'Research', exact: true });
   await expect(dialog).toBeHidden();
   await expect(title).toBeFocused();
   await expect(title).toBeInViewport();
 
   await opener.click();
   await expect(input).toBeFocused();
+  await input.fill('Long Horizon Coding');
+  await expect(dialog.locator('a[role="option"][href="/research/when-the-pass-count-holds/"]'))
+    .toContainText('When the Pass Count Holds');
   await close.click();
   await expect(dialog).toBeHidden();
   await expect(opener).toBeFocused();

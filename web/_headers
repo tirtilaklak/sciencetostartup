@@ -18,6 +18,10 @@
 /*.sqlite
   Cache-Control: public, max-age=3600
   Content-Type: application/vnd.sqlite3
+/research/feed.xml
+  Content-Type: application/rss+xml; charset=utf-8
+/research/atom.xml
+  Content-Type: application/atom+xml; charset=utf-8
 /daily/feed.xml
   Content-Type: application/rss+xml; charset=utf-8
 /daily/feed.json
