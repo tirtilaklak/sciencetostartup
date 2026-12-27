@@ -443,7 +443,8 @@ def _render(context, title, description, path, body, page_type="WebPage", parent
             structured['position'] = next(index + 1 for index, item in enumerate(context['report']['sections']) if item['id'] == section['id'])
     if path == '/research/' and context.get('studies'):
         publisher['name'] = context['studies'][0]['author']['name']
-        structured['hasPart'] = [studies.markup(row)[0] for row in context['studies']]
+        structured['hasPart'] = [row['article'] if 'links' in row else studies.markup(row)[0]
+                                 for row in studies.index_rows(context)]
     if path == '/research/data/':
         dataset = {"@type": "Dataset", "@id": sp.ORIGIN + '/research/data/#dataset',
                    "name": "ScienceToStartup public research projection", "url": sp.ORIGIN + path,
@@ -583,7 +584,7 @@ def _hub(context, editions=()):
     archive_links = ('<section class="r-section"><h2>Published editions</h2><ul class="r-entity-list">'
                      + ''.join(_edition_item(path, snapshot) for path, snapshot in editions)
                      + '</ul></section>') if editions else ''
-    rows = context.get("studies", ())
+    rows = studies.index_rows(context)
     opening = ('<h1 class="study-heading">Research</h1>' + studies.topics(rows)) if rows else ''
     category = '' if rows else '<h1>AI data research</h1>'
     return (opening + '<div class="r-editorial-front"><header class="r-editorial-feature">' + category +
@@ -2631,7 +2632,7 @@ def write_research_pages(output, context):
     context = _render_context(context, corrections)
     context['_page_revisions']['/research/'] = max(
         context['_page_revisions'].get('/research/') or '',
-        max((row['date'] for row in context.get('studies', ())), default=''))
+        max((row['date'] for row in studies.index_rows(context)), default=''))
     status = context.get('operating_status')
     if status is not None:
         observed_day = _day(status.observed_on.isoformat())

@@ -85,10 +85,25 @@ test.describe('research without JavaScript', () => {
   test('hub chapter contents are near the report actions and have a native bookmark', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 720 });
     await page.goto('/research/');
+    const incident = page.locator('#sre-incident-diagnosis');
+    const incidentSummary = incident.locator('summary');
+    await expect(incidentSummary).toHaveText('SRE and Incident Diagnosis');
+    await expect(incidentSummary).toBeInViewport();
+    await expect(incident).toHaveAttribute('open', '');
+    const incidentURL = 'https://sciencetostartup.com/research/sre-incident-diagnosis/';
+    await expect(incident.locator('h3 a')).toHaveAttribute('href', incidentURL);
+    await expect(incident.getByRole('link', { name: 'Interactive exercise' })).toHaveAttribute('href', incidentURL + 'demo/');
+    await expect(incident.locator('tfoot')).toContainText('312');
+    await expect(incident.locator('tfoot')).toContainText('63');
+    await incidentSummary.press('Enter');
+    await expect(incident.locator('article')).toBeHidden();
+
     const study = page.locator('#long-horizon-coding');
     const studySummary = study.locator('summary');
     await expect(studySummary).toHaveText('Long Horizon Coding');
     await expect(studySummary).toBeInViewport();
+    await expect(study.locator('article')).toBeHidden();
+    await studySummary.press('Enter');
     await expect(study).toHaveAttribute('open', '');
     const paper = 'https://sciencetostartup.com/research/when-the-pass-count-holds/';
     const repo = 'https://github.com/tirtilaklak/long-horizon-coding';

@@ -16,7 +16,7 @@ from zipfile import ZipFile
 from static_pages import ORIGIN, format_date
 
 ROOT = Path(__file__).resolve().parents[1] / 'web/studies'
-INDEX_DESCRIPTION = 'Musa Emin Ozdem’s research on long-horizon coding agents and the people who train and evaluate AI models.'
+INDEX_DESCRIPTION = 'Musa Emin Ozdem’s research on incident diagnosis, long-horizon coding agents and the people who train and evaluate AI models.'
 ATOM = '{http://www.w3.org/2005/Atom}'
 ARCHIVE = 'data/Long-Horizon-Coding-Dataset.zip'
 TABLES = ('runs.csv', 'witnesses.csv', 'leave_one_out.csv', 'summary.json')
@@ -37,6 +37,22 @@ def records():
     return validate(json.loads((ROOT / 'topics.json').read_bytes()))
 
 
+def linked_records():
+    """Index separately hosted studies without creating duplicate pages or downloads."""
+    rows = json.loads((ROOT / 'linked.json').read_bytes())
+    for row in rows:
+        article = row['article']
+        if article['url'] != ORIGIN + path(row) or article['@type'] != 'ScholarlyArticle':
+            raise ValueError('Linked study and publication URL disagree')
+        row.update(date=article['datePublished'], author=article['author'], title=article['name'])
+    return validate(rows)
+
+
+def index_rows(context):
+    rows = validate([*context.get('linked_studies', ()), *context.get('studies', ())])
+    return sorted(rows, key=lambda r: r['date'], reverse=True)
+
+
 def validate(rows):
     for field in ('id', 'slug', 'title_id'):
         values = [r[field] for r in rows]
@@ -46,9 +62,13 @@ def validate(rows):
         raise ValueError('A heading ID duplicates a topic ID')
     for r in rows:
         date.fromisoformat(r['date'])
-        for field in ('repository', 'essay', 'replication'):
-            if not r[field].startswith('https://'):
-                raise ValueError(f'Expected public study URL for {field}')
+        urls = [r['repository'], r['replication']]
+        if 'links' in r:
+            urls.extend(url for _, group in r['links'] for _, url in group)
+        else:
+            urls.append(r['essay'])
+        if not all(url.startswith('https://') for url in urls):
+            raise ValueError('Expected public study URLs')
     return rows
 
 
@@ -57,6 +77,8 @@ def path(r):
 
 
 def links(r):
+    if 'links' in r:
+        return r['links']
     url, repo = ORIGIN + path(r), r['repository']
     return [
         ('Read the study', [('Abstract', url), ('Research paper (PDF)', url + 'paper.pdf'),

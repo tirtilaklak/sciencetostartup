@@ -949,6 +949,7 @@ def build(data, destination):
         import research_studies
         research_context = build_context(ROOT)
         research_context["studies"] = research_studies.records()
+        research_context["linked_studies"] = research_studies.linked_records()
         if (research_context["graph"].get("canonical_sha256") != hashlib.sha256(public_canonical_bytes).hexdigest()
                 or research_context["graph"].get("canonical_dataset_version") != data["dataset_version"]):
             raise ValueError("Research graph canonical bytes or dataset version differ from the public build input")

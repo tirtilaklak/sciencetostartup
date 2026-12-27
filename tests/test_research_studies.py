@@ -69,6 +69,20 @@ class ResearchStudies(unittest.TestCase):
                 stack.enter_context(patch.object(rp, name, return_value=''))
             self.assertEqual(len(make_fixtures(context, ())), 4)
 
+    def test_separately_served_studies_stay_on_the_index(self):
+        local = studies.records()
+        linked = studies.linked_records()
+        rows = studies.index_rows({'studies': local, 'linked_studies': linked})
+        self.assertEqual(len(rows), len(local) + len(linked))
+        self.assertEqual([r['date'] for r in rows], sorted((r['date'] for r in rows), reverse=True))
+        self.assertIn('sre-incident-diagnosis', {r['id'] for r in linked})
+        self.assertFalse({r['slug'] for r in local} & {r['slug'] for r in linked})
+        for row in linked:
+            self.assertEqual(row['article']['url'], studies.ORIGIN + studies.path(row))
+            self.assertIn(row['article']['url'], studies.topic(row, False))
+        with self.assertRaises(ValueError):
+            studies.index_rows({'studies': local, 'linked_studies': linked + local})
+
     def test_repeated_key_rejected(self):
         rows = studies.records()
         with self.assertRaises(ValueError):
