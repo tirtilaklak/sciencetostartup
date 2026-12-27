@@ -1,6 +1,6 @@
 ---
 title: "Infosys BPM"
-description: "Infosys BPM · Human-in-the-loop training-data annotation. Sources checked 17 Nov 2026."
+description: "Infosys BPM Limited, formerly Progeon Limited, is the business process management subsidiary of Infosys."
 canonical: "https://sciencetostartup.com/company/org.infosys_bpm/"
 url: "https://sciencetostartup.com/company/org.infosys_bpm/"
 last-updated: "2026-11-17"

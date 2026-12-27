@@ -1,6 +1,6 @@
 ---
 title: "Cloudera"
-description: "Cloudera · Synthetic Data Studio (customer-operated generation and LLM evaluation; platform access required). Sources checked 2 Dec 2026."
+description: "Cloudera, Inc. is an American data lake software company."
 canonical: "https://sciencetostartup.com/company/org.cloudera/"
 url: "https://sciencetostartup.com/company/org.cloudera/"
 last-updated: "2026-12-02"

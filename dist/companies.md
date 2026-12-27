@@ -1,14 +1,57 @@
 ---
 title: "AI data companies"
-description: "Profiles of 131 AI data companies, 95 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
+description: "Profiles of 143 AI data companies, 108 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
 canonical: "https://sciencetostartup.com/companies/"
 url: "https://sciencetostartup.com/companies/"
-last-updated: "2026-12-25"
+last-updated: "2026-12-27"
 ---
 
 # AI data companies
 
 Choose a company to read its figures, reporting dates and original sources.
+
+## AI testing & safety
+
+- [Alibaba Cloud](https://sciencetostartup.com/company/org.alibaba_cloud/). Model Studio model evaluation (console; account verification and usage fees)
+- [Alinia AI](https://sciencetostartup.com/company/alinia/). Builds software that checks business AI against company rules and legal requirements.
+- [Amazon](https://sciencetostartup.com/company/org.amazon/). Amazon Bedrock tools for automated model evaluation · Amazon Bedrock human evaluation workflows
+- [Atos](https://sciencetostartup.com/company/org.atos/). Eval Engineer AI evaluation software
+- [Baidu](https://sciencetostartup.com/company/org.baidu/). Qianfan model evaluation (usage-billed software)
+- [Braintrust](https://sciencetostartup.com/company/org.braintrust_data/). Online and offline evaluation software for AI applications · Human review and annotation for evaluation datasets (customer-operated)
+- [ClickHouse](https://sciencetostartup.com/company/org.clickhouse/). Langfuse production and dataset evaluation software (customer-operated) · Langfuse human review and annotation queues (customer-operated)
+- [Cloudera](https://sciencetostartup.com/company/org.cloudera/). Synthetic Data Studio (customer-operated generation and LLM evaluation; platform access required)
+- [Coforge](https://sciencetostartup.com/company/org.coforge/). AI model and agent validation services
+- [CoreWeave](https://sciencetostartup.com/company/org.coreweave/). Weights & Biases Weave evaluation and scoring in CoreWeave Forge (customer-operated) · Weights & Biases experiment tracking in CoreWeave Forge
+- [Databricks](https://sciencetostartup.com/company/org.databricks/). MLflow Review App for expert feedback and evaluation datasets
+- [Datadog](https://sciencetostartup.com/company/org.datadog/). Agent Observability automated evaluation software (customer-operated) · Agent Observability datasets and human annotation queues (customer-operated)
+- [Dataiku](https://sciencetostartup.com/company/org.dataiku/). Evaluate LLM and Evaluate Agent recipes (Advanced LLM Mesh add-on)
+- [Dynatrace](https://sciencetostartup.com/company/org.dynatrace/). Arize AX evaluations and regression experiments (customer-operated)
+- [Elastic](https://sciencetostartup.com/company/org.elastic/). Elasticsearch data frame analytics evaluation API (ML software)
+- [Fujitsu](https://sciencetostartup.com/company/org.fujitsu/). Kozuchi LLM Vulnerability Scanner and Guardrails software
+- [Giskard](https://sciencetostartup.com/company/giskard/). Tests business AI software for security weaknesses and unreliable answers.
+- [Google](https://sciencetostartup.com/company/org.google/). Gen AI evaluation service (customer-operated; Cloud billing required)
+- [Hitachi](https://sciencetostartup.com/company/org.hitachi/). Specialized LLM data preparation and ongoing evaluation
+- [Hugging Face](https://sciencetostartup.com/company/org.hugging_face/). Lighteval LLM evaluation toolkit (open-source; customer-operated)
+- [IBM](https://sciencetostartup.com/company/org.ibm/). watsonx.governance model and prompt evaluation
+- [Infosys](https://sciencetostartup.com/company/org.infosys/). Model evaluation tools within Infosys AI-first Testing · Evaluation frameworks within Infosys Agentic Foundry
+- [LangChain](https://sciencetostartup.com/company/org.langchain/). LangSmith online and offline evaluations (customer-operated) · LangSmith human review and annotation queues (customer-operated)
+- [LTM](https://sciencetostartup.com/company/org.ltm/). Canvas.ai response evaluation software (customer-operated) · BlueVerse automated LLM evaluation services
+- [Microsoft](https://sciencetostartup.com/company/org.microsoft/). Microsoft Foundry software for model and agent evaluation
+- [Mphasis](https://sciencetostartup.com/company/org.mphasis/). LLM evaluation services · Synth Studio software for AI model validation
+- [Oracle](https://sciencetostartup.com/company/org.oracle/). OCI Data Science AI Quick Actions model evaluation (customer-operated software)
+- [Palantir](https://sciencetostartup.com/company/org.palantir/). AIP Evals (customer-operated; AIP access and usage permissions required)
+- [Persistent Systems](https://sciencetostartup.com/company/org.persistent_systems/). GenAI Hub evaluation tools
+- [Reply](https://sciencetostartup.com/company/org.reply/). Reply Model Factory for AI model training and evaluation
+- [Salesforce](https://sciencetostartup.com/company/org.salesforce/). Agentforce Testing API (customer-operated; sandbox only; Data 360 usage may be billed)
+- [SAP](https://sciencetostartup.com/company/org.sap/). SAP AI Core Custom Evaluation (Extended service plan)
+- [SAS Institute](https://sciencetostartup.com/company/org.sas_institute/). SAS Model Manager validation and model cards (software)
+- [ServiceNow](https://sciencetostartup.com/company/org.servicenow/). Agentic Evaluations (customer-operated; admin role and execution logs required)
+- [Snowflake](https://sciencetostartup.com/company/org.snowflake/). Cortex Agent evaluations (software; some metrics in Public Preview)
+- [Splunk](https://sciencetostartup.com/company/org.splunk/). Agent Observability agent and LLM evaluation software (customer-operated)
+- [Tencent](https://sciencetostartup.com/company/org.tencent/). TI-ONE model evaluation (customer-operated; compute and software fees)
+- [Teradata](https://sciencetostartup.com/company/org.teradata/). ModelOps evaluation software for AI/ML models (customer-operated)
+- [Thoughtworks](https://sciencetostartup.com/company/org.thoughtworks/). AI/works Evals for AI-generated code against requirements (customer-operated)
+- [Trajectory Labs, PBC](https://sciencetostartup.com/company/trajectory_labs_pbc/). Builds tests that look for harmful AI behavior. It also creates practice tasks for AI training.
 
 ## AI & data services
 
@@ -18,7 +61,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [Capgemini](https://sciencetostartup.com/company/org.capgemini/). Data Labeling Services: managed data annotation · Manual and ML-assisted labeling; synthetic data generation
 - [Cognizant](https://sciencetostartup.com/company/org.cognizant/). Multimodal training-data preparation and human review · Model evaluation, red teaming and human feedback
 - [Concentrix](https://sciencetostartup.com/company/org.concentrix/). AI training data and annotation · RLHF, supervised fine-tuning and red teaming
-- [Deploy / Hive](https://sciencetostartup.com/company/org.hive/). Data annotation and sourcing using Hive Workers · Machine learning model APIs
+- [Deploy / Hive](https://sciencetostartup.com/company/org.hive/). Content tagging and labeling services · Machine learning model APIs
 - [Digital Divide Data](https://sciencetostartup.com/company/org.digital_divide_data/). Multimodal annotation and training data · Human preference optimization and LLM fine-tuning
 - [G2i](https://sciencetostartup.com/company/g2i/). Supplies experienced engineers who build AI practice tasks and training data. Their work also includes AI testing.
 - [Genpact](https://sciencetostartup.com/company/org.genpact/). AI safety data annotation and labeling
@@ -37,6 +80,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [TaskUs](https://sciencetostartup.com/company/taskus/). Runs customer support and content safety services for other businesses. Its AI work supplies training data and tests AI systems.
 - [Tata Consultancy Services](https://sciencetostartup.com/company/org.tata_consultancy_services/). Data Annotation Studio: autonomous vehicle training-data curation · Smart validation: simulation-led AV scenario and test-case generation
 - [Tech Mahindra](https://sciencetostartup.com/company/org.tech_mahindra/). Populii: data annotation and training datasets · Populii: image, video, document and spatial data collection
+- [TELUS Digital](https://sciencetostartup.com/company/org.telus_digital/). Expert post-training data and model evaluation · Multimodal data collection and annotation
 - [Toloka](https://sciencetostartup.com/company/toloka/). Uses specialist work to create training data and test AI. It also builds practice tasks for AI systems.
 - [TP / Teleperformance](https://sciencetostartup.com/company/org.teleperformance/). TP.ai Dataservices: data collection and annotation · TP.ai Dataservices: model evaluation and red teaming
 - [Translated](https://sciencetostartup.com/company/org.translated/). Multilingual multimodal data annotation · Supervised fine-tuning and RLHF data
@@ -44,38 +88,6 @@ Choose a company to read its figures, reporting dates and original sources.
 - [Wipro](https://sciencetostartup.com/company/org.wipro/). Data annotation and labeling · RLHF, RLAIF and model evaluation
 - [WNS](https://sciencetostartup.com/company/org.wns/). Text, audio, image and video data annotation · LiDAR and geospatial data annotation
 - [Zensar Technologies](https://sciencetostartup.com/company/org.zensar_technologies/). Text, image, audio, video and tabular annotation · LLM prompt-response validation workflows
-
-## AI testing & safety
-
-- [Alibaba Cloud](https://sciencetostartup.com/company/org.alibaba_cloud/). Model Studio model evaluation (console; account verification and usage fees)
-- [Alinia AI](https://sciencetostartup.com/company/alinia/). Builds software that checks business AI against company rules and legal requirements.
-- [Amazon](https://sciencetostartup.com/company/org.amazon/). Amazon Bedrock tools for automated model evaluation · Amazon Bedrock human evaluation workflows
-- [Baidu](https://sciencetostartup.com/company/org.baidu/). Qianfan model evaluation (usage-billed software)
-- [Cloudera](https://sciencetostartup.com/company/org.cloudera/). Synthetic Data Studio (customer-operated generation and LLM evaluation; platform access required)
-- [Coforge](https://sciencetostartup.com/company/org.coforge/). AI model and agent validation services
-- [Databricks](https://sciencetostartup.com/company/org.databricks/). MLflow Review App for expert feedback and evaluation datasets
-- [Dataiku](https://sciencetostartup.com/company/org.dataiku/). Evaluate LLM and Evaluate Agent recipes (Advanced LLM Mesh add-on)
-- [Elastic](https://sciencetostartup.com/company/org.elastic/). Elasticsearch data frame analytics evaluation API (ML software)
-- [Fujitsu](https://sciencetostartup.com/company/org.fujitsu/). Kozuchi LLM Vulnerability Scanner and Guardrails software
-- [Giskard](https://sciencetostartup.com/company/giskard/). Tests business AI software for security weaknesses and unreliable answers.
-- [Google](https://sciencetostartup.com/company/org.google/). Gen AI evaluation service (customer-operated; Cloud billing required)
-- [Hitachi](https://sciencetostartup.com/company/org.hitachi/). Specialized LLM data preparation and ongoing evaluation
-- [Hugging Face](https://sciencetostartup.com/company/org.hugging_face/). Lighteval LLM evaluation toolkit (open-source; customer-operated)
-- [IBM](https://sciencetostartup.com/company/org.ibm/). watsonx.governance model and prompt evaluation
-- [Infosys](https://sciencetostartup.com/company/org.infosys/). Model evaluation tools within Infosys AI-first Testing · Evaluation frameworks within Infosys Agentic Foundry
-- [Microsoft](https://sciencetostartup.com/company/org.microsoft/). Microsoft Foundry software for model and agent evaluation
-- [Mphasis](https://sciencetostartup.com/company/org.mphasis/). LLM evaluation services · Synth Studio software for AI model validation
-- [Oracle](https://sciencetostartup.com/company/org.oracle/). OCI Data Science AI Quick Actions model evaluation (customer-operated software)
-- [Palantir](https://sciencetostartup.com/company/org.palantir/). AIP Evals (customer-operated; AIP access and usage permissions required)
-- [Persistent Systems](https://sciencetostartup.com/company/org.persistent_systems/). GenAI Hub evaluation tools
-- [Reply](https://sciencetostartup.com/company/org.reply/). Reply Model Factory for AI model training and evaluation
-- [Salesforce](https://sciencetostartup.com/company/org.salesforce/). Agentforce Testing API (customer-operated; sandbox only; Data 360 usage may be billed)
-- [SAP](https://sciencetostartup.com/company/org.sap/). SAP AI Core Custom Evaluation (Extended service plan)
-- [SAS Institute](https://sciencetostartup.com/company/org.sas_institute/). SAS Model Manager validation and model cards (software)
-- [ServiceNow](https://sciencetostartup.com/company/org.servicenow/). Agentic Evaluations (customer-operated; admin role and execution logs required)
-- [Snowflake](https://sciencetostartup.com/company/org.snowflake/). Cortex Agent evaluations (software; some metrics in Public Preview)
-- [Tencent](https://sciencetostartup.com/company/org.tencent/). TI-ONE model evaluation (customer-operated; compute and software fees)
-- [Trajectory Labs, PBC](https://sciencetostartup.com/company/trajectory_labs_pbc/). Builds tests that look for harmful AI behavior. It also creates practice tasks for AI training.
 
 ## AI training data & practice environments
 
@@ -99,6 +111,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [Accenture](https://sciencetostartup.com/company/org.accenture/). Expert-created AI training data and model evaluation · Reinforcement learning environments
 - [AfterQuery](https://sciencetostartup.com/company/afterquery/). Turns professional expertise into AI training data and practice tasks.
 - [DataArt](https://sciencetostartup.com/company/org.dataart/). LLM safety testing with adversarial prompts
+- [Guidepoint](https://sciencetostartup.com/company/org.guidepoint/). Guidepoint Labs expert training data and preference data · Guidepoint Labs domain-specific RL environments and grading rubrics · Guidepoint Labs model evaluations and expert benchmarks
 - [Handshake AI](https://sciencetostartup.com/company/handshake_ai/). Brings professionals into AI training and testing work. Their expertise also shapes practice tasks for AI.
 - [Mercor](https://sciencetostartup.com/company/mercor/). Connects specialists with AI training and testing work. It also helps businesses put AI programs to work.
 - [micro1](https://sciencetostartup.com/company/micro1/). Uses specialist knowledge to create AI training data and realistic practice tasks. It also tests how AI performs those tasks.
@@ -160,7 +173,6 @@ Choose a company to read its figures, reporting dates and original sources.
 - [SunTec.AI](https://sciencetostartup.com/company/org.suntec_ai/). The service page describes human/automated tiered review, gold standards, inter-annotator agreement, consensus and project KPIs/SLAs.
 - [SuperAnnotate](https://sciencetostartup.com/company/org.superannotate/). SuperAnnotate’s Databricks case attributes creation of golden datasets for benchmarking LLM judges to their partnership.
 - [TagX](https://sciencetostartup.com/company/org.tagx/). Its privacy/data-ethics page restricts collection to public non-personal signals and excludes authenticated, paywalled, private and sensitive personal content.
-- [TELUS Digital](https://sciencetostartup.com/company/org.telus_digital/). The brochure offers crowd-sourced digital data collection, on-site moderated projects and complex field operations.
 - [Trupp Global](https://sciencetostartup.com/company/org.trupp_global/). A March 2026 company announcement reports a third-party VAPT of internal network infrastructure with remediation within the assessment scope.
 - [TrustScale / e2f](https://sciencetostartup.com/company/org.e2f/). Humanus advertises text, audio, image, video and 3D labeling to specification with batch quality review.
 - [Welocalize / Welo Data](https://sciencetostartup.com/company/org.welocalize/). Welocalize’s December 2023 case reports Welo Data rewrote unacceptable LLM outputs and graded model responses for an unnamed foundational-model developer.

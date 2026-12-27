@@ -1,9 +1,9 @@
 ---
 title: "Lionbridge"
-description: "Lionbridge · AI data annotation and collection. Sources checked 16 Nov 2026."
+description: "Lionbridge was founded in 1996."
 canonical: "https://sciencetostartup.com/company/org.lionbridge/"
 url: "https://sciencetostartup.com/company/org.lionbridge/"
-last-updated: "2026-11-16"
+last-updated: "2026-12-24"
 ---
 
 # Lionbridge
@@ -25,6 +25,12 @@ From [Lionbridge on Wikipedia](https://en.wikipedia.org/wiki/Lionbridge) by [Wik
 - AI data annotation and collection [\[1\]](https://www.lionbridge.com/ai-data-services/)
 - Model evaluation and human feedback [\[1\]](https://www.lionbridge.com/ai-data-services/)
 - Aurora AI Studio: data and review platform [\[2\]](https://www.lionbridge.com/aurora-ai-studio/)
+
+**Updates checked 24 Dec 2026**
+
+**Ownership transition announced**
+
+2 Feb 2026 · transition to funds and accounts managed by KKR; H.I.G. Capital Management to have no remaining ownership interest [\[1\]](https://www.lionbridge.com/press-release/lionbridge-announces-strategic-ownership-transition-to-kkr/)
 
 **Official sources**
 

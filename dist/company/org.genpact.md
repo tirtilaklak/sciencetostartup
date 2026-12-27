@@ -1,9 +1,9 @@
 ---
 title: "Genpact"
-description: "Genpact · AI safety data annotation and labeling. Sources checked 23 Nov 2026."
+description: "Genpact was founded in 1997 as a unit of General Electric."
 canonical: "https://sciencetostartup.com/company/org.genpact/"
 url: "https://sciencetostartup.com/company/org.genpact/"
-last-updated: "2026-11-23"
+last-updated: "2026-12-21"
 ---
 
 # Genpact
@@ -23,6 +23,24 @@ From [Genpact on Wikipedia](https://en.wikipedia.org/wiki/Genpact) by [Wikipedia
 **Current offerings**
 
 - AI safety data annotation and labeling [\[1\]](https://www.genpact.com/insight/everest-group-names-genpact-a-leader-in-trust-and-safety)
+
+**Updates checked 21 Dec 2026**
+
+**Reporting period**
+
+Q3 2026 · three months ended 30 Sep 2026 [\[1\]](https://www.sec.gov/Archives/edgar/data/1398659/000139865926000017/genpactltdexhibit991q326.htm)
+
+**Consolidated net revenue**
+
+US$1,385.400 million · up 7.3% year over year · prior-year quarter US$1,291.257 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1398659/000139865926000017/genpactltdexhibit991q326.htm)
+
+**Consolidated GAAP net income**
+
+US$151.657 million · prior-year quarter US$145.831 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1398659/000139865926000017/genpactltdexhibit991q326.htm)
+
+**Reporting scope**
+
+Whole company · unaudited consolidated statements · source tables in US$ thousands [\[1\]](https://www.sec.gov/Archives/edgar/data/1398659/000139865926000017/genpactltdexhibit991q326.htm)
 
 **Official sources**
 

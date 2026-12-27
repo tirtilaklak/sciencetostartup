@@ -1,6 +1,6 @@
 ---
 title: "Dataiku"
-description: "Dataiku · Evaluate LLM and Evaluate Agent recipes (Advanced LLM Mesh add-on). Sources checked 28 Nov 2026."
+description: "Dataiku was founded in Paris in 2013 by Florian Douetteau, Clément Stenac, Thomas Cabrol and Marc Batty."
 canonical: "https://sciencetostartup.com/company/org.dataiku/"
 url: "https://sciencetostartup.com/company/org.dataiku/"
 last-updated: "2026-11-28"

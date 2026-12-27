@@ -1,6 +1,6 @@
 ---
 title: "Oracle"
-description: "Oracle · OCI Data Science AI Quick Actions model evaluation (customer-operated software). Sources checked 30 Nov 2026."
+description: "Oracle Corporation's world headquarters are located in Austin, Texas."
 canonical: "https://sciencetostartup.com/company/org.oracle/"
 url: "https://sciencetostartup.com/company/org.oracle/"
 last-updated: "2026-12-19"

@@ -1,9 +1,9 @@
 ---
 title: "HCLTech"
-description: "HCLTech · Training data annotation and human-in-the-loop labeling. Sources checked 18 Nov 2026."
+description: "HCL Technologies Limited (HCLTech) is an Indian multinational technology company headquartered in Noida, Uttar Pradesh."
 canonical: "https://sciencetostartup.com/company/org.hcltech/"
 url: "https://sciencetostartup.com/company/org.hcltech/"
-last-updated: "2026-11-18"
+last-updated: "2026-12-22"
 ---
 
 # HCLTech
@@ -24,6 +24,12 @@ From [HCLTech on Wikipedia](https://en.wikipedia.org/wiki/HCLTech) by [Wikipedia
 
 - Training data annotation and human-in-the-loop labeling [\[1\]](https://www.hcltech.com/ai-technology-services) [\[2\]](https://www.hcltech.com/marketing-and-content-services)
 - NAT labeling tool: bounding boxes, polygons, semantic and 3D labels [\[1\]](https://www.hcltech.com/ai-technology-services)
+
+**Updates checked 22 Dec 2026**
+
+**AMD AI Factory Hub**
+
+Launch announced 22 Dec 2026 · Chennai, India · enterprise testing and validation of joint HCLTech and AMD AI Factory solutions before deployment [\[1\]](https://www.hcltech.com/press-releases/hcltech-launches-amd-ai-factory-hub)
 
 **Official sources**
 

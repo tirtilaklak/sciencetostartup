@@ -1,6 +1,6 @@
 ---
 title: "SAS Institute"
-description: "SAS Institute · SAS Model Manager validation and model cards (software). Sources checked 29 Nov 2026."
+description: "SAS Institute started as a project at North Carolina State University to create a statistical analysis system."
 canonical: "https://sciencetostartup.com/company/org.sas_institute/"
 url: "https://sciencetostartup.com/company/org.sas_institute/"
 last-updated: "2026-11-29"

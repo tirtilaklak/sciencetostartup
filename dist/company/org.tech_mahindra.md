@@ -1,6 +1,6 @@
 ---
 title: "Tech Mahindra"
-description: "Tech Mahindra · Populii: data annotation and training datasets. Sources checked 18 Nov 2026."
+description: "Tech Mahindra is an Indian multinational information technology services and consulting company."
 canonical: "https://sciencetostartup.com/company/org.tech_mahindra/"
 url: "https://sciencetostartup.com/company/org.tech_mahindra/"
 last-updated: "2026-11-21"

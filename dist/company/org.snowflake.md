@@ -1,6 +1,6 @@
 ---
 title: "Snowflake"
-description: "Snowflake · Cortex Agent evaluations (software; some metrics in Public Preview). Sources checked 29 Nov 2026."
+description: "It operates on Amazon Web Services, Microsoft Azure, and Google Cloud Platform."
 canonical: "https://sciencetostartup.com/company/org.snowflake/"
 url: "https://sciencetostartup.com/company/org.snowflake/"
 last-updated: "2026-12-19"

@@ -1,6 +1,6 @@
 ---
 title: "Google"
-description: "Google · Gen AI evaluation service (customer-operated; Cloud billing required). Sources checked 30 Nov 2026."
+description: "The company went public via an initial public offering (IPO) in 2004."
 canonical: "https://sciencetostartup.com/company/org.google/"
 url: "https://sciencetostartup.com/company/org.google/"
 last-updated: "2026-11-30"

@@ -1,9 +1,9 @@
 ---
 title: "Accenture"
-description: "Accenture · Expert-created AI training data and model evaluation. Sources checked 25 Nov 2026."
+description: "Accenture plc is a technology consulting company headquartered in Dublin, Ireland."
 canonical: "https://sciencetostartup.com/company/org.accenture/"
 url: "https://sciencetostartup.com/company/org.accenture/"
-last-updated: "2026-12-19"
+last-updated: "2026-12-23"
 ---
 
 # Accenture
@@ -25,23 +25,31 @@ From [Accenture on Wikipedia](https://en.wikipedia.org/wiki/Accenture) by [Wikip
 - Expert-created AI training data and model evaluation [\[1\]](https://www.accenture.com/en/services/software-platforms/hyperscale-platforms/data-as-a-service) [\[2\]](https://newsroom.accenture.com/blogs/2026/accenture-launches-data-as-a-service-designed-to-help-organizations-build-enterprise-ready-ai)
 - Reinforcement learning environments [\[1\]](https://www.accenture.com/en/services/software-platforms/hyperscale-platforms/data-as-a-service) [\[2\]](https://newsroom.accenture.com/blogs/2026/accenture-launches-data-as-a-service-designed-to-help-organizations-build-enterprise-ready-ai)
 
-**Updates checked 19 Dec 2026**
+**Updates checked 23 Dec 2026**
 
 **Reporting period**
 
-Q1 FY2027 · three months ended 30 Nov 2026 [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
+Q1 FY2027 · three months ended 30 Nov 2026 [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf) Checked 19 Dec 2026
 
 **Consolidated revenue**
 
-US$19.44 billion · up 4% year over year in US dollars [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
+US$19.44 billion · up 4% year over year in US dollars [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf) Checked 19 Dec 2026
 
 **Consolidated GAAP net income**
 
-US$2.49 billion [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
+US$2.49 billion [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf) Checked 19 Dec 2026
 
 **Reporting scope**
 
-Whole company · unaudited · rounded to US$0.01 billion [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf)
+Whole company · unaudited · rounded to US$0.01 billion [\[1\]](https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf) Checked 19 Dec 2026
+
+**GSX tender offer and expected closing**
+
+15 Dec 2026 disclosure · tender offer completed · transaction closing expected early Q3 FY2027, subject to closing conditions · sole ownership and delisting still planned in that disclosure [\[2\]](https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan)
+
+**GSX stated acquisition consideration**
+
+Approx. ¥108.1 billion · issuer equivalent US$667 million at ¥161.99 per US$1 on 15 Dec 2026 [\[2\]](https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan)
 
 **Official sources**
 

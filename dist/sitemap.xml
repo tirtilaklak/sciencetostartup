@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/companies/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/a-team/</loc>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/taskus/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/terac/</loc>
@@ -3453,7 +3453,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.telus_digital/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.translated/</loc>
@@ -3657,11 +3657,11 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.lionbridge/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.concentrix/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.teleperformance/</loc>
@@ -3669,11 +3669,11 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.cognizant/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.wipro/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.infosys_bpm/</loc>
@@ -3689,7 +3689,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.hcltech/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.capgemini/</loc>
@@ -3725,7 +3725,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.genpact/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.dataart/</loc>
@@ -3737,7 +3737,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.accenture/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.luxoft/</loc>
@@ -3813,7 +3813,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.elastic/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.google/</loc>
@@ -3841,7 +3841,7 @@
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.palantir/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/company/org.hugging_face/</loc>
@@ -3850,6 +3850,54 @@
   <url>
     <loc>https://sciencetostartup.com/company/org.cloudera/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.guidepoint/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.braintrust_data/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.coreweave/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.dynatrace/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.langchain/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.clickhouse/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.splunk/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.datadog/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.atos/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.ltm/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.thoughtworks/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://sciencetostartup.com/company/org.teradata/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://sciencetostartup.com/daily/</loc>
