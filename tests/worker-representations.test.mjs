@@ -20,7 +20,8 @@ const files = new Map([
 ]);
 const study = '/research/when-the-pass-count-holds/';
 const incident = '/research/sre-incident-diagnosis/';
-const pages = ['/research/', study, study + 'demo/', study + 'data/', incident, incident + 'demo/'];
+const rsi = '/research/recursive-self-improvement/';
+const pages = ['/research/', study, study + 'demo/', study + 'data/', incident, incident + 'demo/', rsi, rsi + 'demo/'];
 const reader = page => page.slice(0, -1) + '.md';
 for (const page of pages) {
   files.set(page, ['text/html', '<h1>' + page + '</h1>']);
@@ -187,6 +188,10 @@ test('release downloads retain MIME, attachment names, bytes and conditional beh
   const incidentFiles = [
     ['paper.pdf', 'application/pdf', 'inline; filename="What-a-Mitigation-Pass-Tells-Us-About-Diagnosis.pdf"', incident],
     ['paper.md', 'text/markdown', null, incident],
+    ['paper.pdf', 'application/pdf', 'inline; filename="What-the-First-Attempt-Decides-in-RSIBench.pdf"', rsi],
+    ['paper.md', 'text/markdown', null, rsi],
+    ['citation.bib', 'application/x-bibtex', 'attachment', rsi],
+    ['dataset.jsonld', 'application/ld+json', null, rsi],
     ['citation.bib', 'application/x-bibtex', 'attachment', incident],
     ['dataset.jsonld', 'application/ld+json', null, incident],
   ];

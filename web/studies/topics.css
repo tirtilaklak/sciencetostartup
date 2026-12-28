@@ -37,3 +37,15 @@
 @media(max-width:360px){.research .study-access :is(h4,a){font-size:.84rem}}
 .research .study-topic{scroll-margin-top:6rem}
 .research .study-topic>summary:focus-visible{outline:3px solid var(--r-accent);outline-offset:-3px}
+/* Three topic controls should still leave room for the report contents on a phone. */
+@media(max-width:360px){
+ .static-page main .study-heading{margin-bottom:10px}
+ .research .study-topic>summary{min-height:44px;padding:10px 0}
+ .research .study-topic>summary h2{font-size:1.15rem}
+ .research .study-topic+.r-editorial-front{padding-top:14px}
+ .research .study-topic+.r-editorial-front .r-kicker{margin-bottom:9px}
+ .research .study-topic+.r-editorial-front h2{font-size:2.3rem;margin-bottom:10px}
+ .research .study-topic+.r-editorial-front .r-editorial-actions{margin-top:8px}
+ .research .study-topic+.r-editorial-front #chapters{margin-top:8px}
+ .research .study-topic+.r-editorial-front #chapters>summary{padding-block:10px}
+}

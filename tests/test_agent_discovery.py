@@ -129,7 +129,10 @@ class AgentDiscoveryTests(unittest.TestCase):
                             repo = row["repository"]
                             approved.update([repo, repo + "/issues", row["replication"],
                                              row["essay"], "https://doi.org/" + row["doi"]])
-                            if row["id"] == "sre-incident-diagnosis":
+                            if row["id"] == "recursive-self-improvement":
+                                approved.add("https://huggingface.co/datasets/muse26/rsibench-first-attempt")
+                                approved.add(repo + "/tree/48562483a08a23dd65ee87c350b2477d744b45a2")
+                            elif row["id"] == "sre-incident-diagnosis":
                                 approved.add("https://huggingface.co/datasets/muse26/sregym-mitigation-bounds")
                                 approved.add(repo + "/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0")
                             else:

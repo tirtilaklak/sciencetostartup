@@ -95,6 +95,22 @@ test('the SRE exercise supports a decision and links back to the study', async (
   await expect(page.locator('[data-case="1"]')).toHaveAttribute('aria-current', 'step');
 });
 
+test('recursive self-improvement exercise separates paired losses from full wins', async ({ page }) => {
+  await page.goto('/research/recursive-self-improvement/demo/');
+  const outcomes = [];
+  for (const row of [3, 4]) {
+    await page.locator('[data-row="' + row + '"]').press('Enter');
+    for (const col of [0, 1, 2]) {
+      await page.locator('[data-col="' + col + '"]').press('Space');
+      outcomes.push(Number((await page.locator('#result').innerText()).match(/loses (\d) of/)[1]));
+    }
+  }
+  expect(outcomes).toEqual([4, 0, 0, 4, 4, 4]);
+  await expect(page.locator('#range')).toContainText('0.257 to 0.898');
+  await page.locator('#reset').press('Enter');
+  await expect(page.locator('[data-row="3"]')).toHaveAttribute('aria-pressed', 'true');
+});
+
 test.describe('research without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 

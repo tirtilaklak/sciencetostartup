@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who gets another 30 attempts? | Musa Emin Ozdem</title><meta name="author" content="Musa Emin Ozdem"><meta name="description" content="Nine proposed edits stopped early in RSIBench. Test how a different choice of comparison attempt can change which edits get a full evaluation."><link rel="canonical" href="https://sciencetostartup.com/research/recursive-self-improvement/demo/"><link rel="alternate" type="text/markdown" href="https://sciencetostartup.com/research/recursive-self-improvement/demo.md"><meta property="og:title" content="Who gets another 30 attempts?"><meta property="og:description" content="Nine proposed edits stopped early in RSIBench. Test how a different choice of comparison attempt can change which edits get a full evaluation."><meta property="og:url" content="https://sciencetostartup.com/research/recursive-self-improvement/demo/"><meta property="og:type" content="article"><style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#142e39;font:17px/1.59 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#00655e;text-decoration-thickness:1px;text-underline-offset:.22em}a:hover{color:#a3451a}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #d2691e;outline-offset:5px}
+header{border-bottom:1px solid #c6d6d5}nav,main,footer{width:min(1120px,91%);margin:auto}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0;flex-wrap:wrap}nav a:first-child{font:700 1.33rem Georgia;color:inherit;text-decoration:none}main{padding:3.9rem 0 1.5rem}h1,h2,h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.033em;line-height:1.09;color:#132f40;margin:0 0 1rem}h1{font-size:clamp(2.3rem,5.8vw,4.7rem);max-width:24ch;text-wrap:balance}h2{font-size:clamp(1.7rem,3vw,2.38rem)}h3{font-size:1.35rem}p{margin:.25rem 0 1.2rem;max-width:69ch}strong,b{font-weight:650}small,.note,figcaption,.meta,footer{font-size:.91rem;color:#405965}.eyebrow{font-size:.81rem;letter-spacing:.115em;text-transform:uppercase;color:#00665d;font-weight:650}.lede{font:clamp(1.22rem,2vw,1.53rem)/1.52 Georgia,serif;max-width:62ch}section{border-top:1px solid #b8cbca;margin-top:2.5rem;padding-top:2rem;display:grid;grid-template-columns:minmax(210px,1fr) 2.4fr;gap:2rem}.links,.choices{display:flex;gap:1.15rem;flex-wrap:wrap;align-items:center}.primary,button{border:1px solid #00655e;padding:.68rem 1rem;font:inherit;color:#00655e;background:white;cursor:pointer;text-decoration:none;border-radius:5px}.primary,.active,button[aria-pressed=true]{color:#fff;background:#00655e}.primary:hover,button:hover{background:#103a42;color:white}footer{border-top:1px solid #bac9ca;margin-top:2rem}figure{margin:1rem 0 1.55rem}figcaption{margin-top:.6rem}table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;text-align:left;font-size:1rem}th,td{padding:.6rem;border-bottom:1px solid #ccdad8}th{font-size:.93rem}th:first-child,td:first-child{padding-left:0}button{padding:.52rem .86rem}button[aria-pressed=true]{font-weight:600}button+button{margin-left:.28rem}.choices{gap:.6rem;margin-bottom:1.1rem}td.hit{background:#d9eee7;color:#145c4b}td.miss{background:#fae6d9;color:#7b2d11}td.chosen,th.chosen{box-shadow:inset 0 -3px #142e39}output{font:1.22rem/1.45 Georgia,serif;display:block;border-left:4px solid #00655e;padding:.45rem 1rem;margin:1.1rem 0}input{width:100%;accent-color:#00655e}details{padding:.5rem 0}summary{cursor:pointer;color:#00655e;font-weight:600}details p{margin:.9rem 0}#counter{display:grid;grid-template-columns:repeat(18,1fr);gap:3px}#counter i{display:block;aspect-ratio:1;background:#00736b}#counter i:nth-child(18){background:white;border:2px dashed #9d431b}a{overflow-wrap:anywhere}
+@media(max-width:740px){main{padding-top:2rem}section{grid-template-columns:1fr;gap:.6rem;padding-top:1.6rem;margin-top:1.8rem}nav{font-size:.94rem}nav a:first-child{font-size:1.14rem}th,td{padding:.55rem .27rem;font-size:.89rem}.choices{gap:.35rem}.links{gap:1rem}button{font-size:.96rem;padding:.56rem .7rem}figure{margin-top:.4rem}#counter{grid-template-columns:repeat(9,1fr)}}
+</style></head><body><header><nav><a href="/">ScienceToStartup</a><a href="/research/">Research library</a></nav></header><main>
+<p class="eyebrow">RSIBench · Interactive example</p>
+<h1>Who gets another 30 attempts?</h1>
+<p class="lede">Two proposals pass 11 tasks out of 15. You have enough time to finish one. Which would you choose to test whether the stopping rule overlooked a winner?</p>
+<p class="note">This scorecard is fictional. The rule comes from <a href="https://arxiv.org/pdf/2612.41450v1#page=19">RSIBench</a>. Each row groups tasks with identical results.</p>
+<section><div><h2>Count the losses</h2><p>A loss is a pass by the incumbent paired with a failure by the challenger. In this example, every task has a valid result. The test stops only at three or more paired losses.</p><p>The published rule uses column 1. Try the other two to see how much that choice matters.</p></div>
+<div><div class="choices" role="group" aria-label="Incumbent comparison column">Incumbent <button aria-pressed="true" data-col="0">1</button><button aria-pressed="false" data-col="1">2</button><button aria-pressed="false" data-col="2">3</button></div>
+<div class="choices" role="group" aria-label="Choose proposal">Proposal <button aria-pressed="true" data-row="3">A</button><button aria-pressed="false" data-row="4">B</button></div>
+<table><thead><tr><th scope="col">Tasks</th><th scope="col">I · 1</th><th scope="col">I · 2</th><th scope="col">I · 3</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+<tbody id="tasks"></tbody></table>
+<output id="result" aria-live="polite"></output>
+<p class="note">The marks under two columns show the comparison. Colored cells identify paired losses. Each task in a group counts separately.</p>
+<noscript>A loses four comparisons against column 1 and none against columns 2 or 3. B loses four against every column.</noscript>
+</div></section>
+<section><div><h2>Spend the budget</h2><p>Choose a follow-up to investigate column choice.</p></div><div>
+<div class="choices"><button data-choice="A">Finish A</button><button data-choice="B">Finish B</button><button data-choice="R">Draw lots</button></div>
+<output id="advice" aria-live="polite">You can spend 30 attempts outside the official search. The original decisions stay on record.</output>
+<details><summary>What would prove a missed win?</summary><p>Both proposals began with 11 successes. To beat 36 they each need at least 26 more. They must also improve at least two tasks, and every task the incumbent passed three times must get at least two passes.</p><p>One full win after an early stop demonstrates a missed win under those outcomes. Estimating the rate calls for a representative sample of stopped proposals, with follow-up results kept out of later edits.</p></details>
+</div></section>
+<section><div><h2>Try a different assumption</h2><p>In the study, nine proposals stopped early. With all 15 tasks counted, finishing the nine would add 270 attempts.</p></div>
+<div><label for="rate">Assumed chance of a pass on each independent try &nbsp; <strong id="pct">80%</strong></label><input id="rate" type="range" min="0" max="100" value="80">
+<output id="range" aria-live="polite"></output><p>Imagine repeating the nine follow-ups 100 times. If 50 proposals won in total, that would average half a win per set of nine. The range covers task patterns that fit the published scores. The study did not measure the chance on the slider. If failures tend to repeat on the same task, the range can change.</p><button id="reset">Start over</button></div></section>
+<p style="margin-top:1.4rem"><a href="../">Read the paper and check the calculations</a></p>
+<script>
+const groups=[['1–4',4,1,0,0,0,1],['5',1,1,1,0,1,1],['6–9',4,1,1,1,1,0],['10–15',6,1,1,1,1,1]];
+let col=0,row=3;
+const by=id=>document.getElementById(id);
+function draw(){
+ let sum=0;
+ by('tasks').innerHTML=groups.map(([tasks,n,...v])=>{
+  const lost=v[col]&&!v[row];if(lost)sum+=n;
+  return '<tr><th scope="row">'+tasks+'</th>'+v.map((t,i)=>'<td class="'+((i===col||i===row)?'chosen '+(lost?(t?'hit':'miss'):''):'')+'">'+(t?'Pass':'Fail')+'</td>').join('')+'</tr>'
+ }).join('');
+ for(const b of document.querySelectorAll('[data-col]'))b.setAttribute('aria-pressed',+b.dataset.col===col);
+ for(const b of document.querySelectorAll('[data-row]'))b.setAttribute('aria-pressed',+b.dataset.row===row);
+ by('result').textContent=(row===3?'A':'B')+' loses '+sum+' of 15 comparisons. '+(col===0?'The official screen stops here.':(sum>=3?'This column would stop the proposal.':'This column would allow 30 more attempts.'));
+}
+for(const b of document.querySelectorAll('[data-col]'))b.onclick=()=>{col=+b.dataset.col;draw()};
+for(const b of document.querySelectorAll('[data-row]'))b.onclick=()=>{row=+b.dataset.row;draw()};
+const text={A:'A changes from four losses to zero. Completing A separately tests whether a column-sensitive stop hid a winner. A might still fail.',B:'B loses the same four tasks against every column. A win for B would expose a missed improvement, but choosing another column would still stop B. Check A for sensitivity to column choice.',R:'A random draw is useful for estimating a frequency across many proposals. To investigate the choice of column with one test, pick A. Its decision changes.'};
+for(const b of document.querySelectorAll('[data-choice]'))b.onclick=()=>by('advice').textContent=text[b.dataset.choice];
+function rate(){
+ const p=+by('rate').value/100;const f=c=>c.reduce((v,a,i)=>v+a*p**(30-i)*(1-p)**i,0);
+ const l=Math.min(f([4,84,828,5092,13122]),f([9,172,1400,4788,11646])),u=f([9,268,3384,15504,50144]);
+ const num=x=>x>0&&x<0.001?x.toExponential(2):x.toFixed(3);
+ by('pct').textContent=by('rate').value+'%';by('range').textContent='If each independent try has a '+by('rate').value+'% chance of passing, the expected number of full-test wins across nine proposals is '+(u===0?'0':num(l)+' to '+num(u))+'.';
+}
+const init=by('advice').textContent;by('rate').oninput=rate;by('reset').onclick=()=>{row=3;col=0;by('rate').value=80;by('advice').textContent=init;draw();rate();document.querySelector('[data-col]').focus()};draw();rate();
+</script></main><footer><span>© 2026 Musa Emin Ozdem</span><a href="https://doi.org/10.5281/zenodo.25708582">doi.org/10.5281/zenodo.25708582</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer></body></html>

@@ -178,7 +178,8 @@ class PublicEntrypointTests(unittest.TestCase):
         self.assertIn("/research/sre-incident-diagnosis/", paths)
         roots = tuple(ORIGIN + path for path in paths)
         urls = [root + suffix for root in roots for suffix in ("", "demo/")]
-        urls.extend(root + "data/" for root in roots if root != ORIGIN + "/research/sre-incident-diagnosis/")
+        self.assertIn("/research/recursive-self-improvement/", paths)
+        urls.extend(root + "data/" for root, row in zip(roots, studies) if "external_dataset" not in row)
         ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
         for name in ("sitemap.xml", "sitemap-studies.xml"):
             root = ET.parse(self.dist / name).getroot()

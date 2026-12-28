@@ -98,6 +98,41 @@ class StudySnapshotTests(unittest.TestCase):
         self.assertEqual(self.manifest["sha256"][name], ref["sha256"], name)
         return json.loads(raw)
 
+    def test_recursive_self_improvement_paper_and_scorecard(self):
+        path = "/research/recursive-self-improvement/"
+        doi = "10.5281/zenodo.25708582"
+        dest = self.dist / path.lstrip("/")
+        links = Links(self.dist, "/research/", "recursive-self-improvement")
+        for target in ("", "demo/", "paper.pdf", "citation.bib", "dataset.jsonld"):
+            self.assertIn(ORIGIN + path + target, links.hrefs)
+        self.assertIn("https://doi.org/" + doi, links.hrefs)
+        self.assertIn("https://musaeminozdem.com/writing/the-first-column", links.hrefs)
+        self.assertEqual(sha256((dest / "paper.pdf").read_bytes()).hexdigest(),
+                         "9512bf30fed662ca1aa5e2729a1001eb46099df4f98971ec63ca4212a3951ce3")
+        self.assertIn(doi, (dest / "citation.bib").read_text())
+        html = (dest / "index.html").read_text()
+        self.assertIn('name="citation_doi" content="' + doi + '"', html)
+        self.assertIn('name="citation_lastpage" content="11"', html)
+        self.assertIn("17 of 18", html)
+        self.assertIn("15 common tasks", html)
+        self.assertIn("three paired losses", html)
+        self.assertIn("which proposals could reopen", html)
+        self.assertIn("template=decision.yml", html)
+        demo = (dest / "demo/index.html").read_text()
+        self.assertEqual(demo.count('rel="canonical"'), 1)
+        self.assertIn("Assumed chance", demo)
+        source = (ROOT / "web/studies/recursive-self-improvement/demo/index.html").read_text()
+        self.assertEqual(source.split("<body>", 1)[1], demo.split("<body>", 1)[1])
+        self.assertIn('rel="alternate" type="text/markdown" href="' + path + 'demo.md"', demo)
+        self.assertIn("<script data-native-handoff>", demo)
+        for feed in ["atom.xml", "feed.xml"]:
+            self.assertIn(ORIGIN + path, (self.dist / "research" / feed).read_text())
+        dataset = json.loads((dest / "dataset.jsonld").read_bytes())
+        self.assertEqual(dataset["citation"], "https://doi.org/" + doi)
+        self.assertEqual(len(dataset["distribution"]), 5)
+        self.assertTrue(all("/resolve/b281bd9bd1c6438199a8569d80795796575454a5/" in row["contentUrl"]
+                            for row in dataset["distribution"]))
+
     def test_sre_paper_and_exercise_are_reachable_without_a_separate_handler(self):
         url = ORIGIN + SRE
         hub = Links(self.dist, "/research/", "sre-incident-diagnosis")
@@ -297,6 +332,12 @@ class StudySnapshotTests(unittest.TestCase):
                 self.assertIn(SRE_DOI, incident["identifiers"])
                 self.assertEqual((incident[name], incident[group]), (SRE_TITLE, "research"))
                 self.assertIn("SRE and Incident Diagnosis", incident["aliases"])
+                slug = "/research/recursive-self-improvement/"
+                rsi, = [row for row in rows if row[url] == slug or "10.5281/zenodo.25708582" in row.get("identifiers", [])]
+                self.assertEqual(rsi["identifiers"], ["10.5281/zenodo.25708582", "10.5281/zenodo.25705642"])
+                self.assertEqual(rsi[name], "What the First Attempt Decides in RSIBench")
+                for term in ("RSIBench", "Musa Emin Ozdem", "paired loss", "alternative incumbent column"):
+                    self.assertIn(term, rsi["aliases"])
 
         # Include new records while allowing Daily to roll older editions out of search.
         indexed = Counter(row["href"] for row in home["entries"])

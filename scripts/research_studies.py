@@ -16,7 +16,7 @@ from zipfile import ZipFile
 from static_pages import ORIGIN, format_date
 
 ROOT = Path(__file__).resolve().parents[1] / 'web/studies'
-INDEX_DESCRIPTION = 'Musa Emin Ozdem’s research on incident diagnosis, long-horizon coding agents and the people who train and evaluate AI models.'
+INDEX_DESCRIPTION = 'Musa Emin Ozdem’s research on recursive self-improvement, incident diagnosis, long-horizon coding agents and the people who train and evaluate AI models.'
 ATOM = '{http://www.w3.org/2005/Atom}'
 ARCHIVE = 'data/Long-Horizon-Coding-Dataset.zip'
 TABLES = ('runs.csv', 'witnesses.csv', 'leave_one_out.csv', 'summary.json')
@@ -146,7 +146,8 @@ def topics(rows):
 def search_entry(r):
     keywords = r['keywords'] if 'external_dataset' in r else r['dataset']['keywords']
     return dict(title=r['title'], summary=r['finding'], url=path(r), kind='research',
-                aliases=[r['topic'], r['author']['name']], identifiers=[r.get('doi', r['slug'])],
+                aliases=[r['topic'], r['author']['name'], *r.get('aliases', [])],
+                identifiers=[r.get('doi', r['slug']), *r.get('previous_dois', [])],
                 keywords=keywords + [r['topic'], r['author']['name']])
 
 
@@ -253,6 +254,13 @@ def render_study(destination, r):
         (dest / name).parent.mkdir(parents=True, exist_ok=True)
         (dest / name).write_bytes(data)
     if 'external_dataset' in r:
+        if r.get('released_demo'):
+            # A self-contained, already linked exercise ships byte for byte.
+            demo = (dest / 'demo/index.html').read_text()
+            if (demo.count('rel="canonical" href="' + ORIGIN + path(r) + 'demo/"') != 1
+                    or '<a href="../">' not in demo or '<a href="/research/">' not in demo):
+                raise ValueError('Released exercise must preserve canonical, paper and research links')
+            return
         # Keep the released exercise script and its content security policy intact.
         demo = dest / 'demo/index.html'
         page = demo.read_text()
