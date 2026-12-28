@@ -92,3 +92,32 @@ In 75 of 345 SWE-CI runs where the capped pass count never fell, a previously pa
 - [SWE-CI patches](https://github.com/tirtilaklak/long-horizon-coding/tree/main/benchmark/swe-ci)
 
 [Report a replication](https://github.com/tirtilaklak/long-horizon-coding/issues/new?template=replication.yml). Omit private logs. [Read the discussion](https://github.com/tirtilaklak/long-horizon-coding/issues).
+
+## Recursive self-improvement
+
+### What the First Attempt Decides in RSIBench
+
+Working paper by Musa Emin Ozdem · 28 December 2026 · Version 1.1
+
+Round nine and round thirty both scored 73.33%. With all tasks counted, that means 11 passes in 15 attempts and 33 in 45. Which one still had a chance?
+
+Nine proposals stopped early. Assume 15 fully scored tasks, a fixed history after round four and a screen based only on three or more paired losses. Switching the saved attempt could reopen all nine evaluations or none.
+
+#### Read the study
+
+- [Abstract](https://sciencetostartup.com/research/recursive-self-improvement/)
+- [Research paper (PDF)](https://sciencetostartup.com/research/recursive-self-improvement/paper.pdf)
+- [Companion essay](https://musaeminozdem.com/writing/the-first-column)
+- [Zenodo record](https://doi.org/10.5281/zenodo.25708582)
+- [Summary in Markdown](https://sciencetostartup.com/research/recursive-self-improvement/paper.md)
+- [BibTeX](https://sciencetostartup.com/research/recursive-self-improvement/citation.bib)
+
+#### Check the results
+
+- [Interactive exercise](https://sciencetostartup.com/research/recursive-self-improvement/demo/)
+- [Dataset](https://huggingface.co/datasets/muse26/rsibench-first-attempt)
+- [Software v1.1.0](https://github.com/tirtilaklak/rsibench-first-attempt/tree/48562483a08a23dd65ee87c350b2477d744b45a2)
+- [GitHub repository](https://github.com/tirtilaklak/rsibench-first-attempt)
+- [Dataset metadata](https://sciencetostartup.com/research/recursive-self-improvement/dataset.jsonld)
+
+[Report a replication](https://github.com/tirtilaklak/rsibench-first-attempt/issues/new?template=decision.yml). Omit private logs. [Read the discussion](https://github.com/tirtilaklak/rsibench-first-attempt/issues).

@@ -46,9 +46,10 @@ function markdownPath(pathname) {
 // page content come from ASSETS, just like the rest of the guide.
 const study = '/research/when-the-pass-count-holds/';
 const incident = '/research/sre-incident-diagnosis/';
+const rsi = '/research/recursive-self-improvement/';
 const aliases = new Map();
 const researchLinks = new Map();
-for (const page of ['/research/', study, study + 'data/', study + 'demo/', incident, incident + 'demo/']) {
+for (const page of ['/research/', study, study + 'data/', study + 'demo/', incident, incident + 'demo/', rsi, rsi + 'demo/']) {
   if (page !== '/research/') aliases.set(page.slice(0, -1), page);
   aliases.set(page + 'index.html', page);
   const twin = markdownPath(page);
@@ -64,7 +65,7 @@ const mediaTypes = new Map([
 ]);
 
 function asDownload(path, response) {
-  if ((!path.startsWith(study) && !path.startsWith(incident)) || (!response.ok && response.status !== 304)) return response;
+  if ((!path.startsWith(study) && !path.startsWith(incident) && !path.startsWith(rsi)) || (!response.ok && response.status !== 304)) return response;
   const name = path.slice(path.lastIndexOf('/') + 1);
   const type = mediaTypes.get(name.split('.').pop());
   if (!type || !/^[a-zA-Z0-9_.-]+$/.test(name)) return response;
@@ -74,6 +75,8 @@ function asDownload(path, response) {
   headers.set('Cache-Control', name.endsWith('.csv') ? 'public, max-age=3600' : 'public, max-age=0, must-revalidate');
   if (path === study + 'paper.pdf') {
     headers.set('Content-Disposition', 'inline; filename="When-the-Pass-Count-Holds.pdf"');
+  } else if (path === rsi + 'paper.pdf') {
+    headers.set('Content-Disposition', 'inline; filename="What-the-First-Attempt-Decides-in-RSIBench.pdf"');
   } else if (path === incident + 'paper.pdf') {
     headers.set('Content-Disposition', 'inline; filename="What-a-Mitigation-Pass-Tells-Us-About-Diagnosis.pdf"');
   } else if (/\.(zip|csv|bib|py|sha256)$/.test(name)) {

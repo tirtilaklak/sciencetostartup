@@ -154,5 +154,67 @@
     "supplement": "swe-ci-test-transitions-1.1.0.zip",
     "title_id": "pass-count-title",
     "category": "Long-horizon coding"
+  },
+  {
+    "id": "recursive-self-improvement",
+    "slug": "recursive-self-improvement",
+    "title_id": "recursive-self-improvement-title",
+    "topic": "Recursive self-improvement",
+    "category": "Recursive self-improvement",
+    "title": "What the First Attempt Decides in RSIBench",
+    "author": {
+      "@type": "Person",
+      "name": "Musa Emin Ozdem",
+      "url": "https://musaeminozdem.com/",
+      "sameAs": "https://orcid.org/0009-0002-9130-9101"
+    },
+    "date": "2026-12-28",
+    "doi": "10.5281/zenodo.25708582",
+    "previous_dois": [
+      "10.5281/zenodo.25705642"
+    ],
+    "description": "Two proposals scored 73.33% in RSIBench. One stopped early. See why a different saved attempt can change the decision and what it takes to prove a missed win.",
+    "repository": "https://github.com/tirtilaklak/rsibench-first-attempt",
+    "external_dataset": "https://huggingface.co/datasets/muse26/rsibench-first-attempt",
+    "question": "Round nine and round thirty both scored 73.33%. With all tasks counted, that means 11 passes in 15 attempts and 33 in 45. Which one still had a chance?",
+    "finding": "Nine proposals stopped early. Assume 15 fully scored tasks, a fixed history after round four and a screen based only on three or more paired losses. Switching the saved attempt could reopen all nine evaluations or none.",
+    "keywords": [
+      "RSI",
+      "recursive self improvement",
+      "agent evaluation",
+      "early stopping",
+      "first attempt",
+      "screening",
+      "harness",
+      "acceptance rule",
+      "alternative incumbent column",
+      "paired loss",
+      "stopping rule"
+    ],
+    "aliases": [
+      "RSIBench",
+      "alternative incumbent column",
+      "paired loss",
+      "paired losses",
+      "stopping rule",
+      "first-attempt rule"
+    ],
+    "replication": "https://github.com/tirtilaklak/rsibench-first-attempt/issues/new?template=decision.yml",
+    "downloads": {
+      "paper.pdf": "9512bf30fed662ca1aa5e2729a1001eb46099df4f98971ec63ca4212a3951ce3",
+      "citation.bib": "751876e9c239bd1123f5caedf8def2d64eb231bc3205ea64c23b8d94be0aae46",
+      "dataset.jsonld": "1c9a0fa855ec2a89f3cd0795a186695085cb3995cdd8b7d87171162b8f8c2c85",
+      "index.html": "38b5ec9f99c55fb3725b8380a8ff89421cc2d2594dfbd363ff32a782405e321e",
+      "demo/index.html": "79b75fea6b4ca2bf2423236af37088e29a034166d192b5ddbbfa38c69f6c5bc9",
+      "paper.md": "89db74ee2347ddabe6ac8348a276da8e595a5265300e35f4192ae189e7774ec8"
+    },
+    "essay": "https://musaeminozdem.com/writing/the-first-column",
+    "version": "1.1",
+    "publisher": "ScienceToStartup",
+    "software": {
+      "version": "v1.1.0",
+      "commit": "48562483a08a23dd65ee87c350b2477d744b45a2"
+    },
+    "released_demo": true
   }
 ]

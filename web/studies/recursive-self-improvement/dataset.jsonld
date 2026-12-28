@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "What the First Attempt Decides in RSIBench — derived tables",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Person",
+    "name": "Musa Emin Ozdem",
+    "url": "https://musaeminozdem.com/",
+    "sameAs": [
+      "https://orcid.org/0009-0002-9130-9101"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "ScienceToStartup"
+    }
+  },
+  "description": "Five tables with 30 published round summaries and 5,643 constructed or calculated rows. The counts assume complete binary results for 15 common tasks, a fixed history after round four and a screen based solely on paired losses. No new model trials.",
+  "url": "https://huggingface.co/datasets/muse26/rsibench-first-attempt",
+  "version": "1.1.0",
+  "datePublished": "2026-12-28",
+  "isBasedOn": "https://arxiv.org/abs/2612.41450v1",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "coefficients",
+      "contentUrl": "https://huggingface.co/datasets/muse26/rsibench-first-attempt/resolve/b281bd9bd1c6438199a8569d80795796575454a5/coefficients.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "prospective",
+      "contentUrl": "https://huggingface.co/datasets/muse26/rsibench-first-attempt/resolve/b281bd9bd1c6438199a8569d80795796575454a5/prospective.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "rounds",
+      "contentUrl": "https://huggingface.co/datasets/muse26/rsibench-first-attempt/resolve/b281bd9bd1c6438199a8569d80795796575454a5/rounds.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "sensitivity",
+      "contentUrl": "https://huggingface.co/datasets/muse26/rsibench-first-attempt/resolve/b281bd9bd1c6438199a8569d80795796575454a5/sensitivity.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "swaps",
+      "contentUrl": "https://huggingface.co/datasets/muse26/rsibench-first-attempt/resolve/b281bd9bd1c6438199a8569d80795796575454a5/swaps.csv",
+      "encodingFormat": "text/csv"
+    }
+  ],
+  "citation": "https://doi.org/10.5281/zenodo.25708582"
+}

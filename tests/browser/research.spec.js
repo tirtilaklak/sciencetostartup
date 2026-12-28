@@ -95,8 +95,44 @@ test('the SRE exercise supports a decision and links back to the study', async (
   await expect(page.locator('[data-case="1"]')).toHaveAttribute('aria-current', 'step');
 });
 
+test('recursive self-improvement exercise separates paired losses from full wins', async ({ page }) => {
+  await page.goto('/research/recursive-self-improvement/demo/');
+  const groups = page.locator('#tasks tr');
+  await expect(groups).toHaveCount(4);
+  const initial = await groups.allTextContents();
+  const outcomes = [];
+  for (const row of [3, 4]) {
+    await page.locator('[data-row="' + row + '"]').press('Enter');
+    for (const col of [0, 1, 2]) {
+      await page.locator('[data-col="' + col + '"]').press('Space');
+      outcomes.push(Number((await page.locator('#result').innerText()).match(/loses (\d) of/)[1]));
+      expect(await groups.allTextContents()).toEqual(initial);
+      await expect(page.locator('#tasks .chosen')).toHaveCount(8);
+      await expect(page.locator('#tasks .miss')).toHaveCount(row === 3 && col > 0 ? 0 : 1);
+    }
+  }
+  expect(outcomes).toEqual([4, 0, 0, 4, 4, 4]);
+  await expect(page.locator('#range')).toContainText('0.257 to 0.898');
+  await page.locator('#reset').press('Enter');
+  await expect(page.locator('[data-row="3"]')).toHaveAttribute('aria-pressed', 'true');
+  expect(await groups.allTextContents()).toEqual(initial);
+});
+
 test.describe('research without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
+
+  test('recursive self-improvement scorecard retains the comparisons and follow-up', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 720 });
+    await page.goto('/research/recursive-self-improvement/demo/');
+    await expect(page.locator('#tasks tr')).toHaveCount(4);
+    await expect(page.locator('#tasks tr').first().locator('td')).toHaveText(['Pass', 'Fail', 'Fail', 'Fail', 'Pass']);
+    await expect(page.getByText(/Both stop under the official rule/)).toBeVisible();
+    await expect(page.getByText(/finish A\. Its decision changes/)).toBeVisible();
+    await expect(page.locator('#range')).toContainText('0.257 to 0.898');
+    await expect(page.getByRole('link', { name: 'Working paper 1.1 on Zenodo' })).toHaveAttribute('href', 'https://doi.org/10.5281/zenodo.25708582');
+    await expect(page.getByRole('button')).toHaveCount(0);
+    await expect(page.locator('#rate')).toBeHidden();
+  });
 
   test('hub chapter contents are near the report actions and have a native bookmark', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 720 });

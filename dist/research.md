@@ -1,9 +1,9 @@
 ---
 title: "Research"
-description: "Musa Emin Ozdem’s research on incident diagnosis, long-horizon coding agents and the people who train and evaluate AI models."
+description: "Musa Emin Ozdem’s research on recursive self-improvement, incident diagnosis, long-horizon coding agents and the people who train and evaluate AI models."
 canonical: "https://sciencetostartup.com/research/"
 url: "https://sciencetostartup.com/research/"
-last-updated: "2026-12-27"
+last-updated: "2026-12-28"
 ---
 
 # Research
@@ -78,6 +78,42 @@ In 75 of 345 SWE-CI runs where the capped pass count never fell, a previously pa
 Only these two tests changed between steps 2 and 3. One gain offset one loss.
 
 Can you reproduce the result? [Share your command and what you found](https://github.com/tirtilaklak/long-horizon-coding/issues/new?template=replication.yml). Leave private logs out. [Read the discussion on GitHub](https://github.com/tirtilaklak/long-horizon-coding/issues).
+
+## Recursive self-improvement
+
+Working paper · 28 Dec 2026 · Version 1.1 · Musa Emin Ozdem
+
+### [What the First Attempt Decides in RSIBench](https://sciencetostartup.com/research/recursive-self-improvement/)
+
+Round nine and round thirty both scored 73.33%. With all tasks counted, that means 11 passes in 15 attempts and 33 in 45. Which one still had a chance?
+
+Nine proposals stopped early. Assume 15 fully scored tasks, a fixed history after round four and a screen based only on three or more paired losses. Switching the saved attempt could reopen all nine evaluations or none.
+
+#### Read the study
+
+- [Abstract](https://sciencetostartup.com/research/recursive-self-improvement/)
+- [Research paper (PDF)](https://sciencetostartup.com/research/recursive-self-improvement/paper.pdf)
+- [Companion essay](https://musaeminozdem.com/writing/the-first-column)
+- [Zenodo record](https://doi.org/10.5281/zenodo.25708582)
+- [Summary in Markdown](https://sciencetostartup.com/research/recursive-self-improvement/paper.md)
+- [BibTeX](https://sciencetostartup.com/research/recursive-self-improvement/citation.bib)
+
+#### Check the results
+
+- [Interactive exercise](https://sciencetostartup.com/research/recursive-self-improvement/demo/)
+- [Dataset](https://huggingface.co/datasets/muse26/rsibench-first-attempt)
+- [Software v1.1.0](https://github.com/tirtilaklak/rsibench-first-attempt/tree/48562483a08a23dd65ee87c350b2477d744b45a2)
+- [GitHub repository](https://github.com/tirtilaklak/rsibench-first-attempt)
+- [Dataset metadata](https://sciencetostartup.com/research/recursive-self-improvement/dataset.jsonld)
+
+| Evaluation | Proposals | Attempts per task |
+| --- | --- | --- |
+| Stopped early | 9 | 1 |
+| Completed | 17 | 3 |
+
+Reopening a test gives the proposal another chance. The published scores cannot tell us whether it would have passed.
+
+Can you reproduce the result? [Share your command and what you found](https://github.com/tirtilaklak/rsibench-first-attempt/issues/new?template=decision.yml). Leave private logs out. [Read the discussion on GitHub](https://github.com/tirtilaklak/rsibench-first-attempt/issues).
 
 Published 15 Nov 2026 · Evidence snapshot 12 Nov 2026 · [Next edition date not set](https://sciencetostartup.com/research/#next-edition)
 
