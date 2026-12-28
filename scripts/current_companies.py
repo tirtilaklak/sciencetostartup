@@ -44,6 +44,7 @@ SOURCE_PUBLISHERS = {
     "newsroom.cisco.com/": "Cisco",
     "nsearchives.nseindia.com/": "National Stock Exchange of India",
     "pages.atos.net/": "Atos",
+    "persistent.com/": "Persistent Systems",
     "policies.google.com/": "Google",
     "populii.ai/": "Tech Mahindra",
     "raw.githubusercontent.com/huggingface/": "Hugging Face",

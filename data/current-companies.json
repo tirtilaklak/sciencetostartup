@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-12-27",
+  "reviewed_on": "2026-12-28",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -6976,6 +6976,194 @@
         "response_sha256": "aca3f8e5ee74632a9da6dfcf695975a12a51a59a5560aff32df245b6519b9794",
         "content_kind": "mediawiki_revision_wikitext",
         "description": "Teradata Corporation is an American software company that provides cloud database and analytics-related software, products, and services.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.globant",
+      "name": "Globant",
+      "group": "AI evaluation & safety",
+      "website": "https://www.globant.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Globant",
+        "aliases": [
+          "Globant S.A."
+        ],
+        "website": "https://www.globant.com/",
+        "source_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "AI systems evaluation and testing services",
+          "source_indexes": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.globant.com/studio/quality-engineering",
+          "title": "Software Quality Engineering Solutions | AI-powered QA Studio",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "1a698fee13eb0659ceb664020301c55a5e755eb87e6606bcc1c3351c1a956b84",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official web-tool text, lines 56–61: Services / AI Testing; lines 145–174: current customer enquiry form. Direct curl returned a 212-byte application shell, excluded as claim evidence. No performance guarantee or new launch date inferred."
+        },
+        {
+          "url": "https://investors.globant.com/faq",
+          "title": "Globant Investor Relations - FAQs",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "4a98ea4f52f652f9ca53ff5baaf1b75787441c41f250809cf0bee65a4827525a",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 107–114: company activity, Luxembourg incorporation and headquarters, NYSE ticker. No separate subsidiary, product or agency counted."
+        },
+        {
+          "url": "https://www.globant.com/privacy-policy",
+          "title": "Privacy Policy | Globant",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "8ba4c4cf26ccbddc550957b553c38ca7b3f872efa0b7502ccbe3261274b4e9b6",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved official web-tool text, lines 22–25 and 48–50: Globant S.A., affiliates and subsidiaries, customer services and contracted processing. Last Updated April 24, 2025 is not a launch date. Direct curl shell excluded."
+        },
+        {
+          "url": "https://investors.globant.com/2026-11-19-Globant-Reports-2026-Third-Quarter-Financial-Results",
+          "title": "Globant Reports 2026 Third Quarter Financial Results",
+          "published_on": "2026-11-19",
+          "observed_on": "2026-12-28",
+          "response_sha256": "0585b4456774ecad897507632577e49f725f1859aa677be50473994f26689edf",
+          "content_kind": "raw_http_body",
+          "locator": "Dated original issuer release, November 19, 2026; About Globant and reported September 30 period confirm global services business. No financial value or run-rate claim added."
+        }
+      ],
+      "wikipedia": {
+        "title": "Globant",
+        "article_url": "https://en.wikipedia.org/wiki/Globant",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Globant&oldid=1390927450",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Globant&action=history",
+        "page_id": 44380663,
+        "revision_id": 1390927450,
+        "revision_timestamp": "2026-12-11T13:58:08Z",
+        "observed_on": "2026-12-28",
+        "response_sha256": "721bb605b497b28b42c2b1d4cb8c4007332362b1ece4d2b0e67909b28870549b",
+        "content_kind": "mediawiki_revision_wikitext",
+        "description": "Globant is an IT and software development company operating internationally.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.nagarro",
+      "name": "Nagarro",
+      "group": "AI evaluation & safety",
+      "website": "https://www.nagarro.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Nagarro",
+        "aliases": [
+          "Nagarro SE"
+        ],
+        "website": "https://www.nagarro.com/",
+        "source_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "AI/ML model testing and evaluation services",
+          "source_indexes": [
+            0,
+            4
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nagarro.com/en/services/accelerated-quality-and-test-engineering/ai-in-testing",
+          "title": "AI in Testing | Transforming Quality Assurance | Nagarro",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "b4869074c34a6e7e214219e5413eae308338dc5f05751b233d80cf6adb522937",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 321–335: AI Engineering Services in Testing / Testing of AI; lines 416–417: LLM, generative model and agent testing; lines 429–430: current assessment entry point. Performance marketing figures excluded."
+        },
+        {
+          "url": "https://www.nagarro.com/en/imprint",
+          "title": "Imprint | Nagarro",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "db158b1794752a7be4d99955c9854f5d216b54814ca25d1309bde5365110ea11",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 288–297: Nagarro SE, Munich Germany address, representatives and Munich commercial-register identity HRB 254410."
+        },
+        {
+          "url": "https://www.nagarro.com/en/privacy-policy",
+          "title": "Privacy Notice | Nagarro",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "f2e2279524f46309b2d7baacf8a9b0a2c598f6da5e7107b29d045abb7921c0fb",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 292–310: Nagarro group entities, global digital engineering activity, controller and contracted service relationships; line 465 Munich mail address."
+        },
+        {
+          "url": "https://www.nagarro.com/en/company",
+          "title": "About Nagarro",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "1223b46075d361298462900d2c47cb3ae6a3fd2f16db42371d89c8a267730ef1",
+          "content_kind": "raw_http_body",
+          "locator": "Current official company page, extracted text lines 291–297: engineering, technology and enterprise services. No promotional benefit, founding year or employee total adopted."
+        },
+        {
+          "url": "https://www.nagarro.com/en/success-stories/unified-qa-automation-ai-testing",
+          "title": "From fragmented QA to unified automation | Success Story",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "a5e860678a840bf86fbc8b232cdfaa15a2b36fdb68e4b0a94b8628d5b20c4560",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text: solution section specifies LLM evaluation using RAGAS faithfulness, relevancy, context precision and context recall, semantic-similarity scoring and AI-agent modules. Anonymous client and performance figures are not adopted."
+        },
+        {
+          "url": "https://www.nagarro.com/en/investor-relations/voluntary-public-takeover-offer-by-persistent",
+          "title": "Investor Relations | Voluntary Public Takeover Offer by Persistent",
+          "published_on": null,
+          "observed_on": "2026-12-28",
+          "response_sha256": "5c4f48d6933256be9cf4331c15c7ae638bd4ddfb1c2827e6a834e530afdf6a9a",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 331–337, investor FAQs 4–6: transaction remains subject to regulatory approvals; target completion end of Q1 CY27. Tender acceptance is not legal closing. No completed acquisition or parent binding inferred."
+        },
+        {
+          "url": "https://www.persistent.com/media/press-releases/persistent-secures-strong-majority-stake/",
+          "title": "Persistent Secures Strong Majority Stake",
+          "published_on": "2026-10-09",
+          "observed_on": "2026-12-28",
+          "response_sha256": "cd4a07132b76500441181dd9595978d2fc0c71b8d16f2552b1b0f4b7337e3891",
+          "content_kind": "raw_http_body",
+          "locator": "Dated original issuer release, October 9, 2026, extracted text lines 147–162. 94.04% is secured/tendered share capital excluding treasury shares; transaction expected to close end of Q1 CY27 subject to regulatory approvals. No completed acquisition inferred."
+        }
+      ],
+      "wikipedia": {
+        "title": "Nagarro",
+        "article_url": "https://en.wikipedia.org/wiki/Nagarro",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Nagarro&oldid=1390998638",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Nagarro&action=history",
+        "page_id": 76379762,
+        "revision_id": 1390998638,
+        "revision_timestamp": "2026-12-11T21:35:15Z",
+        "observed_on": "2026-12-28",
+        "response_sha256": "bec0b29fa10d59eb31d10277e7304277fdedf84f81a8a2f855875d0895fd8ed0",
+        "content_kind": "mediawiki_revision_wikitext",
+        "description": "Nagarro SE is a German IT service provider based in Munich, Bavaria, Germany.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }

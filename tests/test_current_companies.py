@@ -644,6 +644,7 @@ class ActualCurrentCompanySourceTests(unittest.TestCase):
             "org.guidepoint": ["UK Cabinet Office / Find a Tender"], "org.dynatrace": ["Arize AI"],
             "org.clickhouse": ["House of Representatives of the Netherlands", "Langfuse", "Langfuse"],
             "org.splunk": ["Cisco", "Cisco"], "org.atos": ["Atos"], "org.telus_digital": ["TELUS Digital"],
+            "org.nagarro": ["Persistent Systems"],
         })
 
     def test_places_come_from_the_recorded_locators(self):
