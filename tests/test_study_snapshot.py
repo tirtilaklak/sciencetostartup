@@ -20,7 +20,8 @@ DOI = "10.5281/zenodo.25675714"
 REPO = "https://github.com/tirtilaklak/long-horizon-coding"
 SRE = "/research/sre-incident-diagnosis/"
 SRE_ESSAY = "https://musaeminozdem.com/writing/the-next-twenty-customers"
-SRE_DOI = "10.5281/zenodo.25697234"
+SRE_DOI = "10.5281/zenodo.25703136"
+SRE_PRIOR = "10.5281/zenodo.25697234"
 SRE_TITLE = "What a Mitigation Pass Tells Us About Diagnosis"
 SRE_DATA = "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds"
 CHECKER = "swe-ci-test-transitions-1.1.0.zip"
@@ -114,12 +115,17 @@ class StudySnapshotTests(unittest.TestCase):
             self.assertIn(url + "demo/", text, name)
             self.assertIn(SRE_DATA, text, name)
             self.assertIn("https://doi.org/" + SRE_DOI, text, name)
+            self.assertIn("Version 1.1", text, name)
+            self.assertNotIn(SRE_PRIOR, text, name)
             self.assertIn(SRE_ESSAY, text, name)
             self.assertNotIn(url + "data/", text, name)
         feed = ET.parse(self.dist / "research/feed.xml")
         self.assertEqual([item.findtext("guid") for item in feed.findall(".//item")].count(url), 1)
         atom = ET.parse(self.dist / "research/atom.xml")
         entry, = [item for item in atom.findall("{*}entry") if item.findtext("{*}id") == url]
+        story, = [item for item in feed.findall(".//item") if item.findtext("guid") == url]
+        self.assertIn("Version 1.1", entry.findtext("{*}summary"))
+        self.assertIn("Version 1.1", story.findtext("description"))
         self.assertCountEqual([link.get("href") for link in entry.findall("{*}link")],
                               [url, url + "paper.pdf", url + "demo/", SRE_DATA])
 
@@ -136,9 +142,15 @@ class StudySnapshotTests(unittest.TestCase):
             self.assertNotIn("Author verification", text)
         for text in (html, summary, twin):
             self.assertIn("Zenodo", text)
-            self.assertRegex(text, r"[Vv]ersion 1\.0")
+            self.assertIn("Version 1.1", text)
+            self.assertIn("https://doi.org/" + SRE_PRIOR, text)
+            self.assertNotIn("The paper remains at version 1.0", text)
+            self.assertNotIn("for review", text)
+            self.assertIn("manuscript/v1.1/", text)
+            for detail in ("53.66", "55.71", "2.04", "3/18", "3/25", "8/23", "2/22"):
+                self.assertIn(detail, text)
             self.assertIn("has not been peer reviewed", text)
-            self.assertRegex(text, r"[Pp]age 10 [^.]*AI")
+            self.assertRegex(text, r"[Pp]age 12 [^.]*AI")
         self.assertIn('name="citation_doi" content="' + SRE_DOI + '"', html)
         self.assertIn(doi_url, Links(self.dist, SRE).hrefs)
         self.assertIn("institution = {ScienceToStartup}", citation)
@@ -150,24 +162,28 @@ class StudySnapshotTests(unittest.TestCase):
             self.assertIn("same order IDs", text)
             self.assertIn("27db2a0", text)
             self.assertIn("c838fc8", text)
-        self.assertIn("version = {1.0}", citation)
+        self.assertIn("version = {1.1}", citation)
         self.assertIn("doi = {" + SRE_DOI + "}", citation)
         self.assertIn("url = {" + doi_url + "}", citation)
         article = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])
-        self.assertEqual((article["name"], article["version"], article["creativeWorkStatus"]), (SRE_TITLE, "1.0", "Published"))
+        self.assertEqual((article["name"], article["version"], article["creativeWorkStatus"]), (SRE_TITLE, "1.1", "Published"))
         self.assertEqual((article["identifier"], article["sameAs"]), (SRE_DOI, doi_url))
         self.assertEqual(article["publisher"]["name"], "ScienceToStartup")
         self.assertEqual(article["abstract"], re.search(r'<p class="abstract">(.*?)</p>', html, re.S)[1])
         self.assertIn(article["abstract"], summary)
-        self.assertIn("Musa Emin Ozdem reviewed the paper, analysis and supporting materials before publication on Zenodo.", summary)
+        self.assertEqual(article["numberOfPages"], 12)
+        self.assertIn("https://doi.org/" + SRE_PRIOR, article["isBasedOn"])
+        self.assertIn("Musa Emin Ozdem reviewed version 1.0, its analysis and supporting materials, and the revised paper.", summary)
+        self.assertIn("No independent human replication is claimed.", summary)
         self.assertNotIn("The author has yet to review", summary)
         hub = (self.dist / "research/index.html").read_text()
         section = hub.split('id="sre-incident-diagnosis"')[1].split("</details>")[0]
         self.assertIn('class="study-date">Working paper ·', section)
         self.assertIn("Summary in Markdown", section)
+        self.assertIn("Version 1.1", section)
         structured = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', hub, re.S)[1])
         item, = [r for r in structured["hasPart"] if r["url"] == ORIGIN + SRE]
-        for key in ("name", "author", "identifier", "sameAs", "version", "creativeWorkStatus", "abstract", "publisher"):
+        for key in ("name", "author", "identifier", "sameAs", "version", "creativeWorkStatus", "abstract", "publisher", "numberOfPages"):
             self.assertEqual(item[key], article[key], key)
 
     def test_sre_software_history_is_separate_from_current_tools(self):
@@ -197,7 +213,7 @@ class StudySnapshotTests(unittest.TestCase):
             data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])
             if "hasPart" in data:
                 data, = [r for r in data["hasPart"] if r["url"] == ORIGIN + SRE]
-            self.assertEqual((data["identifier"], data["version"]), (SRE_DOI, "1.0"))
+            self.assertEqual((data["identifier"], data["version"]), (SRE_DOI, "1.1"))
             self.assertCountEqual([(r["version"], r["identifier"], r["url"]) for r in data["mentions"]
                                    if r["@type"] == "SoftwareSourceCode"],
                                   [("v0.3.0", current, release), ("v0.1.0", original, historic)])
@@ -221,16 +237,17 @@ class StudySnapshotTests(unittest.TestCase):
         root = self.dist / SRE.lstrip("/")
         for name, digest in {
             # The build adds shared navigation and a link to the Markdown version.
-            "index.html": "887b35ccbf111504fbdb10936e38a721ef138c1eafd891c4e97467e19c1cca0b",
-            "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
-            "paper.md": "eef2473d73196bbddbb7ca67231c29b4c83aa2ec37e9fc3a44f03e320cc0148f",
-            "citation.bib": "b310f1b1d0f619ef8f6042aea5e02e2fc69b32f124b5819f74743db7eec629c8",
-            "dataset.jsonld": "a4ce32a51510826488bd913bc3ea2ca58bbb7d5d11e13900bcd54e8f4510b82e",
+            "index.html": "2aa27eca2ca4ff976a9118bca253cba5cdc62135036c515a1f37ef7d88dae8c9",
+            "paper.pdf": "12776bcd0746ced01cb0d233b5606e291208af426a40d5268a9df4018d46829b",
+            "paper.md": "2d6b037de446c055d335748c4939b0f020e39f84a9d8d422441ee10df2fa98ab",
+            "citation.bib": "20ca0a0d21fdef4f9cb821de392cf91c4c52c74250f281fe3b4c3f1572f60bb9",
+            "dataset.jsonld": "d5bd81ece3eb62d691f40df523215b2674e8022e80bb94adf42211a51ddb104b",
         }.items():
             self.assertEqual(sha256((root / name).read_bytes()).hexdigest(), digest, name)
             self.assertEqual(self.manifest["sha256"][SRE.lstrip("/") + name], digest, name)
         dataset = json.loads((root / "dataset.jsonld").read_bytes())
         self.assertEqual(dataset["url"], SRE_DATA)
+        self.assertEqual(dataset["citation"], "https://doi.org/" + SRE_DOI)
         revision = "b4819aaa4f265fe7adae1ce151dd5370d1620639"
         self.assertEqual(dataset["version"], revision)
         self.assertCountEqual([record["contentUrl"] for record in dataset["distribution"]],

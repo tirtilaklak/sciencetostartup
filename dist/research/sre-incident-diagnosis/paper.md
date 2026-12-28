@@ -4,11 +4,13 @@ Musa Emin Ozdem · Sharp bounds from the published SREGym results · 27 December
 
 https://orcid.org/0009-0002-9130-9101
 
-Working paper. This summary covers a secondary analysis of published results. See page 10 for AI use. Published on [Zenodo](https://doi.org/10.5281/zenodo.25697234), version 1.0. This working paper has not been peer reviewed. [Full paper](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf) · [Source and label sensitivity check](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/manuscript)
+Working paper · Version 1.1 · [Zenodo](https://doi.org/10.5281/zenodo.25703136) · [Full paper](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf) · [Manuscript source](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/e055cb71d6687d36f217a51bb6e6f3ba757d2466/manuscript/v1.1/)
+
+This working paper has not been peer reviewed. Page 12 describes the use of AI.
 
 ### Abstract
 
-SREGym evaluates how well site reliability engineering agents diagnose and mitigate failures. Of 1,348 attempts that passed mitigation, 370 failed diagnosis. The published tables identify the count for each problem group but leave its distribution across faults unresolved. We combine those counts with the number of joint passes per fault to derive sharp bounds. Among 13 new faults, two hotel application problems account for 39 of the 63 attempts that passed both checks. At most eight of the 72 mitigation passes with a failed diagnosis can fall on those two problems. The share among passing mitigations is therefore 0–17.0% on the pair and 72.7–75.0% on the remaining eleven. We selected the pair after inspecting the results. A separate audit of later trajectories shows why the order of submissions cannot establish when an agent changed the system or revised its explanation.
+Site reliability engineering agents passed the SREGym mitigation check in 1,348 attempts. In 370 of those attempts the initial diagnosis failed. How many of those outcomes could fall on particular faults? We combine published totals with joint passes per fault to derive sharp bounds. Among 13 new faults, two hotel problems selected after inspection account for 39 of the 63 joint passes. At most eight of the 72 passing mitigations with a failed diagnosis can fall on the pair. The share among passing mitigations is 0-17.0% on the pair and 72.7-75.0% on the other eleven. Keeping eight configurations separate raises the minimum gap from 53.66 to 55.71 percentage points. Across all 78 pairs, it raises the number with a guaranteed positive gap from eight to fifteen. On the same eleven identifiers, a later submission records three failed diagnoses among 18 passing mitigations. A separate leaderboard entry implies an upper bound of 9.1% under its reported roster and rounding. The systems, versions and grading procedures can differ. These comparisons cannot establish the cause of the difference.
 
 ### Where the 63 joint passes came from
 
@@ -73,6 +75,19 @@ The two faults have 48 attempts. After 39 joint passes, nine slots remain. Clean
 
 On the eleven, 64/(64 + 24) = 72.7% and 72/(72 + 24) = 75.0%. On the pair the largest share is 8/(8 + 39) = 17.0%. Clean Codex gives an exact case. All six attempts on the two faults passed both stages. All ten other mitigation passes in New followed a failed diagnosis.
 
+## What do eight separate configurations add?
+
+The original study reports results for each combination of agent, model and noise setting. Suppose we only had totals for the new faults and their joint counts. Up to nine of the 72 mitigation passes with a failed diagnosis could fall on the pair. The table gives the smallest possible gap in this share, subtracting the hotel pair from the other eleven. Each denominator counts passing mitigations.
+
+| Information retained | Hotel pair | Other eleven | Minimum gap |
+|---|---|---|---|
+| Pooled | 9/48 | 63/87 | 53.66 percentage points |
+| Eight configurations | 8/47 | 64/88 | 55.71 percentage points |
+
+The gain is 2.04 points, using unrounded fractions. We chose the pair after inspecting the joint counts. Across [all 78 pairs](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/bounds/results/pair_sensitivity.csv), the number with a guaranteed positive gap rises from eight to fifteen. All seven additional pairs include exactly one hotel fault. These comparisons reuse the same 13 problems.
+
+For the application image fault paired with a kubelet crash, the minimum gap moves from −1.29 to +1.76 points. Only the second calculation establishes which group has the higher share.
+
 ## A second look at the comparison
 
 The direction changes when the problem mix changes. Among all 90 problems the share of mitigation passes with a failed diagnosis rises with injected noise. Among the 13 new problems it falls. This difference remains after setting the two image faults aside.
@@ -103,13 +118,32 @@ One published conditional rate differs from the reconstruction. In Table 5, clea
 
 Let X be the number of mitigation-only attempts on the two images. Hold the mitigation labels and group membership fixed. The pair’s share is X/(39+X), compared with (72−X)/(96−X) elsewhere. A diagnosis change on the pair has more effect because its denominator is smaller. To bring the first share up to the second, the minimum changes for X from 0 through 8 are respectively 30, 29, 29, 29, 28, 28, 27, 27 and 27. This is a sensitivity calculation. It does not estimate the number of grading errors.
 
+[Run the label sensitivity check](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/manuscript/check-labels.py).
+
+## What happened on the same eleven identifiers in later runs?
+
+Each row counts passing mitigations with a failed diagnosis as a share of passing mitigations. The original comparison without added noise covers 132 attempts. MeldHQ has 33 attempts on those identifiers [4].
+
+| Evidence | Fraction | Share | Interpretation |
+|---|---|---|---|
+| Original, clean | 43/50 to 45/52 | 86.0–86.5% | Feasible range |
+| MeldHQ | 3/18 | 16.7% | Recorded passes |
+| MeldHQ, same trials | 3/25 to 8/23 | 12.0–34.8% | Range over all missing grades |
+| Radar | At most 2/22 | At most 9.1% | Conditional upper bound |
+
+Nine [MeldHQ attempts](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/later/shared.csv) lacked a mitigation grade. Four had passed diagnosis, two had failed and three had neither grade. Completing the missing entries can add up to seven joint passes or five mitigation-only outcomes. The recorded fraction remains 3/18.
+
+[Radar reports](https://radarhq.io/blog/sregym-leaderboard) three attempts per fault. Under that roster and rounding to a tenth of a percent, the [leaderboard entry](https://github.com/SREGym/SREGym-website/blob/3e1bc26527af5c67a0fc23f74931336043c55b05/lib/leaderboard-data.ts#L63-L81) implies 259 passing mitigations and 257 joint passes in 270 attempts. At most two of the 33 attempts on the eleven IDs could pass mitigation alone. At most eleven could fail mitigation, leaving at least 22 passes. The actual subgroup count is unknown.
+
+Systems, software and grading rules can differ even when problem IDs match. These comparisons cannot establish what caused the change.
+
 ## A decision after recovery
 
 In a hypothetical checkout, background demand is 40 requests per second against a limit of 80. Twenty more orders can add 20 requests if a backlog has cleared or 60 if the client sends two retries per order. Launch records show the same order IDs repeated under both explanations. The IDs alone cannot distinguish queued work from new client retries. Check a reliable origin field, or isolate a fresh group and count attempts before deduplication. Hold if the forecast exceeds capacity or if one order creates more than one purchase. A real rollout also needs room for variation in demand.
 
 ## What to preserve on the next run
 
-A separate public submission provides a check on timing [4]. Its 85 problems, agent and task variants differ from the original study. Each of its 255 result rows joins to a trajectory. Of 240 rows with both grades present, 228 pass both, seven pass diagnosis alone and five pass mitigation alone. Fifteen lack a mitigation grade. Three of those also lack a diagnosis grade.
+The full MeldHQ submission also provides a check on timing [4]. Its 85 problems, agent and task variants differ from the original study. Each of its 255 result rows joins to a trajectory. All 252 recorded diagnoses match the full decoded text of a submission and its linked receipt. Of 240 rows with both grades present, 228 pass both, seven pass diagnosis alone and five pass mitigation alone. Fifteen lack a mitigation grade. Three of those also lack a diagnosis grade.
 
 ### Submission order can hide earlier work
 
@@ -121,9 +155,9 @@ The prediction matters because restored service may depend on limited demand. In
 
 ### Limits and reproducibility
 
-The estimates describe published results. The subgroup was selected after observation. No allocation reveals hidden reasoning, proves a fault remained or prices a production decision. The accompanying controlled exercise assigns explicit costs to a check. Its expected losses are synthetic. The proposed agent comparison remains unrun.
+The estimates describe published results. The subgroup was selected after observation. No allocation reveals hidden reasoning, proves a fault remained or prices a production decision. The accompanying controlled exercise assigns explicit costs to a check. Its expected losses are synthetic. The [proposed study](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/decision/forecast-preregistration.md) would compare forecasts with and without a revised diagnosis on held-out faults. It would also check forecasts against current health and a simple load rule. The study has neither been registered nor run.
 
-AI disclosure. ChatGPT and Claude reviewed the initial proposal. Codex and parallel AI reviewers extracted data, developed the bounds, inspected code and traces, wrote tests and prepared this draft. Musa Emin Ozdem reviewed the paper, analysis and supporting materials before publication on Zenodo. The two extraction paths share the same original evidence.
+Musa Emin Ozdem reviewed version 1.0, its analysis and supporting materials, and the revised paper. He emphasized controlled replay and explicit stopping rules. OpenAI Codex and parallel AI agents extracted measurements, derived the bounds, examined code and trajectories, implemented checks and drafted the text and figures, including the revision. ChatGPT and Claude critiqued the initial proposal. Both extraction methods use the same figures. No independent human replication is claimed.
 
 ### Sources and replication
 
@@ -141,6 +175,6 @@ AI disclosure. ChatGPT and Claude reviewed the initial proposal. Codex and paral
 
 ### Version and replication
 
-ScienceToStartup published this working paper by Musa Emin Ozdem. [Zenodo archives version 1.0](https://doi.org/10.5281/zenodo.25697234). Page 10 cites [27db2a0 for the original bounds](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a). The sensitivity program first appeared in c838fc8. The paper remains at version 1.0. The current tools are [software v0.3.0 (06e3b0d)](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0). [Check the software history](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/VERSIONS.md).
+ScienceToStartup published [version 1.1](https://doi.org/10.5281/zenodo.25703136) by Musa Emin Ozdem. [Zenodo archives version 1.0](https://doi.org/10.5281/zenodo.25697234). Page 10 of that edition cites [27db2a0 for the original bounds](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a). The sensitivity program first appeared in c838fc8. [All versions](https://doi.org/10.5281/zenodo.25697233) share a separate identifier. The current tools are [software v0.3.0 (06e3b0d)](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0). [Check the software history](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/VERSIONS.md).
 
 Can you distinguish the two causes before the replay? [Send a counterexample](https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new) with the field, when it becomes available and how it changes your decision. Use synthetic or redacted evidence.

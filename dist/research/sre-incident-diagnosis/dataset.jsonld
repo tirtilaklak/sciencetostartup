@@ -30,5 +30,6 @@
       "encodingFormat": "text/csv",
       "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/b4819aaa4f265fe7adae1ce151dd5370d1620639/sensitivity.csv"
     }
-  ]
+  ],
+  "citation": "https://doi.org/10.5281/zenodo.25703136"
 }

@@ -87,6 +87,7 @@ def markup(r):
         dataset = json.loads((source / 'dataset.jsonld').read_bytes())
         if (article['name'] != r['title'] or article['url'] != url or article['datePublished'] != r['date']
                 or dataset['url'] != r['external_dataset'] or article['author']['name'] != r['author']['name']
+                or dataset.get('citation') != article.get('sameAs')
                 or article.get('version') != r['version'] or article.get('creativeWorkStatus') != 'Published'
                 or article.get('identifier') != r['doi'] or article.get('sameAs') != 'https://doi.org/' + r['doi']
                 or article.get('publisher', {}).get('name') != r['publisher']):
@@ -115,6 +116,11 @@ def markup(r):
     return article, dataset
 
 
+def paper_version(row):
+    """Display the publication version separately from the software and data versions."""
+    return f" · Version {row['version']}" if 'version' in row else ''
+
+
 def topic(r, expanded):
     groups = ''.join('<div><h4>' + escape(title) + '</h4>' +
                      ''.join(f'<a href="{escape(url)}">{escape(label)}</a>' for label, url in items) + '</div>'
@@ -123,7 +129,7 @@ def topic(r, expanded):
     return f'''<details class="study-topic" id="{r['id']}"{' open' if expanded else ''}>
 <summary><h2>{escape(r['topic'])}</h2></summary>
 <article class="study-lead" aria-labelledby="{r['title_id']}">
-<div><p class="study-date">Working paper · <time datetime="{r['date']}">{format_date(r['date'])}</time> · {escape(r['author']['name'])}</p>
+<div><p class="study-date">Working paper · <time datetime="{r['date']}">{format_date(r['date'])}</time>{escape(paper_version(r))} · {escape(r['author']['name'])}</p>
 <h3 id="{r['title_id']}"><a href="{ORIGIN + path(r)}">{escape(r['title'])}</a></h3>
 <p class="study-question">{escape(r['question'])}</p>
 <p class="study-finding">{escape(r['finding'])}</p>
@@ -151,7 +157,7 @@ def guide(rows):
                   for heading, group in links(r)]
         stamp = date.fromisoformat(r['date']).strftime('%d %B %Y')
         sections.append('\n\n'.join(['## ' + r['topic'], '### ' + r['title'],
-                                      f"Working paper by {r['author']['name']} · {stamp}",
+                                      f"Working paper by {r['author']['name']} · {stamp}{paper_version(r)}",
                                       r['question'], r['finding'], *groups,
                                       f"[Report a replication]({r['replication']}). Omit private logs. [Read the discussion]({r['repository']}/issues)."]))
     return '\n\n'.join(sections)
@@ -179,7 +185,7 @@ def feed_items(rows, channel, atom):
         ET.SubElement(item, 'dc:creator').text = who['name']
         ET.SubElement(item, 'pubDate').text = format_datetime(datetime.fromisoformat(r['date']).replace(tzinfo=timezone.utc), usegmt=True)
         ET.SubElement(item, 'category').text = category
-        ET.SubElement(item, 'description').text = f"Working paper by {who['name']}. {r['finding']}"
+        ET.SubElement(item, 'description').text = f"Working paper by {who['name']}{paper_version(r)}. {r['finding']}"
         entry = ET.SubElement(atom, ATOM + 'entry')
         ET.SubElement(entry, ATOM + 'title').text = r['title']
         ET.SubElement(entry, ATOM + 'id').text = url
@@ -196,7 +202,7 @@ def feed_items(rows, channel, atom):
                 attrs['title'] = title
             ET.SubElement(entry, ATOM + 'link', {**attrs, 'href': target})
         ET.SubElement(entry, ATOM + 'category', {'term': category.lower()})
-        ET.SubElement(entry, ATOM + 'summary').text = 'Working paper. ' + r['finding']
+        ET.SubElement(entry, ATOM + 'summary').text = 'Working paper' + paper_version(r) + '. ' + r['finding']
 
 
 def review_rules(results):

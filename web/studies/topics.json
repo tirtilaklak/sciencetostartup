@@ -13,12 +13,12 @@
       "sameAs": "https://orcid.org/0009-0002-9130-9101"
     },
     "date": "2026-12-27",
-    "doi": "10.5281/zenodo.25697234",
-    "description": "How two hotel faults account for 39 of 63 joint passes in SREGym’s New group. Reproduce the bounds and decide when to resume a rollout.",
+    "doi": "10.5281/zenodo.25703136",
+    "description": "Which SREGym faults account for the gap between mitigation and diagnosis? Check all 78 fault pairs and compare two later submissions.",
     "repository": "https://github.com/tirtilaklak/sre-incident-diagnosis",
     "external_dataset": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds",
     "question": "An agent passes the mitigation check after its initial diagnosis fails. Is it safe to resume the rollout?",
-    "finding": "Two hotel image faults account for 39 of 63 attempts that passed both checks. At least 64 of the 72 attempts that passed mitigation alone occurred on the other 11 faults.",
+    "finding": "Two hotel faults account for 39 of 63 attempts that passed both checks. Among passing mitigations on the other eleven faults, the share with a failed diagnosis is lower in two later comparisons. The reason remains open.",
     "keywords": [
       "SRE",
       "site reliability engineering",
@@ -32,15 +32,15 @@
     ],
     "replication": "https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new",
     "downloads": {
-      "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
-      "paper.md": "eef2473d73196bbddbb7ca67231c29b4c83aa2ec37e9fc3a44f03e320cc0148f",
-      "citation.bib": "b310f1b1d0f619ef8f6042aea5e02e2fc69b32f124b5819f74743db7eec629c8",
-      "dataset.jsonld": "a4ce32a51510826488bd913bc3ea2ca58bbb7d5d11e13900bcd54e8f4510b82e",
-      "index.html": "5e6e623045b1aed5478f728c65d1b07da6b6f9fef35d39464d46889ff66fe2ba",
+      "paper.pdf": "12776bcd0746ced01cb0d233b5606e291208af426a40d5268a9df4018d46829b",
+      "paper.md": "2d6b037de446c055d335748c4939b0f020e39f84a9d8d422441ee10df2fa98ab",
+      "citation.bib": "20ca0a0d21fdef4f9cb821de392cf91c4c52c74250f281fe3b4c3f1572f60bb9",
+      "dataset.jsonld": "d5bd81ece3eb62d691f40df523215b2674e8022e80bb94adf42211a51ddb104b",
+      "index.html": "e894d777884e0d62c041c70d8a758b43ef8b0e0cbd6066bfbb5c8b015b1615bc",
       "demo/index.html": "32bd07d09d17af84d620bfd19934fd74094dca6ea58a634df0c9ddf0a7c5a005"
     },
     "essay": "https://musaeminozdem.com/writing/the-next-twenty-customers",
-    "version": "1.0",
+    "version": "1.1",
     "publisher": "ScienceToStartup",
     "software": {
       "version": "v0.3.0",
