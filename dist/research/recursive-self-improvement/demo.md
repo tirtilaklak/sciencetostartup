@@ -20,24 +20,26 @@ This scorecard is fictional. The rule comes from [RSIBench](https://arxiv.org/pd
 
 A loss is a pass by the incumbent paired with a failure by the challenger. In this example, every task has a valid result. The test stops only at three or more paired losses.
 
-The published rule uses column 1. Try the other two to see how much that choice matters.
-
-Incumbent
-
-Proposal
+The published rule uses column 1. Compare the losses against columns 2 and 3 to see how much that choice matters.
 
 | Tasks | I · 1 | I · 2 | I · 3 | A | B |
 | --- | --- | --- | --- | --- | --- |
+| 1–4 | Pass | Fail | Fail | Fail | Pass |
+| 5 | Pass | Pass | Fail | Pass | Pass |
+| 6–9 | Pass | Pass | Pass | Pass | Fail |
+| 10–15 | Pass | Pass | Pass | Pass | Pass |
 
-The marks under two columns show the comparison. Colored cells identify paired losses. Each task in a group counts separately.
+Each task in a group counts separately.
 
- A loses four comparisons against column 1 and none against columns 2 or 3. B loses four against every column.
+A loses four comparisons against column 1 and none against columns 2 or 3. B loses four against every column. Both stop under the official rule.
 
 ## Spend the budget
 
 Choose a follow-up to investigate column choice.
 
 You can spend 30 attempts outside the official search. The original decisions stay on record.
+
+To test whether the choice of column hid a winner, finish A. Its decision changes when you switch columns. A could still fail the full test.
 
 **What would prove a missed win?**
 
@@ -49,8 +51,8 @@ One full win after an early stop demonstrates a missed win under those outcomes.
 
 In the study, nine proposals stopped early. With all 15 tasks counted, finishing the nine would add 270 attempts.
 
-Assumed chance of a pass on each independent try **80%**
+Assumed chance of a pass on each independent try **80%** Assume each try succeeds independently with probability 80%. The expected number of full-test wins across nine proposals is 0.257 to 0.898.
 
 Imagine repeating the nine follow-ups 100 times. If 50 proposals won in total, that would average half a win per set of nine. The range covers task patterns that fit the published scores. The study did not measure the chance on the slider. If failures tend to repeat on the same task, the range can change.
 
-[Read the paper and check the calculations](https://sciencetostartup.com/research/recursive-self-improvement/)
+[Read the study and check the calculations](https://sciencetostartup.com/research/recursive-self-improvement/) · [Working paper 1.1 on Zenodo](https://doi.org/10.5281/zenodo.25708582)

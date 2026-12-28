@@ -125,6 +125,22 @@ class StudySnapshotTests(unittest.TestCase):
         self.assertEqual(source.split("<body>", 1)[1], demo.split("<body>", 1)[1])
         self.assertIn('rel="alternate" type="text/markdown" href="' + path + 'demo.md"', demo)
         self.assertIn("<script data-native-handoff>", demo)
+        reader = (dest / "demo.md").read_text()
+        table = [
+            "| Tasks | I · 1 | I · 2 | I · 3 | A | B |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "| 1–4 | Pass | Fail | Fail | Fail | Pass |",
+            "| 5 | Pass | Pass | Fail | Pass | Pass |",
+            "| 6–9 | Pass | Pass | Pass | Pass | Fail |",
+            "| 10–15 | Pass | Pass | Pass | Pass | Pass |",
+        ]
+        self.assertEqual([line for line in reader.splitlines() if line.startswith("|")], table)
+        self.assertIn("\n\n" + "\n".join(table) + "\n\n", reader)
+        self.assertIn("Both stop under the official rule.", reader)
+        self.assertIn("finish A", reader)
+        self.assertEqual(reader.count("0.257 to 0.898"), 1)
+        self.assertIn("probability 80%", reader)
+        self.assertIn("](https://doi.org/" + doi + ")", reader)
         for feed in ["atom.xml", "feed.xml"]:
             self.assertIn(ORIGIN + path, (self.dist / "research" / feed).read_text())
         dataset = json.loads((dest / "dataset.jsonld").read_bytes())
