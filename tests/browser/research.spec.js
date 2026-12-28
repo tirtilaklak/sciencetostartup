@@ -79,6 +79,22 @@ for (const [name, start, disclosureSelector, destination, redirectedDestination 
   });
 }
 
+test('the SRE exercise supports a decision and links back to the study', async ({ page }) => {
+  const paper = 'https://sciencetostartup.com/research/sre-incident-diagnosis/';
+  await page.goto('/research/sre-incident-diagnosis/demo/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Is it safe to resume?');
+  await expect(page.getByRole('link', { name: 'Read the paper' })).toHaveAttribute('href', paper);
+  await expect(page.getByRole('link', { name: 'Research library' })).toHaveAttribute('href', 'https://sciencetostartup.com/research/');
+  await expect(page.getByText(/same order IDs/)).toBeVisible();
+  await expect(page.getByText(/cannot isolate a price effect/)).toBeVisible();
+  await expect(page.locator('a[href="https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new"]')).toBeVisible();
+  await page.locator('[data-pick="60"]').click();
+  await page.getByRole('button', { name: 'Save prediction' }).click();
+  await page.locator('[data-move="hold"]').click();
+  await page.locator('#next').click();
+  await expect(page.locator('[data-case="1"]')).toHaveAttribute('aria-current', 'step');
+});
+
 test.describe('research without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
@@ -86,23 +102,22 @@ test.describe('research without JavaScript', () => {
     await page.setViewportSize({ width: 320, height: 720 });
     await page.goto('/research/');
     const incident = page.locator('#sre-incident-diagnosis');
-    const incidentSummary = incident.locator('summary');
-    await expect(incidentSummary).toHaveText('SRE and Incident Diagnosis');
-    await expect(incidentSummary).toBeInViewport();
-    await expect(incident).toHaveAttribute('open', '');
     const incidentURL = 'https://sciencetostartup.com/research/sre-incident-diagnosis/';
-    await expect(incident.locator('h3 a')).toHaveAttribute('href', incidentURL);
+    await expect(incident.locator('summary')).toHaveText('SRE and Incident Diagnosis');
+    await expect(incident.locator('summary')).toBeInViewport();
+    await expect(incident).toHaveAttribute('open', '');
+    await expect(incident.getByRole('link', { name: 'What a Mitigation Pass Tells Us About Diagnosis' })).toHaveAttribute('href', incidentURL);
     await expect(incident.getByRole('link', { name: 'Interactive exercise' })).toHaveAttribute('href', incidentURL + 'demo/');
-    await expect(incident.locator('tfoot')).toContainText('312');
-    await expect(incident.locator('tfoot')).toContainText('63');
-    await incidentSummary.press('Enter');
-    await expect(incident.locator('article')).toBeHidden();
-
+    await expect(incident.getByRole('link', { name: 'Research paper (PDF)' })).toHaveAttribute('href', incidentURL + 'paper.pdf');
+    await expect(incident.getByRole('link', { name: 'Companion essay' })).toHaveAttribute('href', 'https://musaeminozdem.com/writing/the-next-twenty-customers');
+    await expect(incident.getByRole('link', { name: 'Software v0.3.0' })).toHaveAttribute('href', 'https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0');
+    await expect(incident.locator('.study-date')).toContainText('Version 1.1');
+    await expect(incident.getByRole('link', { name: 'Zenodo record' })).toHaveAttribute('href', 'https://doi.org/10.5281/zenodo.25703136');
+    await incident.locator('summary').press('Enter');
     const study = page.locator('#long-horizon-coding');
     const studySummary = study.locator('summary');
     await expect(studySummary).toHaveText('Long Horizon Coding');
     await expect(studySummary).toBeInViewport();
-    await expect(study.locator('article')).toBeHidden();
     await studySummary.press('Enter');
     await expect(study).toHaveAttribute('open', '');
     const paper = 'https://sciencetostartup.com/research/when-the-pass-count-holds/';

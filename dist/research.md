@@ -10,25 +10,28 @@ last-updated: "2026-12-27"
 
 ## SRE and Incident Diagnosis
 
-Working paper · 27 Dec 2026 · Musa Emin Ozdem
+Working paper · 27 Dec 2026 · Version 1.1 · Musa Emin Ozdem
 
 ### [What a Mitigation Pass Tells Us About Diagnosis](https://sciencetostartup.com/research/sre-incident-diagnosis/)
 
 An agent passes the mitigation check after its initial diagnosis fails. Is it safe to resume the rollout?
 
-Two hotel image faults account for 39 of 63 attempts that passed both checks. At least 64 of the 72 attempts that passed mitigation alone occurred on the other 11 faults.
+Two hotel faults account for 39 of 63 attempts that passed both checks. Among passing mitigations on the other eleven faults, the share with a failed diagnosis is lower in two later comparisons. The reason remains open.
 
 #### Read the study
 
 - [Abstract](https://sciencetostartup.com/research/sre-incident-diagnosis/)
 - [Research paper (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)
-- [Paper in Markdown](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.md)
+- [Companion essay](https://musaeminozdem.com/writing/the-next-twenty-customers)
+- [Zenodo record](https://doi.org/10.5281/zenodo.25703136)
+- [Summary in Markdown](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.md)
 - [BibTeX](https://sciencetostartup.com/research/sre-incident-diagnosis/citation.bib)
 
 #### Check the results
 
 - [Interactive exercise](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
 - [Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)
+- [Software v0.3.0](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0)
 - [GitHub repository](https://github.com/tirtilaklak/sre-incident-diagnosis)
 - [Dataset metadata](https://sciencetostartup.com/research/sre-incident-diagnosis/dataset.jsonld)
 

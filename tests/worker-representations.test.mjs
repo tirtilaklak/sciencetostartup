@@ -19,7 +19,8 @@ const files = new Map([
   ['/records.csv', ['text/csv', 'name\nCompany']],
 ]);
 const study = '/research/when-the-pass-count-holds/';
-const pages = ['/research/', study, study + 'demo/', study + 'data/'];
+const incident = '/research/sre-incident-diagnosis/';
+const pages = ['/research/', study, study + 'demo/', study + 'data/', incident, incident + 'demo/'];
 const reader = page => page.slice(0, -1) + '.md';
 for (const page of pages) {
   files.set(page, ['text/html', '<h1>' + page + '</h1>']);
@@ -125,13 +126,13 @@ test('published research aliases redirect once, preserve queries and stay on the
   for (const [alias, page] of aliases) {
     for (const method of ['GET', 'HEAD']) {
       const result = await get(alias + query, 'text/markdown', {}, method);
-      assert.equal(result.status, 301, alias);
+      assert.equal(result.status, page.startsWith(incident) ? 308 : 301, alias);
       assert.equal(result.headers.get('Location'), 'https://guide.example' + page + query);
       assert.equal(await result.text(), '');
       assert.equal((await get(page + query, 'text/markdown', {}, method)).status, 200);
     }
   }
-  for (const other of ['/research/another-study', study + 'data/1.1.0', study + 'dataset', study + 'missing/index.html']) {
+  for (const other of ['/research/another-study', study + 'data/1.1.0', study + 'dataset', study + 'missing/index.html', incident + 'data']) {
     assert.equal((await get(other, 'text/html')).status, 404, other);
   }
   assert.equal((await get(study + 'data', 'text/html', {}, 'POST')).status, 405);
@@ -183,8 +184,14 @@ test('release downloads retain MIME, attachment names, bytes and conditional beh
     ['data/results/witnesses.csv', 'text/csv', 'attachment'],
     ['data/runs.csv', 'text/csv', 'attachment'],
   ];
-  for (const [name, type, mode] of filesToCheck) {
-    const path = study + name;
+  const incidentFiles = [
+    ['paper.pdf', 'application/pdf', 'inline; filename="What-a-Mitigation-Pass-Tells-Us-About-Diagnosis.pdf"', incident],
+    ['paper.md', 'text/markdown', null, incident],
+    ['citation.bib', 'application/x-bibtex', 'attachment', incident],
+    ['dataset.jsonld', 'application/ld+json', null, incident],
+  ];
+  for (const [name, type, mode, root = study] of [...filesToCheck, ...incidentFiles]) {
+    const path = root + name;
     const payload = Uint8Array.of(0, 10, 13, 127, 128, 255);
     files.set(path, ['application/octet-stream', payload]);
     const disposition = mode === 'attachment' ? 'attachment; filename="' + name.split('/').pop() + '"' : mode || null;

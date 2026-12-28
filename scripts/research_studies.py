@@ -37,22 +37,6 @@ def records():
     return validate(json.loads((ROOT / 'topics.json').read_bytes()))
 
 
-def linked_records():
-    """Index separately hosted studies without creating duplicate pages or downloads."""
-    rows = json.loads((ROOT / 'linked.json').read_bytes())
-    for row in rows:
-        article = row['article']
-        if article['url'] != ORIGIN + path(row) or article['@type'] != 'ScholarlyArticle':
-            raise ValueError('Linked study and publication URL disagree')
-        row.update(date=article['datePublished'], author=article['author'], title=article['name'])
-    return validate(rows)
-
-
-def index_rows(context):
-    rows = validate([*context.get('linked_studies', ()), *context.get('studies', ())])
-    return sorted(rows, key=lambda r: r['date'], reverse=True)
-
-
 def validate(rows):
     for field in ('id', 'slug', 'title_id'):
         values = [r[field] for r in rows]
@@ -62,13 +46,12 @@ def validate(rows):
         raise ValueError('A heading ID duplicates a topic ID')
     for r in rows:
         date.fromisoformat(r['date'])
-        urls = [r['repository'], r['replication']]
-        if 'links' in r:
-            urls.extend(url for _, group in r['links'] for _, url in group)
-        else:
-            urls.append(r['essay'])
-        if not all(url.startswith('https://') for url in urls):
-            raise ValueError('Expected public study URLs')
+        fields = ['repository', 'replication', 'essay']
+        if 'external_dataset' in r:
+            fields.append('external_dataset')
+        for field in fields:
+            if not r[field].startswith('https://'):
+                raise ValueError(f'Expected public study URL for {field}')
     return rows
 
 
@@ -77,9 +60,16 @@ def path(r):
 
 
 def links(r):
-    if 'links' in r:
-        return r['links']
     url, repo = ORIGIN + path(r), r['repository']
+    if 'external_dataset' in r:
+        return [
+            ('Read the study', [('Abstract', url), ('Research paper (PDF)', url + 'paper.pdf'),
+                                ('Companion essay', r['essay']), ('Zenodo record', 'https://doi.org/' + r['doi']),
+                                ('Summary in Markdown', url + 'paper.md'), ('BibTeX', url + 'citation.bib')]),
+            ('Check the results', [('Interactive exercise', url + 'demo/'), ('Dataset', r['external_dataset']),
+                                   ('Software ' + r['software']['version'], repo + '/tree/' + r['software']['commit']),
+                                   ('GitHub repository', repo), ('Dataset metadata', url + 'dataset.jsonld')]),
+        ]
     return [
         ('Read the study', [('Abstract', url), ('Research paper (PDF)', url + 'paper.pdf'),
                             ('Companion essay', r['essay']), ('Zenodo record', 'https://doi.org/' + r['doi'])]),
@@ -90,6 +80,27 @@ def links(r):
 
 def markup(r):
     url = ORIGIN + path(r)
+    if 'external_dataset' in r:
+        source = ROOT / r['slug']
+        page = (source / 'index.html').read_text()
+        article = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)[1])
+        dataset = json.loads((source / 'dataset.jsonld').read_bytes())
+        if (article['name'] != r['title'] or article['url'] != url or article['datePublished'] != r['date']
+                or dataset['url'] != r['external_dataset'] or article['author']['name'] != r['author']['name']
+                or dataset.get('citation') != article.get('sameAs')
+                or article.get('version') != r['version'] or article.get('creativeWorkStatus') != 'Published'
+                or article.get('identifier') != r['doi'] or article.get('sameAs') != 'https://doi.org/' + r['doi']
+                or article.get('publisher', {}).get('name') != r['publisher']):
+            raise ValueError('Study index disagrees with the published article or dataset')
+        release = r['software']
+        current = [m for m in article['mentions'] if m['@type'] == 'SoftwareSourceCode'
+                   and m.get('identifier') == release['commit']]
+        if (not re.fullmatch('[a-f0-9]{40}', release['commit']) or len(current) != 1
+                or current[0]['version'] != release['version']
+                or current[0]['url'] != r['repository'] + '/tree/' + release['commit']):
+            raise ValueError('Study index disagrees with the current software release')
+        article['subjectOf'] = {k: v for k, v in dataset.items() if k != '@context'}
+        return article, dataset
     dataset = {'@context': 'https://schema.org', **r['dataset'], '@id': url + 'data/#dataset',
                'url': url + 'data/', 'identifier': url + 'data/', 'creator': r['author'],
                'citation': url, 'datePublished': r['date']}
@@ -105,6 +116,11 @@ def markup(r):
     return article, dataset
 
 
+def paper_version(row):
+    """Display the publication version separately from the software and data versions."""
+    return f" · Version {row['version']}" if 'version' in row else ''
+
+
 def topic(r, expanded):
     groups = ''.join('<div><h4>' + escape(title) + '</h4>' +
                      ''.join(f'<a href="{escape(url)}">{escape(label)}</a>' for label, url in items) + '</div>'
@@ -113,7 +129,7 @@ def topic(r, expanded):
     return f'''<details class="study-topic" id="{r['id']}"{' open' if expanded else ''}>
 <summary><h2>{escape(r['topic'])}</h2></summary>
 <article class="study-lead" aria-labelledby="{r['title_id']}">
-<div><p class="study-date">Working paper · <time datetime="{r['date']}">{format_date(r['date'])}</time> · {escape(r['author']['name'])}</p>
+<div><p class="study-date">Working paper · <time datetime="{r['date']}">{format_date(r['date'])}</time>{escape(paper_version(r))} · {escape(r['author']['name'])}</p>
 <h3 id="{r['title_id']}"><a href="{ORIGIN + path(r)}">{escape(r['title'])}</a></h3>
 <p class="study-question">{escape(r['question'])}</p>
 <p class="study-finding">{escape(r['finding'])}</p>
@@ -128,9 +144,10 @@ def topics(rows):
 
 
 def search_entry(r):
+    keywords = r['keywords'] if 'external_dataset' in r else r['dataset']['keywords']
     return dict(title=r['title'], summary=r['finding'], url=path(r), kind='research',
-                aliases=[r['topic'], r['author']['name']], identifiers=[r['doi']],
-                keywords=r['dataset']['keywords'] + [r['topic'], r['author']['name']])
+                aliases=[r['topic'], r['author']['name']], identifiers=[r.get('doi', r['slug'])],
+                keywords=keywords + [r['topic'], r['author']['name']])
 
 
 def guide(rows):
@@ -140,7 +157,7 @@ def guide(rows):
                   for heading, group in links(r)]
         stamp = date.fromisoformat(r['date']).strftime('%d %B %Y')
         sections.append('\n\n'.join(['## ' + r['topic'], '### ' + r['title'],
-                                      f"Working paper by {r['author']['name']} · {stamp}",
+                                      f"Working paper by {r['author']['name']} · {stamp}{paper_version(r)}",
                                       r['question'], r['finding'], *groups,
                                       f"[Report a replication]({r['replication']}). Omit private logs. [Read the discussion]({r['repository']}/issues)."]))
     return '\n\n'.join(sections)
@@ -168,7 +185,7 @@ def feed_items(rows, channel, atom):
         ET.SubElement(item, 'dc:creator').text = who['name']
         ET.SubElement(item, 'pubDate').text = format_datetime(datetime.fromisoformat(r['date']).replace(tzinfo=timezone.utc), usegmt=True)
         ET.SubElement(item, 'category').text = category
-        ET.SubElement(item, 'description').text = f"Working paper by {who['name']}. {r['finding']}"
+        ET.SubElement(item, 'description').text = f"Working paper by {who['name']}{paper_version(r)}. {r['finding']}"
         entry = ET.SubElement(atom, ATOM + 'entry')
         ET.SubElement(entry, ATOM + 'title').text = r['title']
         ET.SubElement(entry, ATOM + 'id').text = url
@@ -177,14 +194,15 @@ def feed_items(rows, channel, atom):
         ET.SubElement(author, ATOM + 'uri').text = who['sameAs']
         ET.SubElement(entry, ATOM + 'published').text = timestamp
         ET.SubElement(entry, ATOM + 'updated').text = timestamp
-        for suffix, media, title in [('', 'text/html', None), ('paper.pdf', 'application/pdf', None),
-                                     ('demo/', 'text/html', 'Interactive demo'), ('data/', 'text/html', 'Dataset')]:
+        for target, media, title in [(url, 'text/html', None), (url + 'paper.pdf', 'application/pdf', None),
+                                     (url + 'demo/', 'text/html', 'Interactive demo'),
+                                     (r.get('external_dataset', url + 'data/'), 'text/html', 'Dataset')]:
             attrs = {'rel': 'related' if title else 'alternate', 'type': media}
             if title:
                 attrs['title'] = title
-            ET.SubElement(entry, ATOM + 'link', {**attrs, 'href': url + suffix})
+            ET.SubElement(entry, ATOM + 'link', {**attrs, 'href': target})
         ET.SubElement(entry, ATOM + 'category', {'term': category.lower()})
-        ET.SubElement(entry, ATOM + 'summary').text = 'Working paper. ' + r['finding']
+        ET.SubElement(entry, ATOM + 'summary').text = 'Working paper' + paper_version(r) + '. ' + r['finding']
 
 
 def review_rules(results):
@@ -234,6 +252,19 @@ def render_study(destination, r):
             raise ValueError(f'Changed release file {name}')
         (dest / name).parent.mkdir(parents=True, exist_ok=True)
         (dest / name).write_bytes(data)
+    if 'external_dataset' in r:
+        # Keep the released exercise script and its content security policy intact.
+        demo = dest / 'demo/index.html'
+        page = demo.read_text()
+        url = ORIGIN + path(r)
+        head = (f'<link rel="canonical" href="{url}demo/">\n'
+                '<meta name="description" content="Practice three on-call decisions. Predict the next load and decide whether to resume the rollout.">\n'
+                '<style>footer a{color:var(--teal);text-underline-offset:.2em}footer a:focus-visible{outline:3px solid #bf550e;outline-offset:4px}</style>\n')
+        back = (f'<a href="{url}">Read the paper</a> · <a href="{ORIGIN}/research/">Research library</a>')
+        if page.count('</head>') != 1 or page.count('<footer>') != 1:
+            raise ValueError('Expected a single exercise head and footer')
+        demo.write_text(page.replace('</head>', head + '</head>').replace('<footer>', '<footer>\n  <p>' + back + '</p>'))
+        return
     results = {}
     with ZipFile(dest / ARCHIVE) as archive:
         for name in ['inputs.json', 'checksums.sha256', *('results/' + f for f in TABLES)]:
@@ -274,4 +305,4 @@ def render_study(destination, r):
 
 def sitemap(rows):
     return [dict(path=path(row) + suffix, lastmod=row['date'])
-            for row in rows for suffix in ('', 'data/', 'demo/')]
+            for row in rows for suffix in (('', 'demo/') if 'external_dataset' in row else ('', 'data/', 'demo/'))]

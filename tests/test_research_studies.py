@@ -26,7 +26,7 @@ def edited_hub(context, editions, before, after):
 
 
 def make_fixtures(context, editions):
-    source = studies.records()[0]
+    source = next(row for row in studies.records() if row['id'] == 'long-horizon-coding')
     fake = copy.deepcopy(source)
     fake.update(id='fixture-topic', title_id='fixture-heading', slug='fixture-paper', title='Fixture only', topic='An independent fixture')
     rows = [source, fake]
@@ -69,24 +69,19 @@ class ResearchStudies(unittest.TestCase):
                 stack.enter_context(patch.object(rp, name, return_value=''))
             self.assertEqual(len(make_fixtures(context, ())), 4)
 
-    def test_separately_served_studies_stay_on_the_index(self):
-        local = studies.records()
-        linked = studies.linked_records()
-        rows = studies.index_rows({'studies': local, 'linked_studies': linked})
-        self.assertEqual(len(rows), len(local) + len(linked))
-        self.assertEqual([r['date'] for r in rows], sorted((r['date'] for r in rows), reverse=True))
-        self.assertIn('sre-incident-diagnosis', {r['id'] for r in linked})
-        self.assertFalse({r['slug'] for r in local} & {r['slug'] for r in linked})
-        for row in linked:
-            self.assertEqual(row['article']['url'], studies.ORIGIN + studies.path(row))
-            self.assertIn(row['article']['url'], studies.topic(row, False))
-        with self.assertRaises(ValueError):
-            studies.index_rows({'studies': local, 'linked_studies': linked + local})
-
     def test_repeated_key_rejected(self):
         rows = studies.records()
         with self.assertRaises(ValueError):
             studies.topics(rows + rows)
+
+    def test_stale_sre_card_rejected(self):
+        row = next(row for row in studies.records() if row["id"] == "sre-incident-diagnosis")
+        with self.assertRaisesRegex(ValueError, "Study index"):
+            studies.markup({**row, "doi": "10.5281/zenodo.0"})
+        with self.assertRaisesRegex(ValueError, "Study index"):
+            studies.markup({**row, "version": "0.1"})
+        with self.assertRaisesRegex(ValueError, "current software release"):
+            studies.markup({**row, "software": {**row["software"], "commit": "0"*40}})
 
     def test_metadata_and_search(self):
         for row in studies.records():
@@ -99,7 +94,7 @@ class ResearchStudies(unittest.TestCase):
 
     def test_public_controls_and_rule_counts(self):
         with tempfile.TemporaryDirectory() as tmp:
-            row = studies.records()[0]
+            row = next(row for row in studies.records() if row['id'] == 'long-horizon-coding')
             studies.render_study(Path(tmp), row)
             root = Path(tmp) / studies.path(row).strip('/')
             with ZipFile(root / studies.ARCHIVE) as z:

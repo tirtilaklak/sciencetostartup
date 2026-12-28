@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "SREGym mitigation bounds",
+  "url": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds",
+  "creator": {
+    "@type": "Person",
+    "name": "Musa Emin Ozdem",
+    "url": "https://musaeminozdem.com",
+    "sameAs": [
+      "https://orcid.org/0009-0002-9130-9101"
+    ]
+  },
+  "description": "Feasible integer allocations for mitigation-only outcomes on the 13 New faults in SREGym v4.",
+  "version": "b4819aaa4f265fe7adae1ce151dd5370d1620639",
+  "isBasedOn": "https://arxiv.org/abs/2605.07161v4",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/b4819aaa4f265fe7adae1ce151dd5370d1620639/all_pairs.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/b4819aaa4f265fe7adae1ce151dd5370d1620639/image_split.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/b4819aaa4f265fe7adae1ce151dd5370d1620639/sensitivity.csv"
+    }
+  ],
+  "citation": "https://doi.org/10.5281/zenodo.25703136"
+}
