@@ -61,6 +61,7 @@ Two hotel image faults account for 39 of 63 attempts that passed both checks. At
 
 - [Interactive exercise](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
 - [Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)
+- [Software v0.3.0](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0)
 - [GitHub repository](https://github.com/tirtilaklak/sre-incident-diagnosis)
 - [Dataset metadata](https://sciencetostartup.com/research/sre-incident-diagnosis/dataset.jsonld)
 

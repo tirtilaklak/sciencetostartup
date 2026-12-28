@@ -80,6 +80,8 @@ class ResearchStudies(unittest.TestCase):
             studies.markup({**row, "doi": "10.5281/zenodo.0"})
         with self.assertRaisesRegex(ValueError, "Study index"):
             studies.markup({**row, "version": "0.1"})
+        with self.assertRaisesRegex(ValueError, "current software release"):
+            studies.markup({**row, "software": {**row["software"], "commit": "0"*40}})
 
     def test_metadata_and_search(self):
         for row in studies.records():

@@ -110,6 +110,7 @@ test.describe('research without JavaScript', () => {
     await expect(incident.getByRole('link', { name: 'Interactive exercise' })).toHaveAttribute('href', incidentURL + 'demo/');
     await expect(incident.getByRole('link', { name: 'Research paper (PDF)' })).toHaveAttribute('href', incidentURL + 'paper.pdf');
     await expect(incident.getByRole('link', { name: 'Companion essay' })).toHaveAttribute('href', 'https://musaeminozdem.com/writing/the-next-twenty-customers');
+    await expect(incident.getByRole('link', { name: 'Software v0.3.0' })).toHaveAttribute('href', 'https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0');
     await expect(incident.getByRole('link', { name: 'Zenodo record' })).toHaveAttribute('href', 'https://doi.org/10.5281/zenodo.25697234');
     await incident.locator('summary').press('Enter');
     const study = page.locator('#long-horizon-coding');

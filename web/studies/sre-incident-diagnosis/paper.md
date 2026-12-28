@@ -4,7 +4,7 @@ Musa Emin Ozdem · Sharp bounds from the published SREGym results · 27 December
 
 https://orcid.org/0009-0002-9130-9101
 
-Working paper. This summary covers a secondary analysis of published results. See page 10 for AI use. Published on [Zenodo](https://doi.org/10.5281/zenodo.25697234), version 1.0. This working paper has not been peer reviewed. [Full paper](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf) · [Source and label sensitivity check](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/manuscript)
+Working paper. This summary covers a secondary analysis of published results. See page 10 for AI use. Published on [Zenodo](https://doi.org/10.5281/zenodo.25697234), version 1.0. This working paper has not been peer reviewed. [Full paper](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf) · [Source and label sensitivity check](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/manuscript)
 
 ### Abstract
 
@@ -12,7 +12,7 @@ SREGym evaluates how well site reliability engineering agents diagnose and mitig
 
 ### Where the 63 joint passes came from
 
-Figure 1. Each bar shows the fraction of attempts passing both diagnosis and mitigation. The denominators include four agent and model combinations, two noise settings and three repetitions per problem. Source [1], Table 4 and Figures 7–8.
+Figure 1. Both checks passed on 39/48 attempts for the two hotel image faults and 24/264 attempts for the other eleven faults. The denominators include four agent and model combinations, two noise settings and three repetitions per problem. Source [1], Table 4 and Figures 7–8.
 
 ### Which question should an incident lead ask?
 
@@ -115,7 +115,9 @@ A separate public submission provides a check on timing [4]. Its 85 problems, ag
 
 Two of the five mitigation-only trajectories contain attempted workload changes before the first visible diagnosis submission. Both are repetitions of the same retry-storm problem. Two others launch temporary diagnostic pods. Attempts in a tool log cannot establish successful changes. The five mitigation submissions supply no substantive second account. These traces cannot explain the original 370 cases.
 
-A useful benchmark record would retain the first report, time of first mutation, optional revised account, verified state and a prediction before increasing exposure. The prediction matters because restored service may depend on limited demand. In the Google Home incident, reports subsided after quota increases and later returned as rollout expanded [5].
+[Inspect the timing evidence](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/later/). To [test the companion prototype](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/benchmark/), keep the first report and the complete action history. Record the first and last mutations, the optional revised account, the verified state and a forecast before increasing exposure. The last mutation must precede the revised account, if provided, and the forecast. If the action history is incomplete, mark it unverified and withhold both the revised-account and forecast scores.
+
+The prediction matters because restored service may depend on limited demand. In the Google Home incident, reports subsided after quota increases and later returned as rollout expanded [5].
 
 ### Limits and reproducibility
 
@@ -135,10 +137,10 @@ AI disclosure. ChatGPT and Claude reviewed the initial proposal. Codex and paral
 
 [5 Google. The Site Reliability Workbook, Incident Response.](https://sre.google/workbook/incident-response/)
 
-[Replication files and tests   /   Musa Emin Ozdem](https://github.com/tirtilaklak/sre-incident-diagnosis)
+[Replication files and tests for software v0.3.0](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0)
 
 ### Version and replication
 
-ScienceToStartup published this working paper by Musa Emin Ozdem. [Zenodo archives version 1.0](https://doi.org/10.5281/zenodo.25697234). Page 10 cites 27db2a0 for the original bounds. The sensitivity program first appeared in c838fc8. The paper remains at version 1.0. [Check the software history](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/main/VERSIONS.md).
+ScienceToStartup published this working paper by Musa Emin Ozdem. [Zenodo archives version 1.0](https://doi.org/10.5281/zenodo.25697234). Page 10 cites [27db2a0 for the original bounds](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a). The sensitivity program first appeared in c838fc8. The paper remains at version 1.0. The current tools are [software v0.3.0 (06e3b0d)](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0). [Check the software history](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/VERSIONS.md).
 
 Can you distinguish the two causes before the replay? [Send a counterexample](https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new) with the field, when it becomes available and how it changes your decision. Use synthetic or redacted evidence.

@@ -67,6 +67,7 @@ def links(r):
                                 ('Companion essay', r['essay']), ('Zenodo record', 'https://doi.org/' + r['doi']),
                                 ('Summary in Markdown', url + 'paper.md'), ('BibTeX', url + 'citation.bib')]),
             ('Check the results', [('Interactive exercise', url + 'demo/'), ('Dataset', r['external_dataset']),
+                                   ('Software ' + r['software']['version'], repo + '/tree/' + r['software']['commit']),
                                    ('GitHub repository', repo), ('Dataset metadata', url + 'dataset.jsonld')]),
         ]
     return [
@@ -90,6 +91,13 @@ def markup(r):
                 or article.get('identifier') != r['doi'] or article.get('sameAs') != 'https://doi.org/' + r['doi']
                 or article.get('publisher', {}).get('name') != r['publisher']):
             raise ValueError('Study index disagrees with the published article or dataset')
+        release = r['software']
+        current = [m for m in article['mentions'] if m['@type'] == 'SoftwareSourceCode'
+                   and m.get('identifier') == release['commit']]
+        if (not re.fullmatch('[a-f0-9]{40}', release['commit']) or len(current) != 1
+                or current[0]['version'] != release['version']
+                or current[0]['url'] != r['repository'] + '/tree/' + release['commit']):
+            raise ValueError('Study index disagrees with the current software release')
         article['subjectOf'] = {k: v for k, v in dataset.items() if k != '@context'}
         return article, dataset
     dataset = {'@context': 'https://schema.org', **r['dataset'], '@id': url + 'data/#dataset',

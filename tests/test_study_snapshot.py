@@ -170,6 +170,38 @@ class StudySnapshotTests(unittest.TestCase):
         for key in ("name", "author", "identifier", "sameAs", "version", "creativeWorkStatus", "abstract", "publisher"):
             self.assertEqual(item[key], article[key], key)
 
+    def test_sre_software_history_is_separate_from_current_tools(self):
+        root = self.dist / SRE.lstrip("/")
+        repo = "https://github.com/tirtilaklak/sre-incident-diagnosis"
+        current = "06e3b0d9ce57fed551535dd7cdca1867de5f24d0"
+        original = "27db2a068aac2396a0875d8192720ce07300222a"
+        release, historic = (repo + "/tree/" + sha for sha in (current, original))
+        self.assertIn(release, Links(self.dist, "/research/", "sre-incident-diagnosis").hrefs)
+        for guide in ("agents.md", "llms.txt", "research/llms.txt", "research.md"):
+            self.assertIn("[Software v0.3.0](" + release + ")", (self.dist / guide).read_text())
+        page = (root / "index.html").read_text()
+        summary = (root / "paper.md").read_text()
+        twin = (self.dist / "research/sre-incident-diagnosis.md").read_text()
+        for text in (page, summary, twin):
+            self.assertIn(historic, text)
+            self.assertNotIn(historic + "/", text)
+            self.assertIn(release + "/benchmark/", text)
+            self.assertIn(release + "/later/", text)
+            self.assertIn(repo + "/blob/" + current + "/VERSIONS.md", text)
+            self.assertNotIn(repo + "/tree/main/", text)
+        self.assertIn("39/48", summary)
+        self.assertIn("24/264", summary)
+        self.assertIn("first and last mutations", summary)
+        self.assertIn("mark it unverified", summary)
+        for html in (page, (self.dist / "research/index.html").read_text()):
+            data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])
+            if "hasPart" in data:
+                data, = [r for r in data["hasPart"] if r["url"] == ORIGIN + SRE]
+            self.assertEqual((data["identifier"], data["version"]), (SRE_DOI, "1.0"))
+            self.assertCountEqual([(r["version"], r["identifier"], r["url"]) for r in data["mentions"]
+                                   if r["@type"] == "SoftwareSourceCode"],
+                                  [("v0.3.0", current, release), ("v0.1.0", original, historic)])
+
     def test_sre_sitemaps_and_replay_context(self):
         declared = (self.dist / "robots.txt").read_text()
         for name in ("sitemap.xml", "sitemap-studies.xml"):
@@ -189,9 +221,9 @@ class StudySnapshotTests(unittest.TestCase):
         root = self.dist / SRE.lstrip("/")
         for name, digest in {
             # The build adds shared navigation and a link to the Markdown version.
-            "index.html": "ea54df339fbdaad524bd663423dc15e0a0929c2b1654e52af0fb385cb01400eb",
+            "index.html": "887b35ccbf111504fbdb10936e38a721ef138c1eafd891c4e97467e19c1cca0b",
             "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
-            "paper.md": "94a9670cd78a7273e4d4f482062f9b9df436b9d4aefaab52541f2901fac2c441",
+            "paper.md": "eef2473d73196bbddbb7ca67231c29b4c83aa2ec37e9fc3a44f03e320cc0148f",
             "citation.bib": "b310f1b1d0f619ef8f6042aea5e02e2fc69b32f124b5819f74743db7eec629c8",
             "dataset.jsonld": "a4ce32a51510826488bd913bc3ea2ca58bbb7d5d11e13900bcd54e8f4510b82e",
         }.items():

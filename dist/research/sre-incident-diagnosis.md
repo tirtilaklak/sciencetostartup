@@ -14,7 +14,7 @@ SRE and incident diagnosis
 
 [Musa Emin Ozdem](https://musaeminozdem.com/) · [ORCID](https://orcid.org/0009-0002-9130-9101) · 27 December 2026 · Working paper
 
-[Read the paper (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)[Reproduce it](https://github.com/tirtilaklak/sre-incident-diagnosis)[Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)[Try the rollout decision](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
+[Read the paper (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)[Reproduce with v0.3.0](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0)[Dataset](https://huggingface.co/datasets/muse26/sregym-mitigation-bounds)[Try the rollout decision](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/)
 
  [Zenodo · 10.5281/zenodo.25697234](https://doi.org/10.5281/zenodo.25697234) · Version 1.0 · This working paper has not been peer reviewed. Page 10 describes the use of AI.
 
@@ -30,31 +30,31 @@ Two image faults**39 of 48**
 
 Other eleven faults**24 of 264**
 
-Fraction of attempts passing both checks. Each problem had three attempts in eight configurations. [Original figures](https://arxiv.org/pdf/2605.07161v4#page=24) · [All 78 pairs](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a/bounds/results/all_pairs.csv)
+Fraction of attempts passing both checks. Each problem had three attempts in eight configurations. [Original figures](https://arxiv.org/pdf/2605.07161v4#page=24) · [All 78 pairs](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/bounds/results/all_pairs.csv)
 
 **Why at most eight other passes fit on the pair**
 
 There are nine places left after 39 joint passes in 48 attempts. Two of those places belong to clean Stratus with Kimi. That configuration has just one mitigation-only outcome on the entire group. So at most eight of the group’s 72 mitigation-only outcomes can fit on the pair. At least 64 must have occurred on the other eleven problems.
 
-The pair was selected after inspecting the published results. [Read the proof and limitations.](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a/bounds/)
+The pair was selected after inspecting the published results. [Read the proof and limitations.](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/bounds/)
 
 ## How much would the grades have to change?
 
 Suppose a second reviewer could change the diagnosis grades while keeping the mitigation grades fixed. It would take at least 27 changes among the 135 passing mitigations to close the gap between the two groups. That tells us how much the comparison depends on the labels. It cannot tell us how many grades were wrong.
 
-[Check the calculation and read the source](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/manuscript)
+[Check the calculation and read the source](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/manuscript)
 
 ## Which files reproduce the result?
 
-Page 10 cites 27db2a0 for the original bounds. The sensitivity program first appeared in c838fc8. The paper remains at version 1.0.
+Page 10 cites [27db2a0 for the original bounds](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a). The sensitivity program first appeared in c838fc8. The paper remains at version 1.0. Use [software v0.3.0 (06e3b0d)](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0) to check the results today.
 
-[Software history and corrections](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/main/VERSIONS.md)
+[Software history and corrections](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/VERSIONS.md)
 
 ## Which came first?
 
 A [separate submission](https://github.com/SREGym/SREGym/issues/1298) records 255 attempts on 85 problems. Five passed mitigation after failing diagnosis. In two of those five the agent tried to change a workload before its first visible submission. Both concerned the same fault. The records do not establish whether either action succeeded.
 
-[Inspect the timing](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a/later/) · [Test the companion record](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/27db2a068aac2396a0875d8192720ce07300222a/benchmark/)
+[Inspect the timing](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/later/) · [Test the companion prototype](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/06e3b0d9ce57fed551535dd7cdca1867de5f24d0/benchmark/)
 
 ## Should the rollout continue?
 
@@ -68,4 +68,4 @@ Launch records show the same order IDs repeated under both explanations. The IDs
 
 Can you name one field available before the replay that would distinguish a one-time backlog from repeated client retries? Include when it becomes visible and how it would change your call. Please use synthetic examples.
 
-[Share a counterexample on GitHub](https://github.com/tirtilaklak/sre-incident-diagnosis/issues)
+[Share a counterexample on GitHub](https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new)
