@@ -74,6 +74,13 @@ class ResearchStudies(unittest.TestCase):
         with self.assertRaises(ValueError):
             studies.topics(rows + rows)
 
+    def test_stale_sre_card_rejected(self):
+        row = next(row for row in studies.records() if row["id"] == "sre-incident-diagnosis")
+        with self.assertRaisesRegex(ValueError, "Study index"):
+            studies.markup({**row, "doi": "10.5281/zenodo.0"})
+        with self.assertRaisesRegex(ValueError, "Study index"):
+            studies.markup({**row, "version": "0.1"})
+
     def test_metadata_and_search(self):
         for row in studies.records():
             article, data = studies.markup(row)

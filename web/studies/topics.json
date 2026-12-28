@@ -33,12 +33,15 @@
     "replication": "https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new",
     "downloads": {
       "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
-      "paper.md": "cbeeef8e811249d6e06863a62d452452c7f33ab49b12a0bdddc96651a60ab64f",
-      "citation.bib": "b02114982c2ed30d22fc830dfea77c011ba31e298d9d80cc19d4294860d96b2b",
-      "dataset.jsonld": "867f111c36e9dabd3775f157d0515e4acaf8e2ef9ae53e717b5136c6e9e14ab4",
-      "index.html": "20f3af17aa751f60ffa1605b2bd540694ea8e2ea7602377565a5ce312adfd3fa",
-      "demo/index.html": "af46d3c13c1fb57cd7dadf096641812aad3606709cb333c3ecc8670b2aaccd78"
-    }
+      "paper.md": "94a9670cd78a7273e4d4f482062f9b9df436b9d4aefaab52541f2901fac2c441",
+      "citation.bib": "b310f1b1d0f619ef8f6042aea5e02e2fc69b32f124b5819f74743db7eec629c8",
+      "dataset.jsonld": "a4ce32a51510826488bd913bc3ea2ca58bbb7d5d11e13900bcd54e8f4510b82e",
+      "index.html": "8e0b4a1bb3d74d097be7eeaa42b15c9550ac0a7c70770c93a508cd9d8f3e79c2",
+      "demo/index.html": "32bd07d09d17af84d620bfd19934fd74094dca6ea58a634df0c9ddf0a7c5a005"
+    },
+    "essay": "https://musaeminozdem.com/writing/the-next-twenty-customers",
+    "version": "1.0",
+    "publisher": "ScienceToStartup"
   },
   {
     "id": "long-horizon-coding",

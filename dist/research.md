@@ -22,6 +22,8 @@ Two hotel image faults account for 39 of 63 attempts that passed both checks. At
 
 - [Abstract](https://sciencetostartup.com/research/sre-incident-diagnosis/)
 - [Research paper (PDF)](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.pdf)
+- [Companion essay](https://musaeminozdem.com/writing/the-next-twenty-customers)
+- [Zenodo record](https://doi.org/10.5281/zenodo.25697234)
 - [Summary in Markdown](https://sciencetostartup.com/research/sre-incident-diagnosis/paper.md)
 - [BibTeX](https://sciencetostartup.com/research/sre-incident-diagnosis/citation.bib)
 

@@ -12,23 +12,23 @@
     ]
   },
   "description": "Feasible integer allocations for mitigation-only outcomes on the 13 New faults in SREGym v4.",
-  "version": "7d95d80503c71f28baa5c09faae8ce9145081f14",
+  "version": "b4819aaa4f265fe7adae1ce151dd5370d1620639",
   "isBasedOn": "https://arxiv.org/abs/2605.07161v4",
   "distribution": [
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/7d95d80503c71f28baa5c09faae8ce9145081f14/all_pairs.csv"
+      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/b4819aaa4f265fe7adae1ce151dd5370d1620639/all_pairs.csv"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/7d95d80503c71f28baa5c09faae8ce9145081f14/image_split.csv"
+      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/b4819aaa4f265fe7adae1ce151dd5370d1620639/image_split.csv"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/7d95d80503c71f28baa5c09faae8ce9145081f14/sensitivity.csv"
+      "contentUrl": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds/resolve/b4819aaa4f265fe7adae1ce151dd5370d1620639/sensitivity.csv"
     }
   ]
 }

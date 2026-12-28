@@ -93,7 +93,7 @@ Claude Code accounts for 14 of the 17 noisy joint passes on the eleven. Its corr
 
 ### What a passing check measured
 
-In the historical image check, the grader compares each target’s first container image to the injected reference [2]. It does not evaluate a customer transaction. The later version checks additional rollout and stability conditions [3]. One of the two problems has since been retired. The exact checkout used on every historical run is unknown.
+In the historical image check, the grader compares each target’s first container image to the injected reference [2]. It does not evaluate a customer transaction. The [4 October retirement](https://github.com/SREGym/SREGym/pull/999) and [18 October change to the image check](https://github.com/SREGym/SREGym/pull/1107) were separate. The later snapshot contains both [3]. The exact checkout used on every historical run is unknown.
 
 A diagnosis is a separate written submission. One expert scored the 100-report judge sample [1]. Agreement with that expert was 0.95 for the principal judge and 0.85 and 0.88 for two others. Those numbers do not identify subgroup error rates. The reported pass labels remain fixed throughout this analysis.
 
@@ -105,7 +105,7 @@ Let X be the number of mitigation-only attempts on the two images. Hold the miti
 
 ## A decision after recovery
 
-In a hypothetical checkout, background demand is 40 requests per second against a limit of 80. Twenty more orders can add 20 requests if a backlog has cleared or 60 if the client sends two retries per order. In a safe replay, count attempts by order identifier before deduplication. Hold if the forecast exceeds capacity or if one order creates more than one purchase. A real rollout also needs room for variation in demand.
+In a hypothetical checkout, background demand is 40 requests per second against a limit of 80. Twenty more orders can add 20 requests if a backlog has cleared or 60 if the client sends two retries per order. Launch records show the same order IDs repeated under both explanations. The IDs alone cannot distinguish queued work from new client retries. Check a reliable origin field, or isolate a fresh group and count attempts before deduplication. Hold if the forecast exceeds capacity or if one order creates more than one purchase. A real rollout also needs room for variation in demand.
 
 ## What to preserve on the next run
 
@@ -136,3 +136,9 @@ AI disclosure. ChatGPT and Claude reviewed the initial proposal. Codex and paral
 [5 Google. The Site Reliability Workbook, Incident Response.](https://sre.google/workbook/incident-response/)
 
 [Replication files and tests   /   Musa Emin Ozdem](https://github.com/tirtilaklak/sre-incident-diagnosis)
+
+### Version and replication
+
+ScienceToStartup published this working paper by Musa Emin Ozdem. [Zenodo archives version 1.0](https://doi.org/10.5281/zenodo.25697234). Page 10 cites 27db2a0 for the original bounds. The sensitivity program first appeared in c838fc8. The paper remains at version 1.0. [Check the software history](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/main/VERSIONS.md).
+
+Can you distinguish the two causes before the replay? [Send a counterexample](https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new) with the field, when it becomes available and how it changes your decision. Use synthetic or redacted evidence.

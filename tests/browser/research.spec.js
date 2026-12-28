@@ -85,6 +85,9 @@ test('the SRE exercise supports a decision and links back to the study', async (
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Is it safe to resume?');
   await expect(page.getByRole('link', { name: 'Read the paper' })).toHaveAttribute('href', paper);
   await expect(page.getByRole('link', { name: 'Research library' })).toHaveAttribute('href', 'https://sciencetostartup.com/research/');
+  await expect(page.getByText(/same order IDs/)).toBeVisible();
+  await expect(page.getByText(/cannot isolate a price effect/)).toBeVisible();
+  await expect(page.locator('a[href="https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new"]')).toBeVisible();
   await page.locator('[data-pick="60"]').click();
   await page.getByRole('button', { name: 'Save prediction' }).click();
   await page.locator('[data-move="hold"]').click();
@@ -106,6 +109,8 @@ test.describe('research without JavaScript', () => {
     await expect(incident.getByRole('link', { name: 'What a Mitigation Pass Tells Us About Diagnosis' })).toHaveAttribute('href', incidentURL);
     await expect(incident.getByRole('link', { name: 'Interactive exercise' })).toHaveAttribute('href', incidentURL + 'demo/');
     await expect(incident.getByRole('link', { name: 'Research paper (PDF)' })).toHaveAttribute('href', incidentURL + 'paper.pdf');
+    await expect(incident.getByRole('link', { name: 'Companion essay' })).toHaveAttribute('href', 'https://musaeminozdem.com/writing/the-next-twenty-customers');
+    await expect(incident.getByRole('link', { name: 'Zenodo record' })).toHaveAttribute('href', 'https://doi.org/10.5281/zenodo.25697234');
     await incident.locator('summary').press('Enter');
     const study = page.locator('#long-horizon-coding');
     const studySummary = study.locator('summary');

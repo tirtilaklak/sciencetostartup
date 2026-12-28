@@ -19,6 +19,7 @@ TOPIC = "Long Horizon Coding"
 DOI = "10.5281/zenodo.25675714"
 REPO = "https://github.com/tirtilaklak/long-horizon-coding"
 SRE = "/research/sre-incident-diagnosis/"
+SRE_ESSAY = "https://musaeminozdem.com/writing/the-next-twenty-customers"
 SRE_DOI = "10.5281/zenodo.25697234"
 SRE_TITLE = "What a Mitigation Pass Tells Us About Diagnosis"
 SRE_DATA = "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds"
@@ -101,7 +102,7 @@ class StudySnapshotTests(unittest.TestCase):
         hub = Links(self.dist, "/research/", "sre-incident-diagnosis")
         self.assertEqual(hub.topics, 1)
         self.assertEqual("".join(hub.label), "SRE and Incident Diagnosis")
-        for link in (url, url + "paper.pdf", url + "demo/", SRE_DATA):
+        for link in (url, url + "paper.pdf", url + "demo/", SRE_DATA, SRE_ESSAY, "https://doi.org/" + SRE_DOI):
             self.assertIn(link, hub.hrefs)
         landing = Links(self.dist, SRE)
         for link in (ORIGIN + "/research/", url + "paper.pdf", url + "demo/", SRE_DATA):
@@ -112,6 +113,8 @@ class StudySnapshotTests(unittest.TestCase):
             self.assertIn(SRE_TITLE, text, name)
             self.assertIn(url + "demo/", text, name)
             self.assertIn(SRE_DATA, text, name)
+            self.assertIn("https://doi.org/" + SRE_DOI, text, name)
+            self.assertIn(SRE_ESSAY, text, name)
             self.assertNotIn(url + "data/", text, name)
         feed = ET.parse(self.dist / "research/feed.xml")
         self.assertEqual([item.findtext("guid") for item in feed.findall(".//item")].count(url), 1)
@@ -139,12 +142,21 @@ class StudySnapshotTests(unittest.TestCase):
         self.assertIn('name="citation_doi" content="' + SRE_DOI + '"', html)
         self.assertIn(doi_url, Links(self.dist, SRE).hrefs)
         self.assertIn("institution = {ScienceToStartup}", citation)
+        self.assertIn("publisher = {ScienceToStartup}", citation)
+        self.assertIn('name="citation_publisher" content="ScienceToStartup"', html)
+        self.assertIn("https://github.com/SREGym/SREGym/pull/999", summary)
+        self.assertIn("https://github.com/SREGym/SREGym/pull/1107", summary)
+        for text in (summary, twin, html):
+            self.assertIn("same order IDs", text)
+            self.assertIn("27db2a0", text)
+            self.assertIn("c838fc8", text)
         self.assertIn("version = {1.0}", citation)
         self.assertIn("doi = {" + SRE_DOI + "}", citation)
         self.assertIn("url = {" + doi_url + "}", citation)
         article = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])
         self.assertEqual((article["name"], article["version"], article["creativeWorkStatus"]), (SRE_TITLE, "1.0", "Published"))
         self.assertEqual((article["identifier"], article["sameAs"]), (SRE_DOI, doi_url))
+        self.assertEqual(article["publisher"]["name"], "ScienceToStartup")
         self.assertEqual(article["abstract"], re.search(r'<p class="abstract">(.*?)</p>', html, re.S)[1])
         self.assertIn(article["abstract"], summary)
         self.assertIn("Musa Emin Ozdem reviewed the paper, analysis and supporting materials before publication on Zenodo.", summary)
@@ -153,22 +165,47 @@ class StudySnapshotTests(unittest.TestCase):
         section = hub.split('id="sre-incident-diagnosis"')[1].split("</details>")[0]
         self.assertIn('class="study-date">Working paper ·', section)
         self.assertIn("Summary in Markdown", section)
+        structured = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', hub, re.S)[1])
+        item, = [r for r in structured["hasPart"] if r["url"] == ORIGIN + SRE]
+        for key in ("name", "author", "identifier", "sameAs", "version", "creativeWorkStatus", "abstract", "publisher"):
+            self.assertEqual(item[key], article[key], key)
+
+    def test_sre_sitemaps_and_replay_context(self):
+        declared = (self.dist / "robots.txt").read_text()
+        for name in ("sitemap.xml", "sitemap-studies.xml"):
+            self.assertIn(f"Sitemap: {ORIGIN}/{name}", declared)
+            locations = [node.text for node in ET.parse(self.dist / name).findall(".//{*}loc")]
+            for path in (SRE, SRE + "demo/", PATH, PATH + "demo/"):
+                self.assertEqual(locations.count(ORIGIN + path), 1, (name, path))
+        invite = "https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new"
+        for name in ("demo/index.html", "demo.md"):
+            text = (self.dist / SRE.lstrip("/") / name).read_text()
+            self.assertIn("same order IDs", text)
+            self.assertIn("isolate a price effect", text)
+            self.assertIn(invite, text)
+
 
     def test_sre_downloads_match_the_published_paper_and_original_simulation(self):
         root = self.dist / SRE.lstrip("/")
         for name, digest in {
             # The build adds shared navigation and a link to the Markdown version.
-            "index.html": "c0f76f0e07db1f7cebb06a7f7205055a73d5a9cacc34a6a7b9add017a3c11f91",
+            "index.html": "ea54df339fbdaad524bd663423dc15e0a0929c2b1654e52af0fb385cb01400eb",
             "paper.pdf": "2d7fc2a13a85134a30bcb77b320fb55f25a915c87314bcf2bbae8589a8947b6d",
-            "paper.md": "cbeeef8e811249d6e06863a62d452452c7f33ab49b12a0bdddc96651a60ab64f",
-            "citation.bib": "b02114982c2ed30d22fc830dfea77c011ba31e298d9d80cc19d4294860d96b2b",
-            "dataset.jsonld": "867f111c36e9dabd3775f157d0515e4acaf8e2ef9ae53e717b5136c6e9e14ab4",
+            "paper.md": "94a9670cd78a7273e4d4f482062f9b9df436b9d4aefaab52541f2901fac2c441",
+            "citation.bib": "b310f1b1d0f619ef8f6042aea5e02e2fc69b32f124b5819f74743db7eec629c8",
+            "dataset.jsonld": "a4ce32a51510826488bd913bc3ea2ca58bbb7d5d11e13900bcd54e8f4510b82e",
         }.items():
             self.assertEqual(sha256((root / name).read_bytes()).hexdigest(), digest, name)
             self.assertEqual(self.manifest["sha256"][SRE.lstrip("/") + name], digest, name)
-        self.assertEqual(json.loads((root / "dataset.jsonld").read_bytes())["url"], SRE_DATA)
+        dataset = json.loads((root / "dataset.jsonld").read_bytes())
+        self.assertEqual(dataset["url"], SRE_DATA)
+        revision = "b4819aaa4f265fe7adae1ce151dd5370d1620639"
+        self.assertEqual(dataset["version"], revision)
+        self.assertCountEqual([record["contentUrl"] for record in dataset["distribution"]],
+                              [SRE_DATA + "/resolve/" + revision + "/" + name for name in
+                               ("all_pairs.csv", "image_split.csv", "sensitivity.csv")])
         source = (ROOT / "web/studies/sre-incident-diagnosis/demo/index.html").read_bytes()
-        self.assertEqual(sha256(source).hexdigest(), "af46d3c13c1fb57cd7dadf096641812aad3606709cb333c3ecc8670b2aaccd78")
+        self.assertEqual(sha256(source).hexdigest(), "32bd07d09d17af84d620bfd19934fd74094dca6ea58a634df0c9ddf0a7c5a005")
         delivered = (root / "demo/index.html").read_bytes()
         for pattern in [b'<script>.*?</script>', b'<meta http-equiv="Content-Security-Policy"[^>]*>']:
             original, = re.findall(pattern, source, re.S)

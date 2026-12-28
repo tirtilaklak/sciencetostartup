@@ -46,7 +46,10 @@ def validate(rows):
         raise ValueError('A heading ID duplicates a topic ID')
     for r in rows:
         date.fromisoformat(r['date'])
-        for field in ('repository', 'replication', 'external_dataset' if 'external_dataset' in r else 'essay'):
+        fields = ['repository', 'replication', 'essay']
+        if 'external_dataset' in r:
+            fields.append('external_dataset')
+        for field in fields:
             if not r[field].startswith('https://'):
                 raise ValueError(f'Expected public study URL for {field}')
     return rows
@@ -61,6 +64,7 @@ def links(r):
     if 'external_dataset' in r:
         return [
             ('Read the study', [('Abstract', url), ('Research paper (PDF)', url + 'paper.pdf'),
+                                ('Companion essay', r['essay']), ('Zenodo record', 'https://doi.org/' + r['doi']),
                                 ('Summary in Markdown', url + 'paper.md'), ('BibTeX', url + 'citation.bib')]),
             ('Check the results', [('Interactive exercise', url + 'demo/'), ('Dataset', r['external_dataset']),
                                    ('GitHub repository', repo), ('Dataset metadata', url + 'dataset.jsonld')]),
@@ -81,7 +85,10 @@ def markup(r):
         article = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)[1])
         dataset = json.loads((source / 'dataset.jsonld').read_bytes())
         if (article['name'] != r['title'] or article['url'] != url or article['datePublished'] != r['date']
-                or dataset['url'] != r['external_dataset'] or article['author']['name'] != r['author']['name']):
+                or dataset['url'] != r['external_dataset'] or article['author']['name'] != r['author']['name']
+                or article.get('version') != r['version'] or article.get('creativeWorkStatus') != 'Published'
+                or article.get('identifier') != r['doi'] or article.get('sameAs') != 'https://doi.org/' + r['doi']
+                or article.get('publisher', {}).get('name') != r['publisher']):
             raise ValueError('Study index disagrees with the published article or dataset')
         article['subjectOf'] = {k: v for k, v in dataset.items() if k != '@context'}
         return article, dataset

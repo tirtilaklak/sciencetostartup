@@ -16,6 +16,10 @@ Service has recovered. Predict the next load, then choose the action with the lo
 
  Enable JavaScript to run this local exercise.
 
+In checkout, the same order IDs repeat at launch under both explanations. Look for a reliable record of where requests came from, or isolate fresh orders and count attempts before deduplication. The exports case changes the service as well as the price. It cannot isolate a price effect.
+
+Can you distinguish the causes before the replay? [Share the field, when it appears and how it changes your decision](https://github.com/tirtilaklak/sre-incident-diagnosis/issues/new). Use invented or redacted examples.
+
 [Read the paper](https://sciencetostartup.com/research/sre-incident-diagnosis/) · [Research library](https://sciencetostartup.com/research/)
 
 A project by Musa Emin Ozdem. These AI-assisted simulations use fictional loads and costs. They measure no human or agent performance.

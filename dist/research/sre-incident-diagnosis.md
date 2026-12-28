@@ -44,6 +44,12 @@ Suppose a second reviewer could change the diagnosis grades while keeping the mi
 
 [Check the calculation and read the source](https://github.com/tirtilaklak/sre-incident-diagnosis/tree/main/manuscript)
 
+## Which files reproduce the result?
+
+Page 10 cites 27db2a0 for the original bounds. The sensitivity program first appeared in c838fc8. The paper remains at version 1.0.
+
+[Software history and corrections](https://github.com/tirtilaklak/sre-incident-diagnosis/blob/main/VERSIONS.md)
+
 ## Which came first?
 
 A [separate submission](https://github.com/SREGym/SREGym/issues/1298) records 255 attempts on 85 problems. Five passed mitigation after failing diagnosis. In two of those five the agent tried to change a workload before its first visible submission. Both concerned the same fault. The records do not establish whether either action succeeded.
@@ -52,7 +58,9 @@ A [separate submission](https://github.com/SREGym/SREGym/issues/1298) records 25
 
 ## Should the rollout continue?
 
-Checkout has recovered. The next twenty orders might bring the load to sixty requests a second, or to a hundred. The limit is eighty. Would you wait one minute for an exact replay? What if it took five?
+Checkout has recovered. The next twenty orders might bring the load to sixty requests a second, or to a hundred. The limit is eighty. Would you pay for an exact replay?
+
+Launch records show the same order IDs repeated under both explanations. The IDs alone cannot distinguish queued work from new client retries. Check a reliable origin field, or isolate a fresh group and count attempts before deduplication.
 
 [Make your decision in the simulation](https://sciencetostartup.com/research/sre-incident-diagnosis/demo/) · [The next twenty customers](https://musaeminozdem.com/writing/the-next-twenty-customers)
 
