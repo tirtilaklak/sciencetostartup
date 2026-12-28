@@ -1,9 +1,9 @@
 ---
 title: "AI data companies"
-description: "Profiles of 143 AI data companies, 108 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
+description: "Profiles of 145 AI data companies, 110 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
 canonical: "https://sciencetostartup.com/companies/"
 url: "https://sciencetostartup.com/companies/"
-last-updated: "2026-12-27"
+last-updated: "2026-12-28"
 ---
 
 # AI data companies
@@ -29,6 +29,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [Elastic](https://sciencetostartup.com/company/org.elastic/). Elasticsearch data frame analytics evaluation API (ML software)
 - [Fujitsu](https://sciencetostartup.com/company/org.fujitsu/). Kozuchi LLM Vulnerability Scanner and Guardrails software
 - [Giskard](https://sciencetostartup.com/company/giskard/). Tests business AI software for security weaknesses and unreliable answers.
+- [Globant](https://sciencetostartup.com/company/org.globant/). AI systems evaluation and testing services
 - [Google](https://sciencetostartup.com/company/org.google/). Gen AI evaluation service (customer-operated; Cloud billing required)
 - [Hitachi](https://sciencetostartup.com/company/org.hitachi/). Specialized LLM data preparation and ongoing evaluation
 - [Hugging Face](https://sciencetostartup.com/company/org.hugging_face/). Lighteval LLM evaluation toolkit (open-source; customer-operated)
@@ -38,6 +39,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [LTM](https://sciencetostartup.com/company/org.ltm/). Canvas.ai response evaluation software (customer-operated) · BlueVerse automated LLM evaluation services
 - [Microsoft](https://sciencetostartup.com/company/org.microsoft/). Microsoft Foundry software for model and agent evaluation
 - [Mphasis](https://sciencetostartup.com/company/org.mphasis/). LLM evaluation services · Synth Studio software for AI model validation
+- [Nagarro](https://sciencetostartup.com/company/org.nagarro/). AI/ML model testing and evaluation services
 - [Oracle](https://sciencetostartup.com/company/org.oracle/). OCI Data Science AI Quick Actions model evaluation (customer-operated software)
 - [Palantir](https://sciencetostartup.com/company/org.palantir/). AIP Evals (customer-operated; AIP access and usage permissions required)
 - [Persistent Systems](https://sciencetostartup.com/company/org.persistent_systems/). GenAI Hub evaluation tools
