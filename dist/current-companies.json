@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-12-28",
+  "reviewed_on": "2026-12-29",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -7164,6 +7164,178 @@
         "response_sha256": "bec0b29fa10d59eb31d10277e7304277fdedf84f81a8a2f855875d0895fd8ed0",
         "content_kind": "mediawiki_revision_wikitext",
         "description": "Nagarro SE is a German IT service provider based in Munich, Bavaria, Germany.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.uipath",
+      "name": "UiPath",
+      "group": "AI evaluation & safety",
+      "website": "https://www.uipath.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "UiPath",
+        "aliases": [
+          "UiPath Inc.",
+          "UiPath SRL"
+        ],
+        "website": "https://www.uipath.com/",
+        "source_indexes": [
+          1,
+          2,
+          3
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Design-time AI agent evaluation software (customer-operated)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/agent-evaluations",
+          "title": "Agents - Evaluations | UiPath",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "29d850663ddaca6f48bcf7f25bfa0a7ef1df84f8be13384346c2a22974e90e85",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 131–183 and 226–287: customers create evaluation sets and run output and trajectory evaluators. This proposal covers design-time evaluation. Runtime evaluations and simulations are marked Preview and excluded; no managed expert workforce inferred."
+        },
+        {
+          "url": "https://www.uipath.com/platform/agentic-automation/agentic-ai/agent-builder",
+          "title": "Build AI Agents with Agent Builder in UiPath Studio | UiPath",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "21ee4e0d666ac265e6454181f9ccd68c872b57d9d85873d05755a2223edaed45",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 134–150 and 221–229: current Agent Builder product, start-free-trial/request-demo entry points, and evaluations against ground truth before deployment."
+        },
+        {
+          "url": "https://www.uipath.com/pricing",
+          "title": "UiPath Plans and Pricing",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "24e8165dfc6005f732fd240e1c41b8500092538da00276d2515423ce1186ff41",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 160–181: current Standard plan supports building, testing and running Agents; contact sales and 60-day trial. No exact evaluation price or entitlement for all plans inferred."
+        },
+        {
+          "url": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+          "title": "UiPath Privacy Policy",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "b4719e67c66f862a1524f5c19396a38450cffc9e2bd39bc66df8d2469b8a270c",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 136–143: UiPath and affiliates, UiPath SRL in Romania and UiPath Inc. in New York; current software-services and identity binding. No new parent entity or separate Agent Builder listing counted."
+        }
+      ],
+      "wikipedia": {
+        "title": "UiPath",
+        "article_url": "https://en.wikipedia.org/wiki/UiPath",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=UiPath&oldid=1390958104",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=UiPath&action=history",
+        "page_id": 55725939,
+        "revision_id": 1390958104,
+        "revision_timestamp": "2026-12-11T17:24:25Z",
+        "observed_on": "2026-12-29",
+        "response_sha256": "9b525c15a910af2cdad68d2a6624318ec6a1aedcae93d72a7a46ac4ff947c2cf",
+        "content_kind": "mediawiki_revision_wikitext",
+        "description": "UiPath Inc. is a Romanian-American multinational software company that develops artificial intelligence (AI) and agentic automation and orchestration software.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.automation_anywhere",
+      "name": "Automation Anywhere",
+      "group": "AI evaluation & safety",
+      "website": "https://www.automationanywhere.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "Automation Anywhere",
+        "aliases": [
+          "Automation Anywhere, Inc."
+        ],
+        "website": "https://www.automationanywhere.com/",
+        "source_indexes": [
+          2,
+          3,
+          4
+        ]
+      },
+      "offerings": [
+        {
+          "label": "AI evaluation software (customer-operated; Enterprise + credits; agent dataset upload unavailable)",
+          "source_indexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.automationanywhere.com/r/automation-360/ai-evaluations-overview",
+          "title": "AI Evaluations | Automation Anywhere",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "fc2aa42b941be88626ce21e954735280bc89d2db016544f5dc39c8b8fc57ee97",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved actual official web-tool text lines 17–24, 44–73 and 101–111: current design-phase evaluations of AI Skills and AI Agents, automatic/manual scoring and Enterprise license/credits requirement. Direct curl yielded an application shell and is excluded as claim evidence."
+        },
+        {
+          "url": "https://docs.automationanywhere.com/r/automation-360/eval-ai-agent-auto",
+          "title": "Evaluating an AI Agent | Automation Anywhere",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "29023f748f5cbcc8f8a0e3468741641f2d41c7d2f49f54088ef5b68e97a9acdb",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved actual official web-tool text lines 8–23, 43–53 and 63: scoring tool choice, goal completion and trajectory, with manual feedback. Upload data set is explicitly not currently available for this agent-evaluation feature; no staffed evaluation service inferred."
+        },
+        {
+          "url": "https://www.automationanywhere.com/legal/privacy",
+          "title": "Privacy Policy | Automation Anywhere",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "46475c3d79d7107bff0fbf66fd5bce8195eb5f3073b55f36e5fd197acfa6e1c4",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 100–101: April 1, 2026 modification and Automation Anywhere, Inc. identity tied to current website, commercial engagements and supplied services. Policy date is not a product launch date."
+        },
+        {
+          "url": "https://www.automationanywhere.com/products/ai-agent-studio",
+          "title": "AI Agent Platform: Build Your Own AI Agents | Automation Anywhere",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "23b8d8422c7b96d5e06841396c6d767715cb1c54277c9bc0508d5e1856dfc454",
+          "content_kind": "raw_http_body",
+          "locator": "Extracted text lines 100–194: current AI Agent Studio offering and request-demo entry point; footer identifies Automation Anywhere, Inc. AI Agent Studio is a product, not a separately counted company."
+        },
+        {
+          "url": "https://docs.automationanywhere.com/r/automation-360/license-ai-agents",
+          "title": "Licensing model for AI Agents | Automation Anywhere",
+          "published_on": null,
+          "observed_on": "2026-12-29",
+          "response_sha256": "1536bfd9861812ab3a6beeac7a350103d2a3cd688772e6c3b98274075f8dea9d",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved actual official web-tool text lines 20–39 and 84–91: Enterprise/APA AI-credit model and testing conditions. Third-party LLM costs and BYOL qualification retained; no fixed evaluation price inferred."
+        }
+      ],
+      "wikipedia": {
+        "title": "Automation Anywhere",
+        "article_url": "https://en.wikipedia.org/wiki/Automation_Anywhere",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=Automation_Anywhere&oldid=1392994408",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=Automation_Anywhere&action=history",
+        "page_id": 26051183,
+        "revision_id": 1392994408,
+        "revision_timestamp": "2026-12-23T15:02:04Z",
+        "observed_on": "2026-12-29",
+        "response_sha256": "3fcd4e021a535c852237c6e84f1f7aa24446c75940d7a0406c0f1a437b4eac50",
+        "content_kind": "mediawiki_revision_wikitext",
+        "description": "Automation Anywhere is an American global software company that develops robotic process automation (RPA) and agentic process automation software.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }

@@ -1,9 +1,9 @@
 ---
 title: "AI data companies"
-description: "Profiles of 145 AI data companies, 110 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
+description: "Profiles of 147 AI data companies, 112 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
 canonical: "https://sciencetostartup.com/companies/"
 url: "https://sciencetostartup.com/companies/"
-last-updated: "2026-12-28"
+last-updated: "2026-12-29"
 ---
 
 # AI data companies
@@ -16,6 +16,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [Alinia AI](https://sciencetostartup.com/company/alinia/). Builds software that checks business AI against company rules and legal requirements.
 - [Amazon](https://sciencetostartup.com/company/org.amazon/). Amazon Bedrock tools for automated model evaluation · Amazon Bedrock human evaluation workflows
 - [Atos](https://sciencetostartup.com/company/org.atos/). Eval Engineer AI evaluation software
+- [Automation Anywhere](https://sciencetostartup.com/company/org.automation_anywhere/). AI evaluation software (customer-operated; Enterprise + credits; agent dataset upload unavailable)
 - [Baidu](https://sciencetostartup.com/company/org.baidu/). Qianfan model evaluation (usage-billed software)
 - [Braintrust](https://sciencetostartup.com/company/org.braintrust_data/). Online and offline evaluation software for AI applications · Human review and annotation for evaluation datasets (customer-operated)
 - [ClickHouse](https://sciencetostartup.com/company/org.clickhouse/). Langfuse production and dataset evaluation software (customer-operated) · Langfuse human review and annotation queues (customer-operated)
@@ -54,6 +55,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [Teradata](https://sciencetostartup.com/company/org.teradata/). ModelOps evaluation software for AI/ML models (customer-operated)
 - [Thoughtworks](https://sciencetostartup.com/company/org.thoughtworks/). AI/works Evals for AI-generated code against requirements (customer-operated)
 - [Trajectory Labs, PBC](https://sciencetostartup.com/company/trajectory_labs_pbc/). Builds tests that look for harmful AI behavior. It also creates practice tasks for AI training.
+- [UiPath](https://sciencetostartup.com/company/org.uipath/). Design-time AI agent evaluation software (customer-operated)
 
 ## AI & data services
 

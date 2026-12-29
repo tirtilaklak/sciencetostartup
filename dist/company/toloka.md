@@ -3,7 +3,7 @@ title: "Toloka"
 description: "Toloka uses specialist work to create training data and test AI. It also builds practice tasks for AI systems."
 canonical: "https://sciencetostartup.com/company/toloka/"
 url: "https://sciencetostartup.com/company/toloka/"
-last-updated: "2026-12-25"
+last-updated: "2026-12-29"
 ---
 
 # Toloka
@@ -14,7 +14,7 @@ Uses specialist work to create training data and test AI.
 
 Revenue**No recent revenue figure**In the reviewed public sources.
 
-**Updates checked 1 Dec 2026**
+**Updates checked 29 Dec 2026**
 
 **Fireworks ecosystem participation**
 
@@ -30,15 +30,23 @@ Commercial terms undisclosed; paying-customer contract, revenue and equity trans
 
 **Q3 2026 revenue growth (investor statement)**
 
-Doubled quarter over quarter, according to Nebius [\[3\]](https://assets.nebius.com/assets/24c6bfb3-c90e-4076-9fe9-c2ab736b51ec/Nebius-SHL-2026-Q3.pdf?cache-buster=2026-11-12T21%3A41%3A39.221Z)
+Doubled quarter over quarter, according to Nebius [\[3\]](https://assets.nebius.com/assets/24c6bfb3-c90e-4076-9fe9-c2ab736b51ec/Nebius-SHL-2026-Q3.pdf?cache-buster=2026-11-12T21%3A41%3A39.221Z) Checked 1 Dec 2026
 
 **Revenue disclosure scope**
 
-Toloka business; amount, currency and gross/net basis unstated in the cited passage [\[3\]](https://assets.nebius.com/assets/24c6bfb3-c90e-4076-9fe9-c2ab736b51ec/Nebius-SHL-2026-Q3.pdf?cache-buster=2026-11-12T21%3A41%3A39.221Z)
+Toloka business; amount, currency and gross/net basis unstated in the cited passage [\[3\]](https://assets.nebius.com/assets/24c6bfb3-c90e-4076-9fe9-c2ab736b51ec/Nebius-SHL-2026-Q3.pdf?cache-buster=2026-11-12T21%3A41%3A39.221Z) Checked 1 Dec 2026
 
 **Financial evidence basis**
 
-Nebius shareholder letter; Toloka is an equity-method investment excluded from Nebius consolidated results [\[3\]](https://assets.nebius.com/assets/24c6bfb3-c90e-4076-9fe9-c2ab736b51ec/Nebius-SHL-2026-Q3.pdf?cache-buster=2026-11-12T21%3A41%3A39.221Z) [\[4\]](https://assets.nebius.com/assets/508584f1-b73d-484f-b64f-f96a5bc3b515/Nebius%20Q3%202026%20Financial%20Results%20Press%20Release.pdf)
+Nebius shareholder letter; Toloka is an equity-method investment excluded from Nebius consolidated results [\[3\]](https://assets.nebius.com/assets/24c6bfb3-c90e-4076-9fe9-c2ab736b51ec/Nebius-SHL-2026-Q3.pdf?cache-buster=2026-11-12T21%3A41%3A39.221Z) [\[4\]](https://assets.nebius.com/assets/508584f1-b73d-484f-b64f-f96a5bc3b515/Nebius%20Q3%202026%20Financial%20Results%20Press%20Release.pdf) Checked 1 Dec 2026
+
+**Platform activity (issuer-reported)**
+
+More than 200 projects · more than 250,000 items · more than 300,000 accepted answers [\[5\]](https://toloka.ai/blog/2026-in-numbers/)
+
+**Activity reporting scope**
+
+Toloka Platform runs with results · 8 May–18 Dec 2026 · issuer operational counts [\[5\]](https://toloka.ai/blog/2026-in-numbers/)
 
 **Financial record6 recorded figures**
 

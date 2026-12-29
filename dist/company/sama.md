@@ -3,7 +3,7 @@ title: "Sama"
 description: "Sama uses people to label and check training data. It also tests AI performance on image and other data."
 canonical: "https://sciencetostartup.com/company/sama/"
 url: "https://sciencetostartup.com/company/sama/"
-last-updated: "2026-12-25"
+last-updated: "2026-12-29"
 ---
 
 # Sama
@@ -13,6 +13,16 @@ Uses people to label and check training data.
 [Website](https://www.sama.com/)[Paid work](https://sciencetostartup.com/company/sama/#work)
 
 Revenue**No confirmed revenue figure**In the reviewed public sources.
+
+**Updates checked 29 Dec 2026**
+
+**Assignment for benefit of creditors**
+
+23 Oct 2026 · Samasource Impact Sourcing, Inc. transferred its tangible and intangible assets to Sama ABC for liquidation [\[1\]](https://dsiassignments.com/wp-content/uploads/2026/11/Sama-ABC-Notice-of-Assignment.pdf)
+
+**Wind-down notice**
+
+6 Nov 2026 creditor notice records a decision to sell assets and wind down operations · completed cessation or dissolution date unstated [\[1\]](https://dsiassignments.com/wp-content/uploads/2026/11/Sama-ABC-Notice-of-Assignment.pdf)
 
 **Financial record2 recorded figures**
 

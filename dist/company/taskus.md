@@ -3,7 +3,7 @@ title: "TaskUs"
 description: "TaskUs runs customer support and content safety services for other businesses. Its AI work supplies training data and tests AI systems."
 canonical: "https://sciencetostartup.com/company/taskus/"
 url: "https://sciencetostartup.com/company/taskus/"
-last-updated: "2026-12-27"
+last-updated: "2026-12-29"
 ---
 
 # TaskUs
@@ -16,7 +16,7 @@ Revenue
 
 **$929.87M**9M 2026 · USD · Whole company · Gross/net not disclosed[TaskUs](https://www.taskus.com/press-release/taskus-announces-fiscal-third-quarter-2026-results/) · Interim company reporting; unaudited
 
-**Updates checked 27 Dec 2026**
+**Updates checked 29 Dec 2026**
 
 **Q3 2026 consolidated net income**
 
@@ -36,11 +36,19 @@ Unaudited consolidated statements · whole company · source tables in USD thous
 
 **AI management system certification**
 
-ISO/IEC 42001 · announced 15 Dec 2026 · reported by TaskUs [\[2\]](https://www.taskus.com/press-release/taskus-achieves-iso-iec-42001-certification-reinforces-commitment-to-secure-ai/)
+ISO/IEC 42001 · announced 15 Dec 2026 · reported by TaskUs [\[2\]](https://www.taskus.com/press-release/taskus-achieves-iso-iec-42001-certification-reinforces-commitment-to-secure-ai/) Checked 27 Dec 2026
 
 **AiPrise partnership announced**
 
-3 Dec 2026 release · planned KYC, KYB and AML workflows combining AiPrise technology with TaskUs human review [\[3\]](https://www.prnewswire.com/news-releases/aiprise-and-taskus-partner-to-advance-ai-powered-compliance-verification-302952848.html)
+3 Dec 2026 release · planned KYC, KYB and AML workflows combining AiPrise technology with TaskUs human review [\[3\]](https://www.prnewswire.com/news-releases/aiprise-and-taskus-partner-to-advance-ai-powered-compliance-verification-302952848.html) Checked 27 Dec 2026
+
+**Q3 2026 consolidated service revenue**
+
+US$314.747 million · 1 Jul–30 Sep 2026 · prior-year quarter US$298.713 million [\[4\]](https://www.taskus.com/press-release/taskus-announces-fiscal-third-quarter-2026-results/) [\[5\]](https://www.sec.gov/Archives/edgar/data/1829864/000182986426000156/task-20260930.htm)
+
+**9M 2026 consolidated service revenue**
+
+US$929.868 million · 1 Jan–30 Sep 2026 · prior-year period US$870.591 million [\[4\]](https://www.taskus.com/press-release/taskus-announces-fiscal-third-quarter-2026-results/) [\[5\]](https://www.sec.gov/Archives/edgar/data/1829864/000182986426000156/task-20260930.htm)
 
 **Financial record7 recorded figures**
 

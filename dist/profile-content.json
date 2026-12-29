@@ -2244,7 +2244,7 @@
         }
       ],
       "current_facts": {
-        "reviewed_on": "2026-12-27",
+        "reviewed_on": "2026-12-29",
         "rows": [
           {
             "label": "Q3 2026 consolidated net income",
@@ -2293,6 +2293,24 @@
               2
             ],
             "reviewed_on": "2026-12-27"
+          },
+          {
+            "label": "Q3 2026 consolidated service revenue",
+            "value": "US$314.747 million · 1 Jul–30 Sep 2026 · prior-year quarter US$298.713 million",
+            "source_indexes": [
+              3,
+              4
+            ],
+            "reviewed_on": "2026-12-29"
+          },
+          {
+            "label": "9M 2026 consolidated service revenue",
+            "value": "US$929.868 million · 1 Jan–30 Sep 2026 · prior-year period US$870.591 million",
+            "source_indexes": [
+              3,
+              4
+            ],
+            "reviewed_on": "2026-12-29"
           }
         ],
         "sources": [
@@ -2321,6 +2339,24 @@
             "observed_on": "2026-12-27",
             "response_sha256": "c498e414ba2624213e4e136ebbcfd0bbf8ec8d7792a0415f9fedf3e02eac816a",
             "locator": "Original release provided by AiPrise through PR Newswire; 3 Dec 2026 dateline, locally captured text.txt lines 440–456. Opening announces the partnership. Proposed-solution paragraph uses would and distinguishes planned workflow from measured operational results. AiPrise own newsroom labels the item 2 Dec; this row explicitly dates the 3 Dec distributed release.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.taskus.com/press-release/taskus-announces-fiscal-third-quarter-2026-results/",
+            "title": "TaskUs Announces Fiscal Third Quarter 2026 Results",
+            "published_on": "2026-11-04",
+            "observed_on": "2026-12-29",
+            "response_sha256": "c0208f3341167fae50ffb9ac9d63916f007a40a7548a0b98d558d68c6f250023",
+            "locator": "Original 4 Nov 2026 dateline; Condensed Consolidated Statements of Income (unaudited), text lines 269–282. Table in thousands, 2026/2025 Q3 and 9M columns. Separate original 10-Q inline XBRL source binds currency and exact periods.",
+            "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1829864/000182986426000156/task-20260930.htm",
+            "title": "TaskUs, Inc. Form 10-Q for the quarter ended September 30, 2026 (signed November 5, 2026)",
+            "published_on": null,
+            "observed_on": "2026-12-29",
+            "response_sha256": "0b2cfa77f6d5311ad603ae16e0ded6a750e806cfb08d52380aff7c34334d32a5",
+            "locator": "Condensed Consolidated Statements of Income (unaudited): inline facts f-131–f-134 bind 314,747 / 298,713 / 929,868 / 870,591 with scale 3 to unitRef usd (iso4217:USD). Contexts c-11/c-12 separately bind 1 Jul–30 Sep 2026/2025; c-1/c-10 bind 1 Jan–30 Sep 2026/2025. Original signature date is 5 Nov 2026; exact filing/publication date not independently established here.",
             "content_kind": "raw_http_body"
           }
         ]
@@ -2764,7 +2800,39 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [],
+      "current_facts": {
+        "rows": [
+          {
+            "label": "Assignment for benefit of creditors",
+            "value": "23 Oct 2026 · Samasource Impact Sourcing, Inc. transferred its tangible and intangible assets to Sama ABC for liquidation",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-29"
+          },
+          {
+            "label": "Wind-down notice",
+            "value": "6 Nov 2026 creditor notice records a decision to sell assets and wind down operations · completed cessation or dissolution date unstated",
+            "source_indexes": [
+              0
+            ],
+            "reviewed_on": "2026-12-29"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://dsiassignments.com/wp-content/uploads/2026/11/Sama-ABC-Notice-of-Assignment.pdf",
+            "title": "Sama ABC: Notice of General Assignment for the Benefit of Creditors",
+            "published_on": "2026-11-06",
+            "observed_on": "2026-12-29",
+            "response_sha256": "05ca47ae3bb9f691c343d87c8132fa67bd1b33ea9fb9b21af27226753a074faa",
+            "locator": "PDF p1: notice date, 23 Oct assignment, all tangible/intangible assets and Samasource operating as Sama; p2 opening paragraph: decision to sell assets and wind down. No completed cessation or dissolution date is stated.",
+            "content_kind": "raw_http_body"
+          }
+        ],
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "company_id": "abundant_ai",
@@ -5892,7 +5960,7 @@
         "toloka.metric.oct14-0-expert-and-annotator-pool"
       ],
       "current_facts": {
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-29",
         "rows": [
           {
             "label": "Fireworks ecosystem participation",
@@ -5943,6 +6011,22 @@
               3
             ],
             "reviewed_on": "2026-12-01"
+          },
+          {
+            "label": "Platform activity (issuer-reported)",
+            "value": "More than 200 projects · more than 250,000 items · more than 300,000 accepted answers",
+            "source_indexes": [
+              4
+            ],
+            "reviewed_on": "2026-12-29"
+          },
+          {
+            "label": "Activity reporting scope",
+            "value": "Toloka Platform runs with results · 8 May–18 Dec 2026 · issuer operational counts",
+            "source_indexes": [
+              4
+            ],
+            "reviewed_on": "2026-12-29"
           }
         ],
         "sources": [
@@ -5981,6 +6065,15 @@
             "response_sha256": "b046024af42ebc2877fc34c044b938ac2beea256268236670d29726209d4d408",
             "content_kind": "raw_http_body",
             "locator": "PDF page 1, 12 November 2026 dateline and footnote 2: loss of majority voting power in Q2 2025, Toloka deconsolidation and equity-method treatment. Retained text.txt lines 1–4 and 50–53. Nebius consolidated figures are not Toloka revenue."
+          },
+          {
+            "url": "https://toloka.ai/blog/2026-in-numbers/",
+            "title": "What teams ran on the Toloka Platform in 2026, in numbers",
+            "published_on": "2026-12-20",
+            "observed_on": "2026-12-29",
+            "response_sha256": "0764d0d0c285b0d5fc1182a4a9c4af72acefaab38f24f97c21f2ee716d6e973f",
+            "locator": "Byline 20 Dec 2026 at text170–171; activity count paragraph178 and chart179–198; chart explicitly labels Toloka Platform runs with results, 8 May–18 Dec 2026. Counts are not whole-company revenue, customer count or a full calendar-year population.",
+            "content_kind": "raw_http_body"
           }
         ]
       }
