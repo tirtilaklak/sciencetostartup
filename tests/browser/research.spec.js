@@ -573,7 +573,7 @@ test('at 320 pixels the public header, navigation and page fit without horizonta
     await expect(menu).toBeVisible();
     await menu.press('Enter');
     const nav = header.getByRole('navigation', { name: 'Main', exact: true });
-    for (const name of ['Daily scan', 'Research', 'Consulting', 'Companies', 'Paid work', 'About']) {
+    for (const name of ['Daily scan', 'Research', 'Courses', 'Consulting', 'Companies', 'Paid work', 'About']) {
       const link = nav.getByRole('link', { name, exact: true });
       await expect(link, path).toBeVisible();
       const box = await link.boundingBox();

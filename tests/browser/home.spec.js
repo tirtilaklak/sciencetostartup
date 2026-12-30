@@ -14,7 +14,7 @@ const reportTitle = 'State of AI Data Labs and Human Feedback';
 const reportPath = '/research/state-of-ai-data-labs/';
 const guideLinks = [
   ['Companies', '/companies/', /^\d+ profiles$/], ['Paid work', '/work/', /^\d+ listings and programs$/], ['Research', '/research/', 'Papers and data'],
-  ['Consulting', '/consulting/', 'AI and workflow automation'], ['Daily scan', '/daily/', 'Research and company news'],
+  ['Courses', '/courses/', '8 free courses · 56 lessons'], ['Consulting', '/consulting/', 'AI and workflow automation'], ['Daily scan', '/daily/', 'Research and company news'],
 ];
 
 test('home leads with the field guide and links dated examples to their sources', async ({ page }) => {
@@ -95,10 +95,11 @@ test('a short phone opens the whole report card by pointer or keyboard without J
     await expect(page).toHaveURL(reportPath);
     await expect(page.getByRole('heading', { level: 1, name: reportTitle })).toBeVisible();
 
-    // Consulting and Daily scan sit above the card, so all of it fits once the screen is taller by those two rows.
+    // Allow room for the three guide links that follow Research.
     await page.goto('/');
-    const rows = [await browse.getByRole('link', { name: 'Consulting', exact: true }).boundingBox(), await priorLink.boundingBox()];
-    await page.setViewportSize({ width: 320, height: 640 + Math.ceil(rows[0].height + rows[1].height) });
+    const extraHeight = await browse.getByRole('link').evaluateAll(links =>
+      links.slice(3).reduce((sum, link) => sum + link.getBoundingClientRect().height, 0));
+    await page.setViewportSize({ width: 320, height: 640 + Math.ceil(extraHeight) });
     await expect(report).toBeInViewport({ ratio: 1 });
     await expect(report.getByText('Read the report →', { exact: true })).toBeInViewport({ ratio: 1 });
     await report.click({ position: { x: 6, y: 6 } });
@@ -108,7 +109,7 @@ test('a short phone opens the whole report card by pointer or keyboard without J
   }
 });
 
-test('the five guide links stay readable and usable on narrow phones', async ({ page }) => {
+test('the six guide links stay readable and usable on narrow phones', async ({ page }) => {
   for (const width of [320, 360, 375]) {
     await page.setViewportSize({ width, height: 720 });
     await page.goto('/');
@@ -358,7 +359,7 @@ test.describe('home keyboard controls in compact viewports', () => {
       await page.evaluate(() => document.fonts.ready);
       const menu = page.locator('.home-menu');
       const nav = menu.getByRole('navigation', { name: 'Main' });
-      const menuLinks = ['Daily scan', 'Research', 'Consulting', 'Companies', 'Paid work', 'About']
+      const menuLinks = ['Daily scan', 'Research', 'Courses', 'Consulting', 'Companies', 'Paid work', 'About']
         .map(name => nav.getByRole('link', { name, exact: true }));
       const target = page.locator(`main a[href="${path}"], footer a[href="${path}"]`).first();
 

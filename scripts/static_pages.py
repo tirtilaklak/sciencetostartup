@@ -1062,10 +1062,11 @@ STYLE = (
 )
 RIGHT_ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>'
 NAV = (("daily", "Daily scan", "/daily/"), ("research", "Research", "/research/"),
-       ("consulting", "Consulting", "/consulting/"), ("companies", "Companies", "/companies/"),
+       ("courses", "Courses", "/courses/"), ("consulting", "Consulting", "/consulting/"),
+       ("companies", "Companies", "/companies/"),
        ("work", "Paid work", "/work/"), ("about", "About", "/method/#about"))
 # Keep the navigation emitted with the frozen research editions.
-FROZEN_EDITION_NAV = tuple(item for item in NAV if item[0] != "consulting")
+FROZEN_EDITION_NAV = tuple(item for item in NAV if item[0] not in {"courses", "consulting"})
 
 
 def json_ld(payload):

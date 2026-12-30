@@ -10,7 +10,7 @@ last-updated: "2026-12-25"
 
 See what suppliers sell. Check the pay and terms for training work.
 
-[Companies**131** profiles](https://sciencetostartup.com/companies/) [Paid work**64** listings and programs](https://sciencetostartup.com/work/) [ResearchPapers and data](https://sciencetostartup.com/research/) [ConsultingAI and workflow automation](https://sciencetostartup.com/consulting/) [Daily scanResearch and company news](https://sciencetostartup.com/daily/)
+[Companies**131** profiles](https://sciencetostartup.com/companies/) [Paid work**64** listings and programs](https://sciencetostartup.com/work/) [ResearchPapers and data](https://sciencetostartup.com/research/) [Courses 8 free courses · 56 lessons](https://sciencetostartup.com/courses/) [ConsultingAI and workflow automation](https://sciencetostartup.com/consulting/) [Daily scanResearch and company news](https://sciencetostartup.com/daily/)
 
 [Research report 12 Nov 2026 snapshot ## State of AI Data Labs and Human Feedback Prolific, for example, sells participant access and managed collection. Read the report](https://sciencetostartup.com/research/state-of-ai-data-labs/)
 
