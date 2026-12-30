@@ -18,7 +18,7 @@ Revenue
 
 Interim revenue**£360.3M**H1 FY2026, ended 31 Mar 2026 · RWS Holdings plc group · GBP · Gross/net basis undisclosedRWS Holdings plc, unaudited · [RWS half-year results for six months ended 31 March 2026](https://www.rws.com/media/images/RWS-HY26-Results-Statement-Final-260610_tcm228-298858.pdf)Source published 11 Jun 2026 · Source checked 12 Oct 2026
 
-**Updates checked 19 Dec 2026**
+**Updates checked 24 Dec 2026**
 
 **Reporting scope**
 
@@ -26,15 +26,15 @@ RWS Holdings plc group · not standalone TrainAI [\[1\]](https://www.investegate
 
 **FY2026 group revenue**
 
-£701.1 million · up 2% year over year · year ended 30 Sep 2026 [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+£701.1 million · up 2% year over year · year ended 30 Sep 2026 [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf) Checked 19 Dec 2026
 
 **FY2026 Generate segment revenue**
 
-£173.7 million · up 24% year over year · includes TrainAI and content technology [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+£173.7 million · up 24% year over year · includes TrainAI and content technology [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf) Checked 19 Dec 2026
 
 **FY2026 group loss before tax**
 
-£31.1 million · reported loss [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+£31.1 million · reported loss [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf) Checked 19 Dec 2026
 
 **October forecast for FY2026 group revenue**
 
@@ -47,6 +47,18 @@ About £700 million · unaudited expectation [\[1\]](https://www.investegate.co.
 **Acogroup acquisition**
 
 RWS Holdings plc completed the purchase of Acogroup, Acolad’s parent · completion announced 2 Nov 2026 [\[2\]](https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/completion-of-the-acquisition-of-acogroup-/9851720) [\[3\]](https://www.acolad.com/en/news/acolad-is-part-of-rws) Checked 28 Nov 2026
+
+**Acogroup / Acolad legal closing date**
+
+30 Oct 2026 · after regulatory approval · disclosed in 15 Dec 2026 FY2026 results [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+
+**Acogroup / Acolad cash consideration**
+
+£35.7 million (€42.8 million) · financed through expanded borrowing facilities [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
+
+**Acogroup / Acolad net consideration**
+
+£9.5 million (€11.4 million) · after acquired cash [\[4\]](https://www.rws.com/media/images/Full_RNS_FY26_261214_Final_tcm228-306956.pdf)
 
 **Financial record4 recorded figures**
 

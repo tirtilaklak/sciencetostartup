@@ -1,6 +1,6 @@
 ---
 title: "SAP"
-description: "SAP · SAP AI Core Custom Evaluation (Extended service plan). Sources checked 29 Nov 2026."
+description: "In 1992, SAP released SAP R/3."
 canonical: "https://sciencetostartup.com/company/org.sap/"
 url: "https://sciencetostartup.com/company/org.sap/"
 last-updated: "2026-11-29"

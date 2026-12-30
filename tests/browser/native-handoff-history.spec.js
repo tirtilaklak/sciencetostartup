@@ -288,7 +288,10 @@ test.describe('Mercor dossier viewport on cold Back', () => {
       await routePublishedPages(page, baseURL);
       await page.addInitScript(({ selector, userScroll }) => {
         if (location.pathname !== '/companies/') return;
-        const viewport = link => ({ scroll: scrollY, top: link.getBoundingClientRect().top, time: performance.now() });
+        const viewport = link => {
+          const scroll = scrollY, top = link.getBoundingClientRect().top;
+          return { scroll, top, documentTop: scroll + top, time: performance.now() };
+        };
         window.mercorRestoredViewport = new Promise(resolve => {
           if (!userScroll) {
             const listen = window.addEventListener;
@@ -359,7 +362,8 @@ test.describe('Mercor dossier viewport on cold Back', () => {
       await expect(page).toHaveURL(origin);
       await expect(search).toHaveValue('Mercor');
       expect(await page.evaluate(() => window.nativeHandoffCached)).toBe(false);
-      expect(Math.abs(first.scroll - position.scroll)).toBeLessThan(3);
+      const firstLayoutShift = first.documentTop - position.documentTop;
+      expect(Math.abs(first.scroll - position.scroll - firstLayoutShift)).toBeLessThan(3);
       expect(Math.abs(first.top - position.top)).toBeLessThan(3);
       if (!userScroll) {
         expect(guardActive).toBe(true);

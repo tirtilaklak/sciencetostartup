@@ -145,7 +145,7 @@ class StaticPageTests(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads((ROOT / "data/canonical.json").read_text())
         cls.temp = tempfile.TemporaryDirectory(prefix="static-pages-")
-        cls.dist = Path(cls.temp.name)
+        cls.dist = Path(cls.temp.name).resolve(strict=True)
         build(cls.data, cls.dist)
         cls.companies = {c["id"]: c for c in cls.data["companies"]}
         cls.pages = {cid: (cls.dist / "company" / cid / "index.html").read_text() for cid in cls.companies}
@@ -164,8 +164,8 @@ class StaticPageTests(unittest.TestCase):
         cls.editorial = {e["company_id"]: e for e in json.loads((ROOT / "data/editorial.json").read_text())["entries"]}
         current_path = ROOT / "data/current-companies.json"
         cls.current_companies = json.loads(current_path.read_text()) if current_path.exists() else {"entries": []}
-        # The directory also lists the 36 research profiles outside both sets.
-        cls.directory_count = len(cls.companies) + len(cls.current_companies["entries"]) + 36
+        # TELUS Digital joins the current registry; 35 other research profiles remain.
+        cls.directory_count = len(cls.companies) + len(cls.current_companies["entries"]) + 35
         profiles = json.loads((ROOT / "data/profile-content.json").read_text())["entries"]
         overlay = ROOT / "data/profile-afterquery.json"
         if overlay.exists(): profiles = [e for e in profiles if e["company_id"] != "afterquery"] + [json.loads(overlay.read_text())]
@@ -685,7 +685,7 @@ class StaticPageTests(unittest.TestCase):
 
     def test_static_pages_are_reproducible(self):
         with tempfile.TemporaryDirectory(prefix="static-pages-again-") as temp:
-            again = Path(temp)
+            again = Path(temp).resolve(strict=True)
             build(self.data, again)
             for path in self.public_files():
                 relative = path.relative_to(self.dist)
@@ -1278,7 +1278,7 @@ class StaticPageTests(unittest.TestCase):
         data = fixture()
         data["companies"][0]["description"] = '</script><script>window.PWNED=1</script>'
         with tempfile.TemporaryDirectory() as temp:
-            build(data, Path(temp))
+            build(data, Path(temp).resolve(strict=True))
             for path in Path(temp).rglob("*.html"):
                 if path.name != "index.html" or path.parent != Path(temp): self.assertNotIn("<script>window.PWNED", path.read_text(), str(path))
 

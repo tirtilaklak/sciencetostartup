@@ -1,6 +1,6 @@
 ---
 title: "Tencent"
-description: "Tencent · TI-ONE model evaluation (customer-operated; compute and software fees). Sources checked 1 Dec 2026."
+description: "Tencent (Chinese: 腾讯; pinyin: Téngxùn) is a Chinese multinational technology conglomerate and holding company headquartered in Shenzhen."
 canonical: "https://sciencetostartup.com/company/org.tencent/"
 url: "https://sciencetostartup.com/company/org.tencent/"
 last-updated: "2026-12-01"

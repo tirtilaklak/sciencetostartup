@@ -1,6 +1,6 @@
 ---
 title: "Deploy / Hive"
-description: "Hive is an American artificial intelligence company offering machine learning models via APIs to enterprise customers."
+description: "Deploy, formerly known as Hive, is an American artificial intelligence company based in San Francisco."
 canonical: "https://sciencetostartup.com/company/org.hive/"
 url: "https://sciencetostartup.com/company/org.hive/"
 last-updated: "2026-11-16"
@@ -16,16 +16,16 @@ The October 26, 2026 Deploy terms identify Castle Global, Inc. as the company pr
 
 [Website](https://thehive.ai/)
 
-Current directory addition · Offering sources checked 16 Nov 2026
+Current directory addition · Offering sources checked 26 Dec 2026
 
-> Hive is an American artificial intelligence company offering machine learning models via APIs to enterprise customers.
+> Deploy, formerly known as Hive, is an American artificial intelligence company based in San Francisco.
 
-From [Hive (artificial intelligence company) on Wikipedia](https://en.wikipedia.org/wiki/Hive_%28artificial_intelligence_company%29) by [Wikipedia contributors](https://en.wikipedia.org/w/index.php?title=Hive_%28artificial_intelligence_company%29&action=history) · [Revision 1384328828](https://en.wikipedia.org/w/index.php?title=Hive_%28artificial_intelligence_company%29&oldid=1384328828) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Sentence wording unchanged; links, formatting and citation markers omitted.
+From [Hive (artificial intelligence company) on Wikipedia](https://en.wikipedia.org/wiki/Hive_%28artificial_intelligence_company%29) by [Wikipedia contributors](https://en.wikipedia.org/w/index.php?title=Hive_%28artificial_intelligence_company%29&action=history) · [Revision 1393132783](https://en.wikipedia.org/w/index.php?title=Hive_%28artificial_intelligence_company%29&oldid=1393132783) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Sentence wording unchanged; links, formatting and citation markers omitted.
 
 **Current offerings**
 
-- Data annotation and sourcing using Hive Workers [\[1\]](https://deploy.com/terms-of-use)
-- Machine learning model APIs [\[1\]](https://deploy.com/terms-of-use) [\[2\]](https://thehive.ai/)
+- Content tagging and labeling services [\[6\]](https://deploy.com/privacy)
+- Machine learning model APIs [\[3\]](https://deploy.com/) [\[5\]](https://deploy.com/terms-of-use)
 
 **Official sources**
 
@@ -35,8 +35,23 @@ From [Hive (artificial intelligence company) on Wikipedia](https://en.wikipedia.
 2. [AI to Understand, Search, and Generate Content | Hive](https://thehive.ai/)
 
    Deploy / Hive · Checked 16 Nov 2026
+3. [AI inference platform | Deploy](https://deploy.com/)
 
-Wikipedia revision of 7 Nov 2026 · Checked 16 Nov 2026
+   Deploy / Hive · Checked 26 Dec 2026
+4. [About Deploy](https://deploy.com/about-us)
+
+   Deploy / Hive · Checked 26 Dec 2026
+5. [Terms of Use | Deploy](https://deploy.com/terms-of-use)
+
+   Deploy / Hive · Checked 26 Dec 2026
+6. [Privacy Policy | Deploy](https://deploy.com/privacy)
+
+   Deploy / Hive · Checked 26 Dec 2026
+7. [Hive is now Deploy](https://thehive.ai/blog/hive-is-now-deploy)
+
+   Deploy / Hive · Published 2 Nov 2026
+
+Wikipedia revision of 24 Dec 2026 · Checked 24 Dec 2026
 
 [Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 

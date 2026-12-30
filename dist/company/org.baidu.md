@@ -1,6 +1,6 @@
 ---
 title: "Baidu"
-description: "Baidu · Qianfan model evaluation (usage-billed software). Sources checked 29 Nov 2026."
+description: "The company is headquartered in Beijing's Haidian District."
 canonical: "https://sciencetostartup.com/company/org.baidu/"
 url: "https://sciencetostartup.com/company/org.baidu/"
 last-updated: "2026-11-29"

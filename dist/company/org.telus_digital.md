@@ -1,9 +1,9 @@
 ---
 title: "TELUS Digital"
-description: "TELUS Digital: The brochure offers crowd-sourced digital data collection, on-site moderated projects and complex field operations."
+description: "Telus Digital (stylized TELUS Digital) is a Canadian business process outsourcing and technology company and arm of Telus Corporation."
 canonical: "https://sciencetostartup.com/company/org.telus_digital/"
 url: "https://sciencetostartup.com/company/org.telus_digital/"
-last-updated: "2026-11-11"
+last-updated: "2026-12-23"
 ---
 
 # TELUS Digital
@@ -15,6 +15,36 @@ The brochure offers crowd-sourced digital data collection, on-site moderated pro
 6 approved findings · 1 source
 
 [Website](https://www.telusdigital.com/)
+
+Current directory addition · Offering sources checked 23 Dec 2026
+
+> Telus Digital (stylized TELUS Digital) is a Canadian business process outsourcing and technology company and arm of Telus Corporation.
+
+From [Telus Digital on Wikipedia](https://en.wikipedia.org/wiki/Telus_Digital) by [Wikipedia contributors](https://en.wikipedia.org/w/index.php?title=Telus_Digital&action=history) · [Revision 1343024180](https://en.wikipedia.org/w/index.php?title=Telus_Digital&oldid=1343024180) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Sentence wording unchanged; links, formatting and citation markers omitted.
+
+**Current offerings**
+
+- Expert post-training data and model evaluation [\[1\]](https://www.telusdigital.com/solutions/data-for-ai-training) [\[2\]](https://www.telusdigital.com/about/newsroom/telus-digital-expands-in-asia-and-argentina-to-meet-growing-demand-for-ai-and-cx-solutions)
+- Multimodal data collection and annotation [\[1\]](https://www.telusdigital.com/solutions/data-for-ai-training) [\[2\]](https://www.telusdigital.com/about/newsroom/telus-digital-expands-in-asia-and-argentina-to-meet-growing-demand-for-ai-and-cx-solutions)
+
+**Official sources**
+
+1. [Data for AI Training | TELUS Digital](https://www.telusdigital.com/solutions/data-for-ai-training)
+
+   TELUS Digital · Checked 23 Dec 2026
+2. [TELUS Digital expands in Asia-Pacific and Argentina](https://www.telusdigital.com/about/newsroom/telus-digital-expands-in-asia-and-argentina-to-meet-growing-demand-for-ai-and-cx-solutions)
+
+   TELUS Digital · Published 6 May 2026
+3. [TELUS completes privatization of TELUS Digital](https://www.telusdigital.com/about/newsroom/telus-completes-acquisition-of-telus-digital)
+
+   TELUS Digital · Published 31 Oct 2025
+4. [TELUS International (Cda) Inc. Form 6-K interim report for June 30, 2025](https://assets.ctfassets.net/3viuren4us1n/7Ln8kGgUosBHvvsnvGd9ix/d77ae63d69b9c20bc63055357c59a122/TIXT_Q2_2025_6-K.pdf)
+
+   TELUS Digital · Checked 23 Dec 2026
+
+Wikipedia revision of 11 Mar 2026 · Checked 23 Dec 2026
+
+[Supplemental company records (JSON)](https://sciencetostartup.com/current-companies.json)
 
 **Company and review scope**
 

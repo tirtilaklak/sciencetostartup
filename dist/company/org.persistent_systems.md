@@ -1,6 +1,6 @@
 ---
 title: "Persistent Systems"
-description: "Persistent Systems · GenAI Hub evaluation tools. Sources checked 25 Nov 2026."
+description: "Persistent Systems Ltd is an Indian multinational technology company based in Pune."
 canonical: "https://sciencetostartup.com/company/org.persistent_systems/"
 url: "https://sciencetostartup.com/company/org.persistent_systems/"
 last-updated: "2026-11-25"

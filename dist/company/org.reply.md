@@ -1,6 +1,6 @@
 ---
 title: "Reply"
-description: "Reply · Reply Model Factory for AI model training and evaluation. Sources checked 27 Nov 2026."
+description: "Reply S.p.A. is an Italian information technology consulting, system integration and digital services company headquartered in Turin."
 canonical: "https://sciencetostartup.com/company/org.reply/"
 url: "https://sciencetostartup.com/company/org.reply/"
 last-updated: "2026-11-27"

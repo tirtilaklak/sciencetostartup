@@ -1,6 +1,6 @@
 ---
 title: "Salesforce"
-description: "Salesforce · Agentforce Testing API (customer-operated; sandbox only; Data 360 usage may be billed). Sources checked 1 Dec 2026."
+description: "Salesforce is headquartered in San Francisco in the Salesforce Tower."
 canonical: "https://sciencetostartup.com/company/org.salesforce/"
 url: "https://sciencetostartup.com/company/org.salesforce/"
 last-updated: "2026-12-19"

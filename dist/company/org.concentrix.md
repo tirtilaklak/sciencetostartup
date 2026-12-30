@@ -1,9 +1,9 @@
 ---
 title: "Concentrix"
-description: "Concentrix · AI training data and annotation. Sources checked 16 Nov 2026."
+description: "Concentrix Corporation is an American business process outsourcing company headquartered in Newark, California."
 canonical: "https://sciencetostartup.com/company/org.concentrix/"
 url: "https://sciencetostartup.com/company/org.concentrix/"
-last-updated: "2026-11-22"
+last-updated: "2026-12-24"
 ---
 
 # Concentrix
@@ -25,27 +25,31 @@ From [Concentrix on Wikipedia](https://en.wikipedia.org/wiki/Concentrix) by [Wik
 - AI training data and annotation [\[1\]](https://www.concentrix.com/services-solutions/ai-support-data-services/)
 - RLHF, supervised fine-tuning and red teaming [\[1\]](https://www.concentrix.com/services-solutions/ai-support-data-services/)
 
-**Updates checked 22 Nov 2026**
+**Updates checked 24 Dec 2026**
 
 **Reporting period**
 
-Fiscal Q3 2026 · 1 Jun–31 Aug [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm)
+Fiscal Q3 2026 · 1 Jun–31 Aug [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm) Checked 22 Nov 2026
 
 **Consolidated revenue**
 
-US$2,453.7 million · −1.2% year over year [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm)
+US$2,453.7 million · −1.2% year over year [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm) Checked 22 Nov 2026
 
 **GAAP net loss**
 
-US$988.1 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm)
+US$988.1 million [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm) Checked 22 Nov 2026
 
 **Non-cash goodwill impairment**
 
-US$1,050.0 million · included in GAAP loss [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm)
+US$1,050.0 million · included in GAAP loss [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm) Checked 22 Nov 2026
 
 **Evidence basis**
 
-Company earnings release · unaudited [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm)
+Company earnings release · unaudited [\[1\]](https://www.sec.gov/Archives/edgar/data/1803599/000180359926000147/exhibit991q32026.htm) Checked 22 Nov 2026
+
+**Chief financial officer**
+
+Chinnu Susan Varghese · assumed role 1 Dec 2026, succeeding Andre Valentine [\[2\]](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001803599/bef74015-a9ca-473f-aa69-82e8177fddbc.pdf)
 
 **Official sources**
 

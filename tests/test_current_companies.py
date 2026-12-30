@@ -45,6 +45,17 @@ def current_identity(scope="current_only"):
             "website": "https://example.org/", "source_indexes": [1]}
 
 
+def website_update_example():
+    registry, graph = example(), context()
+    previous = "https://legacy.example.org/"
+    graph["graph"]["entities"][0]["identifiers"]["website"] = previous
+    entry = registry["entries"][0]
+    entry["sources"][1]["url"] = previous + "new-official-website"
+    entry["current_identity"] = {"scope": "website_update", "name": "Example", "aliases": [],
+        "website": entry["website"], "previous_website": previous, "source_indexes": [0, 1]}
+    return registry, graph
+
+
 def parent_example():
     """DataForce is the one entry whose Wikipedia article describes its parent."""
     value, graph = example(), context()
@@ -435,6 +446,33 @@ class ResearchProfileDirectoryTests(unittest.TestCase):
 
 
 class CurrentOnlyCompanyTests(unittest.TestCase):
+    def test_current_website_update_preserves_the_reviewed_research_identity(self):
+        registry, graph = website_update_example()
+        before = copy.deepcopy((registry, graph))
+        cc.validate_current_companies(registry, {"companies": []}, graph)
+        self.assertEqual((registry, graph), before)
+        self.assertEqual(graph["graph"]["entities"][0]["identifiers"]["website"], "https://legacy.example.org/")
+        self.assertEqual(registry["entries"][0]["website"], "https://example.org/")
+
+    def test_current_website_update_requires_both_domains_and_the_same_approved_identity(self):
+        for case in ("missing_previous", "wrong_previous", "unchanged_host", "missing_new_source",
+                     "missing_previous_source", "unrelated_name", "unrelated_alias", "unapproved", "no_recorded_site"):
+            with self.subTest(case=case):
+                registry, graph = website_update_example()
+                entry, entity = registry["entries"][0], graph["graph"]["entities"][0]
+                identity = entry["current_identity"]
+                if case == "missing_previous": del identity["previous_website"]
+                elif case == "wrong_previous": identity["previous_website"] = "https://other.example.org/"
+                elif case == "unchanged_host": entity["identifiers"]["website"] = identity["previous_website"] = entry["website"]
+                elif case == "missing_new_source": identity["source_indexes"] = [1]
+                elif case == "missing_previous_source": identity["source_indexes"] = [0]
+                elif case == "unrelated_name": identity["name"] = "Unrelated"
+                elif case == "unrelated_alias": identity["aliases"] = ["Unrelated"]
+                elif case == "unapproved": entity["status"] = "candidate"
+                elif case == "no_recorded_site": entity["identifiers"] = {}
+                with self.assertRaises(cc.CurrentCompaniesValidationError):
+                    cc.validate_current_companies(registry, {"companies": []}, graph)
+
     def test_source_bound_current_identity_does_not_add_research_entities(self):
         registry, graph = example(), {"graph": {"entities": [], "assertions": []}}
         registry["entries"][0]["current_identity"] = current_identity()
@@ -542,7 +580,7 @@ class CurrentOnlyCompanyTests(unittest.TestCase):
             self.assertEqual(node["@type"], "WebPage")
             self.assertEqual(node["mainEntity"], {"@type": "Organization", "name": "Example", "url": entry["website"]})
             self.assertEqual(node["name"], "Example · Managed AI & data services · ScienceToStartup")
-            self.assertEqual(node["description"], "Example · Data annotation. Sources checked 16 Nov 2026.")
+            self.assertEqual(node["description"], entry["wikipedia"]["description"])
             self.assertIn('"dateModified":"2026-11-16"', text)
             self.assertIn("Current directory addition · Offering sources checked 16 Nov 2026", " ".join(page.text))
             self.assertNotIn('Research compiled', text)
@@ -553,7 +591,13 @@ class CurrentOnlyCompanyTests(unittest.TestCase):
 class ActualCurrentCompanySourceTests(unittest.TestCase):
     entries = json.loads((ROOT / "data/current-companies.json").read_text())["entries"]
 
-    def test_current_only_metadata_preserves_offering_conditions(self):
+    def test_reused_terms_url_does_not_apply_a_historical_schedule_to_a_later_version(self):
+        old = {"url": "https://deploy.com/terms-of-use", "locator": "Schedule A, Schedule of Services"}
+        new = {"url": old["url"], "locator": "December 14, 2026 revision, introduction and AI service definitions"}
+        self.assertEqual(cc.source_place(old), "Schedule A, Schedule of Services")
+        self.assertEqual(cc.source_place(new), "")
+
+    def test_current_only_metadata_keeps_complete_wikipedia_sentences_and_visible_offering_conditions(self):
         entries = [e for e in self.entries if e.get("current_identity", {}).get("scope") == "current_only"]
         self.assertTrue(entries)
         with tempfile.TemporaryDirectory() as folder:
@@ -570,9 +614,10 @@ class ActualCurrentCompanySourceTests(unittest.TestCase):
                     self.assertEqual(node["url"], sp.ORIGIN + cc.company_path(entry))
                     self.assertEqual({node["name"], meta["og:title"], meta["twitter:title"]}, {title})
                     description = node["description"]
-                    self.assertLessEqual(len(description), sp.DESCRIPTION_LIMIT)
-                    self.assertIn(entry["offerings"][0]["label"], description)
-                    self.assertIn(entry["name"], description)
+                    self.assertEqual(description, entry["wikipedia"]["description"])
+                    self.assertLessEqual(len(description), 1800)
+                    visible = " ".join(Page(text).text)
+                    self.assertIn(entry["offerings"][0]["label"], visible)
                     for key in ("description", "og:description", "twitter:description"):
                         self.assertEqual(meta[key], description)
 
@@ -588,7 +633,7 @@ class ActualCurrentCompanySourceTests(unittest.TestCase):
                 outside.setdefault(entry["entity_id"], []).append(name)
         self.assertEqual(used, set(cc.SOURCE_PUBLISHERS))
         self.assertEqual(outside, {
-            "org.hive": ["Deploy / Hive"], "org.v7": ["V7 / Darwin"], "org.upwork": ["Lifted, an Upwork Company"] * 4,
+            "org.hive": ["Deploy / Hive"] * 2, "org.v7": ["V7 / Darwin"], "org.upwork": ["Lifted, an Upwork Company"] * 4,
             "org.concentrix": ["U.S. Securities and Exchange Commission"], "org.cognizant": ["U.S. Securities and Exchange Commission"],
             "org.zensar_technologies": ["National Stock Exchange of India"], "org.tech_mahindra": ["Tech Mahindra"],
             "org.wns": ["Capgemini", "Government of Jersey"], "org.iqvia": ["IQVIA"], "org.sopra_steria": ["Amazon Web Services"] * 2,
@@ -596,6 +641,12 @@ class ActualCurrentCompanySourceTests(unittest.TestCase):
             "org.mphasis": ["Amazon Web Services"], "org.fujitsu": ["Fujitsu"], "org.hitachi": ["Hitachi"] * 2,
             "org.databricks": ["U.S. Securities and Exchange Commission"], "org.google": ["Google"] * 4, "org.tencent": ["Tencent Cloud"] * 2,
             "org.servicenow": ["ServiceNow"], "org.hugging_face": ["Hugging Face", "NVIDIA"],
+            "org.guidepoint": ["UK Cabinet Office / Find a Tender"], "org.dynatrace": ["Arize AI"],
+            "org.clickhouse": ["House of Representatives of the Netherlands", "Langfuse", "Langfuse"],
+            "org.splunk": ["Cisco", "Cisco"], "org.atos": ["Atos"], "org.telus_digital": ["TELUS Digital"],
+            "org.nagarro": ["Persistent Systems"],
+            "org.nice": ["NiCE Cognigy"] * 2,
+            "org.soundhound_ai": ["LivePerson (SoundHound AI)"] * 4 + ["U.S. Securities and Exchange Commission", "LivePerson (SoundHound AI)"],
         })
 
     def test_places_come_from_the_recorded_locators(self):
@@ -608,12 +659,17 @@ class ActualCurrentCompanySourceTests(unittest.TestCase):
             ("org.nvidia", 2): "Sections 14.1 and 15", ("org.amazon", 3): "Part I, Item 1, Business", ("org.coforge", 3): "PDF page 7", ("org.ibm", 2): "PDF page 8",
             ("org.hitachi", 0): "PDF page 1", ("org.oracle", 1): "PDF page 2", ("org.tencent", 3): "General information note",
             ("org.servicenow", 1): "Cover page and Business section", ("org.palantir", 2): "PDF page 1", ("org.palantir", 3): "Cover page and Business section",
+            ("org.clickhouse", 2): "PDF page 121", ("org.ltm", 0): "PDF page 1",
+            ("org.nice", 5): "PDF page 27",
         })
-        locators = {source["url"]: source["locator"] for entry in self.entries for source in entry["sources"]}
+        locators = {}
+        for entry in self.entries:
+            for source in entry["sources"]:
+                locators.setdefault(source["url"], []).append(source["locator"])
         phrases = {"Sections 14.1 and 15": ("section 14.1", "section 15"), "Cover page and Business section": ("cover text", "Business text")}
         for url, part in cc.SOURCE_PARTS.items():
-            for phrase in phrases.get(part, (part,)):
-                self.assertIn(phrase, locators[url])
+            self.assertTrue(any(all(phrase in locator for phrase in phrases.get(part, (part,)))
+                                for locator in locators[url]), (url, part))
 
     def test_no_company_prints_review_notes(self):
         notes = r"SHA|[0-9a-f]{40}|text\.txt|\bL ?[0-9]{1,5}\b|\blines? ?[0-9]|\btext [0-9]|HTTP [0-9]{3}|web-tool|[Rr]etained|[Rr]aw (?:HTTP|HTML|request|response|page|filing)|Observed|receipts?</"
@@ -647,7 +703,7 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
         text = sp.render_index(research, self.data["companies"], editorial, sp.read_js_object(ROOT / "web/editorial.js", "GROUP_LABELS"), 0, self.registry["reviewed_on"], current_entries=self.registry["entries"], current_reviewed_on=self.registry["reviewed_on"],
                                research_profiles=cc.research_profiles(self.context, self.registry))
         page = Page(text)
-        self.assertEqual(len(page.cards), 39 + len(self.registry["entries"]) + 36)
+        self.assertEqual(len(page.cards), 39 + len(self.registry["entries"]) + 35)
         self.assertEqual(set(page.current), {e["entity_id"] for e in self.registry["entries"]})
         for entry in self.registry["entries"]:
             self.assertIn(entry["wikipedia"]["description"], page.text)
@@ -667,7 +723,7 @@ class ActualCurrentCompanyRegistryTests(unittest.TestCase):
         added = {entry["entity_id"] for entry in self.registry["entries"]}
         published = {entity["id"]: entity for entity in self.context["graph"]["entities"] if research_pages._new_company(self.context, entity)}
         self.assertEqual({row["id"] for row in rows}, published.keys() - added)
-        self.assertEqual(len(rows), 36)
+        self.assertEqual(len(rows), 35)
         self.assertEqual([row["name"] for row in rows], sorted((row["name"] for row in rows), key=sp.locale_key))
         unhighlighted = []
         for row in rows:

@@ -1,6 +1,6 @@
 ---
 title: "Sopra Steria"
-description: "Sopra Steria · Synthetic image generation for computer-vision training. Sources checked 21 Nov 2026."
+description: "The company is headquartered in Paris and has operations in several countries in Western Europe."
 canonical: "https://sciencetostartup.com/company/org.sopra_steria/"
 url: "https://sciencetostartup.com/company/org.sopra_steria/"
 last-updated: "2026-11-21"

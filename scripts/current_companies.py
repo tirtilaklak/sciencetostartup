@@ -25,25 +25,39 @@ KINDS = {"supplier", "organization", "institution"}
 # Publishers of sources outside the company's own site. A shared file host needs
 # the folder too, so another organization's file there cannot take the name.
 SOURCE_PUBLISHERS = {
+    "arize.com/": "Arize AI",
+    "assets.ctfassets.net/3viuren4us1n/": "TELUS Digital",
     "aws.amazon.com/": "Amazon Web Services",
     "blog.google/": "Google",
     "blogs.nvidia.com/": "NVIDIA",
     "capgemini.com/": "Capgemini",
+    "cisco.com/": "Cisco",
+    "cognigy.com/": "NiCE Cognigy",
     "d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/01/29/1373715/": "ServiceNow",
-    "deploy.com/": "Deploy / Hive",
+    "developers.liveperson.com/": "LivePerson (SoundHound AI)",
     "docs.cloud.google.com/": "Google",
+    "docs.cognigy.com/": "NiCE Cognigy",
     "dxc.com/": "DXC Technology",
     "en-documents.research.global.fujitsu.com/": "Fujitsu",
+    "find-tender.service.gov.uk/": "UK Cabinet Office / Find a Tender",
     "go-lifted.com/": "Lifted, an Upwork Company",
     "gov.je/": "Government of Jersey",
     "hitachi.co.jp/": "Hitachi",
+    "ir.liveperson.com/": "LivePerson (SoundHound AI)",
+    "langfuse.com/": "Langfuse",
+    "liveperson.com/": "LivePerson (SoundHound AI)",
+    "newsroom.cisco.com/": "Cisco",
     "nsearchives.nseindia.com/": "National Stock Exchange of India",
+    "pages.atos.net/": "Atos",
+    "persistent.com/": "Persistent Systems",
     "policies.google.com/": "Google",
     "populii.ai/": "Tech Mahindra",
     "raw.githubusercontent.com/huggingface/": "Hugging Face",
     "s201.q4cdn.com/580005511/": "IQVIA",
     "sec.gov/": "U.S. Securities and Exchange Commission",
     "tencentcloud.com/": "Tencent Cloud",
+    "thehive.ai/": "Deploy / Hive",
+    "tweedekamer.nl/": "House of Representatives of the Netherlands",
     "v7darwin.com/": "V7 / Darwin",
 }
 # Named parts of long filings and terms, from each source's locator.
@@ -119,7 +133,13 @@ def source_publisher(entry, source):
 def source_place(source):
     """A PDF page or a named part. The other locator notes stay in the JSON record."""
     page = re.search(r"\b(?:PDF|physical) p(?:age ?)?([0-9]+)\b", source["locator"], re.I)
-    return "PDF page " + page[1] if page else SOURCE_PARTS.get(source["url"], "")
+    if page:
+        return "PDF page " + page[1]
+    # The same terms URL serves different versions; its old schedule is not a
+    # part of the later introduction unless that captured locator says so.
+    if source["url"] == "https://deploy.com/terms-of-use" and "Schedule A" not in source["locator"]:
+        return ""
+    return SOURCE_PARTS.get(source["url"], "")
 
 
 def _source_refs(value, sources, where):
@@ -160,10 +180,18 @@ def validate_current_companies(registry, data, context):
         if identity is None:
             _require(recorded_website and _host(entry["website"]) == _host(recorded_website), eid + " website must match the reviewed entity")
         else:
-            expected_scope = "website_supplement" if entity else "current_only"
+            website_update = bool(entity and identity.get("scope") == "website_update") if isinstance(identity, dict) else False
+            expected_scope = "website_update" if website_update else "website_supplement" if entity else "current_only"
             identity_fields = {"scope", "name", "aliases", "website", "source_indexes"}
+            if website_update:
+                identity_fields.add("previous_website")
             _require(isinstance(identity, dict) and set(identity) == identity_fields and identity["scope"] == expected_scope, eid + " requires an explicit current identity scope")
-            _require(not recorded_website, eid + " current identity cannot override a recorded official website")
+            if website_update:
+                _require(bool(recorded_website) and identity["previous_website"] == recorded_website, eid + " website update must preserve the recorded previous website")
+                _url(identity["previous_website"], eid + ".current_identity.previous_website")
+                _require(_host(entry["website"]) != _host(recorded_website), eid + " website update must change the official domain")
+            else:
+                _require(not recorded_website, eid + " current identity cannot override a recorded official website")
             identity_name = _text(identity["name"], eid + ".current_identity.name", 120)
             _require(identity["website"] == entry["website"], eid + " current identity website differs")
             aliases = identity["aliases"]
@@ -207,7 +235,11 @@ def validate_current_companies(registry, data, context):
         _require(any(_host(s["url"]) == website.hostname.removeprefix("www.") or _host(s["url"]).endswith("." + website.hostname.removeprefix("www.")) for s in sources), eid + " needs a source on its reviewed official website")
         if identity is not None:
             _source_refs(identity["source_indexes"], sources, eid + ".current_identity")
-            _require(any(_host(sources[i]["url"]) == _host(entry["website"]) or _host(sources[i]["url"]).endswith("." + _host(entry["website"])) for i in identity["source_indexes"]), eid + " current identity needs an official identity source")
+            if identity["scope"] == "website_update":
+                _require(any(_host(sources[i]["url"]) == _host(entry["website"]) for i in identity["source_indexes"]), eid + " website update needs a source on the new official domain")
+                _require(any(_host(sources[i]["url"]) == _host(recorded_website) for i in identity["source_indexes"]), eid + " website update needs a source on the previous official domain")
+            else:
+                _require(any(_host(sources[i]["url"]) == _host(entry["website"]) or _host(sources[i]["url"]).endswith("." + _host(entry["website"])) for i in identity["source_indexes"]), eid + " current identity needs an official identity source")
         if scope == "parent_company":
             parent = entry.get("parent_company")
             _require(eid == "org.dataforce" and isinstance(parent, dict) and set(parent) == {"name", "source_indexes"} and parent["name"] == "TransPerfect", eid + " parent article requires the reviewed DataForce–TransPerfect binding")
@@ -422,14 +454,9 @@ def write_current_company_supplements(output, registry):
                 title = entry["name"]
             if len(title + sp.SUFFIX) <= sp.TITLE_LIMIT:
                 title += sp.SUFFIX
-            # Keep the full offering label, including any limits on access or pricing.
-            offering = entry["offerings"][0]
-            label = offering["label"].removesuffix(".")
-            dates = sorted({entry["sources"][i]["observed_on"] for i in offering["source_indexes"]})
-            observed = sp.format_date(dates[0])
-            if len(dates) > 1:
-                observed += " to " + sp.format_date(dates[-1])
-            description = f'{entry["name"]} · {label}. Sources checked {observed}.'
+            # Metadata uses the same complete, attributed sentence as the page.
+            # Offering conditions and dates stay in their separate visible fields.
+            description = entry["wikipedia"]["description"]
             canonical = sp.ORIGIN + path
             crumbs = [("Companies", sp.ORIGIN + "/companies/"), (entry["name"], canonical)]
             body = ('<link rel="stylesheet" href="/company-profile.css">' + sp.crumb_nav(crumbs, "company-crumbs")

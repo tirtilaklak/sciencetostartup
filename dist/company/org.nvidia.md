@@ -1,6 +1,6 @@
 ---
 title: "NVIDIA"
-description: "NVIDIA · Isaac Sim and Replicator software for synthetic training data. Sources checked 26 Nov 2026."
+description: "Nvidia Corporation (/ɛnˈvɪdiə/ en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California."
 canonical: "https://sciencetostartup.com/company/org.nvidia/"
 url: "https://sciencetostartup.com/company/org.nvidia/"
 last-updated: "2026-11-26"

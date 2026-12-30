@@ -1,6 +1,6 @@
 ---
 title: "Infosys"
-description: "Infosys · Model evaluation tools within Infosys AI-first Testing. Sources checked 27 Nov 2026."
+description: "Infosys Limited is an Indian multinational technology company that offers information technology, business consulting, and outsourcing services."
 canonical: "https://sciencetostartup.com/company/org.infosys/"
 url: "https://sciencetostartup.com/company/org.infosys/"
 last-updated: "2026-11-27"
