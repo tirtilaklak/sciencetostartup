@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_on": "2026-12-29",
+  "reviewed_on": "2026-12-30",
   "entries": [
     {
       "entity_id": "org.innodata",
@@ -7336,6 +7336,245 @@
         "response_sha256": "3fcd4e021a535c852237c6e84f1f7aa24446c75940d7a0406c0f1a437b4eac50",
         "content_kind": "mediawiki_revision_wikitext",
         "description": "Automation Anywhere is an American global software company that develops robotic process automation (RPA) and agentic process automation software.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.nice",
+      "name": "NiCE",
+      "group": "AI evaluation & safety",
+      "website": "https://www.nice.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "NiCE",
+        "aliases": [
+          "NICE Ltd.",
+          "NICE Systems"
+        ],
+        "website": "https://www.nice.com/",
+        "source_indexes": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "offerings": [
+        {
+          "label": "Cognigy Simulator: customer-operated text-only agent evaluation; supported LLM; no human handovers",
+          "source_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.cognigy.com/ai/agents/test/simulator/overview",
+          "title": "Simulator | Cognigy Documentation",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "63033b9e92f9fe3e16261181b4ae84f0043b7d85b62db9246e8ac42d72864eea",
+          "content_kind": "raw_http_body",
+          "locator": "Main article, Prerequisites and Restrictions: customer-run conversational simulations and evaluation metrics; supported LLM required; text only, no voice or human handovers. Scope is manually configured conversation evaluation, not a staffed expert service. Multivariate runs use Simulator. The Interaction Panel does not support them. Optional automatic scenario creation separately requires design-time LLM plus agent/Flow Agent node. Last-modified date December 23, 2026 is not launch day."
+        },
+        {
+          "url": "https://www.nice.com/press-releases/nice-cognigy-unveils-simulator-an-ai-performance-lab-to-enable-enterprise-scale-evaluation-of-production-grade-ai-agents",
+          "title": "NiCE Cognigy Unveils Simulator, an AI Performance Lab to Enable Enterprise-Scale Evaluation of Production-Grade AI Agents",
+          "published_on": "2026-01-20",
+          "observed_on": "2026-12-30",
+          "response_sha256": "383a3951303b2db444b45f895eb89b1b09603f7bd8a9433462a3a1316f4fd5a2",
+          "content_kind": "raw_http_body",
+          "locator": "Dated January 20, 2026 launch announcement and opening product scope. Commercial enterprise product launch is distinguished from the January 22 demonstration webinar. Current docs and product/demo page separately corroborate access; no universal plan entitlement, specific price or unqualified general-availability assertion inferred."
+        },
+        {
+          "url": "https://www.cognigy.com/product/ai-agent-evaluation",
+          "title": "AI Agent Evaluation | NiCE Cognigy",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "5a2e4de04f29402156ee1d4e3160e29f129de159cc13c14212b33841e3fb30b2",
+          "content_kind": "raw_http_body",
+          "locator": "Current Simulator product page, Continuous evaluation and FAQ sections, plus See a demo route. Customer-operated testing of simulated conversations before/after agent changes. Selected offer excludes unsupported voice/human handovers; product-page performance or compliance promises are not independently validated or adopted."
+        },
+        {
+          "url": "https://www.nice.com/press-releases/nice-closes-acquisition-of-cognigy-transforming-customer-experience-with-best-in-class-data-driven-cx-ai-platform",
+          "title": "NiCE Closes Acquisition of Cognigy",
+          "published_on": "2025-09-08",
+          "observed_on": "2026-12-30",
+          "response_sha256": "5234f15f0fed45ce6a8c1a321fd289f6d9cd9ea5f1fdd0ea487cfeffb274222d",
+          "content_kind": "raw_http_body",
+          "locator": "September 8, 2025 opening paragraph says acquisition successfully closed after regulatory approvals. Cognigy remains available within CXone and standalone. Trademark note binds NiCE to NICE Ltd. One NiCE parent group is selected; Cognigy GmbH and Simulator are not additional counted companies."
+        },
+        {
+          "url": "https://www.nice.com/company/legal/privacy-policy",
+          "title": "NiCE Privacy Notice",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "e07616b3e035e3085f5484eff86e5dea71e4f715e49813fb8e82fc293b6e06ac",
+          "content_kind": "raw_http_body",
+          "locator": "Opening privacy identity defines NICE Ltd. and its affiliates as NICE and binds nice.com. April 9, 2026 last-updated policy date is not product launch or entity-founding date. Parent identity only; no American incorporation claim."
+        },
+        {
+          "url": "https://resources.nice.com/wp-content/uploads/2026/02/NICE-20-F-2025-final.pdf",
+          "title": "NICE Ltd. 2025 Form 20-F",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "37ccf99888c3f7d599807558ccac4222e5a8277fabf31593479da97ad14a40b3",
+          "content_kind": "raw_http_body",
+          "locator": "PDF page 27: ADSs listed on Nasdaq since 1996; Item 9 Offer and Listing says initial public offering in January 1996. Supports the complete selected Wikipedia historical-listing sentence. Introduction and Item 4 identify an Israeli-law issuer; the article first sentence American classification is excluded."
+        }
+      ],
+      "wikipedia": {
+        "title": "NiCE",
+        "article_url": "https://en.wikipedia.org/wiki/NiCE",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=NiCE&oldid=1390459224",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=NiCE&action=history",
+        "page_id": 1856450,
+        "revision_id": 1390459224,
+        "revision_timestamp": "2026-12-09T13:04:58Z",
+        "response_sha256": "6c2b023169dc71ab296590cd1dc016687baaedf80321a74dbccec52ade91e83a",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-30",
+        "description": "The company was first listed on the NASDAQ stock exchange in 1996.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
+      }
+    },
+    {
+      "entity_id": "org.soundhound_ai",
+      "name": "SoundHound AI",
+      "group": "AI evaluation & safety",
+      "website": "https://www.soundhound.com/",
+      "current_identity": {
+        "scope": "current_only",
+        "name": "SoundHound AI",
+        "aliases": [
+          "SoundHound AI, Inc.",
+          "SoundHound"
+        ],
+        "website": "https://www.soundhound.com/",
+        "source_indexes": [
+          3,
+          4,
+          5
+        ]
+      },
+      "offerings": [
+        {
+          "label": "LivePerson Syntrix AI agent evaluation software (customer-operated)",
+          "source_indexes": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "label": "Syntrix limits: no history import, external integrations, direct prompt edits or custom scorecards",
+          "source_indexes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.liveperson.com/syntrix/",
+          "title": "Syntrix: AI agent evaluation and live agent training platform | LivePerson",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "547e9cce1099c9fb0894e96179fffbaade824e08c370654aa816628caa073210",
+          "content_kind": "raw_http_body",
+          "locator": "Current product page and Get a demo route: pre-production synthetic conversations, AI-agent evaluation, scorecards and transcript review. This selection covers customer-operated evaluation software; no staffed expert workforce inferred. Estimated 30%/60%/$3,500 outcomes are excluded."
+        },
+        {
+          "url": "https://developers.liveperson.com/high-level-faqs.html",
+          "title": "High-Level FAQs | LivePerson Developer Center",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "16fd58c0e784d865d3f745bcac6b1f3ab60266c41293b7be664936451de094ea",
+          "content_kind": "raw_http_body",
+          "locator": "High-Level FAQs, updated June 15, 2026: no historical-conversation ingestion, no external CRM/sandbox-system integration, no direct core-prompt edits; scenarios/personas remain configurable. Custom scorecards are future capability. Raw HTML contains actual article body outside its generic main banner; extracted whole-page text was read, not a shell."
+        },
+        {
+          "url": "https://developers.liveperson.com/key-concepts.html",
+          "title": "Key Concepts | LivePerson Developer Center",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "1221153cb86d0903c2b1f7b71979180857abde8ba666c916f25a604669dceb34",
+          "content_kind": "raw_http_body",
+          "locator": "Key Concepts, updated October 19, 2026: customer-configured synthetic identities/personas/scenarios, AI/live-agent and conventional-bot testing, conversation evaluation and transcript review. Scenario goals are configurable; global scorecard customization remains future. Identity-limited and cross-simulation concurrency constraints remain in original documentation."
+        },
+        {
+          "url": "https://www.liveperson.com/",
+          "title": "LivePerson | Conversational AI platform",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "211a21ca7d4fcb0923aa24edbe84877be4f5b6135b53a73380654ede79c139e6",
+          "content_kind": "raw_http_body",
+          "locator": "Current homepage displays both LivePerson has been acquired by SoundHound AI and the current Syntrix product/navigation. Binds continuing owned-brand/product access after closing. LivePerson is not treated as a separately publicly traded or legally independent supplier; no completed technical product integration inferred."
+        },
+        {
+          "url": "https://www.soundhound.com/newsroom/soundhound-ai-completes-acquisition-of-liveperson-creating-a-world-leading-omnichannel-conversational-ai-powerhouse",
+          "title": "SoundHound AI Completes Acquisition of LivePerson",
+          "published_on": "2026-09-04",
+          "observed_on": "2026-12-30",
+          "response_sha256": "cd81b610bdc40ce8c28ef0ce42fb831e20d3246c9cdbeec02232c8f5e30ae374",
+          "content_kind": "raw_http_body",
+          "locator": "Dated September 4, 2026 release: successful completion and officially closed transaction; LivePerson stock to cease Nasdaq trading. SoundHound AI, Inc. parent identity and owned LivePerson brand are distinct from prospective OASYS integration benefits. One SoundHound parent group only."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1840856/000184085626000028/soun-20260930.htm",
+          "title": "SoundHound AI, Inc. Form 10-Q for quarter ended September 30, 2026",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "72988ae8e1d2a58823f131fca2a67c50272238be8cb95bade7343a03434fa462",
+          "content_kind": "raw_http_body",
+          "locator": "Note 1 and Note 3 LivePerson Acquisition: parent completed acquisition September 4, 2026; all equity acquired; first merger followed by merger into a second wholly owned subsidiary surviving indirectly under SoundHound. Confirms legal closing, not merely April agreement. No purchase-value metric is selected."
+        },
+        {
+          "url": "https://www.soundhound.com/use-cases/drive-thru",
+          "title": "AI Voice Ordering for Drive-Thru | SoundHound AI",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "779798900dfa12f2f3af440f4d9483f295e9981c888d1cff2275ed0a2c58fb0c",
+          "content_kind": "raw_http_body",
+          "locator": "Current official Drive-Thru product page: speech recognition for ordering and sales/upselling in restaurants, including drive-through lanes. Used only to verify the exact Wikipedia company software-scope sentence, not to qualify generic customer-side AI use or claim supplier performance."
+        },
+        {
+          "url": "https://support.soundhound.com/hc/en-us/articles/23171256933267-What-technology-does-SoundHound-Smart-Answering-use",
+          "title": "What technology does SoundHound Smart Answering use? | SoundHound Support",
+          "published_on": null,
+          "observed_on": "2026-12-30",
+          "response_sha256": "52e982c9eec77e898749e1514e7ea1e038062ff623ec8542b19a1d8c3147e70d",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved actual official web-tool response lines 22-24 explicitly identifies Automatic Speech Recognition, Natural Language Understanding and Text to Speech for business voice assistants/restaurants. November 20, 2023 is an updated support-article timestamp. Direct HTTP 403 is retained and excluded; no source content inferred from it."
+        },
+        {
+          "url": "https://ir.liveperson.com/news-releases/news-release-details/syntrix-launches-first-ai-agent-evaluation-and-live-agent/",
+          "title": "Syntrix Launches as an AI Agent Evaluation and Live Agent Training Platform | LivePerson",
+          "published_on": "2026-03-03",
+          "observed_on": "2026-12-30",
+          "response_sha256": "94acc0cecd79506493c3c47e89a53c5cac10ef6fcadbaeb139cd3c4d7a996f2d",
+          "content_kind": "web_tool_text_excerpt",
+          "locator": "Saved actual official web-tool result, captured December 30 at 18:05:30-31 UTC: March 3, 2026 launch; line 41 says available today. This is a commercial current product, not an unreleased roadmap item. Current product/docs and acquired-brand homepage independently establish continuing offer; no universal account entitlement or performance guarantee. Curl 403 is excluded."
+        }
+      ],
+      "wikipedia": {
+        "title": "SoundHound AI",
+        "article_url": "https://en.wikipedia.org/wiki/SoundHound_AI",
+        "revision_url": "https://en.wikipedia.org/w/index.php?title=SoundHound_AI&oldid=1392296581",
+        "history_url": "https://en.wikipedia.org/w/index.php?title=SoundHound_AI&action=history",
+        "page_id": 17540116,
+        "revision_id": 1392296581,
+        "revision_timestamp": "2026-12-18T23:10:27Z",
+        "response_sha256": "fbec01351d4865d0cd289cf2936cdcec471194c42c9da66c9961a274676cdaaa",
+        "content_kind": "mediawiki_revision_wikitext",
+        "observed_on": "2026-12-30",
+        "description": "SoundHound provides voice-recognition and synthesis software for use in business and sales applications, such as drive-through restaurants.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "change_note": "Sentence wording unchanged; links, formatting and citation markers omitted."
       }

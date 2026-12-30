@@ -1,9 +1,9 @@
 ---
 title: "AI data companies"
-description: "Profiles of 147 AI data companies, 112 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
+description: "Profiles of 149 AI data companies, 114 of them grouped by what they sell. Each figure links to its source and shows when we checked or recorded it."
 canonical: "https://sciencetostartup.com/companies/"
 url: "https://sciencetostartup.com/companies/"
-last-updated: "2026-12-29"
+last-updated: "2026-12-30"
 ---
 
 # AI data companies
@@ -41,6 +41,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [Microsoft](https://sciencetostartup.com/company/org.microsoft/). Microsoft Foundry software for model and agent evaluation
 - [Mphasis](https://sciencetostartup.com/company/org.mphasis/). LLM evaluation services · Synth Studio software for AI model validation
 - [Nagarro](https://sciencetostartup.com/company/org.nagarro/). AI/ML model testing and evaluation services
+- [NiCE](https://sciencetostartup.com/company/org.nice/). Cognigy Simulator: customer-operated text-only agent evaluation; supported LLM; no human handovers
 - [Oracle](https://sciencetostartup.com/company/org.oracle/). OCI Data Science AI Quick Actions model evaluation (customer-operated software)
 - [Palantir](https://sciencetostartup.com/company/org.palantir/). AIP Evals (customer-operated; AIP access and usage permissions required)
 - [Persistent Systems](https://sciencetostartup.com/company/org.persistent_systems/). GenAI Hub evaluation tools
@@ -50,6 +51,7 @@ Choose a company to read its figures, reporting dates and original sources.
 - [SAS Institute](https://sciencetostartup.com/company/org.sas_institute/). SAS Model Manager validation and model cards (software)
 - [ServiceNow](https://sciencetostartup.com/company/org.servicenow/). Agentic Evaluations (customer-operated; admin role and execution logs required)
 - [Snowflake](https://sciencetostartup.com/company/org.snowflake/). Cortex Agent evaluations (software; some metrics in Public Preview)
+- [SoundHound AI](https://sciencetostartup.com/company/org.soundhound_ai/). LivePerson Syntrix AI agent evaluation software (customer-operated) · Syntrix limits: no history import, external integrations, direct prompt edits or custom scorecards
 - [Splunk](https://sciencetostartup.com/company/org.splunk/). Agent Observability agent and LLM evaluation software (customer-operated)
 - [Tencent](https://sciencetostartup.com/company/org.tencent/). TI-ONE model evaluation (customer-operated; compute and software fees)
 - [Teradata](https://sciencetostartup.com/company/org.teradata/). ModelOps evaluation software for AI/ML models (customer-operated)

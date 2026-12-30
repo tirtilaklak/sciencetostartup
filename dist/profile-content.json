@@ -173,7 +173,7 @@
       ],
       "notes": [],
       "current_facts": {
-        "reviewed_on": "2026-12-21",
+        "reviewed_on": "2026-12-30",
         "rows": [
           {
             "label": "CDAO agreement (company announcement)",
@@ -246,6 +246,15 @@
               4
             ],
             "reviewed_on": "2026-12-21"
+          },
+          {
+            "label": "FEAL research benchmark",
+            "value": "First release: 90 laboratory experiment families · 9 scientific fields · simulated instrument environments",
+            "source_indexes": [
+              5,
+              6
+            ],
+            "reviewed_on": "2026-12-30"
           }
         ],
         "sources": [
@@ -293,6 +302,24 @@
             "response_sha256": "12495afa6611299060812c18df4e6ef124298d9f21a33480303fefd4b4e8d224",
             "locator": "Scale Labs dated release, lead and What PSI Bench Tests. Tests multi-step personal tasks over simulated days or weeks.",
             "content_kind": "raw_http_body"
+          },
+          {
+            "url": "https://labs.scale.com/lab-first-exam",
+            "title": "FEAL: The First Exam for Agentic Laboratories | Scale Labs",
+            "published_on": null,
+            "observed_on": "2026-12-30",
+            "response_sha256": "e11dd3e688dbace24ba4d668ded1d467611748982c0cb4291ea7033bcfe2eeca",
+            "content_kind": "raw_http_body",
+            "locator": "Current Scale Labs project page. Overview first-release counters:90experiment  task families,9 scientific fields; In every task section describes simulated instrument command sessions. Scale AI people section/footer binds project to Scale. No launch date assigned to this undated page."
+          },
+          {
+            "url": "https://labs.scale.com/lab-first-exam/paper.pdf",
+            "title": "FEAL: The First Exam for Agentic Laboratories",
+            "published_on": null,
+            "observed_on": "2026-12-30",
+            "response_sha256": "3f8bff708386c77b87dddb19534584eb28949c5115d326af1de801510a32169a",
+            "content_kind": "raw_http_body",
+            "locator": "Scale-hosted preprint, title page/abstract and introductory contribution on PDF pp1–2: released benchmark has90 experiment families across9fields; virtual experiments from recorded measurements and instrument setups; Scale AIResearch running header and scale.com correspondence. No formal peer-review or physical deployment claim."
           }
         ]
       }

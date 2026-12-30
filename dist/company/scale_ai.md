@@ -3,7 +3,7 @@ title: "Scale AI"
 description: "Scale AI provides expert training data and AI testing. It also builds AI applications for businesses and governments."
 canonical: "https://sciencetostartup.com/company/scale_ai/"
 url: "https://sciencetostartup.com/company/scale_ai/"
-last-updated: "2026-12-25"
+last-updated: "2026-12-30"
 ---
 
 # Scale AI
@@ -16,7 +16,7 @@ Revenue**No recent revenue figure**In the reviewed public sources.
 
 Valuation**more than $29B**12 Jun 2025 · Whole company[www.wsgr.com](https://www.wsgr.com/en/insights/wilson-sonsini-advises-scale-ai-on-dollar1435-billion-investment-from-meta.html) · Attributed source
 
-**Updates checked 21 Dec 2026**
+**Updates checked 30 Dec 2026**
 
 **CDAO agreement (company announcement)**
 
@@ -44,15 +44,19 @@ Price and exact legal closing date not separately stated in the announcement [\[
 
 **Incoming chief financial officer**
 
-Paul Vogel · announced 1 Dec 2026 · appointment effective 11 Jan 2027 [\[3\]](https://scale.com/blog/scale-appoints-paul-vogel-as-chief-financial-officer)
+Paul Vogel · announced 1 Dec 2026 · appointment effective 11 Jan 2027 [\[3\]](https://scale.com/blog/scale-appoints-paul-vogel-as-chief-financial-officer) Checked 21 Dec 2026
 
 **Google Cloud partnership**
 
-Announced 10 Dec 2026 · Scale to build, deploy and evaluate agents for Gemini business customers [\[4\]](https://scale.com/blog/scale-google-cloud-gemini-for-business)
+Announced 10 Dec 2026 · Scale to build, deploy and evaluate agents for Gemini business customers [\[4\]](https://scale.com/blog/scale-google-cloud-gemini-for-business) Checked 21 Dec 2026
 
 **PSI Bench released**
 
-17 Dec 2026 · Scale Labs benchmark for AI assistants on long-running personal tasks in simulated environments [\[5\]](https://labs.scale.com/blog/psi-bench)
+17 Dec 2026 · Scale Labs benchmark for AI assistants on long-running personal tasks in simulated environments [\[5\]](https://labs.scale.com/blog/psi-bench) Checked 21 Dec 2026
+
+**FEAL research benchmark**
+
+First release: 90 laboratory experiment families · 9 scientific fields · simulated instrument environments [\[6\]](https://labs.scale.com/lab-first-exam) [\[7\]](https://labs.scale.com/lab-first-exam/paper.pdf)
 
 [Scale AI sued Mercor and a former employee over trade secrets](https://sciencetostartup.com/company/scale_ai/#risks)Sep 2025 · Settled, dismissed with prejudice · status checked 23 Oct 2026
 
