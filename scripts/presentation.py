@@ -840,6 +840,11 @@ def build_presentation(data, destination, root, sidecars, release, daily_context
          "href": "/explore/#compare"},
         *publisher_rows,
     ])
+    # The standalone Research index supplements only the previous site's search build.
+    # Keep its public results when a navigation edit rotates the search bundle.
+    indexed = {row["href"] for row in search_rows}
+    studies = json.loads((root / "web/research-search.json").read_text(encoding="utf-8"))
+    search_rows.extend(row for row in studies if row["href"] not in indexed)
     summary["homeSearch"] = write_asset(destination, "search", dict(identity, entries=search_rows, workTitles=work_titles))
     company_map = {company["id"]: company for company in data["companies"]}
     editorial_map = {entry["company_id"]: entry for entry in sidecars["EDITORIAL"]["entries"]}

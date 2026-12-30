@@ -511,7 +511,7 @@ class StaticPageTests(unittest.TestCase):
 
     def test_header_footer_and_icons_are_shared_by_every_page(self):
         expected_nav = [f"{ORIGIN}{route}" for route in (
-            "/daily/", "/research/", "/consulting/", "/companies/", "/work/", "/method/#about",
+            "/daily/", "/research/", "/courses/", "/consulting/", "/companies/", "/work/", "/method/#about",
         )]
         for path in self.html_files():
             text, label = path.read_text(), str(path.relative_to(self.dist))
@@ -747,6 +747,9 @@ class StaticPageTests(unittest.TestCase):
             for href in links:
                 with self.subTest(resource=name, href=href):
                     url = urlsplit(href)
+                    if name == 'index.md' and href == ORIGIN + '/courses/':
+                        self.assertIn('href="/courses/"', (self.dist / 'index.html').read_text())
+                        continue
                     if not href.startswith(ORIGIN + '/'):
                         self.assertEqual(url.scheme, 'https')
                         self.assertIn(href, (self.dist / 'index.html').read_text())

@@ -1,0 +1,278 @@
+[
+  {
+    "aliases": [
+      "Long Horizon Coding",
+      "Musa Emin Ozdem"
+    ],
+    "group": "research",
+    "href": "/research/when-the-pass-count-holds/",
+    "id": "/research/when-the-pass-count-holds/",
+    "identifiers": [
+      "10.5281/zenodo.25675714"
+    ],
+    "name": "When the Pass Count Holds",
+    "products": [
+      "SWE-CI",
+      "long-horizon coding",
+      "agent evaluation",
+      "pytest",
+      "software testing",
+      "Long Horizon Coding",
+      "Musa Emin Ozdem"
+    ],
+    "summary": "In 75 of 345 SWE-CI runs where the capped pass count never fell, a previously passing test failed. In 73 of those runs, every affected test passed again by the end."
+  },
+  {
+    "aliases": [
+      "SRE and Incident Diagnosis",
+      "Musa Emin Ozdem"
+    ],
+    "group": "research",
+    "href": "/research/sre-incident-diagnosis/",
+    "id": "/research/sre-incident-diagnosis/",
+    "identifiers": [
+      "10.5281/zenodo.25703136"
+    ],
+    "name": "What a Mitigation Pass Tells Us About Diagnosis",
+    "products": [
+      "SRE",
+      "site reliability engineering",
+      "SREGym",
+      "incident response",
+      "mitigation",
+      "diagnosis",
+      "rollout",
+      "on-call",
+      "agent evaluation",
+      "SRE and Incident Diagnosis",
+      "Musa Emin Ozdem"
+    ],
+    "summary": "Two hotel faults account for 39 of 63 attempts that passed both checks. Among passing mitigations on the other eleven faults, the share with a failed diagnosis is lower in two later comparisons. The reason remains open."
+  },
+  {
+    "aliases": [
+      "Recursive self-improvement",
+      "RSIBench",
+      "Musa Emin Ozdem",
+      "alternative incumbent column",
+      "paired loss",
+      "paired losses",
+      "stopping rule",
+      "first-attempt rule"
+    ],
+    "group": "research",
+    "href": "/research/recursive-self-improvement/",
+    "id": "/research/recursive-self-improvement/",
+    "identifiers": [
+      "10.5281/zenodo.25708582",
+      "10.5281/zenodo.25705642"
+    ],
+    "name": "What the First Attempt Decides in RSIBench",
+    "products": [
+      "RSI",
+      "recursive self improvement",
+      "agent evaluation",
+      "early stopping",
+      "first attempt",
+      "screening",
+      "harness",
+      "acceptance rule",
+      "alternative incumbent column",
+      "paired loss",
+      "stopping rule"
+    ],
+    "summary": "Nine proposals stopped early. Assume 15 fully scored tasks, a fixed history after round four and a screen based only on three or more paired losses. Switching the saved attempt could reopen all nine evaluations or none."
+  },
+  {
+    "aliases": [
+      "Scientific discovery",
+      "Ramsey checkpoint benchmark",
+      "Ranking Stability in the Ramsey Checkpoint Benchmark",
+      "Musa Emin Ozdem"
+    ],
+    "group": "research",
+    "href": "/research/scientific-discovery/",
+    "id": "/research/scientific-discovery/",
+    "identifiers": [
+      "10.5281/zenodo.25724697"
+    ],
+    "name": "Which Model Leads When the Grades Change?",
+    "products": [
+      "AI evaluation",
+      "LLM judge",
+      "regrading",
+      "model ranking",
+      "quantum sensing",
+      "Ramsey",
+      "GPT-5.4",
+      "GPT-5.5",
+      "GPT-5.6 Sol",
+      "Isogawa",
+      "calibration",
+      "scientific reasoning"
+    ],
+    "summary": "Holding agreed grades fixed, the primary analysis uses one grader for both models at each checkpoint. Eleven of twelve leads hold. The reply-level sensitivity check preserves ten. A high-effort tie would take six specific verdicts. Neither grader recorded a tie."
+  },
+  {
+    "aliases": [
+      "Computer use",
+      "An Audit of Shared Runs and Published Scores in WebArena-Pro",
+      "Musa Emin Ozdem",
+      "WebArena-Pro"
+    ],
+    "group": "research",
+    "href": "/research/computer-use/",
+    "id": "/research/computer-use/",
+    "name": "Which Browser Tasks Have a Successful Example?",
+    "summary": "Of 300 tasks, 154 have at least one run that received full credit in the published results. Nine would be missed by reading the scores saved beside the actions.",
+    "identifiers": [
+      "10.5281/zenodo.25735850"
+    ],
+    "products": [
+      "browser tasks",
+      "WebArena-Pro",
+      "GenericAgent",
+      "browser agent",
+      "computer use",
+      "full credit",
+      "task coverage",
+      "episode records"
+    ]
+  },
+  {
+    "aliases": [
+      "Multimodal agents",
+      "Musa Emin Ozdem",
+      "DuplexWorld-Omni",
+      "Which Destination Counts?"
+    ],
+    "group": "research",
+    "href": "/research/multimodal-agents/",
+    "id": "/research/multimodal-agents/",
+    "name": "Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni",
+    "summary": "Of 1,196 scored walks, 57 had a recorded change of destination. Measuring progress toward the revised stop raised the pass count in that group from 8 to 12. Five walks gained a pass and one lost it.",
+    "identifiers": [
+      "10.5281/zenodo.25740065"
+    ],
+    "products": [
+      "pedestrian navigation",
+      "change of plan",
+      "DuplexWorld-Omni",
+      "walking destinations",
+      "agent evaluation",
+      "multimodal agents",
+      "destination",
+      "progress credit"
+    ]
+  },
+  {
+    "aliases": [
+      "Economically valuable knowledge work",
+      "Musa Emin Ozdem",
+      "DivEMT",
+      "QE4PE",
+      "STS-KW-2026-01",
+      "Where Did the Review Time Go?"
+    ],
+    "group": "research",
+    "href": "/research/economically-valuable-knowledge-work/",
+    "id": "/research/economically-valuable-knowledge-work/",
+    "name": "Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents",
+    "summary": "A team knows how many hours it logged. Which files took the time? In DivEMT, edit counts gave the closer estimate. In QE4PE, the answer depended on which clock we used.",
+    "identifiers": [
+      "10.5281/zenodo.25777078"
+    ],
+    "products": [
+      "translation",
+      "localization",
+      "knowledge work",
+      "post-editing",
+      "review time",
+      "allocation",
+      "DivEMT",
+      "QE4PE"
+    ]
+  },
+  {
+    "aliases": [
+      "Multi-agent dynamics and calibration",
+      "Musa Emin Ozdem",
+      "Who Is Still Waiting?",
+      "Multi-agent debate",
+      "Review queues",
+      "MMLU-Pro",
+      "Multi agent calibration"
+    ],
+    "group": "research",
+    "href": "/research/multi-agent-calibration/",
+    "id": "/research/multi-agent-calibration/",
+    "name": "Who Is Still Waiting? Review Queues After Multi-Agent Debate",
+    "summary": "A final review list flags 1,577 questions. If a system closes each question as soon as one answer remains, at least 89 of those flags arrive after the decision.",
+    "identifiers": [
+      "10.5281/zenodo.25777504"
+    ],
+    "products": [
+      "early stopping",
+      "debate",
+      "conformal prediction",
+      "review queues",
+      "multi-agent dynamics",
+      "calibration",
+      "manager agents",
+      "consensus",
+      "MMLU-Pro"
+    ]
+  },
+  {
+    "aliases": [
+      "AI agent evaluation",
+      "Musa Emin Ozdem",
+      "Agent evaluation studies",
+      "SWE-CI",
+      "SREGym",
+      "RSIBench",
+      "Ramsey checkpoints",
+      "WebArena-Pro",
+      "DuplexWorld-Omni",
+      "DivEMT and QE4PE",
+      "MMLU-Pro debate"
+    ],
+    "group": "research",
+    "href": "/research/agent-evaluation/",
+    "id": "/research/agent-evaluation/",
+    "name": "What a passing score leaves out",
+    "summary": "Eight studies by Musa Emin Ozdem on how the records behind an AI benchmark score can change a decision.",
+    "identifiers": [
+      "sts-agent-evaluation"
+    ],
+    "products": [
+      "SWE-CI",
+      "SREGym",
+      "RSIBench",
+      "Ramsey checkpoints",
+      "WebArena-Pro",
+      "DuplexWorld-Omni",
+      "DivEMT and QE4PE",
+      "MMLU-Pro debate"
+    ]
+  },
+  {
+    "aliases": [
+      "Eight-case learner lab",
+      "Independent reader",
+      "Field trial protocol",
+      "Computer use pilot"
+    ],
+    "group": "research",
+    "href": "/research/tools/",
+    "id": "/research/tools/",
+    "name": "Research tools",
+    "summary": "Practice decisions about AI evidence, review written answers or join the Computer Use pilot with Musa Emin Ozdem.",
+    "identifiers": [
+      "sts-research-tools"
+    ],
+    "products": [
+      "WebArena-Pro"
+    ]
+  }
+]

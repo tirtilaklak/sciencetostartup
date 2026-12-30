@@ -132,7 +132,7 @@ async function expectUnavailableDialog(page, { heading, description, profile, di
 }
 
 const exploreDestinations = [
-  ['Daily scan', '/daily/'], ['Research', '/research/'], ['Consulting', '/consulting/'], ['Companies', '/companies/'],
+  ['Daily scan', '/daily/'], ['Research', '/research/'], ['Courses', '/courses/'], ['Consulting', '/consulting/'], ['Companies', '/companies/'],
   ['Paid work', '/work/'], ['About', '/method/#about'],
 ];
 

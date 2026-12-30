@@ -84,6 +84,9 @@ def unresolved_links(dist):
             continue
         source = ORIGIN + document_path(asset)
         for href in links:
+            # The course library is served by a separate Worker on this host.
+            if asset.endswith(".html") and href in ("/courses/", ORIGIN + "/courses/"):
+                continue
             if asset == "sitemap-studies.xml" and href in STUDY_URLS:
                 continue
             target = urlsplit(urljoin(source, href))
@@ -107,6 +110,21 @@ def unresolved_links(dist):
 
 
 class InternalLinksTests(unittest.TestCase):
+    def test_only_the_exact_separately_served_course_library_is_allowed(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            dist = Path(tmp)
+            (dist / "manifest.json").write_text(json.dumps({"sha256": {"index.html": "", "sitemap.xml": ""}}))
+            (dist / "sitemap.xml").write_text("<urlset/>")
+            for href in ("/courses/", ORIGIN + "/courses/", "/courses", "/courses/typo/", "/courses/#missing",
+                         "/courses/?x=1", "http://sciencetostartup.com/courses/"):
+                with self.subTest(href=href):
+                    (dist / "index.html").write_text(f'<a href="{href}">Courses</a>')
+                    self.assertEqual(len(list(unresolved_links(dist))), int(href not in ("/courses/", ORIGIN + "/courses/")))
+            (dist / "index.html").write_text("")
+            (dist / "sitemap.xml").write_text(f"<urlset><url><loc>{ORIGIN}/courses/</loc></url></urlset>")
+            self.assertEqual(len(list(unresolved_links(dist))), 1)
+
     def test_only_canonical_study_sitemap_entries_are_separately_hosted(self):
         import tempfile
         root = ORIGIN + "/research/when-the-pass-count-holds/"
