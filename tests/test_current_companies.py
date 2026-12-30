@@ -645,6 +645,8 @@ class ActualCurrentCompanySourceTests(unittest.TestCase):
             "org.clickhouse": ["House of Representatives of the Netherlands", "Langfuse", "Langfuse"],
             "org.splunk": ["Cisco", "Cisco"], "org.atos": ["Atos"], "org.telus_digital": ["TELUS Digital"],
             "org.nagarro": ["Persistent Systems"],
+            "org.nice": ["NiCE Cognigy"] * 2,
+            "org.soundhound_ai": ["LivePerson (SoundHound AI)"] * 4 + ["U.S. Securities and Exchange Commission", "LivePerson (SoundHound AI)"],
         })
 
     def test_places_come_from_the_recorded_locators(self):
@@ -658,6 +660,7 @@ class ActualCurrentCompanySourceTests(unittest.TestCase):
             ("org.hitachi", 0): "PDF page 1", ("org.oracle", 1): "PDF page 2", ("org.tencent", 3): "General information note",
             ("org.servicenow", 1): "Cover page and Business section", ("org.palantir", 2): "PDF page 1", ("org.palantir", 3): "Cover page and Business section",
             ("org.clickhouse", 2): "PDF page 121", ("org.ltm", 0): "PDF page 1",
+            ("org.nice", 5): "PDF page 27",
         })
         locators = {}
         for entry in self.entries:
