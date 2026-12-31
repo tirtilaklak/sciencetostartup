@@ -14,6 +14,7 @@ const reportTitle = 'State of AI Data Labs and Human Feedback';
 const reportPath = '/research/state-of-ai-data-labs/';
 const guideLinks = [
   ['Companies', '/companies/', /^\d+ profiles$/], ['Paid work', '/work/', /^\d+ listings and programs$/], ['Research', '/research/', 'Papers and data'],
+  ['Research observatory', '/observatory/', 'OpenAlex'],
   ['Courses', '/courses/', '8 free courses · 56 lessons'], ['Consulting', '/consulting/', 'AI and workflow automation'], ['Daily scan', '/daily/', 'Research and company news'],
 ];
 
@@ -25,6 +26,11 @@ test('home leads with the field guide and links dated examples to their sources'
     await page.evaluate(() => document.fonts.ready);
     const heading = page.getByRole('heading', { level: 1, name: 'The business of AI training data', exact: true });
     await expect(heading).toBeInViewport({ ratio: 1 });
+    if (viewport.width === 1280) {
+      const observatory = page.locator('.home-nav').getByRole('link', { name: 'Research observatory', exact: true });
+      await expect(observatory).toBeInViewport({ ratio: 1 });
+      await expect(observatory).toHaveAttribute('href', '/observatory/');
+    }
     const main = page.getByRole('main');
     await expect(main.getByText('See what suppliers sell. Check the pay and terms for training work.')).toBeVisible();
     const report = main.getByRole('article', { name: reportTitle, exact: true });
@@ -95,7 +101,7 @@ test('a short phone opens the whole report card by pointer or keyboard without J
     await expect(page).toHaveURL(reportPath);
     await expect(page.getByRole('heading', { level: 1, name: reportTitle })).toBeVisible();
 
-    // Allow room for the three guide links that follow Research.
+    // Allow room for the guide links that follow Research.
     await page.goto('/');
     const extraHeight = await browse.getByRole('link').evaluateAll(links =>
       links.slice(3).reduce((sum, link) => sum + link.getBoundingClientRect().height, 0));
@@ -109,7 +115,7 @@ test('a short phone opens the whole report card by pointer or keyboard without J
   }
 });
 
-test('the six guide links stay readable and usable on narrow phones', async ({ page }) => {
+test('the guide links stay readable and usable on narrow phones', async ({ page }) => {
   for (const width of [320, 360, 375]) {
     await page.setViewportSize({ width, height: 720 });
     await page.goto('/');
@@ -144,6 +150,11 @@ test('guide link labels and details wrap between words with enlarged Firefox tex
     for (const width of [320, 775]) {
       await page.setViewportSize({ width, height: 720 });
       await page.goto('/');
+      const menu = page.locator('.home-menu summary');
+      await menu.press('Enter');
+      const observatory = page.locator('.home-menu a[href="/observatory/"]');
+      expect(await observatory.evaluate(link => link.scrollWidth <= link.clientWidth)).toBe(true);
+      await menu.press('Enter');
       const actions = page.getByRole('navigation', { name: 'Browse the guide' });
       for (const [name] of guideLinks) {
         const link = actions.getByRole('link', { name, exact: true });
@@ -246,6 +257,9 @@ test('without JavaScript the homepage offers its menu and native browse links', 
   await expect(page.locator(recordedProgram)).toBeVisible();
   await page.locator('.home-menu summary').press('Enter');
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Daily scan' })).toBeVisible();
+  const observatory = page.locator('.home-menu').getByRole('link', { name: 'Research observatory', exact: true });
+  await expect(observatory).toBeVisible();
+  await expect(observatory).toHaveAttribute('href', '/observatory/');
   await page.locator('.home-menu summary').press('Enter');
   const browse = page.getByRole('link', { name: 'Browse the guide', exact: true });
   const label = browse.locator('.site-search-label');
@@ -359,7 +373,7 @@ test.describe('home keyboard controls in compact viewports', () => {
       await page.evaluate(() => document.fonts.ready);
       const menu = page.locator('.home-menu');
       const nav = menu.getByRole('navigation', { name: 'Main' });
-      const menuLinks = ['Daily scan', 'Research', 'Courses', 'Consulting', 'Companies', 'Paid work', 'About']
+      const menuLinks = ['Daily scan', 'Research', 'Research observatory', 'Courses', 'Consulting', 'Companies', 'Paid work', 'About']
         .map(name => nav.getByRole('link', { name, exact: true }));
       const target = page.locator(`main a[href="${path}"], footer a[href="${path}"]`).first();
 

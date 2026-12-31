@@ -25,6 +25,12 @@ STUDY_URLS = {
     ORIGIN + "/research/when-the-pass-count-holds/" + suffix
     for suffix in ("", "data/", "demo/")
 }
+OBSERVATORY = "observatory/index.html"
+OBSERVATORY_STUDIES = {
+    "when-the-pass-count-holds", "sre-incident-diagnosis", "recursive-self-improvement",
+    "scientific-discovery", "computer-use", "multimodal-agents",
+    "economically-valuable-knowledge-work", "multi-agent-calibration",
+}
 
 
 class Document(HTMLParser):
@@ -44,6 +50,47 @@ class Document(HTMLParser):
         href = attrs.get(HTML_LINK_FIELDS.get(tag))
         if href and href.strip():
             self.links.add(href.strip())
+
+
+class ObservatoryDocument(Document):
+    """Recognize the independently hosted study and replay only on their own card."""
+    def __init__(self, body):
+        self.cards = []
+        self.card = self.anchor = None
+        self.heading = False
+        super().__init__(body)
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "article" and "data-study" in attributes:
+            self.card = {"id": attributes["data-study"], "title": "", "links": []}
+            self.cards.append(self.card)
+        if self.card is not None and tag == "h3":
+            self.heading = True
+        if self.card is not None and tag == "a":
+            href = attributes.get("href")
+            self.anchor = ["", href]
+            self.card["links"].append(self.anchor)
+            slug = self.card["id"]
+            if slug in OBSERVATORY_STUDIES:
+                root = f"{ORIGIN}/research/{slug}/"
+                if href in (root, root + "demo/"):
+                    attrs = [(k, v) for k, v in attrs if k != "href"]
+        super().handle_starttag(tag, attrs)
+
+    def handle_data(self, data):
+        if self.card is not None and self.heading:
+            self.card["title"] += data
+        if self.anchor is not None:
+            self.anchor[0] += data
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.anchor = None
+        elif tag == "h3":
+            self.heading = False
+        elif tag == "article":
+            self.card = None
 
 
 def xml_links(body):
@@ -75,7 +122,8 @@ def unresolved_links(dist):
     destinations = defaultdict(set)
     for asset in sorted(assets):
         if asset.endswith(".html"):
-            page = Document((dist / asset).read_text(encoding="utf-8"))
+            parser = ObservatoryDocument if asset == OBSERVATORY else Document
+            page = parser((dist / asset).read_text(encoding="utf-8"))
             documents[asset] = page.ids
             links = page.links
         elif asset.endswith(".xml"):
@@ -110,6 +158,47 @@ def unresolved_links(dist):
 
 
 class InternalLinksTests(unittest.TestCase):
+    def test_observatory_cards_match_the_independent_research_index(self):
+        dist = Path(os.environ.get("QA_DIST", ROOT / "dist"))
+        index = json.loads((ROOT / "web/research-search.json").read_text(encoding="utf-8"))
+        studies = json.loads((dist / "observatory/feed.json").read_text(encoding="utf-8"))["studies"]
+        cards = ObservatoryDocument((dist / OBSERVATORY).read_text(encoding="utf-8")).cards
+        self.assertCountEqual([s["id"] for s in studies], OBSERVATORY_STUDIES)
+        self.assertCountEqual([c["id"] for c in cards], OBSERVATORY_STUDIES)
+        for study in studies:
+            slug = study["id"]
+            with self.subTest(study=slug):
+                path = f"/research/{slug}/"
+                matches = [entry for entry in index if entry["href"] == path]
+                self.assertEqual(len(matches), 1)
+                entry = matches[0]
+                self.assertEqual((entry["group"], entry["id"]), ("research", path))
+                root = ORIGIN + path
+                doi = "https://doi.org/" + entry["identifiers"][0]
+                self.assertEqual((study["url"], study["review"], study["doi"], study["title"]),
+                                 (root, root + "demo/", doi, entry["name"]))
+                card = next(c for c in cards if c["id"] == slug)
+                self.assertEqual(card["title"], entry["name"])
+                self.assertCountEqual(card["links"], [
+                    ["Study", root], ["Replay", root + "demo/"], ["DOI", doi],
+                    ["Code", study["code"]], ["Dataset", study["data"]],
+                ])
+
+    def test_observatory_study_routes_are_scoped_to_their_card(self):
+        root = ORIGIN + "/research/computer-use/"
+        def card(href, slug="computer-use"):
+            return f'<article data-study="{slug}"><a href="{href}">Study</a></article>'
+        for href in (root, root + "demo/"):
+            self.assertEqual(ObservatoryDocument(card(href)).links, set())
+            self.assertEqual(Document(card(href)).links, {href})
+            self.assertEqual(ObservatoryDocument(card(href, "scientific-discovery")).links, {href})
+            self.assertEqual(ObservatoryDocument(f'<a href="{href}">Study</a>').links, {href})
+        for href in (root + "demo", root + "data/", root + "typo/", root + "#unknown",
+                     root + "?x=1", root.replace("https:", "http:"), root.removeprefix(ORIGIN)):
+            self.assertEqual(ObservatoryDocument(card(href)).links, {href})
+        unknown = ORIGIN + "/research/unknown/"
+        self.assertEqual(ObservatoryDocument(card(unknown, "unknown")).links, {unknown})
+
     def test_only_the_exact_separately_served_course_library_is_allowed(self):
         import tempfile
         with tempfile.TemporaryDirectory() as tmp:

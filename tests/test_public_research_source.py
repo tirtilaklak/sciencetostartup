@@ -419,6 +419,9 @@ class PublicResearchSourceControls(unittest.TestCase):
                 env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
             self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
             self.assertGreater(json.loads(done.stdout.splitlines()[-1])["capsule_reads"], 0)
+            self.assertEqual(json.loads((output / "observatory/feed.json").read_bytes()),
+                             json.loads((root / "data/observatory/feed.json").read_bytes()))
+            self.assertIn('href="/observatory/"', (output / "index.html").read_text())
             self.assertEqual(before, {str(p.relative_to(root)): p.read_bytes()
                 for p in (root / "data/research").rglob("*") if p.is_file()})
             current = report_module.build_context(root)

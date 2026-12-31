@@ -1,0 +1,6548 @@
+{
+  "date": "2026-12-31",
+  "studies": [
+    {
+      "id": "multi-agent-calibration",
+      "title": "Who Is Still Waiting? Review Queues After Multi-Agent Debate",
+      "date": "2026-12-30",
+      "url": "https://sciencetostartup.com/research/multi-agent-calibration/",
+      "doi": "https://doi.org/10.5281/zenodo.25777504",
+      "topic": "Multi-agent dynamics and calibration",
+      "benchmark": "MMLU-Pro",
+      "review": "https://sciencetostartup.com/research/multi-agent-calibration/demo/",
+      "code": "https://github.com/tirtilaklak/multi-agent-calibration",
+      "data": "https://huggingface.co/datasets/muse26/debate-review-queues",
+      "sources": [
+        "W7153230826",
+        "W4415796274"
+      ],
+      "searchKeys": [
+        "multi-agent"
+      ],
+      "openalex": null,
+      "citations": null,
+      "reviewedSources": [],
+      "citedSources": []
+    },
+    {
+      "id": "economically-valuable-knowledge-work",
+      "title": "Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents",
+      "date": "2026-12-29",
+      "url": "https://sciencetostartup.com/research/economically-valuable-knowledge-work/",
+      "doi": "https://doi.org/10.5281/zenodo.25777078",
+      "topic": "Economically valuable knowledge work",
+      "benchmark": "DivEMT and QE4PE",
+      "review": "https://sciencetostartup.com/research/economically-valuable-knowledge-work/demo/",
+      "code": "https://github.com/tirtilaklak/knowledge-work",
+      "data": "https://huggingface.co/datasets/muse26/translation-review-time",
+      "sources": [
+        "W4385573454",
+        "W7102662772"
+      ],
+      "searchKeys": [],
+      "openalex": null,
+      "citations": null,
+      "reviewedSources": [],
+      "citedSources": []
+    },
+    {
+      "id": "multimodal-agents",
+      "title": "Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/multimodal-agents/",
+      "doi": "https://doi.org/10.5281/zenodo.25740065",
+      "topic": "Multimodal agents",
+      "benchmark": "DuplexWorld-Omni",
+      "review": "https://sciencetostartup.com/research/multimodal-agents/demo/",
+      "code": "https://github.com/tirtilaklak/multimodal-agents",
+      "data": "https://huggingface.co/datasets/muse26/walking-destinations",
+      "sources": [
+        "W7250141641"
+      ],
+      "searchKeys": [
+        "multimodal"
+      ],
+      "openalex": "W7255079848",
+      "citations": 0,
+      "reviewedSources": [],
+      "citedSources": []
+    },
+    {
+      "id": "computer-use",
+      "title": "Which Browser Tasks Have a Successful Example?",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/computer-use/",
+      "doi": "https://doi.org/10.5281/zenodo.25735850",
+      "topic": "Computer use",
+      "benchmark": "WebArena-Pro",
+      "review": "https://sciencetostartup.com/research/computer-use/demo/",
+      "code": "https://github.com/tirtilaklak/computer-use",
+      "data": "https://huggingface.co/datasets/muse26/browser-task-coverage",
+      "sources": [
+        "W7234221876"
+      ],
+      "searchKeys": [
+        "browser",
+        "computer"
+      ],
+      "openalex": "W7255056845",
+      "citations": 0,
+      "reviewedSources": [],
+      "citedSources": []
+    },
+    {
+      "id": "scientific-discovery",
+      "title": "Which Model Leads When the Grades Change?",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/scientific-discovery/",
+      "doi": "https://doi.org/10.5281/zenodo.25724697",
+      "topic": "Scientific discovery",
+      "benchmark": "Ramsey checkpoint benchmark",
+      "review": "https://sciencetostartup.com/research/scientific-discovery/demo/",
+      "code": "https://github.com/tirtilaklak/scientific-discovery",
+      "data": "https://huggingface.co/datasets/muse26/ramsey-checkpoint-grades",
+      "sources": [
+        "W7171739280"
+      ],
+      "searchKeys": [
+        "science"
+      ],
+      "openalex": "W7254904084",
+      "citations": 0,
+      "reviewedSources": [],
+      "citedSources": [
+        "W7171739280"
+      ]
+    },
+    {
+      "id": "recursive-self-improvement",
+      "title": "What the First Attempt Decides in RSIBench",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/recursive-self-improvement/",
+      "doi": "https://doi.org/10.5281/zenodo.25708582",
+      "topic": "Recursive self-improvement",
+      "benchmark": "RSIBench",
+      "review": "https://sciencetostartup.com/research/recursive-self-improvement/demo/",
+      "code": "https://github.com/tirtilaklak/rsibench-first-attempt",
+      "data": "https://huggingface.co/datasets/muse26/rsibench-first-attempt",
+      "sources": [
+        "W7254613981"
+      ],
+      "searchKeys": [],
+      "openalex": "W7254872937",
+      "citations": 0,
+      "reviewedSources": [],
+      "citedSources": [
+        "W7254613981"
+      ]
+    },
+    {
+      "id": "sre-incident-diagnosis",
+      "title": "What a Mitigation Pass Tells Us About Diagnosis",
+      "date": "2026-12-27",
+      "url": "https://sciencetostartup.com/research/sre-incident-diagnosis/",
+      "doi": "https://doi.org/10.5281/zenodo.25703136",
+      "topic": "SRE and incident diagnosis",
+      "benchmark": "SREGym",
+      "review": "https://sciencetostartup.com/research/sre-incident-diagnosis/demo/",
+      "code": "https://github.com/tirtilaklak/sre-incident-diagnosis",
+      "data": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds",
+      "sources": [
+        "W7160843318"
+      ],
+      "searchKeys": [],
+      "openalex": "W7254853284",
+      "citations": 0,
+      "reviewedSources": [],
+      "citedSources": [
+        "W7160843318"
+      ]
+    },
+    {
+      "id": "when-the-pass-count-holds",
+      "title": "When the Pass Count Holds",
+      "date": "2026-12-26",
+      "url": "https://sciencetostartup.com/research/when-the-pass-count-holds/",
+      "doi": "https://doi.org/10.5281/zenodo.25675714",
+      "topic": "Long-horizon coding",
+      "benchmark": "SWE-CI",
+      "review": "https://sciencetostartup.com/research/when-the-pass-count-holds/demo/",
+      "code": "https://github.com/tirtilaklak/long-horizon-coding",
+      "data": "https://huggingface.co/datasets/muse26/swe-ci-test-transitions",
+      "sources": [
+        "W7133943242"
+      ],
+      "searchKeys": [
+        "coding"
+      ],
+      "openalex": "W7254786449",
+      "citations": 0,
+      "reviewedSources": [],
+      "citedSources": [
+        "W7133943242"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "W7133943242",
+      "name": "SWE-CI",
+      "title": "SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration",
+      "doi": "https://doi.org/10.48550/arxiv.2603.03823",
+      "date": "2026-03-04",
+      "citations": 66
+    },
+    {
+      "id": "W7160843318",
+      "name": "SREGym",
+      "title": "SREGym: A Live Benchmark for AI SRE Agents with High-Fidelity Failure Scenarios",
+      "doi": "https://doi.org/10.48550/arxiv.2605.07161",
+      "date": "2026-05-08",
+      "citations": 34
+    },
+    {
+      "id": "W7254613981",
+      "name": "RSIBench",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "doi": "https://doi.org/10.48550/arxiv.2612.41450",
+      "date": "2026-12-24",
+      "citations": 4
+    },
+    {
+      "id": "W7171739280",
+      "name": "Ramsey checkpoint benchmark",
+      "title": "Agentic AI for Scientific Reasoning in Autonomous Quantum Sensing Experiments",
+      "doi": "https://doi.org/10.48550/arxiv.2607.25145",
+      "date": "2026-07-27",
+      "citations": 13
+    },
+    {
+      "id": "W7234221876",
+      "name": "WebArena-Pro",
+      "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
+      "doi": "https://doi.org/10.48550/arxiv.2611.17955",
+      "date": "2026-11-13",
+      "citations": 2
+    },
+    {
+      "id": "W7250141641",
+      "name": "DuplexWorld-Omni",
+      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "doi": "https://doi.org/10.48550/arxiv.2612.14354",
+      "date": "2026-12-09",
+      "citations": 5
+    },
+    {
+      "id": "W4385573454",
+      "name": "DivEMT",
+      "title": "DivEMT: Neural Machine Translation Post-Editing Effort Across Typologically Diverse Languages",
+      "doi": "https://doi.org/10.18653/v1/2022.emnlp-main.532",
+      "date": "2022-01-01",
+      "citations": 42
+    },
+    {
+      "id": "W7102662772",
+      "name": "QE4PE",
+      "title": "QE4PE: Word-level Quality Estimation for Human Post-Editing",
+      "doi": "https://doi.org/10.1162/tacl.a.46",
+      "date": "2025-10-29",
+      "citations": 13
+    },
+    {
+      "id": "W7153230826",
+      "name": "Conformal multi-agent deliberation",
+      "title": "From Debate to Decision: Conformal Social Choice for Safe Multi-Agent Deliberation",
+      "doi": "https://doi.org/10.18653/2026.emnlp-main.830",
+      "date": "2026-01-01",
+      "citations": 13
+    },
+    {
+      "id": "W4415796274",
+      "name": "MMLU-Pro",
+      "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+      "doi": "https://doi.org/10.52202/079017-3018",
+      "date": "2024-01-01",
+      "citations": 3455
+    }
+  ],
+  "papers": [
+    {
+      "id": "W7255102487",
+      "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+      "type": "preprint",
+      "date": "2026-12-29",
+      "citations": 0,
+      "authors": [
+        "Navapat Nananukul",
+        "Mayank Kejriwal"
+      ],
+      "authorCount": 2,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.45929",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255102446",
+      "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+      "type": "preprint",
+      "date": "2026-12-29",
+      "citations": 0,
+      "authors": [
+        "Ziyan Jiang",
+        "Zhixiu Zhang",
+        "Ruiling Yu"
+      ],
+      "authorCount": 5,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.45869",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255102087",
+      "title": "Rethinking Maintainability Evaluation for Agent-Generated Code: A Multi-Role, Multi-Maintainer Framework",
+      "type": "preprint",
+      "date": "2026-12-29",
+      "citations": 0,
+      "authors": [
+        "Mo Chi",
+        "Aochuan Chen",
+        "Chenyi Zi"
+      ],
+      "authorCount": 9,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.45894",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255101857",
+      "title": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
+      "type": "preprint",
+      "date": "2026-12-29",
+      "citations": 0,
+      "authors": [
+        "Yuxiang Chen",
+        "Pengle Zhang",
+        "Weiyu Huang"
+      ],
+      "authorCount": 8,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.45839",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255101795",
+      "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+      "type": "preprint",
+      "date": "2026-12-29",
+      "citations": 0,
+      "authors": [
+        "Navapat Nananukul",
+        "Mayank Kejriwal"
+      ],
+      "authorCount": 2,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.45923",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254904657",
+      "title": "How Much of Recursive Self-Improvement Survives Fresh Evaluation? A Cross-System Meta-Analysis, Theoretical Decomposition, and Preregistered Audit Protocol",
+      "type": "preprint",
+      "date": "2026-12-29",
+      "citations": 0,
+      "authors": [
+        "KNNivedh Bhat"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.33774/coe-2026-560gr",
+      "pdf": null,
+      "cites": [
+        "W7254613981"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4415137654",
+      "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
+      "type": "article",
+      "date": "2026-12-29",
+      "citations": 421,
+      "authors": [
+        "Nidhal Jegham",
+        "Marwan F. Abdelatti",
+        "Chan Young Koh"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.1145/3830021",
+      "pdf": "https://arxiv.org/pdf/2505.09598",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255101893",
+      "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Yi Sun",
+        "David Budziwojski",
+        "Kevin Mo"
+      ],
+      "authorCount": 4,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.45632",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255096506",
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Suyu Zhang",
+        "Pengtao Ma",
+        "Jinlin Yu"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2612.45342",
+      "pdf": "https://arxiv.org/pdf/2612.45342",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255087332",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Erfan Darzidehkalani",
+        "Aliasghar Pourghani",
+        "Shahab Rahimirad"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.45343",
+      "pdf": "https://arxiv.org/pdf/2612.45343",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255057016",
+      "title": "HAREES: Harness Optimization for On-Device Reasoning Models",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Kenan Alkiek",
+        "Moontae Lee",
+        "David Jurgens"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.45020",
+      "pdf": "https://arxiv.org/pdf/2612.45020",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255041378",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Haoxing Chen",
+        "Kun Chen",
+        "Xueyi Chen"
+      ],
+      "authorCount": 38,
+      "doi": "https://doi.org/10.48550/arxiv.2612.44721",
+      "pdf": "https://arxiv.org/pdf/2612.44721",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255038468",
+      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Hamed Razavi"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2612.44534",
+      "pdf": "https://arxiv.org/pdf/2612.44534",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255036119",
+      "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Seong Hoon Seo",
+        "Donghyun Lee",
+        "Geonha Lee"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2612.44512",
+      "pdf": "https://arxiv.org/pdf/2612.44512",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255035960",
+      "title": "PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Shiwei Chen",
+        "Fangfang Lu",
+        "Dandan Zhu"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.44715",
+      "pdf": "https://arxiv.org/pdf/2612.44715",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254891194",
+      "title": "Does a mode's contract make the job get done? A whole-contract capability benchmark of doctrine, grants and skills for autonomous coding agents",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "Xavier Arosemena"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25712087",
+      "pdf": "https://zenodo.org/records/25712088/files/capability-benchmark-preprint-2026-12.pdf",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": "https://github.com/xavier-arosemena/roo-plus",
+      "data": null
+    },
+    {
+      "id": "W7254871282",
+      "title": "How Much of Recursive Self-Improvement Survives Fresh Evaluation? A Cross-System Meta-Analysis, Theoretical Decomposition, and Preregistered Audit Protocol",
+      "type": "preprint",
+      "date": "2026-12-28",
+      "citations": 0,
+      "authors": [
+        "KNNivedh Bhat"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.21203/rs.3.rs-12242171/v1",
+      "pdf": null,
+      "cites": [
+        "W7254613981"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255080382",
+      "title": "YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention",
+      "type": "preprint",
+      "date": "2026-12-27",
+      "citations": 0,
+      "authors": [
+        "YuLan Hybrid Team"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2612.43935",
+      "pdf": "https://arxiv.org/pdf/2612.43935",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255055594",
+      "title": "RubricVerifier-STEM: Auditable Criterion-Level Rewards for STEM Reasoning",
+      "type": "preprint",
+      "date": "2026-12-27",
+      "citations": 0,
+      "authors": [
+        "Yufeng Zhao",
+        "Shenghe Zheng",
+        "Yun Luo"
+      ],
+      "authorCount": 12,
+      "doi": "https://doi.org/10.48550/arxiv.2612.43851",
+      "pdf": "https://arxiv.org/pdf/2612.43851",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": "https://github.com/epsilondylan/rubricverifier-stem",
+      "data": null
+    },
+    {
+      "id": "W7255060057",
+      "title": "OrderCover: Structure-Aware Budgeted Search over Prompt-Component Orders",
+      "type": "preprint",
+      "date": "2026-12-26",
+      "citations": 0,
+      "authors": [
+        "Phong Do",
+        "Arshad Jhumka",
+        "Gabriele Pergola"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2612.42939",
+      "pdf": "https://arxiv.org/pdf/2612.42939",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255053501",
+      "title": "Adaptive Diversity-Based Allocation for Reasoning",
+      "type": "preprint",
+      "date": "2026-12-26",
+      "citations": 0,
+      "authors": [
+        "Aniket Anil Wagde",
+        "Aadirupa Saha",
+        "Branislav Kveton"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2612.43063",
+      "pdf": "https://arxiv.org/pdf/2612.43063",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255032224",
+      "title": "When to Use the Solution: Preserving Exploration in On-Policy Self-Distillation for Reasoning Models",
+      "type": "preprint",
+      "date": "2026-12-26",
+      "citations": 0,
+      "authors": [
+        "Tairen Zhang",
+        "Xueyi Zhang",
+        "Siqi Cai"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.42611",
+      "pdf": "https://arxiv.org/pdf/2612.42611",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254792592",
+      "title": "Thinking Longer or Thinking Deeper? The Opportunity Cost of Recurrent Depth in Looped Transformers",
+      "type": "preprint",
+      "date": "2026-12-26",
+      "citations": 0,
+      "authors": [
+        "Yanxi Xu"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25654370",
+      "pdf": "https://zenodo.org/records/25654371/files/thinking_longer_or_deeper_preprint.pdf",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254787451",
+      "title": "SquadEval: A Reproducible Task-Claim and Handoff Protocol Benchmark for Multi-Agent Collaboration",
+      "type": "article",
+      "date": "2026-12-26",
+      "citations": 0,
+      "authors": [
+        "Everest An"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25658662",
+      "pdf": "https://zenodo.org/records/25658663/files/paper.pdf",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254922477",
+      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Qitao Tan",
+        "KL Navaneet",
+        "Joymallya Chakraborty"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41823",
+      "pdf": "https://arxiv.org/pdf/2612.41823",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254922277",
+      "title": "Understanding Unfaithful CoT through the Think-Say Gap",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Chenxiang Sun",
+        "Xiaoce Wang",
+        "Junxiao Yang"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2612.42162",
+      "pdf": "https://arxiv.org/pdf/2612.42162",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254922248",
+      "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Peizhong Gao",
+        "Fenghang Guo",
+        "Yifei Zhao"
+      ],
+      "authorCount": 25,
+      "doi": "https://doi.org/10.48550/arxiv.2612.42043",
+      "pdf": "https://arxiv.org/pdf/2612.42043",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254922231",
+      "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Seongyeon Park",
+        "Sebastian Burckhardt",
+        "Tyler Sorensen"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41668",
+      "pdf": "https://arxiv.org/pdf/2612.41668",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254922192",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Yangzhuo Li",
+        "Yifu Chen",
+        "Shengpeng Ji"
+      ],
+      "authorCount": 15,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41890",
+      "pdf": "https://arxiv.org/pdf/2612.41890",
+      "cites": [
+        "W7250141641"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254922047",
+      "title": "Same Math, Different Paths? How Training Data Shapes Reasoning",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Xinshuai Guo",
+        "Jiayi Kuang",
+        "Yinghui Li"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41943",
+      "pdf": "https://arxiv.org/pdf/2612.41943",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254921942",
+      "title": "FrameRA: Frame-Anchored Low-Rank Adaptation for RLVR",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Meijia Chen",
+        "Hao Li",
+        "Rui Zhang"
+      ],
+      "authorCount": 12,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41670",
+      "pdf": "https://arxiv.org/pdf/2612.41670",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254921811",
+      "title": "Are Engrams in Large Language Models the Same?",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Xiaoce Wang",
+        "Weihan Meng",
+        "Junxiao Yang"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2612.42002",
+      "pdf": "https://arxiv.org/pdf/2612.42002",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254788535",
+      "title": "Neuromantix Cortex v9.0 (9B -> 30B): Cross-Family Post-Frozen Cortical Scaling, Hardened 100-Module Evolving Codebase Consolidation, and Live 5 -> 6 Defensive Security Neurogenesis",
+      "type": "preprint",
+      "date": "2026-12-25",
+      "citations": 0,
+      "authors": [
+        "Bart Chmiel"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25614409",
+      "pdf": "https://zenodo.org/records/25642239/files/Neuromantix_Cortex_v90_30B_Post_Transformer_Zenodo_Preprint.pdf",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254702802",
+      "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 0,
+      "authors": [
+        "Haobo Fu",
+        "Weiming Liu",
+        "Zhengcheng Wang"
+      ],
+      "authorCount": 29,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41022",
+      "pdf": "https://arxiv.org/pdf/2612.41022",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254692103",
+      "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 0,
+      "authors": [
+        "Qiqi Wan",
+        "Jingyun Zhang",
+        "Hao Peng"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41017",
+      "pdf": "https://arxiv.org/pdf/2612.41017",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254685343",
+      "title": "Neuromantix Cortex v8.4: A Trunk-Agnostic Post-Deployment Cortical Layer for Constant-Memory Continual Learning, Anti-Poisoning Verification, and Zero-Forgetting Reasoning on Frozen Transformers",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 0,
+      "authors": [
+        "Bart Chmiel"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25614410",
+      "pdf": "https://zenodo.org/records/25614410/files/Neuromantix_Cortex_v84_Post_Transformer_Zenodo_Preprint.pdf",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254492087",
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 1,
+      "authors": [
+        "Mengqi Li",
+        "Xiao Li"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2612.41143",
+      "pdf": "https://arxiv.org/pdf/2612.41143",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": "https://github.com/ElementQi/looped-kv",
+      "data": null
+    },
+    {
+      "id": "W7254488628",
+      "title": "Higher-Order Confidence Intervals for Large Language Model Evaluation",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 0,
+      "authors": [
+        "Hongfu Gao",
+        "Yiming Liu",
+        "Wang Zhou"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2612.40927",
+      "pdf": "https://arxiv.org/pdf/2612.40927",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254367221",
+      "title": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 1,
+      "authors": [
+        "Yukun Zhang",
+        "Qiqi Xu"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2612.40417",
+      "pdf": "https://arxiv.org/pdf/2612.40417",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254367094",
+      "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 0,
+      "authors": [
+        "Yinhong Liu"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2612.40251",
+      "pdf": "https://arxiv.org/pdf/2612.40251",
+      "cites": [
+        "W7250141641"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254367030",
+      "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 0,
+      "authors": [
+        "Abhinav Jangda"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2612.40290",
+      "pdf": "https://arxiv.org/pdf/2612.40290",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254366947",
+      "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 0,
+      "authors": [
+        "Qiyuan Chen",
+        "Yuze Zhao",
+        "Jiahe Chen"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2612.40227",
+      "pdf": "https://arxiv.org/pdf/2612.40227",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254366501",
+      "title": "Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen",
+      "type": "preprint",
+      "date": "2026-12-24",
+      "citations": 1,
+      "authors": [
+        "Hyeonwoo Jung",
+        "Hyunwook Yoon",
+        "Sanghee Park"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2612.40574",
+      "pdf": "https://arxiv.org/pdf/2612.40574",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254280378",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "type": "preprint",
+      "date": "2026-12-23",
+      "citations": 1,
+      "authors": [
+        "Jihyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2612.39754",
+      "pdf": "https://arxiv.org/pdf/2612.39754",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254267266",
+      "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "type": "preprint",
+      "date": "2026-12-23",
+      "citations": 1,
+      "authors": [
+        "Jungmyung Wi",
+        "Jihyuk Byun",
+        "Geewook Kim"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2612.39366",
+      "pdf": "https://arxiv.org/pdf/2612.39366",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254245583",
+      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+      "type": "preprint",
+      "date": "2026-12-23",
+      "citations": 0,
+      "authors": [
+        "Snehasis Mukhopadhyay",
+        "Basil Labib",
+        "Sai Sasank Y"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2612.38990",
+      "pdf": "https://arxiv.org/pdf/2612.38990",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254552467",
+      "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+      "type": "preprint",
+      "date": "2026-12-22",
+      "citations": 0,
+      "authors": [
+        "Yusheng Chen",
+        "Ziyu Xu",
+        "Yi-Xin Liu"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.40894",
+      "pdf": "https://arxiv.org/pdf/2612.40894",
+      "cites": [],
+      "searches": [
+        "science"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254219217",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "type": "preprint",
+      "date": "2026-12-22",
+      "citations": 0,
+      "authors": [
+        "Shrey Dubey",
+        "Moida Praneeth Jain",
+        "Kate M. Lubrano"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2612.37838",
+      "pdf": "https://arxiv.org/pdf/2612.37838",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254218806",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "type": "preprint",
+      "date": "2026-12-22",
+      "citations": 0,
+      "authors": [
+        "Andrius Tamosiunas"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2612.38051",
+      "pdf": "https://arxiv.org/pdf/2612.38051",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254184225",
+      "title": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+      "type": "preprint",
+      "date": "2026-12-22",
+      "citations": 0,
+      "authors": [
+        "Zeyuan Yang",
+        "Jiaben Chen",
+        "Yuncong Yang"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.37717",
+      "pdf": "https://arxiv.org/pdf/2612.37717",
+      "cites": [
+        "W7250141641"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254157299",
+      "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+      "type": "preprint",
+      "date": "2026-12-22",
+      "citations": 0,
+      "authors": [
+        "Chen Zhao",
+        "Mengyuan Yu",
+        "Fan 帆 Yang 杨"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2612.37361",
+      "pdf": "https://arxiv.org/pdf/2612.37361",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254015395",
+      "title": "SwarmZoo: A Diagnostic Benchmark for Multi-Agent HPC Job Scheduling",
+      "type": "preprint",
+      "date": "2026-12-22",
+      "citations": 0,
+      "authors": [
+        "Hongwei Jin",
+        "Krishnan Raghavan"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2612.36191",
+      "pdf": "https://arxiv.org/pdf/2612.36191",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254001213",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "type": "preprint",
+      "date": "2026-12-21",
+      "citations": 0,
+      "authors": [
+        "Deyao Hong",
+        "Yixuan Shi",
+        "Yuchun Chen"
+      ],
+      "authorCount": 33,
+      "doi": "https://doi.org/10.48550/arxiv.2612.33947",
+      "pdf": "https://arxiv.org/pdf/2612.33947",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253983056",
+      "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+      "type": "preprint",
+      "date": "2026-12-21",
+      "citations": 1,
+      "authors": [
+        "Quinn K. Burke",
+        "Antonio Mejia",
+        "Ang Chen"
+      ],
+      "authorCount": 15,
+      "doi": "https://doi.org/10.48550/arxiv.2612.35297",
+      "pdf": "https://arxiv.org/pdf/2612.35297",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253831238",
+      "title": "Predictive Change Cost Forecasting (PCCF) — Using Coding Agents to Assess Software Architecture",
+      "type": "preprint",
+      "date": "2026-12-21",
+      "citations": 1,
+      "authors": [
+        "Charles Lee"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25479112",
+      "pdf": "https://zenodo.org/records/25479113/files/PCCF.pdf",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": "https://github.com/chug2k/token-debt",
+      "data": null
+    },
+    {
+      "id": "W7253825010",
+      "title": "Agentic Artificial Intelligence: A Review of Large Language Model-Based Autonomous Agents, Multi-Agent Orchestration, Evaluation Benchmarks and Security Challenges",
+      "type": "article",
+      "date": "2026-12-21",
+      "citations": 0,
+      "authors": [
+        "Jainam Parikh",
+        "Yash Pithadiya"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.5281/zenodo.25478099",
+      "pdf": "https://zenodo.org/records/25478100/files/DRN-JOC-2026-0030_final.pdf",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253998811",
+      "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+      "type": "preprint",
+      "date": "2026-12-20",
+      "citations": 0,
+      "authors": [
+        "Qihang Peng",
+        "Jiawen Qian",
+        "Chunjiang Ge"
+      ],
+      "authorCount": 12,
+      "doi": "https://doi.org/10.48550/arxiv.2612.33372",
+      "pdf": "https://arxiv.org/pdf/2612.33372",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253965041",
+      "title": "IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning",
+      "type": "preprint",
+      "date": "2026-12-20",
+      "citations": 0,
+      "authors": [
+        "Daniel Hettegger",
+        "Prateek Bhustali",
+        "Pablo G. Morato"
+      ],
+      "authorCount": 11,
+      "doi": "https://doi.org/10.48550/arxiv.2612.32677",
+      "pdf": "https://arxiv.org/pdf/2612.32677",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": "https://github.com/AI-for-Infrastructure-Management/imp-act",
+      "data": null
+    },
+    {
+      "id": "W7253957777",
+      "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+      "type": "preprint",
+      "date": "2026-12-20",
+      "citations": 0,
+      "authors": [
+        "Fengxiang Wang",
+        "Yueying Li",
+        "Mingshuo Chen"
+      ],
+      "authorCount": 11,
+      "doi": "https://doi.org/10.48550/arxiv.2612.32926",
+      "pdf": "https://arxiv.org/pdf/2612.32926",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253956199",
+      "title": "W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents",
+      "type": "preprint",
+      "date": "2026-12-20",
+      "citations": 0,
+      "authors": [
+        "Borjan Sazdov",
+        "Stefan Krsteski"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2612.33378",
+      "pdf": "https://arxiv.org/pdf/2612.33378",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253977793",
+      "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+      "type": "preprint",
+      "date": "2026-12-19",
+      "citations": 2,
+      "authors": [
+        "Jingduo Pan",
+        "Kaidi Yang",
+        "Junfang Wang"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2612.32416",
+      "pdf": "https://arxiv.org/pdf/2612.32416",
+      "cites": [
+        "W7250141641"
+      ],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253787618",
+      "title": "SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes",
+      "type": "preprint",
+      "date": "2026-12-18",
+      "citations": 0,
+      "authors": [
+        "Zhanbo Wang",
+        "Kai Lv",
+        "Jiangyun Zhu"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2612.30388",
+      "pdf": "https://arxiv.org/pdf/2612.30388",
+      "cites": [
+        "W7234221876"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252565622",
+      "title": "Thermodynamic and Chemical-Reaction-Network Consensus in Autonomous Multi-Agent AI Swarms: Gibbs Free-Energy Minimization, Le Chatelier Perturbation Resilience, and Stochastic Gillespie Benchmarks",
+      "type": "preprint",
+      "date": "2026-12-16",
+      "citations": 1,
+      "authors": [
+        "Subrat Sahu"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25294987",
+      "pdf": "https://zenodo.org/records/25294988/files/GibbsSwarm_Thermodynamic_Consensus_2026.pdf",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": "https://github.com/subratsahu3/gibbsswarm-paper",
+      "data": null
+    },
+    {
+      "id": "W7252563656",
+      "title": "When should a reviewer overturn a majority?",
+      "type": "preprint",
+      "date": "2026-12-16",
+      "citations": 0,
+      "authors": [
+        "S. M. Abdulla Al Mamun"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25253795",
+      "pdf": "https://zenodo.org/records/25253796/files/Mamun_2026_When_Should_a_Reviewer_Overturn_a_Majority.pdf",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252566496",
+      "title": "Human and Machine Translation of Pride and Prejudice",
+      "type": "article",
+      "date": "2026-12-15",
+      "citations": 0,
+      "authors": [
+        "Simon Zupan",
+        "Ema Kovač",
+        "Vid Lešnik"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.4312/elope.23.2.151-166",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252552812",
+      "title": "Scoping Runbook Retrieval for LLM-Based Microservice Diagnosis",
+      "type": "preprint",
+      "date": "2026-12-15",
+      "citations": 0,
+      "authors": [
+        "Chao Li",
+        "Jia Chen",
+        "Xiaomin Zhang"
+      ],
+      "authorCount": 12,
+      "doi": "https://doi.org/10.48550/arxiv.2612.24256",
+      "pdf": "https://arxiv.org/pdf/2612.24256",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252457743",
+      "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
+      "type": "preprint",
+      "date": "2026-12-14",
+      "citations": 0,
+      "authors": [
+        "Yanlin Li",
+        "Tianjie Ju",
+        "Kaixin Li"
+      ],
+      "authorCount": 13,
+      "doi": "https://doi.org/10.48550/arxiv.2612.21569",
+      "pdf": "https://arxiv.org/pdf/2612.21569",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252445036",
+      "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+      "type": "preprint",
+      "date": "2026-12-14",
+      "citations": 0,
+      "authors": [
+        "Zheng Jiang",
+        "Dongyu Chen",
+        "Rui Zhu"
+      ],
+      "authorCount": 11,
+      "doi": "https://doi.org/10.48550/arxiv.2612.22564",
+      "pdf": "https://arxiv.org/pdf/2612.22564",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252400362",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "type": "preprint",
+      "date": "2026-12-14",
+      "citations": 0,
+      "authors": [
+        "Yifei Li",
+        "Zhehao Yin",
+        "Jie Yan"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.21946",
+      "pdf": "https://arxiv.org/pdf/2612.21946",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7254318256",
+      "title": "Методический подход к оценке организационно-экономической эффективности внедрения искусственного интеллекта с учетом трансформации человеческого капитала",
+      "type": "article",
+      "date": "2026-12-13",
+      "citations": 0,
+      "authors": [
+        "В.Е. Ляшенко"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.47576/2949-1908.2026.13.13.024",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252633005",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "type": "preprint",
+      "date": "2026-12-13",
+      "citations": 0,
+      "authors": [
+        "Qiliang Liang",
+        "Jianyong Xia",
+        "Kewen Zhu"
+      ],
+      "authorCount": 11,
+      "doi": "https://doi.org/10.48550/arxiv.2612.25624",
+      "pdf": "https://arxiv.org/pdf/2612.25624",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": "https://github.com/COOLPKU/SpaghettiCodeBench",
+      "data": null
+    },
+    {
+      "id": "W7252446825",
+      "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+      "type": "preprint",
+      "date": "2026-12-13",
+      "citations": 0,
+      "authors": [
+        "Zhihao Lin",
+        "Han Hu",
+        "Mingyi Zhou"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2612.20489",
+      "pdf": "https://arxiv.org/pdf/2612.20489",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252306859",
+      "title": "ChemVerse: Benchmarking Scientific Discovery within Random Worlds",
+      "type": "preprint",
+      "date": "2026-12-12",
+      "citations": 0,
+      "authors": [
+        "Zhiyuan Chen",
+        "Fan Wang",
+        "Chuan Lin"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.19752",
+      "pdf": "https://arxiv.org/pdf/2612.19752",
+      "cites": [],
+      "searches": [
+        "science"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252306742",
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "type": "preprint",
+      "date": "2026-12-12",
+      "citations": 0,
+      "authors": [
+        "Lin Zhang",
+        "Zhuoming Liu",
+        "Zhuoran Yu"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2612.19738",
+      "pdf": "https://arxiv.org/pdf/2612.19738",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7251509231",
+      "title": "Do Kubernetes-Native Guardrails Contain Small LLM Operators? Measuring Harm and Resolution Cost of RBAC and Admission Policies for kubectl Agents",
+      "type": "preprint",
+      "date": "2026-12-12",
+      "citations": 0,
+      "authors": [
+        "Lucas Barros"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25140309",
+      "pdf": "https://zenodo.org/records/25140310/files/kubectl-agent-guardrails.pdf",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7251646495",
+      "title": "ITDRBench: An Agent in a China Shop",
+      "type": "preprint",
+      "date": "2026-12-11",
+      "citations": 0,
+      "authors": [
+        "Steven Dashevsky",
+        "Roy Hajaj",
+        "Amit Berger"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.18871",
+      "pdf": "https://arxiv.org/pdf/2612.18871",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7251591365",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "type": "preprint",
+      "date": "2026-12-11",
+      "citations": 0,
+      "authors": [
+        "Dheeraj Vattikonda",
+        "Michael Noukhovitch",
+        "Haolun Wu"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2612.19026",
+      "pdf": "https://arxiv.org/pdf/2612.19026",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7250402609",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "type": "preprint",
+      "date": "2026-12-10",
+      "citations": 1,
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2612.17347",
+      "pdf": "https://arxiv.org/pdf/2612.17347",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7250376615",
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "type": "preprint",
+      "date": "2026-12-10",
+      "citations": 1,
+      "authors": [
+        "Nicholas Kluge Corrêa",
+        "Anna Höpfner",
+        "Aniket Sen"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2612.16826",
+      "pdf": "https://arxiv.org/pdf/2612.16826",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7250240344",
+      "title": "KV-Cache Locality and Token Economics in Multi-Turn AI Coding Agents: Empirical Rate & Routing Benchmark (December 2026)",
+      "type": "article",
+      "date": "2026-12-10",
+      "citations": 0,
+      "authors": [
+        "ProxyStacks Engineering Lab"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25042895",
+      "pdf": "https://zenodo.org/records/25042896/files/2026-12_kv_cache_locality_coding_agents_report.pdf",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7250237658",
+      "title": "BhashaInject: a multi-script benchmark and measurement study of indirect prompt injection against web agents in Indian languages",
+      "type": "preprint",
+      "date": "2026-12-10",
+      "citations": 0,
+      "authors": [
+        "Yogesh"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.21203/rs.3.rs-11949634/v1",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7220667693",
+      "title": "SALUS: Automated Auditing of NL-to-SQL Benchmarks through Weak Supervision of Multi-Agent Output",
+      "type": "article",
+      "date": "2026-12-10",
+      "citations": 1,
+      "authors": [
+        "Shiyuan Zhou",
+        "Ashwin Gerard Colaco",
+        "Sainyam Galhotra"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.1145/3856369",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7249978440",
+      "title": "Episodes, Not Telemetry: An Open-Source Observability Knowledge Graph for Root-Cause Analysis, and Where It Fails",
+      "type": "preprint",
+      "date": "2026-12-09",
+      "citations": 1,
+      "authors": [
+        "Juan Suarez"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.25025792",
+      "pdf": "https://zenodo.org/records/25025793/files/episodes-not-telemetry.pdf",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253060965",
+      "title": "Advancing Multilingual Language Models: From Evaluation to Post-Training and Inference-Time Adaptation",
+      "type": "article",
+      "date": "2026-12-08",
+      "citations": 0,
+      "authors": [
+        "Rhitabrat Pokharel"
+      ],
+      "authorCount": 1,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7249997495",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "type": "preprint",
+      "date": "2026-12-08",
+      "citations": 1,
+      "authors": [
+        "Chuan Xiao",
+        "Zhengbo Jiao",
+        "Yiming Cheng"
+      ],
+      "authorCount": 47,
+      "doi": "https://doi.org/10.48550/arxiv.2612.13254",
+      "pdf": "https://arxiv.org/pdf/2612.13254",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7248850432",
+      "title": "Verifying Coding-Agent Completion Claims: Controlled Report Studies and Benchmark Record Linkage",
+      "type": "preprint",
+      "date": "2026-12-08",
+      "citations": 0,
+      "authors": [
+        "Mantaka Mahir",
+        "Al Mobin Talukder"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.21203/rs.3.rs-12025834/v1",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7248880635",
+      "title": "FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments",
+      "type": "preprint",
+      "date": "2026-12-07",
+      "citations": 0,
+      "authors": [
+        "刘生定",
+        "Bangguo Yu",
+        "Jie Ma"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2612.12106",
+      "pdf": "https://arxiv.org/pdf/2612.12106",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7248775503",
+      "title": "Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems",
+      "type": "preprint",
+      "date": "2026-12-07",
+      "citations": 0,
+      "authors": [
+        "Guojun Zhu",
+        "Zhi Zhang",
+        "Xinyou Chen"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.10746",
+      "pdf": "https://arxiv.org/pdf/2612.10746",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": "https://github.com/zgj19stat/whoa",
+      "data": null
+    },
+    {
+      "id": "W4416888990",
+      "title": "WebArxiv: A Reproducible Benchmark for Evaluating Multimodal Web Agents on arXiv Tasks",
+      "type": "conference-paper",
+      "date": "2026-12-06",
+      "citations": 2,
+      "authors": [
+        "Zihao Sun",
+        "Zijing Shi",
+        "Ling Chen"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.1007/978-981-92-8964-6_54",
+      "pdf": "https://arxiv.org/pdf/2507.00938",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7247614328",
+      "title": "Synthetic Universes for Scientific Discovery: Benchmarking the Recovery of Hidden Laws and Unknown Observation Mechanisms",
+      "type": "report",
+      "date": "2026-12-05",
+      "citations": 0,
+      "authors": [
+        "Ho Wa Ku"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.24911479",
+      "pdf": "https://zenodo.org/records/24911480/files/XFW-011_v1.0.0.pdf",
+      "cites": [],
+      "searches": [
+        "science"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7239379163",
+      "title": "From Writing Code to Writing Gates: How an Educational Institution Operates a Self-auditing Agentic Software Team under a Fixed Development Allowance",
+      "type": "preprint",
+      "date": "2026-12-05",
+      "citations": 1,
+      "authors": [
+        "Zeki Göksal"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.2139/ssrn.7752738",
+      "pdf": null,
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7247341331",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "type": "preprint",
+      "date": "2026-12-04",
+      "citations": 1,
+      "authors": [
+        "Peiyang Liu",
+        "Liang Wang",
+        "Nan Yang"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2612.07307",
+      "pdf": "https://arxiv.org/pdf/2612.07307",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242542899",
+      "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "type": "preprint",
+      "date": "2026-12-03",
+      "citations": 0,
+      "authors": [
+        "Xiaoran Shang",
+        "Zhenyu Wu",
+        "Zonglin Li"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2612.05164",
+      "pdf": "https://arxiv.org/pdf/2612.05164",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242511741",
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "type": "preprint",
+      "date": "2026-12-02",
+      "citations": 6,
+      "authors": [
+        "Yicheng Tao",
+        "Yitian Wang",
+        "Haotian Liu"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.03355",
+      "pdf": "https://arxiv.org/pdf/2612.03355",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242345848",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "type": "preprint",
+      "date": "2026-12-02",
+      "citations": 2,
+      "authors": [
+        "Zechao Chen",
+        "Sijie Wang",
+        "Zheng Bian"
+      ],
+      "authorCount": 12,
+      "doi": "https://doi.org/10.48550/arxiv.2612.03065",
+      "pdf": "https://arxiv.org/pdf/2612.03065",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242230546",
+      "title": "Risk-aware multi-agent attack traceback for smart mining cyber-physical systems: a controlled active-learning benchmark",
+      "type": "article",
+      "date": "2026-12-02",
+      "citations": 0,
+      "authors": [
+        "Liang Su",
+        "Yue Jiang",
+        "Yufeng Jiang"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.3389/fphy.2026.1937803",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242345781",
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "type": "preprint",
+      "date": "2026-12-01",
+      "citations": 1,
+      "authors": [
+        "Samreen Anjum",
+        "Muhammad Saad",
+        "Ibrahim Y. Abualhaol"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.02758",
+      "pdf": "https://arxiv.org/pdf/2612.02758",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242172900",
+      "title": "CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search",
+      "type": "preprint",
+      "date": "2026-12-01",
+      "citations": 1,
+      "authors": [
+        "Minhao Sun",
+        "Eric Tao",
+        "Li Huang"
+      ],
+      "authorCount": 14,
+      "doi": "https://doi.org/10.48550/arxiv.2612.02042",
+      "pdf": "https://arxiv.org/pdf/2612.02042",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242151043",
+      "title": "ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents",
+      "type": "preprint",
+      "date": "2026-12-01",
+      "citations": 1,
+      "authors": [
+        "Man Ho Lam",
+        "Chaozheng Wang",
+        "Zongjie Li"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2612.01824",
+      "pdf": "https://arxiv.org/pdf/2612.01824",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": "https://github.com/DonaldLamNL/ReleaseSynth",
+      "data": null
+    },
+    {
+      "id": "W7242014990",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "type": "preprint",
+      "date": "2026-11-30",
+      "citations": 0,
+      "authors": [
+        "Dong Chen",
+        "Shuai Ge",
+        "Yu Fu"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2611.41879",
+      "pdf": "https://arxiv.org/pdf/2611.41879",
+      "cites": [
+        "W7234221876"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241944579",
+      "title": "SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes",
+      "type": "preprint",
+      "date": "2026-11-30",
+      "citations": 2,
+      "authors": [
+        "Yuning Zhang",
+        "Haotian Chen",
+        "Yangmiao Zhang"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2611.40692",
+      "pdf": "https://arxiv.org/pdf/2611.40692",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241941304",
+      "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
+      "type": "preprint",
+      "date": "2026-11-30",
+      "citations": 2,
+      "authors": [
+        "Zhenghan Chen",
+        "Zekai Shao",
+        "Leting Cheng"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.41298",
+      "pdf": "https://arxiv.org/pdf/2611.41298",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241938853",
+      "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+      "type": "preprint",
+      "date": "2026-11-30",
+      "citations": 3,
+      "authors": [
+        "Romain Froger",
+        "Matteo Bettini",
+        "Théophile Laurent"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2611.41417",
+      "pdf": "https://arxiv.org/pdf/2611.41417",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242003662",
+      "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+      "type": "preprint",
+      "date": "2026-11-29",
+      "citations": 4,
+      "authors": [
+        "FrontierVideo Bench Team"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2611.39988",
+      "pdf": "https://arxiv.org/pdf/2611.39988",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241982546",
+      "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+      "type": "preprint",
+      "date": "2026-11-29",
+      "citations": 0,
+      "authors": [
+        "Yash Maheshwari",
+        "Kaustubh D. Dhole",
+        "Suhana Bedi"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2611.39246",
+      "pdf": "https://arxiv.org/pdf/2611.39246",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240937672",
+      "title": "The Reporting Gap in Agentic AI for DevOps, Site Reliability Engineering, and Infrastructure as Code: An Evidence Audit",
+      "type": "preprint",
+      "date": "2026-11-29",
+      "citations": 0,
+      "authors": [
+        "S Prajwall Narayana",
+        "Nikhil Shastry"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.5281/zenodo.24654636",
+      "pdf": "https://zenodo.org/records/24654637/files/Narayana_Shastry_2026_Reporting_Gap_Agentic_AI_DevOps_SRE_IaC.pdf",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242014095",
+      "title": "EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents",
+      "type": "preprint",
+      "date": "2026-11-28",
+      "citations": 1,
+      "authors": [
+        "Bolong Feng",
+        "Tianyu He",
+        "Pengfei Zhou"
+      ],
+      "authorCount": 13,
+      "doi": "https://doi.org/10.48550/arxiv.2611.38648",
+      "pdf": "https://arxiv.org/pdf/2611.38648",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7242004858",
+      "title": "Everything but the Software: Stable Retention, Missing Features and the Cost of Consolidation. An Exploratory Case Study and Experiment",
+      "type": "preprint",
+      "date": "2026-11-28",
+      "citations": 2,
+      "authors": [
+        "Juan Manuel Servera Bondroit",
+        "Isabel Cabezas Martin"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2611.38898",
+      "pdf": "https://arxiv.org/pdf/2611.38898",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241970820",
+      "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+      "type": "preprint",
+      "date": "2026-11-28",
+      "citations": 1,
+      "authors": [
+        "Prince Zizhuang Wang",
+        "Aojie Yuan",
+        "Shuli Jiang"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2611.38759",
+      "pdf": "https://arxiv.org/pdf/2611.38759",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241952701",
+      "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+      "type": "preprint",
+      "date": "2026-11-28",
+      "citations": 1,
+      "authors": [
+        "Haoyu Yao",
+        "Chenguo Lin",
+        "Yike Xiang"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2611.38660",
+      "pdf": "https://arxiv.org/pdf/2611.38660",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241638825",
+      "title": "Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor",
+      "type": "preprint",
+      "date": "2026-11-27",
+      "citations": 0,
+      "authors": [
+        "Yichao Guo",
+        "Cheng Ye",
+        "Ruiyi Wang"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2611.36787",
+      "pdf": "https://arxiv.org/pdf/2611.36787",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240043011",
+      "title": "ArcheRisk: A Controlled Diagnostic Benchmark for Risk Attribution in LLM-Based Multi-agent Systems",
+      "type": "conference-paper",
+      "date": "2026-11-27",
+      "citations": 0,
+      "authors": [
+        "Ran Xing",
+        "Jiaojiao Jiang",
+        "Qilong Zheng"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.1007/978-981-92-8128-2_11",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241673616",
+      "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+      "type": "preprint",
+      "date": "2026-11-26",
+      "citations": 0,
+      "authors": [
+        "Changyu Yao",
+        "Yizhou Wang",
+        "Emily G. Wright"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2611.36672",
+      "pdf": "https://arxiv.org/pdf/2611.36672",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7241647606",
+      "title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
+      "type": "preprint",
+      "date": "2026-11-26",
+      "citations": 0,
+      "authors": [
+        "Boyu. Luo",
+        "Yilun. Liu",
+        "Yanran. Tang"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.36217",
+      "pdf": "https://arxiv.org/pdf/2611.36217",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": "https://github.com/WilfridLuo/agri-gym",
+      "data": null
+    },
+    {
+      "id": "W7241618668",
+      "title": "Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering",
+      "type": "preprint",
+      "date": "2026-11-26",
+      "citations": 0,
+      "authors": [
+        "Hoang Nguyen Van",
+        "Trang Kieu Thi Thu",
+        "Trang Xuan"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.35773",
+      "pdf": "https://arxiv.org/pdf/2611.35773",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240084255",
+      "title": "The Collective Intelligence Network: Unified Technical Thesis and Reproducible Multi-Agent Benchmarks",
+      "type": "article",
+      "date": "2026-11-26",
+      "citations": 3,
+      "authors": [
+        "Dima Baker"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.24560617",
+      "pdf": "https://zenodo.org/records/24560618/files/cin_sovereign_agent_systems.pdf",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": "https://github.com/cintnet/cin-research",
+      "data": null
+    },
+    {
+      "id": "W7239877610",
+      "title": "A Context-Adaptive Benchmarking Framework for Measuring Herding in Financial Multi-agent LLM Systems",
+      "type": "conference-paper",
+      "date": "2026-11-26",
+      "citations": 0,
+      "authors": [
+        "Yiming Chang",
+        "Zhuang Liu"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.1007/978-981-92-8134-3_26",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7212455756",
+      "title": "BQEB TwinAgentBench: A Reproducibility-First Benchmark for Digital Twins and Multi-Agent AI in Trustworthy Energy Systems",
+      "type": "article",
+      "date": "2026-11-26",
+      "citations": 0,
+      "authors": [
+        "Rakesh Kumar Agrawal",
+        "Wasim Mohammed Amin Tambe",
+        "Nihar Karra"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.63412/psd6sm57",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240062082",
+      "title": "Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction",
+      "type": "preprint",
+      "date": "2026-11-25",
+      "citations": 1,
+      "authors": [
+        "Chengyi Sun",
+        "Deyuan Liu",
+        "Lei Zhao"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.33728",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240055825",
+      "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+      "type": "preprint",
+      "date": "2026-11-25",
+      "citations": 0,
+      "authors": [
+        "Yurun Chen",
+        "Biao Yi",
+        "Qihang Yu"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.34466",
+      "pdf": "https://arxiv.org/pdf/2611.34466",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240047157",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "type": "preprint",
+      "date": "2026-11-25",
+      "citations": 0,
+      "authors": [
+        "Hui Shen",
+        "Yunta Hsieh",
+        "Jianing Ma"
+      ],
+      "authorCount": 76,
+      "doi": "https://doi.org/10.48550/arxiv.2611.34232",
+      "pdf": "https://arxiv.org/pdf/2611.34232",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240025465",
+      "title": "CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems",
+      "type": "preprint",
+      "date": "2026-11-24",
+      "citations": 0,
+      "authors": [
+        "Danil Kostromin",
+        "Andrey Sakhovskiy",
+        "Semen Budennyy"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2611.33242",
+      "pdf": "https://arxiv.org/pdf/2611.33242",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": "https://github.com/Andoree/CypherMAS",
+      "data": null
+    },
+    {
+      "id": "W7239417721",
+      "title": "VeriBench: End-to-End Formal Verification Benchmark for AI Coding Agents in Lean 4",
+      "type": "article",
+      "date": "2026-11-24",
+      "citations": 1,
+      "authors": [
+        "Brando Miranda",
+        "Srivatsava Daruru",
+        "Ethan S Hersch"
+      ],
+      "authorCount": 28,
+      "doi": "https://doi.org/10.25740/nw314gc8770",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7239436698",
+      "title": "From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems",
+      "type": "preprint",
+      "date": "2026-11-23",
+      "citations": 1,
+      "authors": [
+        "Wenlong Yu",
+        "Bingxu Lu",
+        "Qilong Wang"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.31063",
+      "pdf": "https://arxiv.org/pdf/2611.31063",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7239376517",
+      "title": "RepoClean: Evaluating Coding Agents on Repository-Level Obsolete Code Cleanup",
+      "type": "preprint",
+      "date": "2026-11-23",
+      "citations": 0,
+      "authors": [
+        "Hongyixuan Yuan",
+        "Qixing Zhou",
+        "Pengcheng Huang"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2611.30350",
+      "pdf": "https://arxiv.org/pdf/2611.30350",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7239392873",
+      "title": "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection",
+      "type": "preprint",
+      "date": "2026-11-22",
+      "citations": 2,
+      "authors": [
+        "Haichuan Zhang",
+        "Zhiyuan Zhong",
+        "Shih-Chieh Dai"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.29268",
+      "pdf": "https://arxiv.org/pdf/2611.29268",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7238176604",
+      "title": "Measuring Before Optimizing: A Production Telemetry Case Study, Static BPE Tool-Output Benchmark (outline vs. grep), and Wire-Format Compression (HMAS-DSL) for Coding Agents",
+      "type": "preprint",
+      "date": "2026-11-22",
+      "citations": 1,
+      "authors": [
+        "Victor Muñoz Jara"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.24451421",
+      "pdf": "https://zenodo.org/records/24451422/files/Paper_2_Token_Economics_HMAS_DSL_v1.1.pdf",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7239409399",
+      "title": "The Evaluation Substrate Matters: Benchmarking Multi-Agent Serving Substrates",
+      "type": "preprint",
+      "date": "2026-11-21",
+      "citations": 0,
+      "authors": [
+        "Haoyuan Zheng",
+        "Dongting Li",
+        "Hancheng Ye"
+      ],
+      "authorCount": 13,
+      "doi": "https://doi.org/10.48550/arxiv.2611.28671",
+      "pdf": "https://arxiv.org/pdf/2611.28671",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7238365359",
+      "title": "Recommend or escalate: calibrated remediation recommendations for Kubernetes incidents, evaluated by execution",
+      "type": "dataset",
+      "date": "2026-11-21",
+      "citations": 0,
+      "authors": [
+        "Snehal Thakur",
+        "Pooja Jain"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.5281/zenodo.24417534",
+      "pdf": null,
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": "https://doi.org/10.5281/zenodo.24417534"
+    },
+    {
+      "id": "W7238741132",
+      "title": "Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks",
+      "type": "preprint",
+      "date": "2026-11-20",
+      "citations": 1,
+      "authors": [
+        "Nathan Nour Houlamy",
+        "Mattia Favretto",
+        "Earlence Fernandes"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2611.27860",
+      "pdf": "https://arxiv.org/pdf/2611.27860",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7237196186",
+      "title": "The Illusion of Accelerating Intelligence: Benchmark Gains, Deceptive Compliance, and Multi-Agent Misalignment",
+      "type": "preprint",
+      "date": "2026-11-20",
+      "citations": 0,
+      "authors": [
+        "Hugo Latapie"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.24405963",
+      "pdf": "https://zenodo.org/records/24405964/files/The_Illusion_of_Accelerating_Intelligence_Benchmark_Regression_V15.pdf",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7237220825",
+      "title": "SWE-Recreation: Benchmarking Coding Agents for Software Recreation",
+      "type": "preprint",
+      "date": "2026-11-19",
+      "citations": 0,
+      "authors": [
+        "Zhiyao Xu",
+        "Zhanjie Ding",
+        "Hongyao Yu"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2611.26311",
+      "pdf": "https://arxiv.org/pdf/2611.26311",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7236617729",
+      "title": "AgentViz: An Autonomous Multi-Agent Collaborative Framework for Hallucination-Free Natural Language Data Visualization on the nvBench Benchmark",
+      "type": "preprint",
+      "date": "2026-11-19",
+      "citations": 0,
+      "authors": [
+        "Kanishka M"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.24360894",
+      "pdf": "https://zenodo.org/records/24360895/files/AgentViz_FINAL_5.6.pdf",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7236791100",
+      "title": "RoboDx: Repair and Diagnosis of Faults in Robot Software",
+      "type": "preprint",
+      "date": "2026-11-18",
+      "citations": 1,
+      "authors": [
+        "Soham Dan"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2611.23816",
+      "pdf": "https://arxiv.org/pdf/2611.23816",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7236663526",
+      "title": "3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games",
+      "type": "preprint",
+      "date": "2026-11-18",
+      "citations": 4,
+      "authors": [
+        "Bizhe Bai",
+        "Jiliang Jian",
+        "Yuqing Yan"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.24073",
+      "pdf": "https://arxiv.org/pdf/2611.24073",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7236031240",
+      "title": "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time",
+      "type": "preprint",
+      "date": "2026-11-17",
+      "citations": 1,
+      "authors": [
+        "Changxuan Fan",
+        "Zhongwei Xie",
+        "Boyi Zhang"
+      ],
+      "authorCount": 21,
+      "doi": "https://doi.org/10.48550/arxiv.2611.22138",
+      "pdf": "https://arxiv.org/pdf/2611.22138",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7235499260",
+      "title": "SchedOps-Bench and Vardiya: a live benchmark and an open harness for language-model agents in batch job scheduler operations",
+      "type": "preprint",
+      "date": "2026-11-17",
+      "citations": 0,
+      "authors": [
+        "İlhan KOÇASLAN"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.24309981",
+      "pdf": "https://zenodo.org/records/24309982/files/SchedOps-Bench-Vardiya.pdf",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7117808524",
+      "title": "Agentic Software Issue Resolution with Large Language Models: A Survey",
+      "type": "article",
+      "date": "2026-11-17",
+      "citations": 37,
+      "authors": [
+        "Zhonghao Jiang",
+        "David Lo",
+        "Zhongxin Liu"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.1145/3849702",
+      "pdf": null,
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": "https://github.com/ZhonghaoJiang/Awesome-Issue-Solving",
+      "data": null
+    },
+    {
+      "id": "W7234713012",
+      "title": "OpenMAS-GApp: A Comprehensive Benchmark for Domain-Adaptive Multi-Agent Application Construction",
+      "type": "preprint",
+      "date": "2026-11-16",
+      "citations": 0,
+      "authors": [
+        "Xunkai Li",
+        "Kairui Yang",
+        "Jiaxi Li"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2611.20997",
+      "pdf": "https://arxiv.org/pdf/2611.20997",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7235031127",
+      "title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
+      "type": "preprint",
+      "date": "2026-11-15",
+      "citations": 4,
+      "authors": [
+        "Xinping Lei",
+        "Minghao Liu",
+        "Ruijie Zhu"
+      ],
+      "authorCount": 26,
+      "doi": "https://doi.org/10.48550/arxiv.2611.20218",
+      "pdf": "https://arxiv.org/pdf/2611.20218",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4414815989",
+      "title": "WAInjectBench: Benchmarking Prompt Injection Detections for Web Agents",
+      "type": "conference-paper",
+      "date": "2026-11-14",
+      "citations": 40,
+      "authors": [
+        "Yuchi Liu",
+        "Xilong Wang",
+        "Ruohan Xu"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.1145/3847320.3847398",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": "https://github.com/Norrrrrrr-lyn/WAInjectBench",
+      "data": null
+    },
+    {
+      "id": "W7234075671",
+      "title": "HerAgent: A Block-Level Checkpointing Harness for Coding-Agent Environment Setup",
+      "type": "preprint",
+      "date": "2026-11-13",
+      "citations": 3,
+      "authors": [
+        "Xiang Li",
+        "Siyu Lu",
+        "Federica Sarro"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.18443",
+      "pdf": "https://arxiv.org/pdf/2611.18443",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7226034186",
+      "title": "FAAB: A Benchmark for Fault Detection and Responsibility Attribution in Financial Multi-Agent Workflows",
+      "type": "conference-paper",
+      "date": "2026-11-13",
+      "citations": 0,
+      "authors": [
+        "ShinSheng Chiou",
+        "Ziyao Zhan"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.1145/3858063.3858684",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7226000520",
+      "title": "How Noisy Is a Coding-Agent Benchmark? Lessons from Gemma 4 31B and E4B",
+      "type": "article",
+      "date": "2026-11-13",
+      "citations": 0,
+      "authors": [
+        "Pavel Pers"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.34740/kaggle/w/125822",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225992508",
+      "title": "OmitBench: A Benchmark for Missing Callers in Code Agents",
+      "type": "article",
+      "date": "2026-11-13",
+      "citations": 0,
+      "authors": [
+        "R Arjun Thilak",
+        "Ramkumar Muniandi Vallimayil"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.34740/kaggle/w/125290",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225991734",
+      "title": "MetSWE: An Offline Benchmark for Gemma 4 Coding Agents on Weather Software",
+      "type": "article",
+      "date": "2026-11-13",
+      "citations": 0,
+      "authors": [
+        "Eric"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.34740/kaggle/w/125209",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7226001414",
+      "title": "Singularity-Bench: Can Agents Build Agents?",
+      "type": "preprint",
+      "date": "2026-11-12",
+      "citations": 3,
+      "authors": [
+        "Yang Zhou",
+        "Krish Agarwal",
+        "Zhuoming Chen"
+      ],
+      "authorCount": 19,
+      "doi": "https://doi.org/10.48550/arxiv.2611.16591",
+      "pdf": "https://arxiv.org/pdf/2611.16591",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225995333",
+      "title": "ControlHarbor: A Benchmark for Control Design by Coding Agents",
+      "type": "preprint",
+      "date": "2026-11-12",
+      "citations": 1,
+      "authors": [
+        "Jieqiang Wei",
+        "Fahad Ali",
+        "Jonny Reichwald"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2611.16867",
+      "pdf": "https://arxiv.org/pdf/2611.16867",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225779031",
+      "title": "AI-driven stress testing for system reliability: Emerging architectures, techniques, and open challenges",
+      "type": "review",
+      "date": "2026-11-12",
+      "citations": 0,
+      "authors": [
+        "Suresh Vakkalanka"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.1016/j.array.2026.101463",
+      "pdf": null,
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7214372117",
+      "title": "Conserved amount, negotiable placement. Prompting perturbs one architecture, an AI reviewer both",
+      "type": "preprint",
+      "date": "2026-11-12",
+      "citations": 1,
+      "authors": [
+        "Daniel Sagenschneider"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.66977/xsci.2611.001o",
+      "pdf": null,
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7226032196",
+      "title": "Orbit: An Evidence-Grounded Benchmark for Evaluating LLMs on IT Operations Reasoning",
+      "type": "preprint",
+      "date": "2026-11-11",
+      "citations": 0,
+      "authors": [
+        "Sathwik Narkedimilli",
+        "Rakshit Verma",
+        "Rahul Soni"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2611.15718",
+      "pdf": "https://arxiv.org/pdf/2611.15718",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225787051",
+      "title": "PrincipalBench v2: A Validity-First Benchmark for LLM Orchestrators in Multi-Agent Pipelines",
+      "type": "preprint",
+      "date": "2026-11-11",
+      "citations": 3,
+      "authors": [
+        "Sayan Chowdhury"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.24144842",
+      "pdf": "https://zenodo.org/records/24144843/files/PrincipalBench_v2_Kalaris_Labs.pdf",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": "https://github.com/KalarisLabs/Principal-Bench",
+      "data": null
+    },
+    {
+      "id": "W7225815711",
+      "title": "OpenRE-Bench: A Benchmark Harness for Multi-Agent Requirements Engineering with Mined GitHub Issues",
+      "type": "preprint",
+      "date": "2026-11-10",
+      "citations": 0,
+      "authors": [
+        "Haowei Cheng",
+        "Milhan Kim",
+        "Bowen Jiang"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2611.13925",
+      "pdf": "https://arxiv.org/pdf/2611.13925",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225756737",
+      "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
+      "type": "preprint",
+      "date": "2026-11-09",
+      "citations": 5,
+      "authors": [
+        "Zheng Jiang",
+        "Fang Niu",
+        "Bo Peng"
+      ],
+      "authorCount": 13,
+      "doi": "https://doi.org/10.48550/arxiv.2611.12856",
+      "pdf": "https://arxiv.org/pdf/2611.12856",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225642171",
+      "title": "Determinative Detection in Egyptian Hieroglyphic Sequences: A Sequence-Labelling Benchmark and Multi-Agent LLM Baseline",
+      "type": "preprint",
+      "date": "2026-11-09",
+      "citations": 0,
+      "authors": [
+        "Daniel Cruz-Cavalieri",
+        "Carlos Gracia-Zamacona",
+        "Jorke Grotenhuis"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.21203/rs.3.rs-10580069/v1",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7150781938",
+      "title": "AgentHazard: A Benchmark for Evaluating Harmful Behavior in Computer-Use Agents",
+      "type": "conference-paper",
+      "date": "2026-11-09",
+      "citations": 26,
+      "authors": [
+        "Yunhao Feng",
+        "Yifan Ding",
+        "Yifeng Gao"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.1145/3767308.3838633",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7125907430",
+      "title": "Automated Safety Benchmarking: A Multi-agent Pipeline for LVLMs",
+      "type": "conference-paper",
+      "date": "2026-11-09",
+      "citations": 4,
+      "authors": [
+        "Xiangyang Zhu",
+        "Yuan Tian",
+        "Zicheng Zhang"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.1145/3767308.3835746",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225706042",
+      "title": "Patch correctness in automated program repair: A five-dimensional evidence framework and cross-benchmark audit from classical repair to coding agents",
+      "type": "preprint",
+      "date": "2026-11-07",
+      "citations": 0,
+      "authors": [
+        "Shuai Wu",
+        "Yanna Feng",
+        "Yufang Li"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2611.10837",
+      "pdf": "https://arxiv.org/pdf/2611.10837",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225796192",
+      "title": "Auditable Human-Agent Teams for Autonomous X-ray Experimentation",
+      "type": "preprint",
+      "date": "2026-11-06",
+      "citations": 1,
+      "authors": [
+        "Gunik Luthra",
+        "Ronald J. Pandolfi",
+        "Benjamin T. Diroll e"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2611.12933",
+      "pdf": "https://arxiv.org/pdf/2611.12933",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225609137",
+      "title": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds",
+      "type": "preprint",
+      "date": "2026-11-06",
+      "citations": 16,
+      "authors": [
+        "Xinjie Lin",
+        "Qingle Liu",
+        "Wenyi Li"
+      ],
+      "authorCount": 13,
+      "doi": "https://doi.org/10.48550/arxiv.2611.09017",
+      "pdf": "https://arxiv.org/pdf/2611.09017",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225326387",
+      "title": "TandemBench: Benchmarking Decision Models for Multi-Agent Collaboration",
+      "type": "preprint",
+      "date": "2026-11-04",
+      "citations": 0,
+      "authors": [
+        "Baohang Li",
+        "Xiaocheng Feng",
+        "Bing Qin"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2611.05827",
+      "pdf": "https://arxiv.org/pdf/2611.05827",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": "https://github.com/lililibaohang/TandemBench",
+      "data": null
+    },
+    {
+      "id": "W7225251760",
+      "title": "battle.training Bench: A Held-Out, Verifiable Benchmark of the Programs AI Coding Agents Build, with a Controlled Protocol for Model-Harness Systems (technical report, edition v1.1)",
+      "type": "preprint",
+      "date": "2026-11-04",
+      "citations": 0,
+      "authors": [
+        "Lennart Lopin"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.23955305",
+      "pdf": "https://zenodo.org/records/23955306/files/battle-training-bench-v1.1.pdf",
+      "cites": [],
+      "searches": [
+        "coding"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225804007",
+      "title": "BEYOND SINGLE-FAULT TESTING: EVALUATING AI SRE AGENTS UNDER COMPOUND PRODUCTION INCIDENTS",
+      "type": "article",
+      "date": "2026-11-03",
+      "citations": 0,
+      "authors": [
+        "Srikanth Gudi"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.62441/actainnovations.vi.3109",
+      "pdf": null,
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7226005314",
+      "title": "Towards Benchmarking Screen Reader Use in Computer Use Agents",
+      "type": "conference-paper",
+      "date": "2026-11-02",
+      "citations": 0,
+      "authors": [
+        "Valerie Sazonova",
+        "Saelyne Yang",
+        "Jeffrey P. Bigham"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.1145/3830397.3841803",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225159141",
+      "title": "DistDebug-Bench: Can LLM Agents Diagnose Bugs in Distributed Systems?",
+      "type": "preprint",
+      "date": "2026-11-02",
+      "citations": 1,
+      "authors": [
+        "Yuxuan Jiang",
+        "刘成林",
+        "John Rose"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2611.03523",
+      "pdf": "https://arxiv.org/pdf/2611.03523",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": "https://github.com/OrderLab/distdebug-bench",
+      "data": null
+    },
+    {
+      "id": "W7225195840",
+      "title": "MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks",
+      "type": "preprint",
+      "date": "2026-11-01",
+      "citations": 2,
+      "authors": [
+        "Zerui Chen",
+        "Qinggang Zhang",
+        "Qichuan Liu"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2611.01728",
+      "pdf": "https://arxiv.org/pdf/2611.01728",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225136828",
+      "title": "Built on Broken Assumptions (BOBA): Why Coding Agents Cannot Be Left Alone",
+      "type": "preprint",
+      "date": "2026-11-01",
+      "citations": 2,
+      "authors": [
+        "Alejandro Cuadron",
+        "Arpit Gupta"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2611.02207",
+      "pdf": "https://arxiv.org/pdf/2611.02207",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225138623",
+      "title": "Do Coding Agents Catch Their Own Bugs? (They Don't.)",
+      "type": "preprint",
+      "date": "2026-10-31",
+      "citations": 2,
+      "authors": [
+        "Shaswat Patel",
+        "Michel Liao",
+        "Peter Henderson"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.01181",
+      "pdf": "https://arxiv.org/pdf/2611.01181",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225195483",
+      "title": "The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions",
+      "type": "preprint",
+      "date": "2026-10-30",
+      "citations": 2,
+      "authors": [
+        "Kilian Leutner",
+        "周跃安",
+        "Aditya Kumar"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2611.00299",
+      "pdf": "https://arxiv.org/pdf/2611.00299",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225141470",
+      "title": "Exo: An Architecture for Self-Improving Systems at Runtime",
+      "type": "preprint",
+      "date": "2026-10-30",
+      "citations": 1,
+      "authors": [
+        "Alexander Krentsel",
+        "Sylvia Ratnasamy",
+        "Ion Gabriel Stoica"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2611.00463",
+      "pdf": "https://arxiv.org/pdf/2611.00463",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225119705",
+      "title": "Architectural Debt Enforcement under Incomplete Observation: A Controlled Study of Ratchets and Evidence Qualification",
+      "type": "preprint",
+      "date": "2026-10-30",
+      "citations": 0,
+      "authors": [
+        "Zhiheng Zhang"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2610.41276",
+      "pdf": "https://arxiv.org/pdf/2610.41276",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225107920",
+      "title": "ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents",
+      "type": "preprint",
+      "date": "2026-10-30",
+      "citations": 0,
+      "authors": [
+        "Yini Huang",
+        "Aiwen LU",
+        "Zhen Sun"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2610.41272",
+      "pdf": "https://arxiv.org/pdf/2610.41272",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7225077481",
+      "title": "ARABIC NEURAL MACHINE TRANSLATION AND HUMAN INTERVENTION: LINGUISTIC CHALLENGES, PRE-EDITING, AND POST-EDITING",
+      "type": "article",
+      "date": "2026-10-30",
+      "citations": 0,
+      "authors": [
+        "Rita Assaf Khater",
+        "Roy Charbel Merhej",
+        "Laurence Nehmtallah Ajaka"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.62441/actainnovations.vi.2764",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7224847513",
+      "title": "DynaRev: Benchmarking Web Agents under Dynamic Goal Revision",
+      "type": "preprint",
+      "date": "2026-10-29",
+      "citations": 3,
+      "authors": [
+        "Shiqi Zhang",
+        "Guochen Zhou",
+        "Zesheng Wei"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2610.40133",
+      "pdf": "https://arxiv.org/pdf/2610.40133",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": "https://github.com/zsq259/DynaRev",
+      "data": null
+    },
+    {
+      "id": "W7224791229",
+      "title": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
+      "type": "preprint",
+      "date": "2026-10-29",
+      "citations": 2,
+      "authors": [
+        "El Mustapha Mansouri",
+        "Eikichi Kimura",
+        "Masato Koga"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2610.40589",
+      "pdf": "https://arxiv.org/pdf/2610.40589",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7224899167",
+      "title": "Beyond Passing Tests: A Systematic Review and Controlled Re-evaluation of Techniques for Improving the Quality of LLM-Generated Code",
+      "type": "review",
+      "date": "2026-10-28",
+      "citations": 0,
+      "authors": [
+        "Prashank Kadam"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2610.38977",
+      "pdf": "https://arxiv.org/pdf/2610.38977",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7224127452",
+      "title": "Tollgate AI: An Evidence-Gated Autonomy Layer for AI Operations Agents",
+      "type": "preprint",
+      "date": "2026-10-28",
+      "citations": 0,
+      "authors": [
+        "Suman Shashikumar"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.23716838",
+      "pdf": "https://zenodo.org/records/23716839/files/tollgate_ai_techrxiv.pdf",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7224753909",
+      "title": "Perspective on AI and quantum open-source software",
+      "type": "preprint",
+      "date": "2026-10-27",
+      "citations": 2,
+      "authors": [
+        "Changhao Li",
+        "Bradley A. Chase",
+        "Veena Vijayakumar"
+      ],
+      "authorCount": 14,
+      "doi": "https://doi.org/10.48550/arxiv.2610.38049",
+      "pdf": "https://arxiv.org/pdf/2610.38049",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7224088629",
+      "title": "CogArena: Benchmarking Multimodal Agents on Interactive Behavioral Experiments",
+      "type": "preprint",
+      "date": "2026-10-27",
+      "citations": 0,
+      "authors": [
+        "Kiante Fernandez",
+        "Caitlin Chen",
+        "Jialu Zhou"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2610.36484",
+      "pdf": "https://arxiv.org/pdf/2610.36484",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7223968193",
+      "title": "AgentProofBench: Benchmarking Reusable Verifiers for Web Agents",
+      "type": "preprint",
+      "date": "2026-10-25",
+      "citations": 0,
+      "authors": [
+        "Jingjie Ning",
+        "Xueqi Li",
+        "Yi Lu"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2610.34634",
+      "pdf": "https://arxiv.org/pdf/2610.34634",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7223573361",
+      "title": "Local AI for Zambia 1: A Chitonga–English Teacher Assistant for the Southern Province",
+      "type": "preprint",
+      "date": "2026-10-25",
+      "citations": 0,
+      "authors": [
+        "Christoph Johannes Lindinger"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.23642661",
+      "pdf": "https://zenodo.org/records/23685047/files/Lindinger_2026_Local_AI_for_Zambia_1_preprint_v2.pdf",
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7223411860",
+      "title": "What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks",
+      "type": "preprint",
+      "date": "2026-10-22",
+      "citations": 4,
+      "authors": [
+        "Fei Ding"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2610.30635",
+      "pdf": "https://arxiv.org/pdf/2610.30635",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7223099446",
+      "title": "Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents in Long-Horizon Cross-Application Workflows",
+      "type": "preprint",
+      "date": "2026-10-20",
+      "citations": 5,
+      "authors": [
+        "Xu Hu",
+        "Haoming Li",
+        "Yuxiang Wang"
+      ],
+      "authorCount": 15,
+      "doi": "https://doi.org/10.48550/arxiv.2610.27645",
+      "pdf": "https://arxiv.org/pdf/2610.27645",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7223120609",
+      "title": "LoWAgent: A Low-Resource Multilingual Benchmark for Web Agents",
+      "type": "preprint",
+      "date": "2026-10-19",
+      "citations": 2,
+      "authors": [
+        "Ocean Monjur",
+        "Daud Ahmad Nisar",
+        "Shahriar Kabir Nahin"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2610.27205",
+      "pdf": "https://arxiv.org/pdf/2610.27205",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7223008239",
+      "title": "SWE-Residual: Evaluating Starting-State Robustness of Coding Agents",
+      "type": "preprint",
+      "date": "2026-10-19",
+      "citations": 3,
+      "authors": [
+        "Jinze Li",
+        "Weijie Liu",
+        "Jinfeng Xu"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2610.25899",
+      "pdf": "https://arxiv.org/pdf/2610.25899",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7223033046",
+      "title": "World of SWECraft: Agent Collaboration at Scale via Simulated Software Worlds",
+      "type": "preprint",
+      "date": "2026-10-16",
+      "citations": 3,
+      "authors": [
+        "Shannon Zejiang Shen",
+        "Yapei Chang",
+        "Qiyao Liang"
+      ],
+      "authorCount": 16,
+      "doi": "https://doi.org/10.48550/arxiv.2610.24061",
+      "pdf": "https://arxiv.org/pdf/2610.24061",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7222962263",
+      "title": "PersonaCUABench: Benchmarking Computer-Use Agents Serving Diverse Personas",
+      "type": "preprint",
+      "date": "2026-10-16",
+      "citations": 4,
+      "authors": [
+        "Haoming Li",
+        "Defu Cao",
+        "Xu Hu"
+      ],
+      "authorCount": 26,
+      "doi": "https://doi.org/10.48550/arxiv.2610.22990",
+      "pdf": "https://arxiv.org/pdf/2610.22990",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": "https://github.com/MatrAIx-ai/PersonaCUABench",
+      "data": null
+    },
+    {
+      "id": "W7222495886",
+      "title": "Agent-assisted experimental strategy transfer across quantum processors",
+      "type": "preprint",
+      "date": "2026-10-15",
+      "citations": 2,
+      "authors": [
+        "Shi‐Yao Hou",
+        "Zipeng Wu",
+        "Chao Zhang"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2610.21047",
+      "pdf": "https://arxiv.org/pdf/2610.21047",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7222420275",
+      "title": "WEAVE: Weaving Real-World Code Evolution into Dependency-Structured Tasks for Benchmarking and Training Code Agents",
+      "type": "preprint",
+      "date": "2026-10-15",
+      "citations": 5,
+      "authors": [
+        "Weihao Li",
+        "Zihang Xu",
+        "Zhongqiu Wang"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2610.22039",
+      "pdf": "https://arxiv.org/pdf/2610.22039",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221928958",
+      "title": "MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation",
+      "type": "preprint",
+      "date": "2026-10-14",
+      "citations": 0,
+      "authors": [
+        "Benlei Cui",
+        "Yuke Wang",
+        "Shen Pang"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2610.19384",
+      "pdf": "https://arxiv.org/pdf/2610.19384",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7222072072",
+      "title": "CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline",
+      "type": "preprint",
+      "date": "2026-10-13",
+      "citations": 1,
+      "authors": [
+        "Yuxiang Lai",
+        "Jike Zhong",
+        "Chengzhi Liu"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2610.19128",
+      "pdf": "https://arxiv.org/pdf/2610.19128",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7222054577",
+      "title": "Definition Grounding in Theory-Level Auto-formalization",
+      "type": "preprint",
+      "date": "2026-10-13",
+      "citations": 0,
+      "authors": [
+        "Leyan Pan",
+        "Christian Szegedy",
+        "Frederick Rajasekaran"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2610.19223",
+      "pdf": "https://arxiv.org/pdf/2610.19223",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221785751",
+      "title": "SWE-MISBEHAVIOR: Benchmarking and Mitigating Boundary Violations in Software Coding Agents",
+      "type": "preprint",
+      "date": "2026-10-13",
+      "citations": 2,
+      "authors": [
+        "Đỗ Xuân Trọng",
+        "Duc Anh Nguyen",
+        "Do Xuan Long"
+      ],
+      "authorCount": 15,
+      "doi": "https://doi.org/10.48550/arxiv.2610.18206",
+      "pdf": "https://arxiv.org/pdf/2610.18206",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221606890",
+      "title": "Budget-Aware External Termination for Autonomous Cloud Remediation Agents: A Registered-Report Protocol",
+      "type": "preprint",
+      "date": "2026-10-13",
+      "citations": 0,
+      "authors": [
+        "Shaikh Muhammad Yaseen"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.23340435",
+      "pdf": "https://zenodo.org/records/23340436/files/registered_report_protocol.pdf",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221791055",
+      "title": "Principles and Techniques for Agentic Research in Experimental Physics",
+      "type": "preprint",
+      "date": "2026-10-12",
+      "citations": 3,
+      "authors": [
+        "Niko R. Reed",
+        "D. Daly",
+        "Andrew J. Beling"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2610.17193",
+      "pdf": "https://arxiv.org/pdf/2610.17193",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221813096",
+      "title": "Do Modifications Made by Coding Agents Make Subsequent Software Maintenance Harder?",
+      "type": "preprint",
+      "date": "2026-10-10",
+      "citations": 3,
+      "authors": [
+        "Ruwei Pan",
+        "John Zhang",
+        "Linhao Wu"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2610.14768",
+      "pdf": "https://arxiv.org/pdf/2610.14768",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221761249",
+      "title": "A Self-Defining Operator for Distributed Applications",
+      "type": "preprint",
+      "date": "2026-10-10",
+      "citations": 1,
+      "authors": [
+        "Shihang Li",
+        "Thomas E. Anderson",
+        "Ratul Mahajan"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2610.14547",
+      "pdf": "https://arxiv.org/pdf/2610.14547",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": "https://github.com/self-defining-systems/sdo",
+      "data": null
+    },
+    {
+      "id": "W7221132439",
+      "title": "MACHINE TRANSLATION POST-EDITING COMPETENCE IN THE AGE OF GENERATIVE AI: A CORPUS-BASED INVESTIGATION OF STUDENT TRANSLATORS' SKILLS",
+      "type": "article",
+      "date": "2026-10-09",
+      "citations": 0,
+      "authors": [
+        "Leyla Alizada"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.32782/2710-4656/2026.4/24",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221539421",
+      "title": "SWE-Duel: Towards a Self-Scaling Arena for Coding Agents",
+      "type": "preprint",
+      "date": "2026-10-08",
+      "citations": 1,
+      "authors": [
+        "Wei Minn",
+        "Zhensu Sun",
+        "Lwin Khin Shar"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2610.12569",
+      "pdf": "https://arxiv.org/pdf/2610.12569",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221126145",
+      "title": "SWE-Journey: Towards More Realistic Evaluation of Coding Assistants through Long-Horizon, Multi-Turn Interaction",
+      "type": "preprint",
+      "date": "2026-10-08",
+      "citations": 2,
+      "authors": [
+        "Hexuan Deng",
+        "Yue Wang",
+        "Wenyu Jiang"
+      ],
+      "authorCount": 16,
+      "doi": "https://doi.org/10.48550/arxiv.2610.11559",
+      "pdf": "https://arxiv.org/pdf/2610.11559",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221123407",
+      "title": "Runnable Commit Untangling for Coding Agents",
+      "type": "preprint",
+      "date": "2026-10-08",
+      "citations": 1,
+      "authors": [
+        "Jinfeng Jiang",
+        "Dongsun Kim",
+        "Dayi Lin"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2610.11593",
+      "pdf": "https://arxiv.org/pdf/2610.11593",
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221052321",
+      "title": "RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments",
+      "type": "preprint",
+      "date": "2026-10-07",
+      "citations": 32,
+      "authors": [
+        "Zhiqin Yang",
+        "Chenxin Li",
+        "Xiaomeng Hu"
+      ],
+      "authorCount": 33,
+      "doi": "https://doi.org/10.48448/n2vx-sp11",
+      "pdf": "https://arxiv.org/pdf/2610.10409",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7220923124",
+      "title": "Needle in the Repo: Diagnosing Maintainability Failures in AI-Generated Repository Edits",
+      "type": "conference-paper",
+      "date": "2026-10-07",
+      "citations": 5,
+      "authors": [
+        "Haichao Zhu",
+        "Qian Zhang",
+        "Jiyuan Wang"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.1145/3832783.3834401",
+      "pdf": null,
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7140309186",
+      "title": "Recovering Revisions of Pull Requests with Altered History",
+      "type": "conference-paper",
+      "date": "2026-10-07",
+      "citations": 2,
+      "authors": [
+        "Gengyi Sun",
+        "Georges Aaron Randrianaina",
+        "Tao Xiao"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.1145/3832783.3837417",
+      "pdf": null,
+      "cites": [
+        "W7133943242"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7221034832",
+      "title": "LegoRCA: Effective Agentic Troubleshooting via Constrained Creativity",
+      "type": "preprint",
+      "date": "2026-10-06",
+      "citations": 0,
+      "authors": [
+        "Sayan Sinha",
+        "Vipul Harsh",
+        "B. Aditya Prakash"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2610.08622",
+      "pdf": "https://arxiv.org/pdf/2610.08622",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7216403533",
+      "title": "Public Web Agent Readiness Benchmark 2026-II: Agent discovery infrastructure among Spanish-speaking Latin American B2B companies",
+      "type": "article",
+      "date": "2026-10-02",
+      "citations": 2,
+      "authors": [
+        "Gabriela Marco"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.23110699",
+      "pdf": "https://zenodo.org/records/23110700/files/pwarb-2026-ii-paper.pdf",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7215115344",
+      "title": "Public Web Agent Readiness Benchmark 2026-II: Pre-registration",
+      "type": "article",
+      "date": "2026-10-01",
+      "citations": 1,
+      "authors": [
+        "Gabriela Marco"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.23088673",
+      "pdf": "https://zenodo.org/records/23088674/files/pwarb-2026-ii-preregistration.pdf",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7214129317",
+      "title": "ANI-Gamut: Benchmarking Agent Reliability Across the Gamut of Agent-Network Interface Abstractions",
+      "type": "conference-paper",
+      "date": "2026-10-01",
+      "citations": 1,
+      "authors": [
+        "Lorenzo Bracciale",
+        "Pierpaolo Loreti",
+        "Andrea Mayer"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.23919/cnsm71600.2026.11814691",
+      "pdf": "https://arxiv.org/pdf/2609.22723",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253832469",
+      "title": "Cognitive Effort and Translator Intervention in Arabic–English Post-Editing of Neural Machine Translation An Eye-Tracking Informed Study",
+      "type": "article",
+      "date": "2026-09-30",
+      "citations": 0,
+      "authors": [
+        "مروة غانم إبراهيم"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.59746/w79qss51",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252307490",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "type": "preprint",
+      "date": "2026-09-30",
+      "citations": 1,
+      "authors": [
+        "Minghao Li",
+        "Ziqian Liu",
+        "Daqian Ding"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2612.19067",
+      "pdf": "https://arxiv.org/pdf/2612.19067",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7215721827",
+      "title": "Incident-Arena: Getting agents to the last nine of reliability",
+      "type": "preprint",
+      "date": "2026-09-30",
+      "citations": 5,
+      "authors": [
+        "Andre Fu",
+        "Malik Drabla",
+        "Leon Liu"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2610.00648",
+      "pdf": "https://arxiv.org/pdf/2610.00648",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7215094851",
+      "title": "OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software",
+      "type": "preprint",
+      "date": "2026-09-30",
+      "citations": 11,
+      "authors": [
+        "Dingyuan Dai",
+        "Heli Qi",
+        "Lei Liu"
+      ],
+      "authorCount": 31,
+      "doi": "https://doi.org/10.48550/arxiv.2609.39903",
+      "pdf": "https://arxiv.org/pdf/2609.39903",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7215084607",
+      "title": "cua-speedrun: Standardized Benchmarking of the Speed of Computer-Use Agents",
+      "type": "preprint",
+      "date": "2026-09-30",
+      "citations": 10,
+      "authors": [
+        "Pranjal Aggarwal",
+        "Lawrence Keunho Jang",
+        "Sean Welleck"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2609.40284",
+      "pdf": "https://arxiv.org/pdf/2609.40284",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7214956530",
+      "title": "MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows",
+      "type": "preprint",
+      "date": "2026-09-29",
+      "citations": 2,
+      "authors": [
+        "Mei Wu",
+        "Rui Xie",
+        "Runyu Zhang"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2609.37053",
+      "pdf": "https://arxiv.org/pdf/2609.37053",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7166858574",
+      "title": "PPT-Eval: A Benchmark for Computer-Use Agents on PowerPoint Tasks",
+      "type": "conference-paper",
+      "date": "2026-09-29",
+      "citations": 14,
+      "authors": [
+        "Akshat Gandhi",
+        "Vishwas Suryanarayanan",
+        "Raja Hasnain Anwar"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2606.31154",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7162454559",
+      "title": "AgentHijack: Benchmarking Computer Use Agent Robustness to Common Environment Corruptions",
+      "type": "conference-paper",
+      "date": "2026-09-29",
+      "citations": 8,
+      "authors": [
+        "Jingwei Sun",
+        "Jianing Zhu",
+        "Yuanyi Li"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2605.25707",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7130686652",
+      "title": "Persona2Web: Benchmarking Personalized Web Agents for Contextual Reasoning with User History",
+      "type": "conference-paper",
+      "date": "2026-09-29",
+      "citations": 28,
+      "authors": [
+        "Serin Kim",
+        "Sangam Lee",
+        "Dongha Lee"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2602.17003",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7128684882",
+      "title": "DeepImageSearch: Benchmarking Multimodal Agents for Context-Aware Image Retrieval in Visual Histories",
+      "type": "conference-paper",
+      "date": "2026-09-29",
+      "citations": 12,
+      "authors": [
+        "Chenlong Deng",
+        "Mengjie Deng",
+        "Junjie Wu"
+      ],
+      "authorCount": 13,
+      "doi": "https://doi.org/10.48550/arxiv.2602.10809",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4416056794",
+      "title": "CUARewardBench: A Benchmark for Evaluating Reward Models on Computer-using Agent",
+      "type": "conference-paper",
+      "date": "2026-09-29",
+      "citations": 29,
+      "authors": [
+        "Haojia Lin",
+        "Xiaoyu Tan",
+        "Yulei Qin"
+      ],
+      "authorCount": 12,
+      "doi": "https://doi.org/10.48550/arxiv.2510.18596",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7222280323",
+      "title": "Улучшение диагностики сбоев микросервисов с использованием больших языковых моделей и данных наблюдаемости",
+      "type": "article",
+      "date": "2026-09-28",
+      "citations": 1,
+      "authors": [
+        "Stanislav Zazhogin"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.32743/unitech.2026.150.9.23417",
+      "pdf": null,
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7214750317",
+      "title": "SRE-Marathon: A Continuous, Change-Driven Benchmark for Autonomous Site Reliability Agents",
+      "type": "preprint",
+      "date": "2026-09-26",
+      "citations": 1,
+      "authors": [
+        "Yifang Tian",
+        "Yingjian Bai",
+        "Yifeng He"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2609.33023",
+      "pdf": "https://arxiv.org/pdf/2609.33023",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7214235323",
+      "title": "Unmodeled states and uncertain action outcomes in agentic scanning tunneling microscopy",
+      "type": "preprint",
+      "date": "2026-09-23",
+      "citations": 1,
+      "authors": [
+        "Siyu Cheng",
+        "Muxian Xu",
+        "Christopher Candelora"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2609.27302",
+      "pdf": "https://arxiv.org/pdf/2609.27302",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7214093183",
+      "title": "Autonomous Quantum Transport Measurements of 2D Semiconductors by an AI Agent",
+      "type": "preprint",
+      "date": "2026-09-22",
+      "citations": 6,
+      "authors": [
+        "Brandon Bauer",
+        "Matthew P. Whalen",
+        "Kenji Watanabe"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2609.26661",
+      "pdf": "https://arxiv.org/pdf/2609.26661",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7214035981",
+      "title": "TriFleetRCA: On-Premise LLM Root Cause Analysis for Kubernetes",
+      "type": "preprint",
+      "date": "2026-09-20",
+      "citations": 1,
+      "authors": [
+        "Rohit Patel",
+        "Susil Kumar Mohanty",
+        "Jeenal Chaudhary"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2609.23766",
+      "pdf": "https://arxiv.org/pdf/2609.23766",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240268802",
+      "title": "Towards formalising diversity quantification for natural language processing",
+      "type": "dissertation",
+      "date": "2026-09-16",
+      "citations": 0,
+      "authors": [
+        "Louis Estève"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.70675/d7031778zd904z45d8z8afbz7de4bacb77f6",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7213398068",
+      "title": "Evaluating Verified Autonomy in Quantum Engineering",
+      "type": "preprint",
+      "date": "2026-09-15",
+      "citations": 5,
+      "authors": [
+        "Naixu Guo",
+        "Changhao Li",
+        "Siyu Cheng"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2609.17439",
+      "pdf": "https://arxiv.org/pdf/2609.17439",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7213427483",
+      "title": "CADWorld: Computer-Use Benchmark for Long-Horizon Computer-Aided Design",
+      "type": "preprint",
+      "date": "2026-09-14",
+      "citations": 20,
+      "authors": [
+        "Zihan Dong",
+        "Yuanzhe Liu",
+        "Zhiyuan Ma"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2609.16251",
+      "pdf": "https://arxiv.org/pdf/2609.16251",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7152092397",
+      "title": "EpiBench: Benchmarking Multi-turn Research Workflows for Multimodal Agents",
+      "type": "conference-paper",
+      "date": "2026-09-11",
+      "citations": 3,
+      "authors": [
+        "Xuan Dong",
+        "Huanyang Zheng",
+        "Tianhao Niu"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.1007/978-3-032-36846-1_14",
+      "pdf": "https://arxiv.org/pdf/2604.05557",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7212289920",
+      "title": "Benchmark Radar: A Living Database and Search Engine for AI Benchmarks and Evaluation",
+      "type": "preprint",
+      "date": "2026-09-10",
+      "citations": 6,
+      "authors": [
+        "Koutian Wu",
+        "Wenjun Zhang",
+        "Junjie Zhou"
+      ],
+      "authorCount": 35,
+      "doi": "https://doi.org/10.48550/arxiv.2609.11115",
+      "pdf": "https://arxiv.org/pdf/2609.11115",
+      "cites": [
+        "W7254613981"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7212281984",
+      "title": "Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents",
+      "type": "preprint",
+      "date": "2026-09-10",
+      "citations": 2,
+      "authors": [
+        "Jiaqiang Li",
+        "Yajie Yang",
+        "Zhiheng Xi"
+      ],
+      "authorCount": 17,
+      "doi": "https://doi.org/10.48550/arxiv.2609.11243",
+      "pdf": "https://arxiv.org/pdf/2609.11243",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7167696610",
+      "title": "WebRetriever: A Large-Scale Comprehensive Benchmark for Efficient Web Agent Evaluation",
+      "type": "conference-paper",
+      "date": "2026-09-09",
+      "citations": 3,
+      "authors": [
+        "Wei Dong",
+        "Tianyu Fu",
+        "Zhe Yu"
+      ],
+      "authorCount": 12,
+      "doi": "https://doi.org/10.1007/978-3-032-37035-8_28",
+      "pdf": "https://arxiv.org/pdf/2607.06118",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7219291873",
+      "title": "COMPARATIVE ANALYSIS OF NEURAL MACHINE TRANSLATION FOR THE ENGLISH–RUSSIAN LANGUAGE PAIR AND PROFESSIONAL TRANSLATION",
+      "type": "article",
+      "date": "2026-09-07",
+      "citations": 0,
+      "authors": [
+        "Khayratdinova Azima"
+      ],
+      "authorCount": 1,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7212081179",
+      "title": "Uncertainty Quantification for LLM Agents: A Taxonomy, an Evaluation Protocol, and an Empirical Study",
+      "type": "preprint",
+      "date": "2026-09-07",
+      "citations": 6,
+      "authors": [
+        "Moule Lin",
+        "Qizhen Lan",
+        "Shuhao Guan"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2609.07395",
+      "pdf": "https://arxiv.org/pdf/2609.07395",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7211998128",
+      "title": "FinCUABuild: Can Agents Build Reliable Benchmarks for Dynamic Financial Computer Use?",
+      "type": "preprint",
+      "date": "2026-09-07",
+      "citations": 0,
+      "authors": [
+        "Jingpu Yang",
+        "Fengxian Ji",
+        "郭金鈤"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.48550/arxiv.2609.07603",
+      "pdf": "https://arxiv.org/pdf/2609.07603",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": "https://github.com/FengxianJi/FinCUABuild",
+      "data": null
+    },
+    {
+      "id": "W7208812522",
+      "title": "Transcendence as an Operator and the Witness as its Mechanism. An extension of the DIKW hierarchy for auditable machine-assisted inquiry",
+      "type": "article",
+      "date": "2026-09-05",
+      "citations": 2,
+      "authors": [
+        "Anatoliy Kremenchutskiy"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.22339834",
+      "pdf": "https://zenodo.org/records/22339835/files/dikwt_witness.pdf",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7211874068",
+      "title": "TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents",
+      "type": "preprint",
+      "date": "2026-09-04",
+      "citations": 8,
+      "authors": [
+        "Zhibo Yang",
+        "Chen Zhang",
+        "Yuewei Zhang"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2609.05079",
+      "pdf": "https://arxiv.org/pdf/2609.05079",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [
+        "science"
+      ],
+      "code": "https://github.com/TruthInsight-stack/TruthInsightBench",
+      "data": null
+    },
+    {
+      "id": "W7211890929",
+      "title": "Conformity Breaks Conformal Prediction",
+      "type": "preprint",
+      "date": "2026-09-03",
+      "citations": 2,
+      "authors": [
+        "Yibo Hu",
+        "Hanyu Su"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2609.04445",
+      "pdf": "https://arxiv.org/pdf/2609.04445",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7206155294",
+      "title": "SoK: When Safe Agents Fail Together: The Security of Multi Agent LLM Systems",
+      "type": "preprint",
+      "date": "2026-09-01",
+      "citations": 17,
+      "authors": [
+        "Rui Yang",
+        "Junjie Xu",
+        "Zhengyu Liu"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2609.00595",
+      "pdf": "https://arxiv.org/pdf/2609.00595",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7166693632",
+      "title": "GPTNT: Benchmarking Real-Time Collaboration Between Multimodal Agents on Keep Talking And Nobody Explodes",
+      "type": "article",
+      "date": "2026-09-01",
+      "citations": 7,
+      "authors": [
+        "Amit Parekh",
+        "Sabrina McCallum",
+        "Kareem Al-Hasan"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2606.28514",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7204442068",
+      "title": "Paint What You See: Benchmarking Dexterous Visual Tool Use in Multimodal Agents",
+      "type": "preprint",
+      "date": "2026-08-26",
+      "citations": 3,
+      "authors": [
+        "Shudong Liu",
+        "Dongyang Chen",
+        "Enci Zhang"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2608.25417",
+      "pdf": "https://arxiv.org/pdf/2608.25417",
+      "cites": [],
+      "searches": [
+        "multimodal"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7222853985",
+      "title": "Trustworthy Infrastructure Autonomy",
+      "type": "dissertation",
+      "date": "2026-08-25",
+      "citations": 0,
+      "authors": [
+        "Paul Madelénat"
+      ],
+      "authorCount": 1,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7203881715",
+      "title": "Multimodal AI in Scientific Discovery: 2025 Benchmarks in Drug Discovery and Materials Science",
+      "type": "preprint",
+      "date": "2026-08-20",
+      "citations": 0,
+      "authors": [
+        "Oleh Ivchenko",
+        "Iryna Ivchenko"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.5281/zenodo.22029872",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "science"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7203621245",
+      "title": "Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model",
+      "type": "preprint",
+      "date": "2026-08-14",
+      "citations": 10,
+      "authors": [
+        "Stephanie Jarmak"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2608.13867",
+      "pdf": "https://arxiv.org/pdf/2608.13867",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7196979176",
+      "title": "Benchmarking LLM Agents on Real-World Biological Database Curation for Data-Driven Scientific Discovery",
+      "type": "conference-paper",
+      "date": "2026-08-08",
+      "citations": 0,
+      "authors": [
+        "Jiaxian Yan",
+        "Xi Fang",
+        "Jintao Zhu"
+      ],
+      "authorCount": 10,
+      "doi": "https://doi.org/10.1145/3770855.3817556",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "science"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7252856335",
+      "title": "One Field, Four Ladders, Three FDBenches: A Rosetta Stone and Unified Scheme for Voice-AI Model Taxonomy",
+      "type": "article",
+      "date": "2026-08-06",
+      "citations": 0,
+      "authors": [
+        "Jeno Joseph Giordano"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.13140/rg.2.2.31438.50246",
+      "pdf": "https://zenodo.org/records/25380357/files/Giordano-2026-One-Field-Four-Ladders-v0.8.pdf",
+      "cites": [
+        "W7250141641"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7202139345",
+      "title": "StepJack: Benchmarking Computer-Use Agent Safety Against Multi-Step Indirect Prompt Injection",
+      "type": "preprint",
+      "date": "2026-08-06",
+      "citations": 10,
+      "authors": [
+        "Zhuoxin Zhan",
+        "Akbar Rafiey",
+        "Avery Ma"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2608.06477",
+      "pdf": "https://arxiv.org/pdf/2608.06477",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": "https://github.com/BorealisAI/StepJack",
+      "data": null
+    },
+    {
+      "id": "W7201871827",
+      "title": "Provably Efficient Self-Calibrating Quantum Fault Tolerance",
+      "type": "preprint",
+      "date": "2026-08-06",
+      "citations": 9,
+      "authors": [
+        "Weiyuan Gong",
+        "Hong-Ye Hu"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2608.05686",
+      "pdf": "https://arxiv.org/pdf/2608.05686",
+      "cites": [
+        "W7171739280"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7172523970",
+      "title": "Looking under the Wrong Lamppost: On the Limitations of Automated Translation Quality Estimation",
+      "type": "preprint",
+      "date": "2026-08-04",
+      "citations": 1,
+      "authors": [
+        "Serge Gladkoff",
+        "Angelika Vaasa",
+        "Sue Ellen Wright"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2608.03577",
+      "pdf": null,
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7172520856",
+      "title": "Group Perspective Matters: Regulating Debate Relationships Can Mitigate Blind Conformity in Multi-Agent Debate",
+      "type": "preprint",
+      "date": "2026-08-04",
+      "citations": 3,
+      "authors": [
+        "Hao Wu",
+        "Shoucheng Song",
+        "Chang Yao"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2608.03648",
+      "pdf": "https://arxiv.org/pdf/2608.03648",
+      "cites": [
+        "W4415796274",
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7172207147",
+      "title": "From Orchestration to Integrated Judgment Optimization : A Boundary-First Architecture for Dynamic Teams, Version-Governed Structural Autonomy, and Human-Accountable AI",
+      "type": "preprint",
+      "date": "2026-08-03",
+      "citations": 1,
+      "authors": [
+        "Koji Mochizuki"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.5281/zenodo.21762014",
+      "pdf": null,
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7202393689",
+      "title": "InfraBench: Evaluating Infrastructure Agents Across Layers, Lifecycle, and Risk",
+      "type": "preprint",
+      "date": "2026-07-31",
+      "citations": 9,
+      "authors": [
+        "Yuan Gao",
+        "Zeren Yang",
+        "Junnan Li"
+      ],
+      "authorCount": 9,
+      "doi": "https://doi.org/10.48550/arxiv.2608.11234",
+      "pdf": "https://arxiv.org/pdf/2608.11234",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7172022130",
+      "title": "How Benchmarks Mis-Score Computer-Use Agents",
+      "type": "preprint",
+      "date": "2026-07-30",
+      "citations": 15,
+      "authors": [
+        "Zihan Dong",
+        "Zhiyuan Ma",
+        "Zekun Wang"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2607.28367",
+      "pdf": "https://arxiv.org/pdf/2607.28367",
+      "cites": [],
+      "searches": [
+        "computer"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7171979996",
+      "title": "ORCA-bench: How Ready Are Language Model Agents for Oncall?",
+      "type": "preprint",
+      "date": "2026-07-30",
+      "citations": 13,
+      "authors": [
+        "Albert Gong",
+        "KS Choi",
+        "Abhineet Agarwal"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2607.28545",
+      "pdf": "https://arxiv.org/pdf/2607.28545",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7171705915",
+      "title": "Towards a Systems Foundation for Agentic Cloud Management",
+      "type": "preprint",
+      "date": "2026-07-28",
+      "citations": 1,
+      "authors": [
+        "Minghao Li",
+        "Ziqian Liu",
+        "Ziyu Mao"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2607.25883",
+      "pdf": "https://arxiv.org/pdf/2607.25883",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4414561387",
+      "title": "WebMall - A Multi-Shop Benchmark for Evaluating Web Agents",
+      "type": "conference-paper",
+      "date": "2026-07-19",
+      "citations": 30,
+      "authors": [
+        "Ralph Peeters",
+        "Aaron Steiner",
+        "Luca Schwarz"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.1145/3805712.3808592",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7168272912",
+      "title": "Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists",
+      "type": "preprint",
+      "date": "2026-07-13",
+      "citations": 4,
+      "authors": [
+        "Chuhan Shi",
+        "Xiaoquan Ren",
+        "Sicheng Song"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2607.11079",
+      "pdf": "https://arxiv.org/pdf/2607.11079",
+      "cites": [],
+      "searches": [
+        "science"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7168238693",
+      "title": "MAG: A Web-Agent Benchmark and Harness for Multimodal Action and Guide Generation",
+      "type": "preprint",
+      "date": "2026-07-11",
+      "citations": 3,
+      "authors": [
+        "Chengguang Gan",
+        "Hanjun Wei",
+        "Yunhao Liang"
+      ],
+      "authorCount": 6,
+      "doi": "https://doi.org/10.48550/arxiv.2607.10079",
+      "pdf": "https://arxiv.org/pdf/2607.10079",
+      "cites": [],
+      "searches": [
+        "browser"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7167845310",
+      "title": "Machine translation for language access in government settings: A comparative study of LLM-based, NMT-based, and human translations of vital documents",
+      "type": "article",
+      "date": "2026-07-09",
+      "citations": 1,
+      "authors": [
+        "Stephanie A. Rodríguez",
+        "Miguel A. Jiménez-Crespo"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.1075/dt.25018.rod",
+      "pdf": null,
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7167220845",
+      "title": "Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions",
+      "type": "preprint",
+      "date": "2026-07-02",
+      "citations": 47,
+      "authors": [
+        "Z Ji",
+        "Zekai Zhang",
+        "Congying Xu"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2607.02294",
+      "pdf": "https://arxiv.org/pdf/2607.02294",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7166818616",
+      "title": "Governance Gaps in Agent Interoperability Protocols: What MCP, A2A, and ACP Cannot Express",
+      "type": "preprint",
+      "date": "2026-06-30",
+      "citations": 18,
+      "authors": [
+        "Richard Kang",
+        "Yudho Diponegoro"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2606.31498",
+      "pdf": "https://arxiv.org/pdf/2606.31498",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7166700222",
+      "title": "A Multi-Dataset Benchmark for Evaluating LLM Agents in Microservice Failure Diagnosis",
+      "type": "preprint",
+      "date": "2026-06-28",
+      "citations": 17,
+      "authors": [
+        "Yuanhong Cai",
+        "Xiaohui Nie",
+        "Kanglin Yin"
+      ],
+      "authorCount": 11,
+      "doi": "https://doi.org/10.48550/arxiv.2606.29193",
+      "pdf": "https://arxiv.org/pdf/2606.29193",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7165026204",
+      "title": "Speaking in Self-Assessing Tongues: On the Verbalized Confidence of LLMs in Machine Translation",
+      "type": "preprint",
+      "date": "2026-06-15",
+      "citations": 2,
+      "authors": [
+        "Ali Marashian",
+        "Alexis Palmer",
+        "Katharina von der Wense"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2606.17234",
+      "pdf": "https://arxiv.org/pdf/2606.17234",
+      "cites": [
+        "W4385573454",
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7163990981",
+      "title": "When Does Delegation Beat Majority? A Delegation-Based Aggregator for Multi-Sample LLM Inference",
+      "type": "preprint",
+      "date": "2026-06-06",
+      "citations": 1,
+      "authors": [
+        "Yasushi Sakai",
+        "Allen J Song",
+        "Kent Larson"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.48550/arxiv.2606.08098",
+      "pdf": "https://arxiv.org/pdf/2606.08098",
+      "cites": [
+        "W4415796274",
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7164049161",
+      "title": "Cherry-pick Override: LLM Judges Under-use the Non-Directional Verdicts Their Contract Authorizes",
+      "type": "preprint",
+      "date": "2026-06-05",
+      "citations": 2,
+      "authors": [
+        "Haoran Xu"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2606.07834",
+      "pdf": "https://arxiv.org/pdf/2606.07834",
+      "cites": [
+        "W7153230826"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7203771291",
+      "title": "Digital technologies in professional work with sacred texts: quality management and allocation of functions between specialists and AI (based on the studies of Nataliia Filatova)",
+      "type": "article",
+      "date": "2026-05-30",
+      "citations": 1,
+      "authors": [
+        "Anna Shatun"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.66556/2786-586x.55.shatun-a",
+      "pdf": null,
+      "cites": [
+        "W4385573454",
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7162016781",
+      "title": "Smarter edits? Post-editing with error highlights and translation suggestions",
+      "type": "preprint",
+      "date": "2026-05-20",
+      "citations": 0,
+      "authors": [
+        "Fleur V. J. van Tellingen",
+        "Gautam Ranka",
+        "Dora Žugčić"
+      ],
+      "authorCount": 7,
+      "doi": "https://doi.org/10.48550/arxiv.2605.21135",
+      "pdf": "https://arxiv.org/pdf/2605.21135",
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7166938279",
+      "title": "TrIPS 2026. Conference Book",
+      "type": "conference-paper",
+      "date": "2026-05-06",
+      "citations": 0,
+      "authors": [
+        "Lobke Ghesquière",
+        "Ena Hodjikj",
+        "Mathieu Veys"
+      ],
+      "authorCount": 3,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7143501814",
+      "title": "Il russo oggi: tendenze e prospettive nella didattica linguistico-culturale in ambito RKI",
+      "type": "book",
+      "date": "2026-04-02",
+      "citations": 0,
+      "authors": [
+        "Laila Paracchini",
+        "Linda Torresin"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.54103/disegni.397",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7167032282",
+      "title": "A Comparative Quality Analysis of Google Translate and DeepL in Translating Indonesian Poetry into German",
+      "type": "article",
+      "date": "2026-02-01",
+      "citations": 2,
+      "authors": [
+        "Septi Suryani",
+        "Lucky Herliawan Yanuarsyah Amalputra",
+        "Hafdarani"
+      ],
+      "authorCount": 3,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7253071555",
+      "title": "Постредагування текстів машинного перекладу українською мовою: особливості та типові помилки (на матеріалі авіаційних текстів)",
+      "type": "article",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Анастасія Бурлака"
+      ],
+      "authorCount": 1,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7248750510",
+      "title": "La rappresentazione delle identità nei manuali di russo LS",
+      "type": "book-chapter",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Giorgia Pomarolli",
+        "Victoriya Trubnikova"
+      ],
+      "authorCount": 2,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7248103226",
+      "title": "Проблеми постредагування англомовних медичних текстів, перекладених українською мовою програмами Google Translate і Deepl Translate (на матеріалі текстів, пов’язаних з дерматологією)",
+      "type": "dissertation",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Олександра Ткаченко"
+      ],
+      "authorCount": 1,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7237303711",
+      "title": "Meaning-Making Process and Error Dynamics in ChatGPT-Mediated Translation",
+      "type": "conference-paper",
+      "date": "2026-01-01",
+      "citations": 1,
+      "authors": [
+        "Iulia Mihalache",
+        "María José Varela-Salinas"
+      ],
+      "authorCount": 2,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7224561954",
+      "title": "Karma: A Composable Framework for Evaluating LLM Agents on Stateful Kubernetes Operations",
+      "type": "conference-paper",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Junhan Ouyang",
+        "Shaw Liu",
+        "Jinlang Wang"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.18653/2026.emnlp-demos.55",
+      "pdf": "https://aclanthology.org/2026.emnlp-demos.55.pdf",
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7222940119",
+      "title": "Cognition-Aware LLM Assistance for Light and Full Post-Editing: Cognitive Load Profiling and Adaptive Intervention From Keystroke Dynamics",
+      "type": "article",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Rui Du",
+        "R.-S. Lu"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.1109/access.2026.3745280",
+      "pdf": null,
+      "cites": [
+        "W4385573454",
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7211896843",
+      "title": "Traduire sans corps ? Fragmentation, fidélité et illusions sémiotiques à l’ère de l’IA générative",
+      "type": "article",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Carine Duteil"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.4000/16qm8",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7168159067",
+      "title": "LIA: A Scope-Contract Control Plane for Surgical, Auditable Contract Editing - A Systems Architecture and Prospective Evaluation Protocol",
+      "type": "preprint",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Jon Chung"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.2139/ssrn.7095298",
+      "pdf": null,
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7167386090",
+      "title": "L’ús dels traductors neuronals en la promoció de les llengües minoritzades: la xarxa d’experiències Itzulinguru",
+      "type": "article",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Asier Amezaga Etxebarria",
+        "Eduardo Apodaka Ostaikoetxea",
+        "Asier Basurto Arruti"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.2436/20.2504.01.234",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7166847803",
+      "title": "Measuring User’s Mental Models of Speech Translation in Human-AI Collaboration",
+      "type": "conference-paper",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "HyoJung Han",
+        "Nishant Balepur",
+        "Jordan Lee Boyd-Graber"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.18653/v1/2026.acl-long.1947",
+      "pdf": "https://aclanthology.org/2026.acl-long.1947.pdf",
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7163914798",
+      "title": "The impact of machine translation on translators' lexical creativity. A comparative analysis of post-edited and from-scratch translation modes of literary translations from English to Arabic under consideration of contextual factors",
+      "type": "dissertation",
+      "date": "2026-01-01",
+      "citations": 0,
+      "authors": [
+        "Reem Altoriqi"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.48683/1926.00130290",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7140112767",
+      "title": "Assessing the Impact of Typological Features on Multilingual Machine Translation in the Age of Large Language Models",
+      "type": "conference-paper",
+      "date": "2026-01-01",
+      "citations": 5,
+      "authors": [
+        "Vitalii Hirak",
+        "Jaap Jumelet",
+        "Arianna Bisazza"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.18653/v1/2026.eacl-long.109",
+      "pdf": "https://aclanthology.org/2026.eacl-long.109.pdf",
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7169731679",
+      "title": "Process-Aware LLM-Agent Scaffolds for Metric-Based Microservice Root-Cause Analysis with Evidence-Trace Scoring",
+      "type": "article",
+      "date": "2025-12-30",
+      "citations": 0,
+      "authors": [
+        "Matthew Liao"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.61424/zngee941",
+      "pdf": null,
+      "cites": [
+        "W7160843318"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7111416190",
+      "title": "Minimum Bayes Risk Decoding for Error Span Detection in Reference-Free Automatic Machine Translation Evaluation",
+      "type": "preprint",
+      "date": "2025-12-08",
+      "citations": 7,
+      "authors": [
+        "Boxuan Lyu",
+        "Haiyue Song",
+        "Hidetaka Kamigaito"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2512.07540",
+      "pdf": "https://arxiv.org/pdf/2512.07540",
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4416946519",
+      "title": "From Insights to Impact: Actionable Interpretability for Neural Machine Translation",
+      "type": "dissertation",
+      "date": "2025-12-03",
+      "citations": 8,
+      "authors": [
+        "Gabriele Sarti"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.33612/diss.1443904971",
+      "pdf": null,
+      "cites": [
+        "W4385573454",
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4415394230",
+      "title": "Do LLMs Truly Benefit from Longer Context in Automatic Post-Editing?",
+      "type": "preprint",
+      "date": "2025-10-21",
+      "citations": 1,
+      "authors": [
+        "Ahrii Kim"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.36227/techrxiv.176107895.57699371/v1",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7240112367",
+      "title": "Pós-edição humana apoiada por anotações de erro: um estudo de caso para textos científicos de português brasileiro para inglês",
+      "type": "dissertation",
+      "date": "2025-09-12",
+      "citations": 0,
+      "authors": [
+        "Rodrigo Schmidt Nürmberg"
+      ],
+      "authorCount": 1,
+      "doi": null,
+      "pdf": null,
+      "cites": [
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4417451458",
+      "title": "A survey of diversity quantification in natural language processing: The why, what, where and how",
+      "type": "preprint",
+      "date": "2025-07-28",
+      "citations": 13,
+      "authors": [
+        "Louis Estève",
+        "Marie-Catherine de Marneffe",
+        "Nurit Melnik"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2507.20858",
+      "pdf": "https://arxiv.org/pdf/2507.20858",
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4414257888",
+      "title": "The Translation Problem of Equivalence on Harry Potter and the Order of the Poenix",
+      "type": "article",
+      "date": "2025-07-25",
+      "citations": 0,
+      "authors": [
+        "Gita Damayanti Sinaga",
+        "Nike Anastasya Sinaga",
+        "Dian Madelina"
+      ],
+      "authorCount": 5,
+      "doi": "https://doi.org/10.51622/explora.v11i2.2916",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7138395097",
+      "title": "CAPO: Confidence Aware Preference Optimization Learning for Multilingual Preferences",
+      "type": "conference-paper",
+      "date": "2025-01-01",
+      "citations": 6,
+      "authors": [
+        "Rhitabrat Pokharel",
+        "Yufei Tao",
+        "Ameeta Agrawal"
+      ],
+      "authorCount": 3,
+      "doi": "https://doi.org/10.18653/v1/2025.findings-ijcnlp.69",
+      "pdf": "https://aclanthology.org/2025.findings-ijcnlp.69.pdf",
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4417237269",
+      "title": "The Role of Linguistic Typology in Natural Language Processing",
+      "type": "dissertation",
+      "date": "2025-01-01",
+      "citations": 0,
+      "authors": [
+        "Esther Ploeger"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.54337/aau807373653",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4416036232",
+      "title": "Unsupervised Word-level Quality Estimation for Machine Translation Through the Lens of Annotators (Dis)agreement",
+      "type": "conference-paper",
+      "date": "2025-01-01",
+      "citations": 8,
+      "authors": [
+        "Gabriele Sarti",
+        "Vilém Zouhar",
+        "Malvina Nissim"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.924",
+      "pdf": "https://aclanthology.org/2025.emnlp-main.924.pdf",
+      "cites": [
+        "W4385573454",
+        "W7102662772"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4416033549",
+      "title": "Specification-Aware Machine Translation and Evaluation for Purpose Alignment",
+      "type": "conference-paper",
+      "date": "2025-01-01",
+      "citations": 12,
+      "authors": [
+        "Yoko Kayano",
+        "Saku Sugawara"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.18653/v1/2025.wmt-1.7",
+      "pdf": "https://aclanthology.org/2025.wmt-1.7.pdf",
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W4404962210",
+      "title": "Morphological complexity as a predictor of cognitive effort in neural machine translation post-editing",
+      "type": "article",
+      "date": "2024-12-03",
+      "citations": 4,
+      "authors": [
+        "Hussein Abu-Rayyash",
+        "Shatha Alhawamdeh"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.1075/tcb.24002.abu",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    }
+  ],
+  "queries": [
+    {
+      "id": "studies",
+      "kind": "lookup",
+      "label": "ScienceToStartup study DOIs",
+      "url": "https://api.openalex.org/works?filter=doi%3A10.5281%2Fzenodo.25777504%7C10.5281%2Fzenodo.25777078%7C10.5281%2Fzenodo.25740065%7C10.5281%2Fzenodo.25735850%7C10.5281%2Fzenodo.25724697%7C10.5281%2Fzenodo.25708582%7C10.5281%2Fzenodo.25703136%7C10.5281%2Fzenodo.25675714&per_page=100&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Clocations%2Creferenced_works",
+      "limit": 100,
+      "total": 6,
+      "returned": 6
+    },
+    {
+      "id": "review-W7255079848",
+      "kind": "review",
+      "label": "Reviews by Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7255079848%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "review-W7255056845",
+      "kind": "review",
+      "label": "Reviews by Which Browser Tasks Have a Successful Example?",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7255056845%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "review-W7254904084",
+      "kind": "review",
+      "label": "Reviews by Which Model Leads When the Grades Change?",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7254904084%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "review-W7254872937",
+      "kind": "review",
+      "label": "Reviews by What the First Attempt Decides in RSIBench",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7254872937%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "review-W7254853284",
+      "kind": "review",
+      "label": "Reviews by What a Mitigation Pass Tells Us About Diagnosis",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7254853284%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "review-W7254786449",
+      "kind": "review",
+      "label": "Reviews by When the Pass Count Holds",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7254786449%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "sources",
+      "kind": "lookup",
+      "label": "Benchmark papers",
+      "url": "https://api.openalex.org/works?filter=openalex_id%3AW7133943242%7CW7160843318%7CW7254613981%7CW7171739280%7CW7234221876%7CW7250141641%7CW4385573454%7CW7102662772%7CW7153230826%7CW4415796274&per_page=100&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date",
+      "limit": 100,
+      "total": 10,
+      "returned": 10
+    },
+    {
+      "id": "W7133943242",
+      "kind": "citation",
+      "label": "Cites SWE-CI",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7133943242%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 66,
+      "returned": 32
+    },
+    {
+      "id": "W7160843318",
+      "kind": "citation",
+      "label": "Cites SREGym",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7160843318%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=100&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 100,
+      "total": 35,
+      "returned": 35
+    },
+    {
+      "id": "W7254613981",
+      "kind": "citation",
+      "label": "Cites RSIBench",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254613981%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "id": "W7171739280",
+      "kind": "citation",
+      "label": "Cites Ramsey checkpoint benchmark",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7171739280%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 13,
+      "returned": 13
+    },
+    {
+      "id": "W7234221876",
+      "kind": "citation",
+      "label": "Cites WebArena-Pro",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7234221876%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "id": "W7250141641",
+      "kind": "citation",
+      "label": "Cites DuplexWorld-Omni",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7250141641%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 5,
+      "returned": 5
+    },
+    {
+      "id": "W4385573454",
+      "kind": "citation",
+      "label": "Cites DivEMT",
+      "url": "https://api.openalex.org/works?filter=cites%3AW4385573454%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 42,
+      "returned": 32
+    },
+    {
+      "id": "W7102662772",
+      "kind": "citation",
+      "label": "Cites QE4PE",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7102662772%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 13,
+      "returned": 13
+    },
+    {
+      "id": "W7153230826",
+      "kind": "citation",
+      "label": "Cites Conformal multi-agent deliberation",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7153230826%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 13,
+      "returned": 13
+    },
+    {
+      "id": "W4415796274",
+      "kind": "citation",
+      "label": "Cites MMLU-Pro",
+      "url": "https://api.openalex.org/works?filter=cites%3AW4415796274%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 3455,
+      "returned": 32
+    },
+    {
+      "id": "W7255079848",
+      "kind": "citation",
+      "label": "Cites Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7255079848%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "W7255056845",
+      "kind": "citation",
+      "label": "Cites Which Browser Tasks Have a Successful Example?",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7255056845%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "W7254904084",
+      "kind": "citation",
+      "label": "Cites Which Model Leads When the Grades Change?",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254904084%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "W7254872937",
+      "kind": "citation",
+      "label": "Cites What the First Attempt Decides in RSIBench",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254872937%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "W7254853284",
+      "kind": "citation",
+      "label": "Cites What a Mitigation Pass Tells Us About Diagnosis",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254853284%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "W7254786449",
+      "kind": "citation",
+      "label": "Cites When the Pass Count Holds",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254786449%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "coding",
+      "kind": "search",
+      "label": "Coding agents",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22coding+agents%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 75,
+      "returned": 32
+    },
+    {
+      "id": "browser",
+      "kind": "search",
+      "label": "Web agents",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22web+agents%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 18,
+      "returned": 18
+    },
+    {
+      "id": "computer",
+      "kind": "search",
+      "label": "Computer use",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22computer+use%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 19,
+      "returned": 19
+    },
+    {
+      "id": "multimodal",
+      "kind": "search",
+      "label": "Multimodal agents",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22multimodal+agents%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 16,
+      "returned": 16
+    },
+    {
+      "id": "science",
+      "kind": "search",
+      "label": "Scientific discovery",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22scientific+discovery%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 7,
+      "returned": 7
+    },
+    {
+      "id": "multi-agent",
+      "kind": "search",
+      "label": "Multi-agent systems",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22multi-agent%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 98,
+      "returned": 32
+    }
+  ]
+}

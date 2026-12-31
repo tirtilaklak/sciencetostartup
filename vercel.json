@@ -32,6 +32,15 @@
       ]
     },
     {
+      "source": "/observatory/",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://raw.githubusercontent.com/tirtilaklak/sciencetostartup/observatory-data/feed.json; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        }
+      ]
+    },
+    {
       "source": "/",
       "headers": [
         {

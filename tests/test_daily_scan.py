@@ -629,6 +629,8 @@ class DailyScanTests(unittest.TestCase):
             if not line[0].isspace():
                 current = line
                 rules[current] = {}
+            elif line.strip().startswith("! "):
+                self.assertEqual((current, line.strip()), ("/observatory/", "! Content-Security-Policy"))
             else:
                 key, value = line.strip().split(":", 1)
                 rules[current][key] = value.strip()
