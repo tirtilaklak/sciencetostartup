@@ -55,6 +55,7 @@
   let limit = chunk, matches = [], entries = [], feed;
   function record({p, why, label}) {
     const row = el('details');
+    row.dataset.work = p.id;
     const head = el('summary');
     const side = el('span');
     side.append(el('span', label, 'obs-match'), el('time', pretty(p.date)));
@@ -119,49 +120,87 @@
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
-  function check(data) {
+  function check(data, baseline) {
     const must = v => { if (!v) throw new Error('Incomplete observatory data'); };
-    const validDay = s => /^\d{4}-\d\d-\d\d$/.test(s) && Number.isFinite(Date.parse(s));
+    const validDay = s => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) &&
+      Number.isFinite(Date.parse(s)) && new Date(s).toISOString().slice(0,10) === s;
+    const integer = n => Number.isSafeInteger(n) && n >= 0;
+    const text = value => typeof value === 'string' && value.trim().length > 0;
     const safe = (value, hosts) => {
       if (value === null) return;
+      must(text(value));
       const u = new URL(value);
       must(u.protocol === 'https:' && !u.username && !u.password && !u.port && hosts.includes(u.hostname));
     };
-    const wid = id => /^W[0-9]+$/.test(id);
-    must(validDay(data.date) && Date.parse(data.date) < Date.now() + day);
+    const wid = id => text(id) && /^W[0-9]+$/.test(id);
+    must(validDay(data.date) && data.date <= new Date(Date.now()).toISOString().slice(0,10));
+    must(['studies','papers','sources','queries'].every(k => Array.isArray(data[k])));
     must(data.studies.length === 8 && data.papers.length > 0 && data.papers.length <= 320);
-    must(data.sources.length && data.sources.every(s => wid(s.id) && s.name));
+    must(data.sources.length && data.sources.every(s => wid(s.id) && text(s.name) && integer(s.citations)));
+    if (baseline) {
+      // Keep the reviewed study identities and benchmark mapping fixed across refreshes.
+      const same = (a,b,keys) => a.length === b.length && a.every((row,i) =>
+        keys.every(k => JSON.stringify(row[k]) === JSON.stringify(b[i][k])));
+      must(data.date >= baseline.date);
+      must(same(data.sources,baseline.sources,['id','name','title','doi']));
+      must(same(data.studies,baseline.studies,
+        ['id','title','topic','benchmark','sources','searchKeys','doi','date','url','data','code','review']));
+      must(data.studies.every((s,i) => !baseline.studies[i].openalex || s.openalex === baseline.studies[i].openalex));
+    }
     must(data.queries.length && data.queries.length <= 64);
     for (const q of data.queries) {
-      must(q.url && q.label && Number.isInteger(q.total));
+      must(text(q.id) && text(q.url) && text(q.label) && integer(q.total) && integer(q.returned));
+      must(['lookup','citation','review','search'].includes(q.kind) && integer(q.limit) && q.limit <= 100 &&
+        q.returned === Math.min(q.limit,q.total));
       safe(q.url, ['api.openalex.org']);
+      const url = new URL(q.url);
+      must(url.pathname === (q.kind === 'review' ? '/links' : '/works') && url.searchParams.has('filter'));
     }
     for (const s of data.studies) {
       must(s.benchmark && s.sources.length && Array.isArray(s.searchKeys));
-      must(!s.openalex || wid(s.openalex));
+      must(s.openalex === null ? s.citations === null : wid(s.openalex) && integer(s.citations));
       must(Array.isArray(s.reviewedSources) && Array.isArray(s.citedSources));
       must([...document.querySelectorAll('[data-study]')].some(node => node.dataset.study === s.id));
     }
     must(new Set(data.studies.map(s => s.id)).size === 8);
     const targets = new Set([...data.sources.map(s => s.id), ...data.studies.map(s => s.openalex).filter(Boolean)]);
     const searches = new Set(data.queries.filter(q => q.kind === 'search').map(q => q.id));
+    const queryIds = new Set(data.queries.map(q => q.id));
+    must(queryIds.size === data.queries.length && queryIds.has('studies') && queryIds.has('sources'));
+    must([...targets].every(k => queryIds.has(k)) && searches.size === 6);
+    for (const study of data.studies) {
+      must(study.searchKeys.every(k => searches.has(k)) && study.sources.every(k => targets.has(k)));
+      must([...study.reviewedSources,...study.citedSources].every(k => study.sources.includes(k)));
+      if (study.openalex) must(queryIds.has('review-' + study.openalex));
+    }
     const ids = new Set(targets);
+    const dois = new Set([...data.studies,...data.sources].map(s => s.doi.toLowerCase()));
     for (const p of data.papers) {
       must(wid(p.id) && !ids.has(p.id) && typeof p.title === 'string' && p.title.length > 0);
       ids.add(p.id);
-      must(validDay(p.date) && p.date <= data.date && Number.isInteger(p.citations) && p.citations >= 0);
+      must(validDay(p.date) && p.date <= data.date && integer(p.citations) && text(p.type));
       must(Array.isArray(p.authors) && Array.isArray(p.cites) && Array.isArray(p.searches));
       must(p.cites.every(id => targets.has(id)) && p.searches.every(id => searches.has(id)));
       must((p.cites.length || p.searches.length) && p.authors.every(a => typeof a === 'string'));
+      must(integer(p.authorCount) && p.authorCount >= p.authors.length && p.authors.length <= 3);
       safe(p.pdf,['arxiv.org','zenodo.org','openreview.net','aclanthology.org']);
       safe(p.code,['github.com']);
       safe(p.data,['huggingface.co','doi.org']);
       safe(p.doi,['doi.org']);
+      if (p.doi) {
+        must(/^https:\/\/doi\.org\/10\.\d{4,9}\/[a-zA-Z0-9./_():;-]+$/.test(p.doi) && !dois.has(p.doi.toLowerCase()));
+        dois.add(p.doi.toLowerCase());
+      }
+      if (p.code) must(/^https:\/\/github\.com\/[\w-]+\/[\w-][\w.-]*$/.test(p.code));
+      if (p.data) must((p.type === 'dataset' && p.data === p.doi) ||
+        /^https:\/\/huggingface\.co\/datasets\/[\w-]+\/[\w-][\w.-]*$/.test(p.data));
     }
     return data;
   }
 
-  function display(data,url) {
+  function display(data,label,url) {
+    const opened = new Set([...$('obs-list').querySelectorAll('details[open]')].map(r => r.dataset.work));
+    const active = document.activeElement.closest('#obs-list details')?.dataset.work;
     const source = new Map(data.sources.map(s => [s.id,s.name]));
     for (const s of data.studies) if (s.openalex) source.set(s.openalex, s.title);
     const queries = new Map(data.queries.map(q => [q.id,q.label]));
@@ -177,10 +216,10 @@
     });
     feed = data;
     entries = rows;
-    $('obs-date').textContent = 'OpenAlex · ' + pretty(data.date) + ' UTC';
+    $('obs-date').textContent = 'OpenAlex · ' + label + ' · ' + pretty(data.date) + ' UTC';
     const json = $('obs-json');
     if (json.href.startsWith('blob:')) URL.revokeObjectURL(json.href);
-    json.href = url;
+    json.href = url || URL.createObjectURL(new Blob([JSON.stringify(data)], {type:'application/json'}));
     json.download = 'observatory-' + data.date + '.json';
     const metrics = [['works',rows.length],['PDF links',rows.filter(r => r.p.pdf).length],
       ['code or data links',rows.filter(r => r.p.code || r.p.data).length]];
@@ -226,17 +265,33 @@
     $('obs-refresh').hidden = false;
     restore();
     draw();
+    for (const row of $('obs-list').querySelectorAll('details')) {
+      row.open = opened.has(row.dataset.work);
+      if (active === row.dataset.work) row.querySelector('summary').focus({preventScroll:true});
+    }
     $('obs-app').hidden = false;
     $('starter').hidden = true;
     tab();
     notice(Date.now() - Date.parse(data.date) >= 3 * day ? 'This snapshot is more than two days old. Check the query links for newer records.' : '');
   }
-  async function load(url) {
-    const response = await fetch(url, {credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(10000)});
+  async function load(url,baseline) {
+    const response = await fetch(url, {credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(5000)});
     if (!response.ok) throw new Error('Snapshot unavailable');
-    const raw = await response.text();
-    if (raw.length > 2000000) throw new Error('Oversized snapshot');
-    return check(JSON.parse(raw));
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder('utf-8',{fatal:true});
+    let bytes = 0, raw = '';
+    while (true) {
+      const {done,value} = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > 2000000) {
+        reader.cancel();
+        throw new Error('Oversized snapshot');
+      }
+      raw += decoder.decode(value,{stream:true});
+    }
+    raw += decoder.decode();
+    return check(JSON.parse(raw),baseline);
   }
   function setup() {
     addEventListener('hashchange',tab);
@@ -254,22 +309,13 @@
       const input = event.currentTarget, file = input.files[0];
       if (!file) return;
       const status = $('obs-file-status');
-      let url;
       try {
         if (file.size > 2000000) throw new Error();
-        const data = check(JSON.parse(await file.text()));
-        // Local files must describe exactly the same research collection.
-        const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
-        if (data.date < feed.date || data.sources.length !== feed.sources.length ||
-            data.sources.some((s,i) => s.name !== feed.sources[i].name || s.id !== feed.sources[i].id) ||
-            data.studies.some((s,i) => ['id','title','topic','sources','searchKeys','doi'].some(
-              key => !same(s[key],feed.studies[i][key])))) throw new Error();
-        url = URL.createObjectURL(new Blob([JSON.stringify(data)], {type:'application/json'}));
-        display(data,url);
+        const data = check(JSON.parse(await file.text()),feed);
+        display(data,'Local file');
         status.textContent = 'Loaded ' + data.papers.length + ' works from ' + pretty(data.date) + ' UTC.';
-        notice('Viewing a local file. Reload to use the website snapshot.');
+        notice('Viewing a local file. Reload to check the daily feed again.');
       } catch {
-        if (url) URL.revokeObjectURL(url);
         status.textContent = 'Choose a valid observatory JSON file dated ' + pretty(feed.date) + ' or later.';
       } finally {
         input.value = '';
@@ -288,9 +334,19 @@
     };
   }
   const snapshot = '/observatory/feed.json';
+  const daily = 'https://raw.githubusercontent.com/tirtilaklak/sciencetostartup/observatory-data/feed.json';
   async function start() {
-    display(await load(snapshot), snapshot);
+    const baseline = await load(snapshot);
+    display(baseline,'Site snapshot',snapshot);
     setup();
+    try {
+      const update = await load(daily,baseline);
+      // Never replace a file the reader opened while the daily check was pending.
+      if (feed === baseline) display(update,'Daily feed');
+    } catch {
+      if (feed === baseline) notice('The daily update was unavailable or did not pass checks. Showing the site snapshot from ' +
+        pretty(baseline.date) + ' UTC.');
+    }
   }
   start().catch(() => notice('The interactive list could not load. The links below still work.'));
 })();

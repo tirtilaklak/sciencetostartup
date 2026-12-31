@@ -3,6 +3,93 @@ const AxeBuilder = require('@axe-core/playwright').default;
 const { readFileSync } = require('node:fs');
 const feed = require('../../data/observatory/feed.json');
 const route = '/observatory/';
+const daily = 'https://raw.githubusercontent.com/tirtilaklak/sciencetostartup/observatory-data/feed.json';
+const cors = {'access-control-allow-origin':'*'};
+const reply = json => ({headers:cors,json});
+const shifted = days => new Date(Date.parse(feed.date) + days * 86400000).toISOString().slice(0,10);
+
+test.beforeEach(async ({page}) => {
+  // A test never depends on the data branch, the public network or the current date.
+  await page.clock.setFixedTime(new Date(shifted(1) + 'T12:00:00Z'));
+  await page.route(daily, r => r.fulfill(reply(feed)));
+});
+
+test('A daily update preserves the current search and exports the displayed snapshot', async ({page}) => {
+  const paper = {...feed.papers[0],title:'Fixture for an updated title'};
+  const today = {...feed,date:shifted(1),papers:[paper]};
+  let request;
+  let release;
+  const waiting = new Promise(resolve => { release = resolve; });
+  await page.route(daily, async r => {
+    request = r.request();
+    await waiting;
+    await r.fulfill(reply(today));
+  });
+  await page.goto(route);
+  await expect(page.locator('#obs-date')).toContainText('Site snapshot');
+  await page.locator('#obs-q').fill(paper.id);
+  await page.locator('#obs-list summary').click();
+  release();
+  await expect(page.locator('#obs-date')).toContainText('Daily feed');
+  expect((await request.allHeaders()).referer).toBeUndefined();
+  await expect(page.locator('#obs-q')).toHaveValue(paper.id);
+  await expect(page.locator('#obs-total')).toHaveText('1 of 1 works');
+  await expect(page.locator('#obs-list details[open] .paper-name')).toHaveText(paper.title);
+  await expect(page.locator('#obs-json')).toHaveAttribute('download','observatory-' + today.date + '.json');
+  const saved = await page.locator('#obs-json').evaluate(async a => (await fetch(a.href)).json());
+  expect(saved.date).toBe(today.date);
+  expect(saved.papers).toEqual([paper]);
+});
+
+test('The reviewed snapshot stays searchable when the daily file cannot be reached', async ({page}) => {
+  await page.route(daily,r => r.fulfill({headers:cors,status:503}));
+  await page.goto(route);
+  await expect(page.locator('#obs-notice')).toContainText('Showing the site snapshot');
+  await expect(page.locator('#obs-date')).toContainText('Site snapshot');
+  await expect(page.locator('#obs-json')).toHaveAttribute('href','/observatory/feed.json');
+  await page.locator('#obs-q').fill(feed.papers[0].id);
+  await expect(page.locator('.paper-name')).toHaveText(feed.papers[0].title);
+});
+
+test('Bad links, altered study identities, older files and invalid JSON leave the site snapshot intact', async ({page}) => {
+  const invalid = [
+    reply({...feed,papers:[{...feed.papers[0],pdf:'https://arxiv.org@invalid.example/foo'}]}),
+    reply({...feed,studies:feed.studies.map((s,i) => i ? s : {...s,title:'Unrelated work'})}),
+    reply({...feed,date:shifted(-1)}),
+    {headers:cors,body:'{'},
+    {headers:cors,body:' '.repeat(2000001) + JSON.stringify(feed)}
+  ];
+  await page.route(daily, r => r.fulfill(invalid.shift()));
+  const cases = invalid.length;
+  for (let i = 0; i < cases; i++) {
+    await page.goto(route);
+    await expect(page.locator('#obs-notice')).toContainText('Showing the site snapshot');
+    await expect(page.locator('#obs-total')).toHaveText(feed.papers.length + ' of ' + feed.papers.length + ' works');
+    await expect(page.locator('#obs-json')).toHaveAttribute('href','/observatory/feed.json');
+  }
+});
+
+test('A delayed daily response leaves an opened local file in place', async ({page}) => {
+  let release;
+  const waiting = new Promise(resolve => { release = resolve; });
+  await page.route(daily, async r => {
+    await waiting;
+    await r.fulfill(reply({...feed,date:shifted(1)}));
+  });
+  await page.goto(route + '#methods');
+  await page.locator('#obs-refresh summary').click();
+  await page.locator('#obs-file').setInputFiles({
+    name:'saved.json', mimeType:'application/json',
+    buffer:Buffer.from(JSON.stringify({...feed,papers:[feed.papers[0]]}))
+  });
+  await expect(page.locator('#obs-date')).toContainText('Local file');
+  const finished = page.waitForResponse(daily);
+  release();
+  await (await finished).finished();
+  await page.locator('.obs-tabs [href="#papers"]').click();
+  await expect(page.locator('#obs-total')).toHaveText('1 of 1 works');
+  await expect(page.locator('#obs-date')).toContainText('Local file');
+});
 
 test('Observatory fits narrow screens and keeps its reading order', async ({page}, info) => {
   await page.goto(route);

@@ -1,5 +1,5 @@
 <div class="obs wide" id="observatory">
-  <div class="obs-bar"><a href="/research/">Research</a><span id="obs-date">OpenAlex · {{DATE}} UTC</span></div>
+  <div class="obs-bar"><a href="/research/">Research</a><span id="obs-date" role="status">OpenAlex · Site snapshot · {{DATE}} UTC</span></div>
   <div class="obs-intro">
     <div>
       <h1>Research observatory</h1>
@@ -52,12 +52,14 @@
     <p>We include PDF links and dataset records from OpenAlex. We also look for GitHub and Hugging Face dataset links in abstracts. Check that the files contain the results you need and that the license allows your use. Missing links don’t rule out public data elsewhere.</p>
     <h3>From a question to a finding</h3>
     <p>For the <a href="{{FEATURE}}">CloudOpsBench</a> question, we would need each attempt’s task, agent, outcome and safety record. We could then compare the original rankings with rankings that count only safe passes. The overall percentage cannot tell us who would lead.</p>
+    <h3>Daily updates</h3>
+    <p>This page checks the <a href="https://github.com/tirtilaklak/sciencetostartup/blob/observatory-data/feed.json">daily file on GitHub</a> when you open it. If the file is unavailable, older than the site snapshot or fails validation, you can still search the site snapshot. The date at the top shows which version you’re reading.</p>
     <h3>Coverage</h3>
     <p id="obs-method">We take up to 32 recent works that cite each tracked paper, or 100 for SREGym. Six title searches each add up to 32 results from the last 180 days. We take one result from each list in turn, skip duplicates by OpenAlex ID or DOI and keep up to 320 works. The query totals overlap. Dates come from OpenAlex. The date filters count back from the snapshot date.</p>
     <p><a href="/observatory/feed.json" id="obs-json">Download the snapshot and queries (JSON)</a> · <a href="https://help.openalex.org/access/pricing/">OpenAlex metadata (CC0)</a></p>
     <details id="obs-refresh" hidden>
-      <summary>Use a newer snapshot</summary>
-      <p>The <a href="https://github.com/tirtilaklak/sciencetostartup/blob/observatory-data/feed.json">daily file on GitHub</a> updates when all checks pass. Download the raw JSON file and open it here. Your browser reads it locally. Reload the page to return to the website snapshot.</p>
+      <summary>Open a saved snapshot</summary>
+      <p>You can also open a saved JSON file from the same collection. Your browser reads it locally. Reload the page to check the daily feed again.</p>
       <label>Open a daily JSON file<input id="obs-file" type="file" accept=".json,application/json"></label>
       <p id="obs-file-status" role="status"></p>
     </details>

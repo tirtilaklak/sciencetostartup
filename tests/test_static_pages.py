@@ -716,13 +716,23 @@ class StaticPageTests(unittest.TestCase):
         """web/_headers (Cloudflare) and vercel.json carry one policy: Cloudflare Web Analytics allowed, hashed scripts cached for a year, SQLite typed."""
         expected = (ROOT / "web/_headers").read_bytes() + (ROOT / "web/discovery/headers").read_bytes()
         lines = expected.decode().splitlines()
-        rules, path = {}, None
-        for line in lines:
+        rules, path, removals = {}, None, []
+        for index, line in enumerate(lines):
             if line and not line.startswith(" "): path = line.strip(); rules[path] = {}
+            elif line.strip().startswith("! "):
+                removals.append((path, line.strip(), lines[index+1].split(": ", 1)[0].strip()))
             elif line.strip(): key, value = line.strip().split(": ", 1); rules[path][key] = value
+        self.assertEqual(removals, [("/observatory/", "! Content-Security-Policy", "Content-Security-Policy")])
         vercel = {rule["source"]: {h["key"]: h["value"] for h in rule["headers"]} for rule in json.loads((ROOT / "vercel.json").read_text())["headers"]}
         self.assertEqual(vercel["/(.*)"], rules["/*"])
         policy = rules["/*"]["Content-Security-Policy"]
+        feed = "https://raw.githubusercontent.com/tirtilaklak/sciencetostartup/observatory-data/feed.json"
+        self.assertEqual(expected.count(b"raw.githubusercontent.com"), 1)
+        self.assertEqual((ROOT / "vercel.json").read_text().count("raw.githubusercontent.com"), 1)
+        self.assertEqual(rules["/observatory/"], {"Content-Security-Policy": policy.replace(
+            "https://cloudflareinsights.com;", "https://cloudflareinsights.com " + feed + ";")})
+        self.assertEqual(vercel["/observatory/"], rules["/observatory/"])
+        self.assertNotIn("raw.githubusercontent.com", policy)
         directives = {name: values for name, *values in (part.split() for part in policy.split(";"))}
         self.assertIn("https://static.cloudflareinsights.com", directives["script-src"])
         self.assertIn("https://cloudflareinsights.com", directives["connect-src"])
