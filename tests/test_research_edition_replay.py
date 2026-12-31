@@ -210,7 +210,10 @@ def copy_public_site_inputs(root):
     # Daily is an independent public input, including its validated Wikipedia
     # revision context; a full checkout must carry the complete directory.
     shutil.copytree(ROOT / "data/daily-scan", root / "data/daily-scan", dirs_exist_ok=True)
-    for relative in ("docs/research-id-crosswalk.json", "schema/database.sql", "package.json", "package-lock.json"):
+    # The observatory uses only checked public metadata, separate from the
+    # synthetic graph and the authoring files excluded from this checkout.
+    for relative in ("data/observatory/seeds.json", "data/observatory/feed.json",
+                     "docs/research-id-crosswalk.json", "schema/database.sql", "package.json", "package-lock.json"):
         target = root / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / relative, target)
