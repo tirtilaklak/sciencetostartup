@@ -1,0 +1,239 @@
+{
+  "studies": [
+    {
+      "id": "multi-agent-calibration",
+      "title": "Who Is Still Waiting? Review Queues After Multi-Agent Debate",
+      "date": "2026-12-30",
+      "url": "https://sciencetostartup.com/research/multi-agent-calibration/",
+      "doi": "https://doi.org/10.5281/zenodo.25777504",
+      "topic": "Multi-agent dynamics and calibration",
+      "benchmark": "MMLU-Pro",
+      "review": "https://sciencetostartup.com/research/multi-agent-calibration/demo/",
+      "code": "https://github.com/tirtilaklak/multi-agent-calibration",
+      "data": "https://huggingface.co/datasets/muse26/debate-review-queues",
+      "sources": [
+        "W7153230826",
+        "W4415796274"
+      ],
+      "searchKeys": [
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "economically-valuable-knowledge-work",
+      "title": "Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents",
+      "date": "2026-12-29",
+      "url": "https://sciencetostartup.com/research/economically-valuable-knowledge-work/",
+      "doi": "https://doi.org/10.5281/zenodo.25777078",
+      "topic": "Economically valuable knowledge work",
+      "benchmark": "DivEMT and QE4PE",
+      "review": "https://sciencetostartup.com/research/economically-valuable-knowledge-work/demo/",
+      "code": "https://github.com/tirtilaklak/knowledge-work",
+      "data": "https://huggingface.co/datasets/muse26/translation-review-time",
+      "sources": [
+        "W4385573454",
+        "W7102662772"
+      ],
+      "searchKeys": []
+    },
+    {
+      "id": "multimodal-agents",
+      "title": "Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/multimodal-agents/",
+      "doi": "https://doi.org/10.5281/zenodo.25740065",
+      "topic": "Multimodal agents",
+      "benchmark": "DuplexWorld-Omni",
+      "review": "https://sciencetostartup.com/research/multimodal-agents/demo/",
+      "code": "https://github.com/tirtilaklak/multimodal-agents",
+      "data": "https://huggingface.co/datasets/muse26/walking-destinations",
+      "sources": [
+        "W7250141641"
+      ],
+      "searchKeys": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "computer-use",
+      "title": "Which Browser Tasks Have a Successful Example?",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/computer-use/",
+      "doi": "https://doi.org/10.5281/zenodo.25735850",
+      "topic": "Computer use",
+      "benchmark": "WebArena-Pro",
+      "review": "https://sciencetostartup.com/research/computer-use/demo/",
+      "code": "https://github.com/tirtilaklak/computer-use",
+      "data": "https://huggingface.co/datasets/muse26/browser-task-coverage",
+      "sources": [
+        "W7234221876"
+      ],
+      "searchKeys": [
+        "browser",
+        "computer"
+      ]
+    },
+    {
+      "id": "scientific-discovery",
+      "title": "Which Model Leads When the Grades Change?",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/scientific-discovery/",
+      "doi": "https://doi.org/10.5281/zenodo.25724697",
+      "topic": "Scientific discovery",
+      "benchmark": "Ramsey checkpoint benchmark",
+      "review": "https://sciencetostartup.com/research/scientific-discovery/demo/",
+      "code": "https://github.com/tirtilaklak/scientific-discovery",
+      "data": "https://huggingface.co/datasets/muse26/ramsey-checkpoint-grades",
+      "sources": [
+        "W7171739280"
+      ],
+      "searchKeys": [
+        "science"
+      ]
+    },
+    {
+      "id": "recursive-self-improvement",
+      "title": "What the First Attempt Decides in RSIBench",
+      "date": "2026-12-28",
+      "url": "https://sciencetostartup.com/research/recursive-self-improvement/",
+      "doi": "https://doi.org/10.5281/zenodo.25708582",
+      "topic": "Recursive self-improvement",
+      "benchmark": "RSIBench",
+      "review": "https://sciencetostartup.com/research/recursive-self-improvement/demo/",
+      "code": "https://github.com/tirtilaklak/rsibench-first-attempt",
+      "data": "https://huggingface.co/datasets/muse26/rsibench-first-attempt",
+      "sources": [
+        "W7254613981"
+      ],
+      "searchKeys": []
+    },
+    {
+      "id": "sre-incident-diagnosis",
+      "title": "What a Mitigation Pass Tells Us About Diagnosis",
+      "date": "2026-12-27",
+      "url": "https://sciencetostartup.com/research/sre-incident-diagnosis/",
+      "doi": "https://doi.org/10.5281/zenodo.25703136",
+      "topic": "SRE and incident diagnosis",
+      "benchmark": "SREGym",
+      "review": "https://sciencetostartup.com/research/sre-incident-diagnosis/demo/",
+      "code": "https://github.com/tirtilaklak/sre-incident-diagnosis",
+      "data": "https://huggingface.co/datasets/muse26/sregym-mitigation-bounds",
+      "sources": [
+        "W7160843318"
+      ],
+      "searchKeys": []
+    },
+    {
+      "id": "when-the-pass-count-holds",
+      "title": "When the Pass Count Holds",
+      "date": "2026-12-26",
+      "url": "https://sciencetostartup.com/research/when-the-pass-count-holds/",
+      "doi": "https://doi.org/10.5281/zenodo.25675714",
+      "topic": "Long-horizon coding",
+      "benchmark": "SWE-CI",
+      "review": "https://sciencetostartup.com/research/when-the-pass-count-holds/demo/",
+      "code": "https://github.com/tirtilaklak/long-horizon-coding",
+      "data": "https://huggingface.co/datasets/muse26/swe-ci-test-transitions",
+      "sources": [
+        "W7133943242"
+      ],
+      "searchKeys": [
+        "coding"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "W7133943242",
+      "name": "SWE-CI",
+      "title": "SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration",
+      "doi": "https://doi.org/10.48550/arxiv.2603.03823"
+    },
+    {
+      "id": "W7160843318",
+      "name": "SREGym",
+      "title": "SREGym: A Live Benchmark for AI SRE Agents with High-Fidelity Failure Scenarios",
+      "doi": "https://doi.org/10.48550/arxiv.2605.07161"
+    },
+    {
+      "id": "W7254613981",
+      "name": "RSIBench",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "doi": "https://doi.org/10.48550/arxiv.2612.41450"
+    },
+    {
+      "id": "W7171739280",
+      "name": "Ramsey checkpoint benchmark",
+      "title": "Agentic AI for Scientific Reasoning in Autonomous Quantum Sensing Experiments",
+      "doi": "https://doi.org/10.48550/arxiv.2607.25145"
+    },
+    {
+      "id": "W7234221876",
+      "name": "WebArena-Pro",
+      "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
+      "doi": "https://doi.org/10.48550/arxiv.2611.17955"
+    },
+    {
+      "id": "W7250141641",
+      "name": "DuplexWorld-Omni",
+      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "doi": "https://doi.org/10.48550/arxiv.2612.14354"
+    },
+    {
+      "id": "W4385573454",
+      "name": "DivEMT",
+      "title": "DivEMT: Neural Machine Translation Post-Editing Effort Across Typologically Diverse Languages",
+      "doi": "https://doi.org/10.18653/v1/2022.emnlp-main.532"
+    },
+    {
+      "id": "W7102662772",
+      "name": "QE4PE",
+      "title": "QE4PE: Word-level Quality Estimation for Human Post-Editing",
+      "doi": "https://doi.org/10.1162/tacl.a.46"
+    },
+    {
+      "id": "W7153230826",
+      "name": "Conformal multi-agent deliberation",
+      "title": "From Debate to Decision: Conformal Social Choice for Safe Multi-Agent Deliberation",
+      "doi": "https://doi.org/10.18653/2026.emnlp-main.830"
+    },
+    {
+      "id": "W4415796274",
+      "name": "MMLU-Pro",
+      "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+      "doi": "https://doi.org/10.52202/079017-3018"
+    }
+  ],
+  "searches": [
+    {
+      "id": "coding",
+      "label": "Coding agents",
+      "phrase": "coding agents"
+    },
+    {
+      "id": "browser",
+      "label": "Web agents",
+      "phrase": "web agents"
+    },
+    {
+      "id": "computer",
+      "label": "Computer use",
+      "phrase": "computer use"
+    },
+    {
+      "id": "multimodal",
+      "label": "Multimodal agents",
+      "phrase": "multimodal agents"
+    },
+    {
+      "id": "science",
+      "label": "Scientific discovery",
+      "phrase": "scientific discovery"
+    },
+    {
+      "id": "multi-agent",
+      "label": "Multi-agent systems",
+      "phrase": "multi-agent"
+    }
+  ]
+}

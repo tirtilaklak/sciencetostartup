@@ -1,0 +1,68 @@
+<div class="obs wide" id="observatory">
+  <div class="obs-bar"><a href="/research/">Research</a><span id="obs-date">OpenAlex · {{DATE}} UTC</span></div>
+  <div class="obs-intro">
+    <div>
+      <h1>Research observatory</h1>
+      <p>Find the papers behind AI benchmarks. Follow their citations and see which results you can check for yourself.</p>
+      <div class="obs-metrics" id="metrics"><strong>{{COUNT}}</strong> works in this snapshot</div>
+    </div>
+    <aside class="obs-feature" aria-labelledby="obs-focus">
+      <div><div class="micro">Open question</div>
+        <h2 id="obs-focus">When is a pass unsafe?</h2>
+        <p><a href="{{FEATURE}}">CloudOpsBench</a> reports an unsafe action in 18% of passing attempts. Would excluding those attempts change which agent leads?</p>
+      </div>
+      <div class="obs-figure" aria-hidden="true"><b>18%</b><div></div><small>of passes</small></div>
+    </aside>
+  </div>
+  <nav class="obs-tabs" aria-label="Observatory">
+    <a href="#papers" aria-current="page">Papers</a>
+    <a href="#studies">Our studies</a>
+    <a href="#methods">How it works</a>
+  </nav>
+  <p id="obs-notice" role="status" hidden></p>
+  <section id="papers" aria-label="Papers">
+    <div id="starter"><h2>Recent papers</h2><ol>{{START}}</ol><a href="/observatory/feed.json">Download all papers and queries (JSON)</a></div>
+    <div id="obs-app" hidden>
+      <div class="obs-filters">
+        <label class="obs-query">Search papers<input type="search" id="obs-q" placeholder="Title, author, benchmark or DOI" autocomplete="off"></label>
+        <label>Research area<select id="obs-area"><option value="">All areas</option></select></label>
+        <label>Evidence<select id="obs-signal"><option value="">All works</option><option value="material">Code or data link</option><option value="code">GitHub link</option><option value="data">Dataset link</option><option value="pdf">PDF link</option><option value="citation">Cites a tracked work</option></select></label>
+        <label>Published<select id="obs-age"><option value="">Any time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option></select></label>
+      </div>
+      <div class="obs-tools">
+        <span id="obs-total" role="status" aria-live="polite"></span>
+        <button type="button" id="obs-reset" hidden>Clear filters</button>
+        <label>Sort by <select id="obs-sort"><option value="date">Newest</option><option value="cites">Most cited</option><option value="material">Code and data first</option></select></label>
+        <button type="button" id="obs-save">Export CSV ↓</button>
+      </div>
+      <div class="obs-list" id="obs-list"></div>
+      <button type="button" id="obs-more">Show more works</button>
+    </div>
+  </section>
+  <section id="studies" aria-label="Our studies">
+    <h2>What a passing score leaves out</h2>
+    <p>Each study revisits published results. Use the replay to try the decision yourself, or check the calculations against the data.</p>
+    <div class="obs-studies">{{STUDIES}}</div>
+  </section>
+  <section id="methods" aria-label="How it works">
+    <h2>How papers get here</h2>
+    <p>We follow papers that cite the work behind our eight studies. We also search <a href="https://help.openalex.org/api/">OpenAlex</a> for recent benchmark papers. Open each result to see why it appeared.</p>
+    <h3>What the links tell you</h3>
+    <p>A citation may be a brief mention. A review link means OpenAlex identified an evaluation of a specific work. A missing match may reflect a delay in indexing.</p>
+    <p>We include PDF links and dataset records from OpenAlex. We also look for GitHub and Hugging Face dataset links in abstracts. Check that the files contain the results you need and that the license allows your use. Missing links don’t rule out public data elsewhere.</p>
+    <h3>From a question to a finding</h3>
+    <p>For the <a href="{{FEATURE}}">CloudOpsBench</a> question, we would need each attempt’s task, agent, outcome and safety record. We could then compare the original rankings with rankings that count only safe passes. The overall percentage cannot tell us who would lead.</p>
+    <h3>Coverage</h3>
+    <p id="obs-method">We take up to 32 recent works that cite each tracked paper, or 100 for SREGym. Six title searches each add up to 32 results from the last 180 days. We take one result from each list in turn, skip duplicates by OpenAlex ID or DOI and keep up to 320 works. The query totals overlap. Dates come from OpenAlex. The date filters count back from the snapshot date.</p>
+    <p><a href="/observatory/feed.json" id="obs-json">Download the snapshot and queries (JSON)</a> · <a href="https://help.openalex.org/access/pricing/">OpenAlex metadata (CC0)</a></p>
+    <details id="obs-refresh" hidden>
+      <summary>Use a newer snapshot</summary>
+      <p>The <a href="https://github.com/tirtilaklak/sciencetostartup/blob/observatory-data/feed.json">daily file on GitHub</a> updates when all checks pass. Download the raw JSON file and open it here. Your browser reads it locally. Reload the page to return to the website snapshot.</p>
+      <label>Open a daily JSON file<input id="obs-file" type="file" accept=".json,application/json"></label>
+      <p id="obs-file-status" role="status"></p>
+    </details>
+    <details id="obs-sources" hidden><summary>Inspect the OpenAlex queries</summary><ul></ul></details>
+    <p><a href="/method/#corrections">Suggest a correction</a></p>
+  </section>
+  <script defer src="/observatory/observatory.js"></script>
+</div>

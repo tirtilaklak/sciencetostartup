@@ -18,8 +18,8 @@ test.describe('without JavaScript', () => {
       await browse.press('Enter');
       await expect(page).toHaveURL('/#browse-guide');
       const links = page.getByRole('navigation', { name: 'Browse the guide' }).getByRole('link');
-      await expect(links).toHaveCount(6);
-      for (const [index, label] of ['Companies', 'Paid work', 'Research', 'Courses', 'Consulting', 'Daily scan'].entries()) {
+      await expect(links).toHaveCount(7);
+      for (const [index, label] of ['Companies', 'Paid work', 'Research', 'Research observatory', 'Courses', 'Consulting', 'Daily scan'].entries()) {
         await expect(links.nth(index)).toHaveAccessibleName(label);
       }
     });

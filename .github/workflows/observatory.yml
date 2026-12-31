@@ -1,0 +1,124 @@
+name: Refresh the research observatory
+
+on:
+  schedule:
+    - cron: '37 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: observatory-data
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.repository == 'tirtilaklak/sciencetostartup' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      digest: ${{ steps.verify.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh and test the public sample
+        id: verify
+        run: |
+          python3 -B scripts/benchmark_feed.py
+          python3 -B scripts/benchmark_feed.py --check
+          python3 -B -m unittest discover -s tests -p test_benchmark_feed.py
+          echo "digest=$(sha256sum data/observatory/feed.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: observatory-feed
+          path: data/observatory/feed.json
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: generate
+    if: github.repository == 'tirtilaklak/sciencetostartup' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      # No checkout in this job. The only input is the tested JSON artifact.
+      - uses: actions/download-artifact@v4
+        with:
+          name: observatory-feed
+          path: ${{ runner.temp }}/sample
+      - name: Fast-forward only the isolated data branch
+        env:
+          EXPECTED_DIGEST: ${{ needs.generate.outputs.digest }}
+          GH_PUSH_TOKEN: ${{ github.token }}
+          GIT_TERMINAL_PROMPT: '0'
+          GIT_CONFIG_NOSYSTEM: '1'
+          GIT_CONFIG_GLOBAL: /dev/null
+        shell: bash
+        run: |
+          set -euo pipefail
+          readonly remote=https://github.com/tirtilaklak/sciencetostartup.git
+          readonly ref=refs/heads/observatory-data
+          readonly feed="$RUNNER_TEMP/sample/feed.json"
+          test -f "$feed" && test ! -L "$feed" || exit 1
+          test "$(sha256sum "$feed" | cut -d' ' -f1)" = "$EXPECTED_DIGEST"
+
+          export GIT_ASKPASS="$RUNNER_TEMP/git-askpass"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *Password*) printf '%s\n' "$GH_PUSH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          ASKPASS
+          chmod 700 "$GIT_ASKPASS"
+          trap 'rm -f "$GIT_ASKPASS"' EXIT
+
+          # Start from an empty repository. No files or parent from main.
+          git init --quiet --bare "$RUNNER_TEMP/isolated.git"
+          cd "$RUNNER_TEMP/isolated.git"
+          args=(-m "Refresh observatory data for $(date -u +%F)")
+          existing=$(git ls-remote --refs "$remote" "$ref")
+          if [[ -n "$existing" ]]; then
+            git fetch --no-tags --depth=1 "$remote" "$ref"
+            parent=$(git rev-parse FETCH_HEAD)
+            test "$(git ls-tree --name-only "$parent")" = feed.json
+            test "$(git ls-tree "$parent" | cut -d' ' -f1)" = 100644
+            git show "$parent:feed.json" > "$RUNNER_TEMP/previous.json"
+            args+=(-p "$parent")
+          fi
+
+          python3 -I - "$feed" "$RUNNER_TEMP/previous.json" <<'PY'
+          from datetime import datetime, timezone
+          import json, pathlib, sys
+          source, previous = map(pathlib.Path, sys.argv[1:])
+          new = json.loads(source.read_bytes())
+          if new["date"] != datetime.now(timezone.utc).date().isoformat():
+              raise SystemExit("Snapshot is not dated today in UTC")
+          if previous.exists():
+              old = json.loads(previous.read_bytes())
+              indexed = {s["doi"] for s in old["studies"] if s["openalex"]}
+              if old["date"] > new["date"] or any(
+                      s["doi"] in indexed and not s["openalex"] for s in new["studies"]):
+                  raise SystemExit("Holding the existing snapshot for review")
+          PY
+
+          blob=$(git hash-object -w -- "$feed")
+          tree=$(printf '100644 blob %s\tfeed.json\n' "$blob" | git mktree)
+          if [[ -n "$existing" && "$tree" == "$(git rev-parse 'FETCH_HEAD^{tree}')" ]]; then
+            echo "The published feed is unchanged."
+            exit 0
+          fi
+          commit=$(git -c 'user.name=github-actions[bot]' \
+            -c 'user.email=41898282+github-actions[bot]@users.noreply.github.com' \
+            commit-tree "$tree" "${args[@]}")
+          git push --porcelain "$remote" "$commit:$ref"
+          published=$(git ls-remote --refs "$remote" "$ref")
+          test "$published" = "$commit"$'\t'"$ref"

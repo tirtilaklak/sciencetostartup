@@ -1098,6 +1098,9 @@ def build(data, destination):
         from agent_discovery import write_discovery_files, write_feed_map
         write_discovery_files(ROOT, destination)
         write_feed_map(destination, identity["origin"])
+    if research_context is not None:
+        from benchmark_page import write_observatory
+        write_observatory(ROOT, destination, data)
     add_native_handoff_to_site_pages(destination)
     from presentation import retain_runtime_generations
     retain_runtime_generations(ROOT, destination)
