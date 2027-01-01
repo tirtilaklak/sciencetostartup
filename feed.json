@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "studies": [
     {
       "id": "multi-agent-calibration",
@@ -19,8 +19,8 @@
       "searchKeys": [
         "multi-agent"
       ],
-      "openalex": null,
-      "citations": null,
+      "openalex": "W7255402398",
+      "citations": 0,
       "reviewedSources": [],
       "citedSources": []
     },
@@ -40,8 +40,8 @@
         "W7102662772"
       ],
       "searchKeys": [],
-      "openalex": null,
-      "citations": null,
+      "openalex": "W7255429192",
+      "citations": 0,
       "reviewedSources": [],
       "citedSources": []
     },
@@ -157,7 +157,9 @@
       "searchKeys": [],
       "openalex": "W7254853284",
       "citations": 0,
-      "reviewedSources": [],
+      "reviewedSources": [
+        "W7160843318"
+      ],
       "citedSources": [
         "W7160843318"
       ]
@@ -242,7 +244,7 @@
       "title": "DivEMT: Neural Machine Translation Post-Editing Effort Across Typologically Diverse Languages",
       "doi": "https://doi.org/10.18653/v1/2022.emnlp-main.532",
       "date": "2022-01-01",
-      "citations": 44
+      "citations": 45
     },
     {
       "id": "W7102662772",
@@ -266,10 +268,257 @@
       "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
       "doi": "https://doi.org/10.52202/079017-3018",
       "date": "2024-01-01",
-      "citations": 3466
+      "citations": 3479
     }
   ],
   "papers": [
+    {
+      "id": "W7255436445",
+      "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+      "type": "preprint",
+      "date": "2026-12-31",
+      "citations": 0,
+      "authors": [
+        "Miao Lu",
+        "Zhiding Yu",
+        "Jose H. Blanchet"
+      ],
+      "authorCount": 5,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.49969",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255435764",
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "type": "preprint",
+      "date": "2026-12-31",
+      "citations": 0,
+      "authors": [
+        "Samed Saka"
+      ],
+      "authorCount": 1,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.50113",
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255419103",
+      "title": "Beyond the Baselines: What Education Needs from KDD",
+      "type": "article",
+      "date": "2026-12-31",
+      "citations": 0,
+      "authors": [
+        "Yang Shi",
+        "Qingyang Xu",
+        "Mohammad Amin Kuhail"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.1145/3875656.3875658",
+      "pdf": null,
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255399785",
+      "title": "Who drafted the reference? Measuring and repairing home advantage in post-edited machine translation references",
+      "type": "preprint",
+      "date": "2026-12-31",
+      "citations": 0,
+      "authors": [
+        "Nguyen Thanh Danh"
+      ],
+      "authorCount": 1,
+      "doi": "https://doi.org/10.21203/rs.3.rs-12238129/v1",
+      "pdf": null,
+      "cites": [
+        "W4385573454"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255436602",
+      "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Matis Despujols",
+        "Jacques Dumora",
+        "André-Louis Rochet"
+      ],
+      "authorCount": 3,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.49387",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255436183",
+      "title": "The Value of Feedback in Measuring Model Regressions",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Xinche Zhang",
+        "Jinhao Li",
+        "Zhiyuan Ma"
+      ],
+      "authorCount": 7,
+      "doi": null,
+      "pdf": "https://arxiv.org/pdf/2612.49212",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255419538",
+      "title": "Reprise: Adapting Post-Trained Reasoning Language Models for Looping",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Miles Williams",
+        "Rui Li",
+        "Young D. Kwon"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.48999",
+      "pdf": "https://arxiv.org/pdf/2612.48999",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255416330",
+      "title": "They Train the Fusion. We Measure It",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Madhav Khanal",
+        "Fanurs Chi-En Teh",
+        "Kimberly Elenberg"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.48577",
+      "pdf": "https://arxiv.org/pdf/2612.48577",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255400957",
+      "title": "Better Pass@k, Worse Decisions: Identifiability and Auditing of Verifier-Guided Selection",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Yuhan Rui",
+        "Guanyu Zhu",
+        "Dongsheng Hou"
+      ],
+      "authorCount": 11,
+      "doi": "https://doi.org/10.48550/arxiv.2612.48338",
+      "pdf": "https://arxiv.org/pdf/2612.48338",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255381499",
+      "title": "Selective Answer Replacement in Frozen Language Models",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Jubba Smail",
+        "Massa Baali"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.48550/arxiv.2612.48651",
+      "pdf": "https://arxiv.org/pdf/2612.48651",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255378261",
+      "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Branislav Pecher",
+        "Ján Čegiň",
+        "Robert Belanec"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.48282",
+      "pdf": "https://arxiv.org/pdf/2612.48282",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
+      "id": "W7255373153",
+      "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+      "type": "preprint",
+      "date": "2026-12-30",
+      "citations": 0,
+      "authors": [
+        "Beining Xu",
+        "Qiang Ma",
+        "Jiahao Yuan"
+      ],
+      "authorCount": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2612.49050",
+      "pdf": "https://arxiv.org/pdf/2612.49050",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
     {
       "id": "W7255281268",
       "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
@@ -282,7 +531,7 @@
         "Bingzhe Wu"
       ],
       "authorCount": 5,
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.47960",
       "pdf": "https://arxiv.org/pdf/2612.47960",
       "cites": [],
       "searches": [
@@ -303,7 +552,7 @@
         "Bohan Cui"
       ],
       "authorCount": 6,
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.47838",
       "pdf": "https://arxiv.org/pdf/2612.47838",
       "cites": [
         "W7133943242"
@@ -324,7 +573,7 @@
         "Vikas Yadav"
       ],
       "authorCount": 4,
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.47695",
       "pdf": "https://arxiv.org/pdf/2612.47695",
       "cites": [
         "W4415796274"
@@ -344,7 +593,7 @@
         "Baihan Lin"
       ],
       "authorCount": 2,
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.47611",
       "pdf": "https://arxiv.org/pdf/2612.47611",
       "cites": [
         "W4415796274"
@@ -365,7 +614,7 @@
         "Xiaofei Liao"
       ],
       "authorCount": 3,
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.47964",
       "pdf": "https://arxiv.org/pdf/2612.47964",
       "cites": [
         "W4415796274"
@@ -394,6 +643,27 @@
       "data": null
     },
     {
+      "id": "W7255390967",
+      "title": "Estimating Majority-Vote Accuracy and Other Threshold Metrics from Few Answers: Minimax Rates",
+      "type": "preprint",
+      "date": "2026-12-29",
+      "citations": 0,
+      "authors": [
+        "Wencong Lin",
+        "Ruiqi He",
+        "Pengchen Liang"
+      ],
+      "authorCount": 4,
+      "doi": "https://doi.org/10.48550/arxiv.2612.48663",
+      "pdf": "https://arxiv.org/pdf/2612.48663",
+      "cites": [
+        "W4415796274"
+      ],
+      "searches": [],
+      "code": null,
+      "data": null
+    },
+    {
       "id": "W7255281267",
       "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
       "type": "preprint",
@@ -405,7 +675,7 @@
         "Adi Renduchintala"
       ],
       "authorCount": 8,
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.47240",
       "pdf": "https://arxiv.org/pdf/2612.47240",
       "cites": [
         "W4415796274"
@@ -426,7 +696,7 @@
         "Ying Sun"
       ],
       "authorCount": 7,
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.47903",
       "pdf": "https://arxiv.org/pdf/2612.47903",
       "cites": [
         "W4415796274"
@@ -707,7 +977,7 @@
       "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
       "type": "article",
       "date": "2026-12-29",
-      "citations": 422,
+      "citations": 425,
       "authors": [
         "Nidhal Jegham",
         "Marwan F. Abdelatti",
@@ -947,129 +1217,6 @@
       "data": null
     },
     {
-      "id": "W7255055594",
-      "title": "RubricVerifier-STEM: Auditable Criterion-Level Rewards for STEM Reasoning",
-      "type": "preprint",
-      "date": "2026-12-27",
-      "citations": 0,
-      "authors": [
-        "Yufeng Zhao",
-        "Shenghe Zheng",
-        "Yun Luo"
-      ],
-      "authorCount": 12,
-      "doi": "https://doi.org/10.48550/arxiv.2612.43851",
-      "pdf": "https://arxiv.org/pdf/2612.43851",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": "https://github.com/epsilondylan/rubricverifier-stem",
-      "data": null
-    },
-    {
-      "id": "W7255060057",
-      "title": "OrderCover: Structure-Aware Budgeted Search over Prompt-Component Orders",
-      "type": "preprint",
-      "date": "2026-12-26",
-      "citations": 0,
-      "authors": [
-        "Phong Do",
-        "Arshad Jhumka",
-        "Gabriele Pergola"
-      ],
-      "authorCount": 3,
-      "doi": "https://doi.org/10.48550/arxiv.2612.42939",
-      "pdf": "https://arxiv.org/pdf/2612.42939",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7255053501",
-      "title": "Adaptive Diversity-Based Allocation for Reasoning",
-      "type": "preprint",
-      "date": "2026-12-26",
-      "citations": 0,
-      "authors": [
-        "Aniket Anil Wagde",
-        "Aadirupa Saha",
-        "Branislav Kveton"
-      ],
-      "authorCount": 3,
-      "doi": "https://doi.org/10.48550/arxiv.2612.43063",
-      "pdf": "https://arxiv.org/pdf/2612.43063",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7255049242",
-      "title": "Diagnosing and Repairing Virtual Adapters in Encoder-Free MLLMs",
-      "type": "preprint",
-      "date": "2026-12-26",
-      "citations": 0,
-      "authors": [
-        "Katsuya Ogata",
-        "Yuta Nakashima"
-      ],
-      "authorCount": 2,
-      "doi": "https://doi.org/10.48550/arxiv.2612.42833",
-      "pdf": "https://arxiv.org/pdf/2612.42833",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7255032224",
-      "title": "When to Use the Solution: Preserving Exploration in On-Policy Self-Distillation for Reasoning Models",
-      "type": "preprint",
-      "date": "2026-12-26",
-      "citations": 0,
-      "authors": [
-        "Tairen Zhang",
-        "Xueyi Zhang",
-        "Siqi Cai"
-      ],
-      "authorCount": 4,
-      "doi": "https://doi.org/10.48550/arxiv.2612.42611",
-      "pdf": "https://arxiv.org/pdf/2612.42611",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7254792592",
-      "title": "Thinking Longer or Thinking Deeper? The Opportunity Cost of Recurrent Depth in Looped Transformers",
-      "type": "preprint",
-      "date": "2026-12-26",
-      "citations": 0,
-      "authors": [
-        "Yanxi Xu"
-      ],
-      "authorCount": 1,
-      "doi": "https://doi.org/10.5281/zenodo.25654370",
-      "pdf": "https://zenodo.org/records/25654371/files/thinking_longer_or_deeper_preprint.pdf",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
       "id": "W7254787451",
       "title": "SquadEval: A Reproducible Task-Claim and Handoff Protocol Benchmark for Multi-Agent Collaboration",
       "type": "article",
@@ -1110,27 +1257,6 @@
       "data": null
     },
     {
-      "id": "W7254922231",
-      "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
-      "type": "preprint",
-      "date": "2026-12-25",
-      "citations": 0,
-      "authors": [
-        "Seongyeon Park",
-        "Sebastian Burckhardt",
-        "Tyler Sorensen"
-      ],
-      "authorCount": 5,
-      "doi": "https://doi.org/10.48550/arxiv.2612.41668",
-      "pdf": "https://arxiv.org/pdf/2612.41668",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
       "id": "W7254922192",
       "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
       "type": "preprint",
@@ -1146,88 +1272,6 @@
       "pdf": "https://arxiv.org/pdf/2612.41890",
       "cites": [
         "W7250141641"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7254922047",
-      "title": "Same Math, Different Paths? How Training Data Shapes Reasoning",
-      "type": "preprint",
-      "date": "2026-12-25",
-      "citations": 0,
-      "authors": [
-        "Xinshuai Guo",
-        "Jiayi Kuang",
-        "Yinghui Li"
-      ],
-      "authorCount": 6,
-      "doi": "https://doi.org/10.48550/arxiv.2612.41943",
-      "pdf": "https://arxiv.org/pdf/2612.41943",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7254921942",
-      "title": "FrameRA: Frame-Anchored Low-Rank Adaptation for RLVR",
-      "type": "preprint",
-      "date": "2026-12-25",
-      "citations": 0,
-      "authors": [
-        "Meijia Chen",
-        "Hao Li",
-        "Rui Zhang"
-      ],
-      "authorCount": 12,
-      "doi": "https://doi.org/10.48550/arxiv.2612.41670",
-      "pdf": "https://arxiv.org/pdf/2612.41670",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7254921811",
-      "title": "Are Engrams in Large Language Models the Same?",
-      "type": "preprint",
-      "date": "2026-12-25",
-      "citations": 0,
-      "authors": [
-        "Xiaoce Wang",
-        "Weihan Meng",
-        "Junxiao Yang"
-      ],
-      "authorCount": 5,
-      "doi": "https://doi.org/10.48550/arxiv.2612.42002",
-      "pdf": "https://arxiv.org/pdf/2612.42002",
-      "cites": [
-        "W4415796274"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
-      "id": "W7254788535",
-      "title": "Neuromantix Cortex v9.0 (9B -> 30B): Cross-Family Post-Frozen Cortical Scaling, Hardened 100-Module Evolving Codebase Consolidation, and Live 5 -> 6 Defensive Security Neurogenesis",
-      "type": "preprint",
-      "date": "2026-12-25",
-      "citations": 0,
-      "authors": [
-        "Bart Chmiel"
-      ],
-      "authorCount": 1,
-      "doi": "https://doi.org/10.5281/zenodo.25614409",
-      "pdf": "https://zenodo.org/records/25642239/files/Neuromantix_Cortex_v90_30B_Post_Transformer_Zenodo_Preprint.pdf",
-      "cites": [
-        "W4415796274"
       ],
       "searches": [],
       "code": null,
@@ -1752,7 +1796,7 @@
       "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
       "type": "preprint",
       "date": "2026-12-14",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Zheng Jiang",
         "Dongyu Chen",
@@ -2340,6 +2384,26 @@
       "data": null
     },
     {
+      "id": "W7255382535",
+      "title": "A multi-agent AI system for nanofluid thermal conductivity: Model benchmarking and feature-enriched neural prediction",
+      "type": "article",
+      "date": "2026-12-01",
+      "citations": 0,
+      "authors": [
+        "Dilan S. Udawattha",
+        "Shafiq Alam"
+      ],
+      "authorCount": 2,
+      "doi": "https://doi.org/10.1016/j.aitf.2026.100077",
+      "pdf": null,
+      "cites": [],
+      "searches": [
+        "multi-agent"
+      ],
+      "code": null,
+      "data": null
+    },
+    {
       "id": "W7255093330",
       "title": "Is AI Cheaper Than Humans Everywhere? Break-Even Analysis of AI Agents across Five Economies",
       "type": "conference-paper",
@@ -2447,7 +2511,7 @@
       "title": "SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes",
       "type": "preprint",
       "date": "2026-11-30",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Yuning Zhang",
         "Haotian Chen",
@@ -2468,7 +2532,7 @@
       "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
       "type": "preprint",
       "date": "2026-11-30",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Zhenghan Chen",
         "Zekai Shao",
@@ -2510,7 +2574,7 @@
       "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
       "type": "preprint",
       "date": "2026-11-29",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "FrontierVideo Bench Team"
       ],
@@ -2529,7 +2593,7 @@
       "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
       "type": "preprint",
       "date": "2026-11-29",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Yash Maheshwari",
         "Kaustubh D. Dhole",
@@ -3549,27 +3613,6 @@
       "data": null
     },
     {
-      "id": "W7225642171",
-      "title": "Determinative Detection in Egyptian Hieroglyphic Sequences: A Sequence-Labelling Benchmark and Multi-Agent LLM Baseline",
-      "type": "preprint",
-      "date": "2026-11-09",
-      "citations": 0,
-      "authors": [
-        "Daniel Cruz-Cavalieri",
-        "Carlos Gracia-Zamacona",
-        "Jorke Grotenhuis"
-      ],
-      "authorCount": 5,
-      "doi": "https://doi.org/10.21203/rs.3.rs-10580069/v1",
-      "pdf": null,
-      "cites": [],
-      "searches": [
-        "multi-agent"
-      ],
-      "code": null,
-      "data": null
-    },
-    {
       "id": "W7150781938",
       "title": "AgentHazard: A Benchmark for Evaluating Harmful Behavior in Computer-Use Agents",
       "type": "conference-paper",
@@ -3651,27 +3694,6 @@
       ],
       "searches": [],
       "code": null,
-      "data": null
-    },
-    {
-      "id": "W7225326387",
-      "title": "TandemBench: Benchmarking Decision Models for Multi-Agent Collaboration",
-      "type": "preprint",
-      "date": "2026-11-04",
-      "citations": 1,
-      "authors": [
-        "Baohang Li",
-        "Xiaocheng Feng",
-        "Bing Qin"
-      ],
-      "authorCount": 3,
-      "doi": "https://doi.org/10.48550/arxiv.2611.05827",
-      "pdf": "https://arxiv.org/pdf/2611.05827",
-      "cites": [],
-      "searches": [
-        "multi-agent"
-      ],
-      "code": "https://github.com/lililibaohang/TandemBench",
       "data": null
     },
     {
@@ -3842,7 +3864,7 @@
       "title": "ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents",
       "type": "preprint",
       "date": "2026-10-30",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Yini Huang",
         "Aiwen LU",
@@ -4664,7 +4686,7 @@
       "title": "cua-speedrun: Standardized Benchmarking of the Speed of Computer-Use Agents",
       "type": "preprint",
       "date": "2026-09-30",
-      "citations": 10,
+      "citations": 14,
       "authors": [
         "Pranjal Aggarwal",
         "Lawrence Keunho Jang",
@@ -4851,7 +4873,7 @@
       "title": "Unmodeled states and uncertain action outcomes in agentic scanning tunneling microscopy",
       "type": "preprint",
       "date": "2026-09-23",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Siyu Cheng",
         "Muxian Xu",
@@ -4954,7 +4976,7 @@
       "title": "CADWorld: Computer-Use Benchmark for Long-Horizon Computer-Aided Design",
       "type": "preprint",
       "date": "2026-09-14",
-      "citations": 20,
+      "citations": 21,
       "authors": [
         "Zihan Dong",
         "Yuanzhe Liu",
@@ -5467,7 +5489,7 @@
       "title": "How Benchmarks Mis-Score Computer-Use Agents",
       "type": "preprint",
       "date": "2026-07-30",
-      "citations": 16,
+      "citations": 17,
       "authors": [
         "Zihan Dong",
         "Zhiyuan Ma",
@@ -5613,7 +5635,7 @@
       "title": "Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions",
       "type": "preprint",
       "date": "2026-07-02",
-      "citations": 48,
+      "citations": 49,
       "authors": [
         "Z Ji",
         "Zekai Zhang",
@@ -6236,27 +6258,6 @@
       "data": null
     },
     {
-      "id": "W7138395097",
-      "title": "CAPO: Confidence Aware Preference Optimization Learning for Multilingual Preferences",
-      "type": "conference-paper",
-      "date": "2025-01-01",
-      "citations": 6,
-      "authors": [
-        "Rhitabrat Pokharel",
-        "Yufei Tao",
-        "Ameeta Agrawal"
-      ],
-      "authorCount": 3,
-      "doi": "https://doi.org/10.18653/v1/2025.findings-ijcnlp.69",
-      "pdf": "https://aclanthology.org/2025.findings-ijcnlp.69.pdf",
-      "cites": [
-        "W4385573454"
-      ],
-      "searches": [],
-      "code": null,
-      "data": null
-    },
-    {
       "id": "W4416036232",
       "title": "Unsupervised Word-level Quality Estimation for Machine Translation Through the Lens of Annotators (Dis)agreement",
       "type": "conference-paper",
@@ -6306,8 +6307,26 @@
       "label": "ScienceToStartup study DOIs",
       "url": "https://api.openalex.org/works?filter=doi%3A10.5281%2Fzenodo.25777504%7C10.5281%2Fzenodo.25777078%7C10.5281%2Fzenodo.25740065%7C10.5281%2Fzenodo.25735850%7C10.5281%2Fzenodo.25724697%7C10.5281%2Fzenodo.25708582%7C10.5281%2Fzenodo.25703136%7C10.5281%2Fzenodo.25675714&per_page=100&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Clocations%2Creferenced_works",
       "limit": 100,
-      "total": 6,
-      "returned": 6
+      "total": 8,
+      "returned": 8
+    },
+    {
+      "id": "review-W7255402398",
+      "kind": "review",
+      "label": "Reviews by Who Is Still Waiting? Review Queues After Multi-Agent Debate",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7255402398%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "review-W7255429192",
+      "kind": "review",
+      "label": "Reviews by Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents",
+      "url": "https://api.openalex.org/links?filter=origin%3AW7255429192%2Clink_type%3Areview&per_page=100",
+      "limit": 100,
+      "total": 0,
+      "returned": 0
     },
     {
       "id": "review-W7255079848",
@@ -6351,8 +6370,8 @@
       "label": "Reviews by What a Mitigation Pass Tells Us About Diagnosis",
       "url": "https://api.openalex.org/links?filter=origin%3AW7254853284%2Clink_type%3Areview&per_page=100",
       "limit": 100,
-      "total": 0,
-      "returned": 0
+      "total": 1,
+      "returned": 1
     },
     {
       "id": "review-W7254786449",
@@ -6376,7 +6395,7 @@
       "id": "W7133943242",
       "kind": "citation",
       "label": "Cites SWE-CI",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7133943242%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7133943242%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 67,
       "returned": 32
@@ -6385,7 +6404,7 @@
       "id": "W7160843318",
       "kind": "citation",
       "label": "Cites SREGym",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7160843318%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=100&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7160843318%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=100&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 100,
       "total": 35,
       "returned": 35
@@ -6394,7 +6413,7 @@
       "id": "W7254613981",
       "kind": "citation",
       "label": "Cites RSIBench",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7254613981%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254613981%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 5,
       "returned": 5
@@ -6403,7 +6422,7 @@
       "id": "W7171739280",
       "kind": "citation",
       "label": "Cites Ramsey checkpoint benchmark",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7171739280%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7171739280%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 13,
       "returned": 13
@@ -6412,7 +6431,7 @@
       "id": "W7234221876",
       "kind": "citation",
       "label": "Cites WebArena-Pro",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7234221876%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7234221876%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 3,
       "returned": 3
@@ -6421,7 +6440,7 @@
       "id": "W7250141641",
       "kind": "citation",
       "label": "Cites DuplexWorld-Omni",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7250141641%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7250141641%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 6,
       "returned": 6
@@ -6430,16 +6449,16 @@
       "id": "W4385573454",
       "kind": "citation",
       "label": "Cites DivEMT",
-      "url": "https://api.openalex.org/works?filter=cites%3AW4385573454%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW4385573454%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
-      "total": 44,
+      "total": 45,
       "returned": 32
     },
     {
       "id": "W7102662772",
       "kind": "citation",
       "label": "Cites QE4PE",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7102662772%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7102662772%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 13,
       "returned": 13
@@ -6448,7 +6467,7 @@
       "id": "W7153230826",
       "kind": "citation",
       "label": "Cites Conformal multi-agent deliberation",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7153230826%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7153230826%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 13,
       "returned": 13
@@ -6457,16 +6476,34 @@
       "id": "W4415796274",
       "kind": "citation",
       "label": "Cites MMLU-Pro",
-      "url": "https://api.openalex.org/works?filter=cites%3AW4415796274%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW4415796274%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
-      "total": 3466,
+      "total": 3479,
       "returned": 32
+    },
+    {
+      "id": "W7255402398",
+      "kind": "citation",
+      "label": "Cites Who Is Still Waiting? Review Queues After Multi-Agent Debate",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7255402398%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "id": "W7255429192",
+      "kind": "citation",
+      "label": "Cites Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7255429192%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "limit": 32,
+      "total": 0,
+      "returned": 0
     },
     {
       "id": "W7255079848",
       "kind": "citation",
       "label": "Cites Which Destination Counts? Scoring a Change of Plan in DuplexWorld-Omni",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7255079848%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7255079848%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 0,
       "returned": 0
@@ -6475,7 +6512,7 @@
       "id": "W7255056845",
       "kind": "citation",
       "label": "Cites Which Browser Tasks Have a Successful Example?",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7255056845%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7255056845%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 0,
       "returned": 0
@@ -6484,7 +6521,7 @@
       "id": "W7254904084",
       "kind": "citation",
       "label": "Cites Which Model Leads When the Grades Change?",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7254904084%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254904084%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 0,
       "returned": 0
@@ -6493,7 +6530,7 @@
       "id": "W7254872937",
       "kind": "citation",
       "label": "Cites What the First Attempt Decides in RSIBench",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7254872937%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254872937%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 0,
       "returned": 0
@@ -6502,7 +6539,7 @@
       "id": "W7254853284",
       "kind": "citation",
       "label": "Cites What a Mitigation Pass Tells Us About Diagnosis",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7254853284%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254853284%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 0,
       "returned": 0
@@ -6511,7 +6548,7 @@
       "id": "W7254786449",
       "kind": "citation",
       "label": "Cites When the Pass Count Holds",
-      "url": "https://api.openalex.org/works?filter=cites%3AW7254786449%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7254786449%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 0,
       "returned": 0
@@ -6520,7 +6557,7 @@
       "id": "coding",
       "kind": "search",
       "label": "Coding agents",
-      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22coding+agents%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22coding+agents%22%2Cfrom_publication_date%3A2026-07-06%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 77,
       "returned": 32
@@ -6529,7 +6566,7 @@
       "id": "browser",
       "kind": "search",
       "label": "Web agents",
-      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22web+agents%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22web+agents%22%2Cfrom_publication_date%3A2026-07-06%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 18,
       "returned": 18
@@ -6538,7 +6575,7 @@
       "id": "computer",
       "kind": "search",
       "label": "Computer use",
-      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22computer+use%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22computer+use%22%2Cfrom_publication_date%3A2026-07-06%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 19,
       "returned": 19
@@ -6547,7 +6584,7 @@
       "id": "multimodal",
       "kind": "search",
       "label": "Multimodal agents",
-      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22multimodal+agents%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22multimodal+agents%22%2Cfrom_publication_date%3A2026-07-06%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 16,
       "returned": 16
@@ -6556,7 +6593,7 @@
       "id": "science",
       "kind": "search",
       "label": "Scientific discovery",
-      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22scientific+discovery%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22scientific+discovery%22%2Cfrom_publication_date%3A2026-07-06%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
       "total": 7,
       "returned": 7
@@ -6565,9 +6602,9 @@
       "id": "multi-agent",
       "kind": "search",
       "label": "Multi-agent systems",
-      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22multi-agent%22%2Cfrom_publication_date%3A2026-07-05%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2026-12-31&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
+      "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+AND+%22multi-agent%22%2Cfrom_publication_date%3A2026-07-06%2Ctype%3Aarticle%7Cconference-paper%7Cpreprint%7Creport%7Creview%2Cis_retracted%3Afalse%2Cto_publication_date%3A2027-01-01&per_page=32&corpus=all&select=id%2Ctitle%2Cdoi%2Ccited_by_count%2Cpublication_date%2Ctype%2Cauthorships%2Cbest_oa_location%2Creferenced_works%2Cabstract_inverted_index&sort=publication_date%3Adesc%2Ccited_by_count%3Adesc",
       "limit": 32,
-      "total": 99,
+      "total": 101,
       "returned": 32
     }
   ]
